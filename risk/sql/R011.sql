@@ -63,7 +63,10 @@ SELECT p.process_id, 'R011',
     WHEN s.unresolved_suppliers > 0 THEN 'no_evaluable'
     ELSE 'no_activada'
   END,
-  CASE WHEN p.urgency_code = '3' AND s.new_suppliers > 0
+  CASE WHEN p.urgency_code = '3' AND p.date_ok AND p.ref_date >= DATE '2015-01-01'
+             AND p.ref_date_basis IN ('adjudicacion','formalizacion')
+             AND p.body_key IS NOT NULL AND p.cpv_main IS NOT NULL
+             AND s.identified_suppliers > 0 AND s.new_suppliers > 0
        THEN round((s.new_suppliers::numeric / s.identified_suppliers), 4)::float8 END,
   CASE
     WHEN p.urgency_code IS NULL THEN 'Información insuficiente: no consta el tipo de tramitación'
