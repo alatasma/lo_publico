@@ -53,7 +53,9 @@ def code_sha() -> str:
 def validate(pg, schema: str) -> dict:
     rates = pg.execute(f"""SELECT indicator, status, count(*) FROM {schema}.signal GROUP BY 1, 2 ORDER BY 1, 2""").fetchall()
     ind = sorted({r[0] for r in rates})
-    impl = [i for i in ind if i not in ("R005", "R007")]
+    # R011 is a candidate diagnostic outside the composite; it must not block
+    # the IRC's cross-family correlation gate before its validation is complete.
+    impl = [i for i in ind if i not in ("R005", "R007", "R011")]
     # v0.3: una sola pasada (pivote por proceso) en vez de un auto-join de la tabla de señales por cada par de indicadores
     col = {a: f"x_{a.lower()}" for a in impl}
     pg.execute(f"""CREATE TEMP TABLE _piv ON COMMIT DROP AS SELECT process_id, {", ".join(
