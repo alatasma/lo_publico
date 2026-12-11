@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "pg")); sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import connect  # noqa: E402
 import synthetic  # noqa: E402
+from risk.backtest.evaluate_known_cases import select_matched_controls  # noqa: E402
 
 S = "lp_risk_synth"
 
@@ -81,6 +82,21 @@ def test_R011_is_diagnostic_only_and_does_not_change_composite(db):
         f"SELECT count(*) FROM {S}.signal WHERE process_id='SYN:R011:new' AND indicator <> 'R011'"
     ).fetchone()[0]
     assert composite_count == 10
+
+
+def test_R011_matched_controls_use_only_preregistered_input_fields(db):
+    args = (db, S, ["SYN:R011:new"], [("VA03", "SYN:R011:new")], "fixed-control-seed", 20)
+    first = select_matched_controls(*args)
+    second = select_matched_controls(*args)
+    first_ids = [row[1] for row in first]
+    second_ids = [row[1] for row in second]
+    assert first_ids == second_ids  # selección determinista
+    assert "SYN:R011:new" not in first_ids
+    assert {"SYN:R011:known", "SYN:R011:buyer", "SYN:R011:incomplete", "SYN:INPUT:emergency"} <= set(first_ids)
+    assert "SYN:R011:old" not in first_ids  # ventana histórica incompleta
+    assert "SYN:R011:urgent" not in first_ids
+    assert "SYN:R011:unknown" not in first_ids
+
 
 def test_threshold_depends_on_date(db):
     # 39.000 € en obras: bajo TRLCSP (umbral 50.000) el 08/03/2018 no está en la banda; con LCSP (40.000) el 09/03/2018 sí
