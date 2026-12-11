@@ -8,28 +8,37 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from build_candidates import FIELDS, SOURCES, build
+from build_candidates import REVIEWS, SOURCES, build
 
 
 class CandidateBuilderTests(unittest.TestCase):
-    def write_source(self, root: Path, relative: str, rows: list[dict[str, str]]) -> None:
+    def write_tsv(self, root: Path, relative: str, headers: list[str], rows: list[dict[str, str]]) -> None:
         path = root / relative
         path.parent.mkdir(parents=True, exist_ok=True)
-        headers = [
-            "documento", "process_id", "irc", "calculable", "clase",
-            "clase_automatica", "referencia_documental", "ref_muestra",
-            "hallazgo_especifico", "categorias", "indicadores_activados",
-        ]
         with path.open("w", encoding="utf-8", newline="") as stream:
             writer = csv.DictWriter(stream, fieldnames=headers, delimiter="\t")
             writer.writeheader()
             writer.writerows(rows)
 
-    def test_labels_are_source_specific_and_duplicates_excluded(self):
+    def write_source(self, root: Path, relative: str, rows: list[dict[str, str]]) -> None:
+        headers = [
+            "documento", "process_id", "irc", "calculable", "clase",
+            "clase_automatica", "referencia_documental", "ref_muestra",
+            "hallazgo_especifico", "categorias", "indicadores_activados",
+        ]
+        self.write_tsv(root, relative, headers, rows)
+
+    def write_empty_reviews(self, root: Path) -> None:
+        headers = ["process_id", "veredicto_revision"]
+        for relative in REVIEWS:
+            self.write_tsv(root, relative, headers, [])
+
+    def test_labels_manual_review_and_duplicates_are_respected(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             for relative, _, _, _ in SOURCES:
                 self.write_source(root, relative, [])
+            self.write_empty_reviews(root)
             self.write_source(root, SOURCES[0][0], [{
                 "process_id": "proc-b", "irc": "0.0", "calculable": "t",
                 "clase": "exacta_expediente_organo",
@@ -40,6 +49,16 @@ class CandidateBuilderTests(unittest.TestCase):
                 "clase": "contexto (no cuenta)",
                 "referencia_documental": "Anexo II p.3",
             }])
+            self.write_source(root, SOURCES[2][0], [
+                {
+                    "documento": "CNMC caso rechazado", "process_id": "proc-rejected",
+                    "irc": "0.0", "calculable": "t", "clase": "exacta_expediente_organo",
+                },
+                {
+                    "documento": "CNMC no localizada", "process_id": "proc-unmatched",
+                    "irc": "0.0", "calculable": "t", "clase": "no_localizada",
+                },
+            ])
             self.write_source(root, SOURCES[3][0], [
                 {
                     "documento": "Informe TCu 1.333", "process_id": "proc-c",
@@ -63,6 +82,12 @@ class CandidateBuilderTests(unittest.TestCase):
                     "referencia_documental": "Anexo I nº 4",
                 },
             ])
+            self.write_tsv(root, REVIEWS[0], ["process_id", "veredicto_revision"], [
+                {"process_id": "proc-b", "veredicto_revision": "rebajada a muy_probable"},
+            ])
+            self.write_tsv(root, REVIEWS[1], ["process_id", "veredicto_revision"], [
+                {"process_id": "proc-rejected", "veredicto_revision": "rechazada"},
+            ])
             manifest = root / "manifest.tsv"
             report_path = root / "report.json"
             report = build(root, manifest, report_path)
@@ -72,18 +97,23 @@ class CandidateBuilderTests(unittest.TestCase):
             self.assertEqual(set(by_id), {"proc-b", "proc-context", "proc-c"})
             self.assertEqual(by_id["proc-b"]["label"], "competition_decision")
             self.assertEqual(by_id["proc-b"]["case_id"], "CNMC S/0013/19")
+            self.assertEqual(by_id["proc-b"]["match_confidence"], "muy_probable")
             self.assertEqual(by_id["proc-context"]["label"], "unknown")
             self.assertEqual(by_id["proc-c"]["label"], "administrative_finding")
             self.assertEqual(report["duplicate_process_groups_excluded"], 1)
             self.assertEqual(report["candidate_rows"], 3)
             self.assertEqual(report["candidate_rows_by_label"]["unknown"], 1)
             self.assertEqual(json.loads(report_path.read_text())["status"], "candidate_manifest_not_gold_standard")
+            reasons = {item["reason"] for item in report["exclusions"]}
+            self.assertIn("rejected_by_manual_review", reasons)
+            self.assertIn("unmatched_or_out_of_scope_class:no_localizada", reasons)
 
     def test_missing_process_id_is_not_promoted_to_zero_or_candidate(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             for relative, _, _, _ in SOURCES:
                 self.write_source(root, relative, [])
+            self.write_empty_reviews(root)
             self.write_source(root, SOURCES[0][0], [{
                 "process_id": "", "irc": "", "calculable": "",
                 "clase": "no_localizada",
