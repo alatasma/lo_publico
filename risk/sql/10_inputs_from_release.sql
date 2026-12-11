@@ -43,6 +43,7 @@ CREATE TABLE {S}.in_proc AS
 WITH r AS (SELECT process_id, min(award_date) a, min(contract_issue_date) f FROM {S}.src_result GROUP BY 1)
 SELECT p.process_id, p.source_id, p.body_key, lp_public.contract_type(p.contract_type_code) AS contract_type,
        {S}.proc_norm(p.procedure_code, p.is_minor_flag) AS procedure_code, p.procedure_code AS procedure_raw, p.region_code,
+       p.urgency_code, p.cpv_main,
        (p.source_id IN ('junta_menores','placsp_menores') OR {S}.proc_norm(p.procedure_code, p.is_minor_flag) = '6') AS is_minor,
        coalesce(r.a, r.f, p.first_call_notice_date, p.first_notice_any_date) AS ref_date,
        CASE WHEN r.a IS NOT NULL THEN 'adjudicacion' WHEN r.f IS NOT NULL THEN 'formalizacion'
