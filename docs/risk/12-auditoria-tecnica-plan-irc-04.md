@@ -88,9 +88,10 @@ El motor debe distinguir al menos:
 - `activada`: regla aplicable y condición observada.
 - `no_activada`: regla aplicable, datos suficientes y condición no observada.
 - `no_aplica`: el mecanismo no corresponde al procedimiento (por ejemplo, regla de negociado en un procedimiento abierto).
+- `no_aplica`: el mecanismo no corresponde al procedimiento; no entra en el denominador de familias ni cuenta como cero.
 - `no_evaluable`: el mecanismo podría aplicar, pero faltan datos o cobertura.
 
-No convertir `no_aplica` en cero ni permitir que una regla no pertinente haga evaluable una familia. La puntuación debe mostrar también cobertura por regla y familia.
+No convertir `no_aplica` en cero ni permitir que una regla no pertinente haga evaluable una familia. La puntuación debe mostrar también cobertura por regla y familia, y la aplicabilidad por separado.
 
 ### 5.2 Eliminar fuga temporal
 
