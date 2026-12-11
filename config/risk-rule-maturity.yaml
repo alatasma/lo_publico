@@ -44,12 +44,12 @@ indicators:
     level: experimental
     validation_note: "Sin validación específica; no evaluable en buena parte de los casos por falta de adjudicatario identificado."
 
-# Registro de ejecuciones reales del IRC (copia de lp_risk.run, que el rol de la aplicación no puede leer).
-# Una prueba de regresión comprueba que coincide con la base. Solo metadatos técnicos: sin datos de procesos ni de proveedores.
   R011:
     level: experimental
     validation_note: "Candidato diagnóstico, fuera del IRC compuesto. Solo probado sintéticamente; pendiente de ejecutar contra los casos Koldo y controles de emergencia/COVID para medir cobertura y falsos positivos."
 
+# Registro de ejecuciones reales del IRC (copia de lp_risk.run, que el rol de la aplicación no puede leer).
+# Una prueba de regresión comprueba que coincide con la base. Solo metadatos técnicos: sin datos de procesos ni de proveedores.
 runs:
   "20261209T032937Z":
     schema: lp_risk_run_20261209t032937z
