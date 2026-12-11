@@ -171,6 +171,10 @@ def build():
          urgency_code=None, cpv_main="33100000")
     award("SYN:R011:unknown", "sup:nif:R011UNKW", 1000, True, 1)
     exp("SYN:R011:unknown", "R011", "no_evaluable")
+    proc("SYN:R011:unknown_code", "body:syn:R011:unknown_code", "Suministros", "1", date(2024, 1, 15),
+         urgency_code="9", cpv_main="33100000")
+    award("SYN:R011:unknown_code", "sup:nif:R011CODE", 1000, True, 1)
+    exp("SYN:R011:unknown_code", "R011", "no_evaluable")
     proc("SYN:R011:old", "body:syn:R011:old", "Suministros", "1", date(2014, 1, 15),
          urgency_code="3", cpv_main="33100000")
     award("SYN:R011:old", "sup:nif:R011OLD", 1000, True, 1)
