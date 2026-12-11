@@ -1,0 +1,79 @@
+{
+  "code": "CM",
+  "name": "Castilla-La Mancha",
+  "sources": [
+    {
+      "name": "Contratos de emergencia del sector público regional de Castilla-La Mancha",
+      "landing_url": "https://datos.gob.es/catalogo/a08002880-contratos-de-emergencia-del-sector-publico-regional-de-castilla-la-mancha",
+      "publisher": "Comunidad Autónoma de Castilla-La Mancha (portal datosabiertos.castillalamancha.es)",
+      "covers": [
+        "contratos de emergencia (COVID-19)"
+      ],
+      "years": "2020-2023",
+      "format": "CSV, XLS, XLSX",
+      "access_url": "https://datosabiertos.castillalamancha.es/sites/datosabiertos.castillalamancha.es/files/Contratos%20de%20Emergencia%20CLM%202023.csv (la URL devuelve HTML en la comprobación: enlace roto tras rediseño del portal)",
+      "api": false,
+      "licence": "Creative Commons Reconocimiento-CompartirIgual 3.0 España (CC BY-SA 3.0 ES)",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/es/",
+      "licence_class": "other",
+      "update_frequency": "no indicada (modificado 2025-01-08)",
+      "fields": [
+        "no verificado"
+      ],
+      "personal_data_risk": "Desconocido",
+      "verified": false
+    },
+    {
+      "name": "Plan Anual de Contratación",
+      "landing_url": "https://datos.gob.es/catalogo/a08002880-plan-anual-de-contratacion",
+      "publisher": "Junta de Comunidades de Castilla-La Mancha",
+      "covers": [
+        "planificación de licitaciones (informativo, no vinculante)"
+      ],
+      "years": "hasta 2025",
+      "format": "CSV, XLSX",
+      "access_url": "https://datosabiertos.castillalamancha.es/sites/datosabiertos.castillalamancha.es/files/PLAN%20ANUAL%20DE%20CONTRATACI%C3%93N%202025%20.csv (devuelve HTML)",
+      "api": false,
+      "licence": "CC BY-SA 3.0 ES",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/es/",
+      "licence_class": "other",
+      "update_frequency": "anual",
+      "fields": [
+        "no verificado"
+      ],
+      "personal_data_risk": "Bajo",
+      "verified": false
+    },
+    {
+      "name": "Informes anuales de contratación del sector público / Principales proveedores adjudicatarios",
+      "landing_url": "https://datos.gob.es/catalogo/a08002880-informe-anual-de-contratacion-de-2015",
+      "publisher": "Junta de Comunidades de Castilla-La Mancha",
+      "covers": [
+        "estadísticas agregadas; relación de principales proveedores"
+      ],
+      "years": "2013-2024 (informes), 2015-2018+ (proveedores)",
+      "format": "XLSX",
+      "access_url": "https://datosabiertos.castillalamancha.es/sites/datosabiertos.castillalamancha.es/files/informe_contratacion_2017.xlsx (no verificado)",
+      "api": false,
+      "licence": "CC BY-SA 3.0 ES",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/es/",
+      "licence_class": "other",
+      "update_frequency": "anual",
+      "fields": [
+        "agregado"
+      ],
+      "personal_data_risk": "Bajo",
+      "verified": false
+    }
+  ],
+  "own_platform": "Perfil de Contratante del Sector Público Regional propio (contratacion.castillalamancha.es) y Registro de Contratos propio (Decreto 28/2018); gestor corporativo de expedientes.",
+  "aggregated_in_placsp": "desconocido",
+  "recommended_source": "Ninguna aún: no hay dataset abierto de licitaciones/adjudicaciones a nivel de contrato (solo emergencia 2020-23, planes anuales e informes agregados). Plan B: PLACSP o solicitud a datosabiertos@jccm.es",
+  "blockers": [
+    "Portal datosabiertos.castillalamancha.es rediseñado (Drupal 11, 2026-11): sin catálogo propio navegable; las URLs de ficheros publicadas en datos.gob.es devuelven la página de inicio (HTML)",
+    "Licencia CC BY-SA 3.0 ES: compartir igual, obliga a licenciar derivados bajo BY-SA (compatible con BY-SA 4.0), incompatible con relicenciar como CC BY",
+    "No hay contratos menores ni formalizados a nivel de registro en abierto",
+    "Aviso legal https://www.castillalamancha.es/avisolegal no leído",
+    "Si se pretende cobertura CLM, probablemente hay que depender de PLACSP (licencia dudosa)"
+  ]
+}

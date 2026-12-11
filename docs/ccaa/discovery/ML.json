@@ -1,0 +1,36 @@
+{
+  "code": "ML",
+  "name": "Ciudad Autonoma de Melilla",
+  "sources": [
+    {
+      "name": "Contratacion Menor en la Ciudad Autonoma de Melilla",
+      "landing_url": "https://melilla-datosabiertos.tao.es/es/dataset/cde78c0e-8409-4406-8542-83843fd07ed3",
+      "publisher": "Ciudad Autonoma de Melilla (A19002898)",
+      "covers": [
+        "menores"
+      ],
+      "years": "1T 2019 - 1T 2024 (trimestrales; anuales 2019-2021)",
+      "format": "PDF + XLSX por trimestre (37 distribuciones)",
+      "access_url": "https://melilla-datosabiertos.tao.es/api/files/melilla/dataset/cde78c0e-8409-4406-8542-83843fd07ed3/resource/<id>/download/Contratación Menor <T> <anio>.xlsx (catalogo RDF: https://melilla-datosabiertos.tao.es/api/files/melilla/rdf)",
+      "api": true,
+      "licence": "Creative Commons Reconocimiento 4.0 (dct:license del RDF)",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_class": "CC BY 4.0",
+      "update_frequency": "trimestral (parado desde 1T 2024)",
+      "fields": [
+        "no verificado"
+      ],
+      "personal_data_risk": "No verificado; contratos menores pueden incluir personas fisicas",
+      "verified": true
+    }
+  ],
+  "own_platform": "No: PLACSP (Gobierto muestra datos del Ayuntamiento de Melilla); no verificado en fuente oficial",
+  "aggregated_in_placsp": "si",
+  "recommended_source": "melilla-datosabiertos.tao.es - Contratacion Menor (solo menores, XLSX)",
+  "blockers": [
+    "Solo contratos menores; no hay licitaciones/adjudicaciones de mayores.",
+    "XLSX sin esquema verificado; ultimo periodo 1T 2024.",
+    "Catalogo tao.es sin API CKAN estandar: la lista se obtiene del RDF.",
+    "Pagina del dataset es SPA: la enumeracion de 94 datasets solo fue posible via RDF."
+  ]
+}

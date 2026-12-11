@@ -1,0 +1,57 @@
+# Madurez de las reglas del IRC y registro de ejecuciones (capa de presentación y trazabilidad).
+# NO define ni modifica reglas, umbrales, pesos ni resultados: eso está en config/risk-methodology.yaml y risk/sql/.
+# Creado el 2026-12-10 (fase 6, entrega 1).
+#
+# Niveles:
+#   estable         -> regla validada externamente con casos conocidos y autorizada expresamente como estable.
+#   experimental    -> regla implementada, sin validación general. Sus señales son orientativas.
+#   no_implementado -> definida en la metodología, pero no se calcula (siempre "no evaluable").
+#
+# Promover una regla a "estable" requiere autorización expresa del responsable del proyecto. A 2026-12-10 ninguna regla es estable:
+# las fases 4 y 5 no constituyen una validación general del IRC (docs/risk/11-sintesis-validacion-fases4-5.md).
+composite:
+  level: experimental
+  note: "Índice compuesto experimental. Las fases 4 y 5 de validación no constituyen una validación general del IRC."
+indicators:
+  R001:
+    level: experimental
+    validation_note: "Fase 4: sin diferencia descriptiva entre señalados y controles en fiscalizaciones ordinarias; en licitaciones con muchas ofertas no puede activarse."
+  R002:
+    level: experimental
+    validation_note: "Sin validación específica con casos conocidos."
+  R003:
+    level: experimental
+    validation_note: "Sin validación específica con casos conocidos."
+  R004:
+    level: experimental
+    validation_note: "Indica cercanía al umbral del contrato menor, no fraccionamiento. En las fases 4 y 5 se activó también en controles del mismo comprador y su diferencia entre grupos es en parte mecánica."
+  R005:
+    level: no_implementado
+    validation_note: "No implementado: las fuentes no informan de los importes de las modificaciones."
+  R006:
+    level: experimental
+    validation_note: "Fase 4: la única diferencia observada se debía a las tandas de adjudicación del comprador, no a la conducta investigada."
+  R007:
+    level: no_implementado
+    validation_note: "No implementado: no hay cantidades, unidades ni objetos normalizados para comparar precios."
+  R008:
+    level: experimental
+    validation_note: "Fase 4: sin diferencia descriptiva entre señalados y controles en fiscalizaciones ordinarias."
+  R009:
+    level: experimental
+    validation_note: "Evidencia favorable en un único caso (muestra de la CNMC, 2017). No se reprodujo en contratos menores municipales (fase 5). Exige mismo proveedor, objeto parecido y cercanía temporal; los órganos de control agrupan por unidad funcional del gasto."
+  R010:
+    level: experimental
+    validation_note: "Sin validación específica; no evaluable en buena parte de los casos por falta de adjudicatario identificado."
+
+# Registro de ejecuciones reales del IRC (copia de lp_risk.run, que el rol de la aplicación no puede leer).
+# Una prueba de regresión comprueba que coincide con la base. Solo metadatos técnicos: sin datos de procesos ni de proveedores.
+runs:
+  "20261209T032937Z":
+    schema: lp_risk_run_20261209t032937z
+    methodology_version: irc-0.3.0-experimental
+    methodology_sha256: 858877cdc5d84b993b7cdd9668f940b7f98a26cceb20ee5302515329c2a98190
+    code_sha256: 340f2de2f36164d99c63653b4b3721bb81151677d104c304d279d97e4d180bb1
+    input_release: lp_rel
+    processes: 9479853
+    frozen: true       # ejecución experimental de referencia de las fases 4 y 5: no se recalcula ni se modifica

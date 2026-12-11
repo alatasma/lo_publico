@@ -1,0 +1,111 @@
+{
+  "code": "PV",
+  "name": "País Vasco / Euskadi",
+  "sources": [
+    {
+      "name": "API Contrataciones Open Data Euskadi - contracts",
+      "landing_url": "https://opendata.euskadi.eus/webopd00-apicontract/es/?api=procurements",
+      "publisher": "Gobierno Vasco (Open Data Euskadi)",
+      "covers": [
+        "contratos adjudicados",
+        "contratos menores"
+      ],
+      "years": "no verificado (739.073 registros)",
+      "format": "JSON REST",
+      "access_url": "https://api.euskadi.eus/procurements/contracts?_pageSize=100&_page=1",
+      "api": true,
+      "licence": "CC BY 4.0 (segun catalogo datos.gob.es / informacion legal Open Data Euskadi)",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "licence_class": "CC BY 4.0 (confianza media)",
+      "update_frequency": "continua (no verificado)",
+      "fields": [
+        "id",
+        "object",
+        "contractType",
+        "contractProcedureStatus",
+        "contractProcedureType",
+        "CIF",
+        "socialReason",
+        "awardDate",
+        "companySignatureDate",
+        "contractEndDate",
+        "awardAmount",
+        "awardAmountWithoutVAT",
+        "monthsContractDuration",
+        "CPV",
+        "minorContract"
+      ],
+      "personal_data_risk": "alto (socialReason = personas fisicas)",
+      "verified": true
+    },
+    {
+      "name": "API Contrataciones - contracting-notices",
+      "landing_url": "https://opendata.euskadi.eus/webopd00-apicontract/es/?api=procurements",
+      "publisher": "Gobierno Vasco (Open Data Euskadi)",
+      "covers": [
+        "licitaciones",
+        "adjudicaciones (estado)",
+        "contratos menores"
+      ],
+      "years": "no verificado (740.356 registros)",
+      "format": "JSON REST",
+      "access_url": "https://api.euskadi.eus/procurements/contracting-notices?_pageSize=100&_page=1",
+      "api": true,
+      "licence": "CC BY 4.0 (segun catalogo)",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "licence_class": "CC BY 4.0 (confianza media)",
+      "update_frequency": "continua (no verificado)",
+      "fields": [
+        "id",
+        "code",
+        "object",
+        "entity",
+        "contractingAuthority",
+        "contractType",
+        "contractProcedureStatus",
+        "contractProcedureType",
+        "budgetWithoutVAT",
+        "minorContract",
+        "sara",
+        "publicationDate"
+      ],
+      "personal_data_risk": "bajo",
+      "verified": true
+    },
+    {
+      "name": "API Contrataciones - companies / contracting-authorities",
+      "landing_url": "https://opendata.euskadi.eus/webopd00-apicontract/es/?api=procurements",
+      "publisher": "Gobierno Vasco (Open Data Euskadi)",
+      "covers": [
+        "registro de licitadores",
+        "poderes adjudicadores"
+      ],
+      "years": "n/a",
+      "format": "JSON REST",
+      "access_url": "https://api.euskadi.eus/procurements/companies",
+      "api": true,
+      "licence": "CC BY 4.0 (segun catalogo)",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "licence_class": "CC BY 4.0 (confianza media)",
+      "update_frequency": "continua",
+      "fields": [
+        "name",
+        "identificationNumber",
+        "address",
+        "location",
+        "economicActivities"
+      ],
+      "personal_data_risk": "alto (DNI completo de personas fisicas)",
+      "verified": true
+    }
+  ],
+  "own_platform": "Kontratazio publikoa en Euskadi (contratacion.euskadi.eus)",
+  "aggregated_in_placsp": "parcial",
+  "recommended_source": "api.euskadi.eus/procurements (contracts + contracting-notices)",
+  "blockers": [
+    "Licencia exacta de la API solo inferida del catalogo",
+    "Datos personales (companies y socialReason)",
+    "Alcance de interconexion PLACSP 2026 no verificado",
+    "Fechas anomalas (2926) en contracts"
+  ]
+}

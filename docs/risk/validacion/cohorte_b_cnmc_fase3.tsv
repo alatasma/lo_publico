@@ -1,0 +1,197 @@
+documento	referencia_documental	expediente	organo_documento	clase	n_cands	evidencias	process_id	source	organo_bd	fecha_adjudicacion_bd	procedure_code	urgency_code	menor_bd	ofertas_bd	irc	calculable	familias_evaluables	indicadores_activados	indicadores_no_evaluables	otros_candidatos_o_expediente_bd	nota
+CNMC S/0001/23 (Res. 10/12/2025)	párr.(93)-(107) p.29-34; Resuelve Primer	21/04609	 Banco de España	exacta_expediente_organo	1	OIFT	placsp_licitaciones:ea9bada834bf22c8	placsp_licitaciones	Banco de España	2021-12-10	1	1		1	0.0	t	2		R001,R002,R003,R004,R005,R007,R009,R010		
+CNMC S/0001/23 (Res. 10/12/2025)	párr.(125)-(141) p.38-42; Resuelve Prime	AM 06/2020 (contratos basados)	 Universidad Complutense de Madrid (y su Fundación	contexto	1	OIFT	placsp_licitaciones:7ae93d2289447af4	placsp_licitaciones	Rectorado de la Universidad Complutense de Madrid	2022-02-10	1	1		3	0.0	t	3		R004,R005,R007,R009		se localiza el acuerdo marco; los contratos basados afectados no están identificados
+CNMC S/0016/21 (Res. 10/07/2024)	Tabla 9 p.65; párr.(121)-(122) p.43-44; 	277/2015 TA 2016 (2015/SP0140010/00000277)	 MINDEF (Hospital General de la Defensa en Zaragoz	no_localizada	0																
+CNMC S/0016/21 (Res. 10/07/2024)	Tabla 9 p.65; párr.(122) p.44; Anexo I p	2016-0-010	 Servicio Aragonés de Salud (Sector Zaragoza III)	no_localizada	0																
+CNMC S/0016/21 (Res. 10/07/2024)	Tabla 9 p.65; párr.(133)-(135) p.49-50; 	2014032701590	 MINDEF (JIAE Este)	exacta_expediente_organo	1	OFT	placsp_licitaciones:4cd3e52960ad4b38	placsp_licitaciones	Jefatura de Intendencia de Asuntos Económicos Este		1	2		4	7.6	t	2	R001	R004,R005,R006,R007,R009		
+CNMC S/0016/21 (Res. 10/07/2024)	Tabla 9 p.65; párr.(123)-(125) p.45-46; 	2017-0-010	 Servicio Aragonés de Salud (Sector Zaragoza III)	no_localizada	0																
+CNMC S/0016/21 (Res. 10/07/2024)	Tabla 9 p.65; párr.(126)-(128) p.47; Ane	2017-0-011	 Servicio Aragonés de Salud (Sector Zaragoza III)	no_localizada	0																
+CNMC S/0016/21 (Res. 10/07/2024)	Tabla 9 p.65; párr.(146)-(147) p.54-55; 	1/2017	 IASS (Gobierno de Aragón) - Residencia de Mayores	posible	191	F	placsp_agregacion:0bad32d0c1b4abd8	placsp_agregacion	Ajuntament de Riells i Viabrea		1			1		f	1	R001	R002,R003,R004,R005,R006,R007,R009,R010	placsp_licitaciones:092cc68d63c9fc7e;placsp_licitaciones:7e41a0bd4268b033	
+CNMC S/0016/21 (Res. 10/07/2024)	Tabla 9 p.65; párr.(146)-(147) p.55; Ane	IASS-ZA-ROMAREDA A02/2016	 IASS (Gobierno de Aragón) - Residencia Romareda	no_localizada	0																
+CNMC S/0016/21 (Res. 10/07/2024)	Tabla 9 p.65; párr.(147) p.55; Anexo I p	178/16 TA 2017	 MINDEF (Inspección General de Sanidad de la Defen	no_localizada	0																
+CNMC S/0016/21 (Res. 10/07/2024)	Tabla 9 p.65; párr.(137)-(144) p.50-53; 	2032718040800	 MINDEF (JIAE Este)	exacta_expediente_organo	1	OFT	placsp_licitaciones:6057a24ed0098dec	placsp_licitaciones	Jefatura de Intendencia de Asuntos Económicos Este	2019-01-16	1	1		5	0.0	t	3		R004,R005,R007,R009		
+CNMC S/0016/21 (Res. 10/07/2024)	Tabla 9 p.66; párr.(157)-(159) p.59-60; 	A/SUM 033047_2019	 Consejería de Medio Ambiente, Vivienda y Agricult	no_localizada	0																
+CNMC S/0016/21 (Res. 10/07/2024)	Tabla 9 p.66; párr.(165)-(168) p.62-63; 	SPCA-LECHE-TL-04/2020	 Departamento de Agricultura, Ganadería y Medio Am	no_localizada	0																
+CNMC S/0016/21 (Res. 10/07/2024)	Tabla 9 p.66; párr.(169)-(176) p.63-65; 	SPCA-LECHE-TA-02/2021	 Departamento de Agricultura, Ganadería y Medio Am	exacta_expediente_organo	1	OFT	placsp_licitaciones:472119c0d87bac7f	placsp_licitaciones	Departamento de Agricultura, Ganadería y Medio Amb	2021-11-11	1	1		2	13.1	t	3	R001	R004,R005,R007,R009		
+CNMC S/0016/21 (Res. 10/07/2024)	Tabla 10 p.72; párr.(179) p.66; Anexo I 	20222701002	 TPFE (Trabajo Penitenciario y Formación para el E	exacta_expediente_organo	1	OFT	placsp_menores:dd7c0aad5ad5c723	placsp_menores	Gerencia de la Entidad Estatal de Derecho Público 	2022-01-14	6	1		1	33.3	t	3	R009	R001,R005,R007,R008		
+CNMC S/0016/21 (Res. 10/07/2024)	Tabla 10 p.72; párr.(180)-(182) p.66-67;	20222401002	 TPFE - CP Mansilla de las Mulas	colision_expediente	1																
+CNMC S/0016/21 (Res. 10/07/2024)	Tabla 10 p.72; párr.(187) p.68-69; Anexo	2022501002	 TPFE - CP Ávila	muy_probable	1	FT	placsp_menores:11c837e4ea172119	placsp_menores	Gerencia de la Entidad Estatal de Derecho Público 	2022-02-14	6	1		4	33.3	t	3	R004,R009	R001,R005,R007,R008		
+CNMC S/0016/21 (Res. 10/07/2024)	Tabla 10 p.72; párr.(183)-(186) p.67-68;	2022501003	 TPFE - CP Ávila	muy_probable	1	FT	placsp_menores:64dc97b0abec6538	placsp_menores	Gerencia de la Entidad Estatal de Derecho Público 	2022-02-14	6	1		4	33.3	t	3	R004,R009	R001,R005,R007,R008		
+CNMC S/0016/21 (Res. 10/07/2024)	Tabla 10 p.72; párr.(190)-(192) p.70-71;	150113	 TPFE - CP Teixeiro	colision_expediente	1																
+CNMC S/0016/21 (Res. 10/07/2024)	Tabla 10 p.72; párr.(193)-(195) p.71; An	20222701003	 TPFE - CP Bonxe	posible	1	F	placsp_menores:0c63a1665750290b	placsp_menores	Gerencia de la Entidad Estatal de Derecho Público 	2022-02-09	6	1		4	33.3	t	3	R009	R001,R005,R007,R008		
+CNMC S/0016/21 (Res. 10/07/2024)	Tabla 11 p.85; párr.(210)-(212) p.84-85;	20221401007	 TPFE - CP Córdoba	muy_probable	1	FT	placsp_menores:d67454e7beac5454	placsp_menores	Gerencia de la Entidad Estatal de Derecho Público 	2022-02-16	6	1		2	33.3	t	3	R004,R009	R001,R005,R007,R008		
+CNMC S/0016/21 (Res. 10/07/2024)	Tabla 11 p.85; párr.(207)-(209) p.83-84;	13/2022	 TPFE - CP Sevilla I	ambigua	255																
+CNMC S/0016/21 (Res. 10/07/2024)	Tabla 11 p.85; párr.(208)-(209) p.83-84;	20224103003	 TPFE - CP Sevilla II	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.290; hecho nº 1 (numeración de	2009/53	 Servicio Cántabro de Empleo	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.290; hecho nº 3 (numeración de	[no consta código]	 Ayuntamiento de Zierbena-Abanto	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.290; hecho nº 4 (numeración de	[no consta código]	 Zierbena Portua	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.290; hecho nº 5 (numeración de	PR/AD/2010	 Bilbao Ekintza	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.290; hecho nº 6 (numeración de	PR/CGLU/2010	 Bilbao Ekintza	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.291; hecho nº 7 (numeración de	V44A/09	 Departamento de Vivienda, Obras Públicas y Transp	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.291; hecho nº 8 (numeración de	[no consta código]	 Alhóndiga Bilbao	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.291; hecho nº 9 (numeración de	[no consta código]	 Alhóndiga Bilbao	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.291; hecho nº 10 (numeración d	279/2010	 Ayuntamiento de Santander	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.291; hecho nº 11 (numeración d	Impulso y Desarrollo/B Creative/2011/024	 Lan Ekintza	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.291; hecho nº 12 (numeración d	2011-p17/04	 Diputación Foral de Bizkaia	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.291; hecho nº 13 (numeración d	17A/11	 Departamento de Vivienda, Obras Públicas y Transp	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.292; hecho nº 14 (numeración d	020A/2011	 Departamento de Medio Ambiente, Planificación Ter	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.292; hecho nº 15 (numeración d	21/21S/2011	 Lehendakaritza	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.292; hecho nº 16 (numeración d	[no consta código]	 Fomento de San Sebastián	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.292; hecho nº 17 (numeración d	PE-DG-259/2011	 Innobasque	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.292; hecho nº 18 (numeración d	[no consta código]	 Departamento de Vivienda, Obras Públicas y Transp	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.292; hecho nº 19 (numeración d	35A/11	 Departamento de Vivienda, Obras Públicas y Transp	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.293; hecho nº 20 (numeración d	38A/11	 Departamento de Vivienda, Obras Públicas y Transp	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.293; hecho nº 21 (numeración d	PE-DG-501/2011	 Innobasque	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.293; hecho nº 22 (numeración d	R.LAN/A-42/2011	 Lanbide	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.293; hecho nº 23 (numeración d	[no consta código]	 Sociedad Regional de Turismo de Cantabria (SODERC	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.293; hecho nº 24 (numeración d	[no consta código]	 BEAZ	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.293; hecho nº 25 (numeración d	120114 (Referencia INTERNACIONAL 2012/002)	 Bilbao Ekintza	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.294; hecho nº 26 (numeración d	120118 (Referencia INTERNACIONAL 2012/003)	 Bilbao Ekintza	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.294; hecho nº 27 (numeración d	2012/006/071/03	 Diputación Foral de Bizkaia	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.294; hecho nº 28 (numeración d	A-010/DEAS2012	 Departamento de Empleo y Asuntos Sociales del Gob	no_localizada	78	OIAT	placsp_licitaciones:42bf29e240996434	placsp_licitaciones	Sección de Asuntos Económicos del Parque y Centro 	2013-10-11	3	1			0.0	t	3		R001,R004,R005,R007,R009	folder_bd=2010613015100	rechazada en revisión manual: órgano y objeto distintos
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.294; hecho nº 29 (numeración d	[no consta código]	 Sociedad Regional de Turismo de Cantabria (SODERC	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.294; hecho nº 30 (numeración d	LAN/A-021/2012	 Lanbide	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.294; hecho nº 32 (numeración d	2012/44	 Servicio Cántabro de Empleo	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.294; hecho nº 33 (numeración d	[no consta código]	 Departamento de Sanidad y Consumo del Gobierno Va	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.295; hecho nº 34 (numeración d	[no consta código]	 Fomento de San Sebastián	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.295; hecho nº 35 (numeración d	013/2012	 Ayuntamiento de Sestao	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.295; hecho nº 36 (numeración d	[no consta código]	 Junta de Castilla y León	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.295; hecho nº 37 (numeración d	[no consta código]	 SERGAS	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.295; hecho nº 38 (numeración d	[no consta código]	 Eiken	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.295; hecho nº 39 (numeración d	[no consta código]	 Ayuntamiento de Barakaldo	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.295; hecho nº 40 (numeración d	[no consta código]	 Tabakalera	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.296; hecho nº 41 (numeración d	2012/053	 Fundación Biskaytik	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.296; hecho nº 42 (numeración d	201210092GC.	 Cimubisa	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.296; hecho nº 43 (numeración d	50-AT-11.2/2013	 Desconocido	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.296; hecho nº 44 (numeración d	130207 (Referencia: INTERNACIONAL 2013 / 003)	 Bilbao Ekintza	colision_expediente	1																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.296; hecho nº 45 (numeración d	2013/027/071/07	 Diputación Foral de Bizkaia	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.296; hecho nº 46 (numeración d	201309090GC	 Cimubisa	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.297; hecho nº 47 (numeración d	[no consta código]	 Cimubisa	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.297; hecho nº 48 (numeración d	140207	 Bilbao Ekintza	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.297; hecho nº 49 (numeración d	140105 (Referencia: INTERNACIONAL/2014/003)	 Bilbao Ekintza	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.297; hecho nº 50 (numeración d	A-011/DEPS2013	 Departamento de Empleo del Gobierno Vasco	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.297; hecho nº 51 (numeración d	51/2013-S	 Departamento de Salud del Gobierno Vasco	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.297; hecho nº 52 (numeración d	2014/007/071/03	 Diputación Foral de Bizkaia	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.298; hecho nº 53 (numeración d	140356	 Bilbao Ekintza	colision_expediente	1																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.298; hecho nº 55 (numeración d	[no consta código]	 Departamento de Empleo del Gobierno Vasco	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.298; hecho nº 56 (numeración d	[no consta código]	 Agencia de Desarrollo Económico de la Rioja (ADER	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.298; hecho nº 57 (numeración d	[no consta código]	 SPRI	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.298; hecho nº 58 (numeración d	A-025/DEPS2014	 Departamento de Empleo y Políticas Sociales del G	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.298; hecho nº 60 (numeración d	2014/034/071/07	 Diputación Foral de Bizkaia	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.299; hecho nº 61 (numeración d	187/14	 Ayuntamiento de Santander	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.299; hecho nº 62 (numeración d	[no consta código]	 Departamento de Desarrollo Económico y Competitiv	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.299; hecho nº 63 (numeración d	201409077GC	 Cimubisa	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.299; hecho nº 64 (numeración d	201410088GC	 Cimubisa	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.299; hecho nº 65 (numeración d	2014/056/071/03	 Diputación Foral de Bizkaia	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.299; hecho nº 66 (numeración d	PC15-00135	 SPRI	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.299; hecho nº 67 (numeración d	[no consta código]	 Diputación Provincial de Toledo	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.299; hecho nº 68 (numeración d	PC15-00300	 SPRI	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.299; hecho nº 71 (numeración d	33/2015	 Departamento de Salud del Gobierno Vasco (Direcci	colision_expediente	13																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.300; hecho nº 72 (numeración d	[no consta código]	 Fundación Vasca de Innovación e Investigación San	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.300; hecho nº 73 (numeración d	A-015/DEPS2015	 Departamento de Empleo y Políticas Sociales del G	muy_probable	1	IT	placsp_agregacion:105417172a277f14	placsp_agregacion	Dirección de Servicios		3			3	0.0	t	2		R001,R004,R005,R006,R007,R009,R010		
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.300; hecho nº 74 (numeración d	2015-042649	 Ayuntamiento de Bilbao	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.300; hecho nº 75 (numeración d	201509078GC	 Cimubisa	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.300; hecho nº 76 (numeración d	[no consta código]	 Dirección de Planificación y Dirección en el Empl	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.301; hecho nº 77 (numeración d	2015-027	 Fundación Biskaytik	colision_expediente	1																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.301; hecho nº 78 (numeración d	[no consta código]	 Consejería de Innovación,Industria, Turismo y Com	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.301; hecho nº 79 (numeración d	[no consta código]	 Basque Culinary Center	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.301; hecho nº 80 (numeración d	160104 (Código Proyecto IN.001.001.1217)	 Bilbao Ekintza	colision_expediente	1																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.301; hecho nº 81 y 100 (numera	P 487/2016	 Puerto de Bilbao	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.301; hecho nº 82 (numeración d	2016/002/071/07	 Diputación Foral de Bizkaia	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.302; hecho nº 83 (numeración d	2009/29	 CIFEE	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.302; hecho nº 84 (numeración d	2016036NE010	 Departamento de Movilidad y Ordenación del Territ	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.302; hecho nº 85 (numeración d	2016/024/071/01	 Diputación Foral de Bizkaia	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.302; hecho nº 88 (numeración d	160727 (Proyecto BT/2016/PT)	 Bilbao Ekintza	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.302; hecho nº 89 (numeración d	[no consta código]	 Bilbao Metrópoli-30	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.302; hecho nº 90 (numeración d	160616 (Código Proyecto EP.001.011.1261)	 Bilbao Ekintza	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.303; hecho nº 91 (numeración d	013SV/2016	 Departamento de Medio Ambiente y Política Territo	posible	1	T	placsp_agregacion:3c8145635ee4bf53	placsp_agregacion	Dirección de Servicios		3			4	46.5	t	2	R008	R001,R004,R005,R006,R007,R009,R010		
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.303; hecho nº 92 (numeración d	[no consta código]	 Puerto de Bilbao	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.303; hecho nº 93 (numeración d	2016/025	 Fundación Biskaytik	posible	3	I	placsp_licitaciones:22740697b924d9d9	placsp_licitaciones	Consejo Rector del Instituto Municipal de las Arte	2017-03-21	3	2		4	0.0	t	2		R001,R002,R004,R005,R007,R008,R009,R010		
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.303; hecho nº 95 (numeración d	160728 (Código Proyecto IN.010.001.1852)	 Bilbao Ekintza	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.303; hecho nº 96 (numeración d	[no consta código]	 Ayuntamiento de Vitoria (Departamento de Empleo y	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.304; hecho nº 97 (numeración d	P 761/2016	 Puerto de Bilbao	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.304; hecho nº 98 (numeración d	A-009/DEPS2016	 Departamento de Empleo y Políticas Sociales del G	muy_probable	1	IT	placsp_agregacion:908ee398e9923f22	placsp_agregacion	Dirección de Servicios		3			3	46.5	t	2	R008	R001,R004,R005,R006,R007,R009,R010		
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.304; hecho nº 99 (numeración d	[no consta código]	 Diputación Foral de Bizkaia	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.304; hecho nº 101 (numeración 	[no consta código]	 Cimubisa	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.304; hecho nº 103 (numeración 	[no consta código]	 Desconocido	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.304; hecho nº 104 (numeración 	2016 JKNE0009	 Bidegi	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.304; hecho nº 105 (numeración 	[no consta código]	 Cámara de Comercio de Bilbao	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.304-305; hecho nº 106 (numerac	170210 (Código Proyecto IN.007.001.1241)	 Bilbao Ekintza	colision_expediente	2																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.305; hecho nº 107 (numeración 	2017024N8200	 Diputación Foral de Guipúzcoa	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.305; hecho nº 108 (numeración 	[no consta código]	 Desconocido	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.305; hecho nº 110 (numeración 	DIT/2017/006574	 Viceconsejería de Administración y Servicios Gene	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.305; hecho nº 111 (numeración 	C-3798	 Hunosa	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.305; hecho nº 112 (numeración 	[no consta código]	 Diputación Foral de Bizkaia	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 1 p.305; hecho nº 113 (numeración 	SE/09/18	 Dirección de Régimen Jurídico y Servicios del Dep	muy_probable	2	IT	placsp_agregacion:648d6fd2f7924827	placsp_agregacion	Dirección de Universidades		3			2		f	1		R001,R002,R004,R005,R006,R007,R008,R009,R010		
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.306; hecho nº 1 (numeración de	N-047/2008	 Servei d'Ocupació de Catalunya - SOC	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.306; hecho nº 2 (numeración de	08CO1042	 Subdirección General de Estudios y Cooperación-In	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.306; hecho nº 5 (numeración de	A14010800028	 Ministerio de Hacienda. Subdirección General de C	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.306; hecho nº 7 (numeración de	CNMY08/DGECO/43	 Dirección General de Economía, Hacienda y Ocupaci	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.306; hecho nº 8 (numeración de	[no consta código]	 TURESPAÑA	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.307; hecho nº 9 (numeración de	2009/19	 Comunidad de Madrid	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.307; hecho nº 11 (numeración d	I-573	 Instituto de Empleo y Desarrollo Socioeconómico y	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.307; hecho nº 12 (numeración d	PEA/450/2009	 Diputación de Sevilla	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.307; hecho nº 13 (numeración d	FE 10/09	 Dirección General de Fondos Europeos-Consejería d	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.307; hecho nº 14 (numeración d	02142/09	 Secretaríade Estado de Inmigración y Emigración-M	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.308; hecho nº 15 (numeración d	[no consta código]	 Servicio de Acción Europea (Dirección General de 	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.308; hecho nº 16 (numeración d	[no consta código]	 Ayuntamiento de Linares	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.308; hecho nº 18 (numeración d	[no consta código]	 Dirección General de Fondos Comunitarios. Ministe	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.308; hecho nº 19 (numeración d	[no consta código]	 DG Fondos Comunitarios Ciudad Autónoma Melilla	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.308; hecho nº 20 (numeración d	[no consta código]	 Desconocido	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.308; hecho nº 21 (numeración d	306/10	 Ministerio de Trabajo e Inmigración- Dirección Ge	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.309; hecho nº 23 (numeración d	[no consta código]	 Consejería de Presidencia. Gobierno de la Rioja. 	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.309; hecho nº 24 (numeración d	SV-106/30/10	 Junta de Extremadura	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.309; hecho nº 25 (numeración d	[no consta código]	 Junta de Andalucía	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.309; hecho nº 28 (numeración d	[no consta código]	 TURESPAÑA	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.309; hecho nº 29 (numeración d	[no consta código]	 Dato no disponible	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.309; hecho nº 30 (numeración d	[no consta código]	 Ayuntamiento de Linares	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.310; hecho nº 31 (numeración d	[no consta código]	 Dirección General de Pesca del Govern de lesIlles	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.310; hecho nº 34 (numeración d	[no consta código]	 Junta de Andalucía	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.310; hecho nº 35 (numeración d	[no consta código]	 Ayuntamiento de l´Hospitaletde Llobregat	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.310; hecho nº 36 (numeración d	[no consta código]	 Ayuntamiento de Rivas Vaciamadrid	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.310; hecho nº 40 (numeración d	[no consta código]	 Junta de Andalucía: Dirección General de Fondos E	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.310; hecho nº 42 (numeración d	[no consta código]	 Junta de Andalucía (Dirección General de Fondos E	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.310; hecho nº 43 (numeración d	[no consta código]	 Fundación Tres Culturas	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.311; hecho nº 44 (numeración d	[no consta código]	 Consejería de Economía y Hacienda de la Junta de 	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.311; hecho nº 49 (numeración d	[no consta código]	 Fundación Tres Culturas	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.311; hecho nº 51 (numeración d	2013/44	 EMCAN (Servicio Cántabro de Empleo)	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.311; hecho nº 52 (numeración d	[no consta código]	 Agencia IDEA	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.311; hecho nº 53 (numeración d	PS_20131017	 EOI (Escuela de Organización Industrial)	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.312; hecho nº 54 (numeración d	A14011300003	 Ministerio de Hacienda. Dirección General de Fond	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.312; hecho nº 55 (numeración d	C-182/2014	 Ayuntamiento de Palencia	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.312; hecho nº 56 (numeración d	[no consta código]	 Sociedad para el Desarrollo de Cantabria (SODERCA	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.312; hecho nº 57 (numeración d	[no consta código]	 Fundación Instituto de Hidráulica Ambiental de Ca	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.312-313; hecho nº 58 (numeraci	[no consta código]	 Junta de Andalucía	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.313; hecho nº 59 (numeración d	2015/176 (LOTE I)	 Gobierno de lesIllesBalears (Dirección General de	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.313; hecho nº 60 (numeración d	[no consta código]	 Gobierno de lesIllesBalears (Dirección General de	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.313; hecho nº 61 (numeración d	SOC-2015-262	 Servei d´Ocupació de Catalunya	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.313; hecho nº 63 (numeración d	[no consta código]	 Gobierno de Canarias	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.313; hecho nº 64 (numeración d	[no consta código]	 Junta de Castilla y León	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.313-314; hecho nº 65 (numeraci	[no consta código]	 Patronato Municipal de la Vivienda de Palma	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.314; hecho nº 66 (numeración d	EXP/15_0241	 Agencia Catalana de Turismo. Generalitat de Catal	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.314; hecho nº 67 (numeración d	C-260/2015	 Ayuntamiento de Palencia	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.314; hecho nº 68 (numeración d	[no consta código]	 PROEXCA (Consejería de Economía, Hacienda y Segur	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.315; hecho nº 69 (numeración d	05/2016	 Gestión del Medio Rural de Canarias SAU	exacta_expediente_organo	22	OIT	placsp_agregacion:774dd017630b4d08	placsp_agregacion	Gestión del Medio Rural de Canarias, S.A.		3					f	0		R001,R002,R003,R004,R005,R006,R007,R008,R009,R010		
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.315; hecho nº 70 (numeración d	CMNO6 2016/541	 Secretaría General de Turismo de les IllesBalears	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.315; hecho nº 72 (numeración d	2016/45	 Servicio Cántabro de Empleo	colision_expediente	4																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.315; hecho nº 73 (numeración d	38/2016 P (33/16 CM)	 Ayuntamiento de Calvià	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.315; hecho nº 74 (numeración d	[no consta código]	 Dirección General de Fondos Europeos de la Junta 	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.316; hecho nº 75 (numeración d	CBE-CM 4/2016	 Centre Balears Europa (CBE)	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.316; hecho nº 76 (numeración d	2016/3317	 Gobierno de les IllesBalears (Dirección General d	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.316; hecho nº 77 (numeración d	[no consta código]	 Consell Insular de Formentera	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.316; hecho nº 80 (numeración d	DC 01/2016	 Fundación INCYDE	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.316; hecho nº 81 (numeración d	[no consta código]	 Instituto Oceanográfico de Baleares	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.317; hecho nº 83 (numeración d	CMN06 2016/ 6459	 Gobierno de les Illes Balears. Dirección General 	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.317; hecho nº 84 (numeración d	[no consta código]	 Gobierno de les Illes Balears. Dirección General 	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.317; hecho nº 85 (numeración d	[no consta código]	 Dirección General de Cultura de les IllesBalears	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.317; hecho nº 86 (numeración d	DD008/16	 Fundación INCYDE	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.317; hecho nº 87 (numeración d	[no consta código]	 Ayuntamiento de Cuenca	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.318; hecho nº 88 (numeración d	[no consta código]	 Calvià 2000, SA	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.318; hecho nº 89 (numeración d	SOC-2017-118	 Servei d'Ocupació de Catalunya (SOC)	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.318; hecho nº 90 (numeración d	[no consta código]	 Universidad de Castilla-La Mancha	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.318; hecho nº 91 (numeración d	01001757001N	 Instituto Nacional de Estadística (INE)	muy_probable	1	OT	placsp_licitaciones:e0c051b18a4d8d02	placsp_licitaciones	Instituto Nacional de Estadística INE	2017-07-17	3	1		1	0.0	t	3		R001,R004,R005,R007,R009		
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.318; hecho nº 92 (numeración d	2017/10	 Servicio de Cambio Climático y Educación Ambienta	colision_expediente	10																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.318; hecho nº 93 (numeración d	[no consta código]	 Dato no disponible	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.319; hecho nº 94 (numeración d	2017.000062	 Ministerio de Agricultura y Pesca, Alimentación y	no_localizada	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.319; hecho nº 95 (numeración d	[no consta código]	 Dato no disponible	sin_expediente	0																
+CNMC S/DC/0627/18 (Res. 11/05/2021)	Anexo 2 p.319; hecho nº 96 (numeración d	[no consta código]	 Dato no disponible	sin_expediente	0																

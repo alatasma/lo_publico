@@ -1,0 +1,1104 @@
+documento	ref_muestra	expediente	entidad	categorias	hallazgo_especifico	clase	n_cands	process_id	source	organo_bd	procedure_code	urgency_code	irc	calculable	familias_evaluables	indicadores_activados	indicadores_no_evaluables	otras_fuentes
+BOE-A-2024-16164	1	2.20/04110.0055	ADMINISTRADOR DE INFRAESTRUCTURAS FERROV	criterios_adjudicacion,ejecucion,pagos/otros	True	muy_probable	1	placsp_licitaciones:9d23c4563d99b007	placsp_licitaciones	ADIF - Consejo de Administración	3	3	0.0	t	3		R001,R002,R004,R009	
+BOE-A-2024-16164	2	2.20/04110.0056	ADMINISTRADOR DE INFRAESTRUCTURAS FERROV	control_interno,ejecucion,pagos/otros,transparencia	True	posible	1											
+BOE-A-2024-16164	3	2.20/28520.0040 a 0065	ADMINISTRADOR DE INFRAESTRUCTURAS FERROV	control_interno,ejecucion,modificaciones,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	4	2.20/04110.0081	ADMINISTRADOR DE INFRAESTRUCTURAS FERROV	ejecucion,publicidad,transparencia	True	muy_probable	1	placsp_licitaciones:f59cf6858d36f334	placsp_licitaciones	ADIF - Presidencia	3	3	0.0	t	3		R001,R004,R009,R010	
+BOE-A-2024-16164	5	2.20/08108.0151	ADMINISTRADOR DE INFRAESTRUCTURAS FERROV	transparencia	True	muy_probable	1	placsp_licitaciones:c2acb85a568c0273	placsp_licitaciones	ADIF - Presidencia	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16164	6	3.20/30820.0036	ADMINISTRADOR DE INFRAESTRUCTURAS FERROV	control_interno,ejecucion,publicidad,transparencia	True	muy_probable	1	placsp_licitaciones:cf660ecfd09a9d21	placsp_licitaciones	ADIF Alta Velocidad - Presidencia	3	3	0.0	t	3		R001,R002,R004,R009	
+BOE-A-2024-16164	7	2.20/28507.0065	ADMINISTRADOR DE INFRAESTRUCTURAS FERROV	control_interno,ejecucion,pagos/otros,transparencia	True	muy_probable	1	placsp_licitaciones:1756f5e6b0462441	placsp_licitaciones	ADIF - Presidencia	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16164	8	2.20/08108.0088	ADMINISTRADOR DE INFRAESTRUCTURAS FERROV	control_interno,ejecucion	True	muy_probable	1	placsp_licitaciones:81d477d4ea75f081	placsp_licitaciones	ADIF - Presidencia	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16164	9	2.20/04110.0105	ADMINISTRADOR DE INFRAESTRUCTURAS FERROV	control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad	True	muy_probable	1	placsp_licitaciones:83d7e904c0e621bd	placsp_licitaciones	ADIF - Presidencia	3	3	0.0	t	3		R001,R004,R009,R010	
+BOE-A-2024-16164	10	2.20/04110.0059	ADMINISTRADOR DE INFRAESTRUCTURAS FERROV	ejecucion,transparencia	True	muy_probable	1	placsp_licitaciones:57185088e475455a	placsp_licitaciones	ADIF - Presidencia	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16164	11	2.20/04110.0057	ADMINISTRADOR DE INFRAESTRUCTURAS FERROV	control_interno,criterios_adjudicacion,ejecucion	True	muy_probable	1	placsp_licitaciones:3b1f9837ea2feaf7	placsp_licitaciones	ADIF - Presidencia	3	3	0.0	t	3		R001,R004,R009,R010	
+BOE-A-2024-16164	12	4.20/41301.0003	ADMINISTRADOR DE INFRAESTRUCTURAS FERROV	control_interno,ejecucion,modificaciones	True	muy_probable	1	placsp_licitaciones:18320804ec42c990	placsp_licitaciones	ADIF - Presidencia	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16164	13	3.20/41301.0002	ADMINISTRADOR DE INFRAESTRUCTURAS FERROV	control_interno,ejecucion	True	muy_probable	1	placsp_licitaciones:d963488afbfc53d6	placsp_licitaciones	ADIF - Presidencia	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16164	14	4.20/41301.0006	ADMINISTRADOR DE INFRAESTRUCTURAS FERROV	control_interno,ejecucion	True	muy_probable	1	placsp_licitaciones:461c3ae6b7f520a7	placsp_licitaciones	ADIF - Presidencia	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16164	15	DEA-295/2020	AENA S.M.E., S.A.	ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:4d3d921c2e996d33	placsp_licitaciones	Aena. Consejo de Administración	2	3	13.9	t	3	R001	R002,R004,R009	
+BOE-A-2024-16164	16	DEA-296/2020	AENA S.M.E., S.A.	ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:c7d05dc50e97d312	placsp_licitaciones	Aena. Consejo de Administración	2	1	13.9	t	3	R001	R002,R004,R009	
+BOE-A-2024-16164	17	DEA-507/2020	AENA S.M.E., S.A.	control_interno,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:a8b68c6974d0193d	placsp_licitaciones	Aena. Dirección de Contratación	3	1	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16164	18	DEA-570/2020	AENA S.M.E., S.A.	ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:aff76d527585a43b	placsp_licitaciones	Aena. Dirección de Contratación	3	1	16.0	t	3	R006	R001,R004,R009	
+BOE-A-2024-16164	19	0000385121	TRAGSA	control_interno,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOE-A-2024-16164	20	0000386046	TRAGSA	control_interno,justificacion_procedimiento,pagos/otros,publicidad	True	no_localizada	0											
+BOE-A-2024-16164	21	0000385114	TRAGSA	control_interno,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOE-A-2024-16164	22	0000385096	TRAGSA	control_interno,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOE-A-2024-16164	23	0000385122	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	24	0000386045	TRAGSA	justificacion_procedimiento,pagos/otros,publicidad	True	no_localizada	0											
+BOE-A-2024-16164	25	0000385115	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	26	0000385099	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	27	0000365870	TRAGSA	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	28	0000367594	TRAGSA	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	29	0000364820	TRAGSA	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	30	0000364841	TRAGSA	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	31	0000364751	TRAGSA	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	32	0000364754	TRAGSA	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	33	0000364850	TRAGSA	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	34	0000364832	TRAGSA	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	35	0000364774	TRAGSA	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	36	0000371140	TRAGSA	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	37	0000365243	TRAGSA	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	38	0000368469	TRAGSA	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	39	0000367869	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	40	0000369018	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	41	0000369075	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	42	0000374419	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	43	0000369635	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	44	0000382415	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	45	0000382423	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	46	0000382445	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	47	0000382700	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	48	0000382414	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	49	0000374761	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	50	0000374767	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	51	0000374787	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	52	0000374807	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	53	0000365549	TRAGSA	control_interno,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOE-A-2024-16164	54	0000365553	TRAGSA	control_interno,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOE-A-2024-16164	55	0000365559	TRAGSA	control_interno,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOE-A-2024-16164	56	0000365563	TRAGSA	control_interno,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOE-A-2024-16164	57	0000365565	TRAGSA	control_interno,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOE-A-2024-16164	58	0000365567	TRAGSA	control_interno,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOE-A-2024-16164	59	0000365570	TRAGSA	control_interno,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOE-A-2024-16164	60	0000378212	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	61	0000378561	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	62	0000378899	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	63	0000378900	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	64	0000378903	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	65	0000379159	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	66	0000378109	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	67	0000397561	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	68	0000397562	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	69	0000397565	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	70	0000392166	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	71	0000392172	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	72	0000392176	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	73	0000392177	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	74	0000399023	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	75	0000364099	TRAGSA	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	76	0000364285	TRAGSA	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	77	0000364287	TRAGSA	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	78	0000364289	TRAGSA	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	79	0000365210	TRAGSA	control_interno,ejecucion,justificacion_procedimiento,pagos/otros,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	80	0000365790	TRAGSA	control_interno,justificacion_procedimiento,pagos/otros,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	81	0000366078	TRAGSA	control_interno,ejecucion,justificacion_procedimiento,pagos/otros,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	82	0000366383	TRAGSA	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	83	0000382654	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	84	0000382655	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	85	0000382756	TRAGSA	justificacion_procedimiento,publicidad	False	no_localizada	0											
+BOE-A-2024-16164	86	0000381788	TRAGSA	justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOE-A-2024-16164	87	E/019/20/00	PUERTOS DEL ESTADO	control_interno,criterios_adjudicacion	True	muy_probable_variante_expediente	0	placsp_licitaciones:df002562846d5157	placsp_licitaciones	Presidencia del Organismo Público Puertos del Esta	3	3	0.0	t	3		R001,R002,R004,R009	
+BOE-A-2024-16164	88	E/022/20/00	PUERTOS DEL ESTADO	control_interno,criterios_adjudicacion,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16164	89	2020-00745	RENFE VIAJEROS S.M.E., S.A.	control_interno,ejecucion	True	exacta_expediente_organo	2	placsp_licitaciones:00c92b4d50920cfa	placsp_licitaciones	Dirección General de Renfe Viajeros Sociedad Merca	100	1	0.0	t	3		R001,R004,R009,R010	
+BOE-A-2024-16164	90	VE200000 [código de expediente de gasto 	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,modificaciones,publicidad,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	91	VE200000 [código de expediente de gasto 	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,criterios_adjudicacion,pagos/otros,publicidad,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	92	VE200000 [código de expediente de gasto 	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,pagos/otros,publicidad,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	93	VE200000 [código de expediente de gasto 	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,modificaciones,publicidad,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	94	VE200000 [código de expediente de gasto 	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,modificaciones,pagos/otros,publicidad,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	95	VE200000 [código de expediente de gasto 	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,publicidad,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	96	VE200000 [código de expediente de gasto 	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,pagos/otros,publicidad,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	97	VE200000 [código de expediente de gasto 	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,ejecucion,modificaciones,pagos/otros,publicidad,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	98	VE200000 [código de expediente de gasto 	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,ejecucion,modificaciones,pagos/otros,publicidad,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	99	VE200000 [código de expediente de gasto 	SOCIEDAD ESTATAL CORREOS Y TEÉEGRAFOS, S	control_interno,ejecucion,publicidad,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	100	VE200000 [código de expediente de gasto 	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,modificaciones,publicidad,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	101	VE200000 [código de expediente de gasto 	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,pagos/otros,publicidad,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	102	VE200000 [código de expediente de gasto 	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,pagos/otros,publicidad,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	103	VE200000 [código de expediente de gasto 	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,pagos/otros,publicidad,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	104	VE200000 [código de expediente de gasto 	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,modificaciones,pagos/otros,publicidad,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	105	VE200000 [código de expediente de gasto 	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,criterios_adjudicacion,modificaciones,pagos/otros,publicidad,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	106	VE200000 [código de expediente de gasto 	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,publicidad,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	107	VE200000 [código de expediente de gasto 	SOCIEDAD ESTATAL CORREOS Y TELEGRAFOS, S	control_interno,pagos/otros,publicidad,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	108	VE200000-01 [código de expediente de gas	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,modificaciones,pagos/otros,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	109	VE200000-01 [código de expediente de gas	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS,	control_interno,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	110	VE200000-01 [código de expediente de gas	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,pagos/otros,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	111	VE200000-01 [código de expediente de gas	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	112	VE200000-01 [código de expediente de gas	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	113	VE200000-01 [código de expediente de gas	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,modificaciones,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	114	VE200000-01 [código de expediente de gas	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,criterios_adjudicacion,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	115	VE200000-01 [código de expediente de gas	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,modificaciones,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	116	VE200000-01 [código de expediente de gas	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,pagos/otros,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	117	VE200000-01 [código de expediente de gas	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,modificaciones,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	118	VE200000-01 [código de expediente de gas	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	control_interno,transparencia	True	expediente_no_unico	0											
+BOE-A-2024-16164	119	VE200003 [código de expediente de gasto 	SOCIEDAD ESTATAL CORREOS Y TELÉGRAFOS, S	criterios_adjudicacion,ejecucion,pagos/otros	True	expediente_no_unico	0											
+BOE-A-2024-16165	MISAN-80	2020/00009PJ	Ministerio de Sanidad	control_interno,justificacion_procedimiento,transparencia	True	posible	1											
+BOE-A-2024-16165	MISAN-33	202009PJ0040	Ministerio de Sanidad	control_interno,justificacion_procedimiento,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:60755aaf364f26c1	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	49.7	t	2	R008	R001,R002,R003,R004,R009,R010	
+BOE-A-2024-16165	MISSYM-01	O-1-20	Ministerio de Inclusión, Seguridad Socia	justificacion_procedimiento,modificaciones,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:d463ff96388360f6	placsp_licitaciones	Subdirección General de Servicios y Coordinación	3	3	0.0	t	2		R001,R002,R004,R008,R009	
+BOE-A-2024-16165	MISSYM-02	O-1-20 DF	Ministerio de Inclusión, Seguridad Socia	control_interno,justificacion_procedimiento,modificaciones,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:9bac87fc619be87d	placsp_licitaciones	Subdirección General de Servicios y Coordinación	3	3	0.0	t	2		R001,R002,R004,R008,R009,R010	
+BOE-A-2024-16165	MISSYM-03	O-1-20 CSS	Ministerio de Inclusión, Seguridad Socia	justificacion_procedimiento,modificaciones,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:f7a2cce312803e31	placsp_licitaciones	Subdirección General de Servicios y Coordinación	3	3		f	1		R001,R002,R003,R004,R008,R009,R010	
+BOE-A-2024-16165	MITMAU-07	90/2020	Ministerio de Transportes, Movilidad y A	control_interno,justificacion_procedimiento,modificaciones,transparencia	True	posible	70											
+BOE-A-2024-16165	MISAN-75	2020/00004PJ	Ministerio de Sanidad	control_interno,ejecucion,justificacion_procedimiento,transparencia	True	posible	1											
+BOE-A-2024-16165	MISAN-76	2020/0005PJ0	Ministerio de Sanidad	ejecucion,justificacion_procedimiento,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MISAN-77	2020/00006PJ	Ministerio de Sanidad	ejecucion,justificacion_procedimiento,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MITERD-16	20P80506	Ministerio para la Transición Ecológica 	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MISAN-17	202009COV042	Ministerio de Sanidad	control_interno,justificacion_procedimiento,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:873ed5b546c664a9	placsp_licitaciones	Secretaría de Estado de Sanidad	3	3	0.0	t	2		R001,R002,R004,R008,R009	
+BOE-A-2024-16165	MISAN-63	202007COV007	Ministerio de Sanidad	control_interno,justificacion_procedimiento,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:8e64a7d5afc1503f	placsp_licitaciones	Dirección General de Salud Pública, Calidad e Inno	3	3	31.6	t	3	R008	R001,R004,R009,R010	
+BOE-A-2024-16165	MAETD-14	202000000502	Ministerio de Asuntos Económicos y Trans	control_interno,justificacion_procedimiento,publicidad	True	muy_probable	2	placsp_menores:53d8bff12da9b602	placsp_menores	Secretaría de Estado de Digitalización e Inteligen	6	3	28.9	t	3	R004	R001,R002,R008,R010	
+BOE-A-2024-16165	MAETD-16	202000000525	Ministerio de Asuntos Económicos y Trans	control_interno,justificacion_procedimiento,pagos/otros,publicidad,transparencia	True	muy_probable	1	placsp_licitaciones:d0d1a644518698cf	placsp_licitaciones	Secretaría de Estado de Digitalización e Inteligen	3	3	0.0	t	2		R001,R002,R004,R008,R009,R010	
+BOE-A-2024-16165	MISAN-21	202009COV015	Ministerio de Sanidad	control_interno,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:6dbfcda946490906	placsp_licitaciones	Secretaría de Estado de Sanidad	3	3	0.0	t	2		R001,R002,R004,R008,R009	
+BOE-A-2024-16165	MISAN-34	202009PJ0046	Ministerio de Sanidad	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MISAN-35	202009COV002	Ministerio de Sanidad	control_interno,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:186f3973991661ef	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	33.1	t	3	R008	R001,R002,R004,R009	
+BOE-A-2024-16165	MISAN-40	202009COV008	Ministerio de Sanidad	control_interno,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:8190fed41e4f8afa	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	33.1	t	3	R008	R001,R004,R009	
+BOE-A-2024-16165	MISAN-42	202009COV010	Ministerio de Sanidad	control_interno,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:bc261832e99ffc6b	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	66.5	t	3	R006,R008	R001,R004,R009	
+BOE-A-2024-16165	MISAN-43	202009COV011	Ministerio de Sanidad	control_interno,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:e625b1df87c58bd5	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	66.5	t	3	R006,R008	R001,R004,R009,R010	
+BOE-A-2024-16165	MISAN-44	202009COV012	Ministerio de Sanidad	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MISAN-45	202009COV013	Ministerio de Sanidad	control_interno,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:1b889668713c97ed	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	66.5	t	3	R006,R008	R001,R004,R009	
+BOE-A-2024-16165	MISAN-49	202009COV018	Ministerio de Sanidad	control_interno,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:f9afd93262a00da0	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	33.1	t	3	R008	R001,R004,R009	
+BOE-A-2024-16165	MISAN-50	202009COV019	Ministerio de Sanidad	control_interno	True	exacta_expediente_organo	1	placsp_licitaciones:6a5b662a3cc62d62	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	66.5	t	3	R006,R008	R001,R004,R009	
+BOE-A-2024-16165	MISAN-57	202009COV024	Ministerio de Sanidad	control_interno,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:ef49120a5de8b732	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	33.1	t	3	R008	R001,R004,R009	
+BOE-A-2024-16165	MISAN-58	202009COV025	Ministerio de Sanidad	control_interno,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:6dfedff59dfeff66	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	33.1	t	3	R008	R001,R002,R004,R009	
+BOE-A-2024-16165	MISAN-72	S/N	Ministerio de Sanidad	control_interno,transparencia	True	sin_expediente	0											
+BOE-A-2024-16165	MISAN-74	2020/00003PJ	Ministerio de Sanidad	control_interno,transparencia	True	muy_probable	1	placsp_licitaciones:e29ef890d5e26603	placsp_licitaciones	Secretaría General de la Agencia Española de Medic	3	3		f	1		R001,R002,R003,R004,R008,R009,R010	
+BOE-A-2024-16165	MITERD-01	20200000051R	Ministerio para la Transición Ecológica 	control_interno,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:259111f4561bbad5	placsp_licitaciones	Oficialía Mayor del Ministerio para la Transición 	3	3	0.0	t	3		R001,R002,R004,R009	
+BOE-A-2024-16165	MITERD-02	20200000052R	Ministerio para la Transición Ecológica 	control_interno,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:94898d8b2e7b3a3e	placsp_licitaciones	Oficialía Mayor del Ministerio para la Transición 	3	3	0.0	t	3		R001,R002,R004,R009	
+BOE-A-2024-16165	MITERD-03	20200000054R	Ministerio para la Transición Ecológica 	control_interno,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:f332c671961e6d33	placsp_licitaciones	Oficialía Mayor del Ministerio para la Transición 	3	3	0.0	t	3		R001,R002,R004,R009,R010	
+BOE-A-2024-16165	MITERD-04	20200000073R	Ministerio para la Transición Ecológica 	control_interno,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:19b1d34432abf1dd	placsp_licitaciones	Oficialía Mayor del Ministerio para la Transición 	3	3	0.0	t	3		R001,R002,R004,R009	
+BOE-A-2024-16165	MITERD-05	20200000077R	Ministerio para la Transición Ecológica 	control_interno,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:1da41fade5383d9d	placsp_licitaciones	Oficialía Mayor del Ministerio para la Transición 	3	3	0.0	t	3		R001,R002,R004,R009,R010	
+BOE-A-2024-16165	MITERD-06	1	Ministerio para la Transición Ecológica 	control_interno,publicidad,transparencia	True	posible	192											
+BOE-A-2024-16165	MITERD-08	20P80437	Ministerio para la Transición Ecológica 	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MAETD-07	202000000010	Ministerio de Asuntos Económicos y Trans	control_interno,ejecucion,publicidad	True	ambigua	34											
+BOE-A-2024-16165	MAETD-13	202000000500	Ministerio de Asuntos Económicos y Trans	control_interno,publicidad	True	muy_probable	1	placsp_menores:1624b666dfba007e	placsp_menores	Secretaría de Estado de Digitalización e Inteligen	6	1	0.0	t	3		R001,R002,R008	
+BOE-A-2024-16165	MICONS-01	202008COVID1	Ministerio de Consumo	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MINHAC-01	A01012000854	Ministerio de Hacienda	control_interno,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:c56004c3894bacfb	placsp_licitaciones	Oficialía Mayor del Ministerio de Hacienda	3	3	0.0	t	2		R001,R002,R004,R008,R009	
+BOE-A-2024-16165	MINHAC-02	A01012000855	Ministerio de Hacienda	control_interno,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:f08517da1c46f347	placsp_licitaciones	Oficialía Mayor del Ministerio de Hacienda	3	3	0.0	t	2		R001,R002,R004,R008,R009	
+BOE-A-2024-16165	MINHAC-03	A01012000860	Ministerio de Hacienda	control_interno,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:0e9be21795008d8a	placsp_licitaciones	Oficialía Mayor del Ministerio de Hacienda	3	3	0.0	t	2		R001,R002,R004,R008,R009	
+BOE-A-2024-16165	MINHAC-04	A01012000862	Ministerio de Hacienda	control_interno,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:21ab4a94b4d8c0b8	placsp_licitaciones	Oficialía Mayor del Ministerio de Hacienda	3	3	0.0	t	2		R001,R002,R004,R008,R009	
+BOE-A-2024-16165	MINHAC-05	A01012000866	Ministerio de Hacienda	control_interno,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:2a7ebce0f882c5eb	placsp_licitaciones	Oficialía Mayor del Ministerio de Hacienda	3	3	0.0	t	2		R001,R002,R004,R008,R009,R010	
+BOE-A-2024-16165	MINHAC-06	80120200040	Ministerio de Hacienda	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MINHAC-07	2020/00104	Ministerio de Hacienda	control_interno,publicidad,transparencia	True	ambigua_o_colision	3											
+BOE-A-2024-16165	MINHAC-08	202000000018	Ministerio de Hacienda	control_interno,publicidad	True	posible	28											
+BOE-A-2024-16165	MITES-02	10000286/2020	Ministerio de Trabajo y Economía Social	control_interno,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MITES-03	10000297/2020	Ministerio de Trabajo y Economía Social	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MITES-04	10000298/2020	Ministerio de Trabajo y Economía Social	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MITES-05	10000299/2020	Ministerio de Trabajo y Economía Social	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MITES-06	10000300/2020	Ministerio de Trabajo y Economía Social	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MITES-07	10000310/2020	Ministerio de Trabajo y Economía Social	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MITES-08	10000311/2020	Ministerio de Trabajo y Economía Social	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MITES-10	3000007/2020	Ministerio de Trabajo y Economía Social	control_interno,modificaciones,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MITMAU-02	SETMA2020029	Ministerio de Transportes, Movilidad y A	control_interno	True	muy_probable	1	placsp_licitaciones:31407ac4d0517d54	placsp_licitaciones	Secretaría de Estado de Transportes, Movilidad y A	3	3	0.0	t	2		R001,R002,R004,R008,R009,R010	
+BOE-A-2024-16165	MITMAU-04	118V2020	Ministerio de Transportes, Movilidad y A	control_interno	True	exacta_expediente_organo	1	placsp_licitaciones:74d2712a7c67be97	placsp_licitaciones	Dirección General de Aviación Civil	3	3	0.0	t	2		R001,R002,R004,R008,R009,R010	
+BOE-A-2024-16165	MITMAU-05	141V2020	Ministerio de Transportes, Movilidad y A	control_interno,justificacion_procedimiento	True	exacta_expediente_organo	1	placsp_licitaciones:dee1dd137060d527	placsp_licitaciones	Dirección General de Aviación Civil	3	3	0.0	t	2		R001,R002,R004,R008,R009,R010	
+BOE-A-2024-16165	MITMAU-06	161V2020 (2)	Ministerio de Transportes, Movilidad y A	control_interno	True	muy_probable_variante_expediente	0	placsp_licitaciones:65286ce4e9551f5c	placsp_licitaciones	Dirección General de Aviación Civil	3	3	0.0	t	2		R001,R002,R004,R008,R009,R010	
+BOE-A-2024-16165	MISAN-01	202009PJ0001	Ministerio de Sanidad	control_interno,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:b5c1a0fd822c51cf	placsp_licitaciones	Ministerio de Sanidad	3	3	0.0	t	2		R001,R002,R004,R008,R009,R010	
+BOE-A-2024-16165	MISAN-02	202009PJ0017	Ministerio de Sanidad	control_interno,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:cbce4fd189d6ca82	placsp_licitaciones	Ministerio de Sanidad	3	3	0.0	t	2		R001,R002,R004,R008,R009,R010	
+BOE-A-2024-16165	MISAN-03	202009COV029	Ministerio de Sanidad	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MISAN-04	202009COV030	Ministerio de Sanidad	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MISAN-05	202009COV031	Ministerio de Sanidad	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MISAN-07	202009COV035	Ministerio de Sanidad	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MISAN-09	202009COV037	Ministerio de Sanidad	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MISAN-10	202009COV007	Ministerio de Sanidad	control_interno,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:11c062eb45461b0a	placsp_licitaciones	Ministerio de Sanidad	3	3	0.0	t	2		R001,R002,R004,R008,R009	
+BOE-A-2024-16165	MISAN-11	202007PJ0001	Ministerio de Sanidad	control_interno,publicidad	True	no_localizada	0											
+BOE-A-2024-16165	MISAN-12	202009PJ0018	Ministerio de Sanidad	control_interno,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:a858e3a7a117e443	placsp_licitaciones	Secretaría de Estado de Sanidad	3	3		f	1		R001,R002,R003,R004,R008,R009,R010	
+BOE-A-2024-16165	MISAN-13	202009PJ0023	Ministerio de Sanidad	control_interno,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:370f96a7857c00a2	placsp_licitaciones	Secretaría de Estado de Sanidad	3	3		f	1		R001,R002,R003,R004,R008,R009,R010	
+BOE-A-2024-16165	MISAN-14	202009PJ0020	Ministerio de Sanidad	control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:983f0a784581732c	placsp_licitaciones	Secretaría General de Sanidad	3	3	0.0	t	2		R001,R002,R004,R008,R009,R010	
+BOE-A-2024-16165	MISAN-15	202009PJ0043	Ministerio de Sanidad	control_interno,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:40022c23c3fe4507	placsp_licitaciones	Secretaría de Estado de Sanidad	3	3		f	1		R001,R002,R003,R004,R008,R009,R010	
+BOE-A-2024-16165	MISAN-16	202009COV028	Ministerio de Sanidad	control_interno,publicidad,transparencia	True	muy_probable	1	placsp_licitaciones:e03a4dbba41afad0	placsp_licitaciones	Dirección General de Cartera Básica de Servicios d	3	3	0.0	t	2		R001,R002,R004,R008,R009	
+BOE-A-2024-16165	MISAN-23	202009PJ0015	Ministerio de Sanidad	control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:f09d3731fb82f223	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	66.5	t	3	R006,R008	R001,R002,R004,R009,R010	
+BOE-A-2024-16165	MISAN-24	202009PJ0014	Ministerio de Sanidad	control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:2beb0dadd08232ff	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	66.5	t	3	R006,R008	R001,R002,R004,R009,R010	
+BOE-A-2024-16165	MISAN-26	202009PJ0007	Ministerio de Sanidad	control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:b40af622cbb5932f	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	66.5	t	3	R006,R008	R001,R002,R004,R009,R010	
+BOE-A-2024-16165	MISAN-28	202009PJ0019	Ministerio de Sanidad	control_interno,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:1a5670c5906ebcb3	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	99.7	t	2	R006,R008	R001,R002,R003,R004,R009,R010	
+BOE-A-2024-16165	MISAN-61	202009COV041	Ministerio de Sanidad	control_interno,modificaciones,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:767b8de76461fdbf	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	33.1	t	3	R008	R001,R004,R009	
+BOE-A-2024-16165	MISAN-65	202007COV005	Ministerio de Sanidad	control_interno,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:ec8b0443d01ddbc3	placsp_licitaciones	Dirección General de Salud Pública, Calidad e Inno	3	3	31.6	t	3	R008	R001,R004,R009	
+BOE-A-2024-16165	MISAN-66	202007COV004	Ministerio de Sanidad	control_interno,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:6d1e145d510c6820	placsp_licitaciones	Dirección General de Salud Pública, Calidad e Inno	3	3	31.6	t	3	R008	R001,R004,R009	
+BOE-A-2024-16165	MISAN-67	202007COV003	Ministerio de Sanidad	control_interno,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:b80990d1ed984c5f	placsp_licitaciones	Dirección General de Salud Pública, Calidad e Inno	3	3	31.6	t	3	R008	R001,R004,R009	
+BOE-A-2024-16165	MISAN-68	202007COV002	Ministerio de Sanidad	control_interno,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:73df93ef7cea533c	placsp_licitaciones	Dirección General de Salud Pública, Calidad e Inno	3	3	31.6	t	3	R008	R001,R002,R004,R009	
+BOE-A-2024-16165	MISAN-69	202007COV001	Ministerio de Sanidad	control_interno,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:01af964bfef48fc3	placsp_licitaciones	Dirección General de Salud Pública, Calidad e Inno	3	3	31.6	t	3	R008	R001,R004,R009,R010	
+BOE-A-2024-16165	MISAN-70	202009PJ0016	Ministerio de Sanidad	control_interno,criterios_adjudicacion,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:139e882c0d4032f7	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	66.5	t	3	R006,R008	R001,R004,R009,R010	
+BOE-A-2024-16165	MAETD-08	202000000011	Ministerio de Asuntos Económicos y Trans	control_interno,ejecucion,publicidad	True	exacta_expediente_organo	36	placsp_licitaciones:7ff897777afe6d61	placsp_licitaciones	Dirección General de Seguros y Fondos de Pensiones	3	3	0.0	t	2		R001,R002,R004,R008,R009,R010	
+BOE-A-2024-16165	MAETD-09	202000000012	Ministerio de Asuntos Económicos y Trans	control_interno,publicidad	True	exacta_expediente_organo	28	placsp_licitaciones:4f502656ca9656dc	placsp_licitaciones	Dirección General de Seguros y Fondos de Pensiones	3	3	0.0	t	2		R001,R002,R004,R008,R009	
+BOE-A-2024-16165	MAETD-10	202000000013	Ministerio de Asuntos Económicos y Trans	control_interno,ejecucion,publicidad	True	exacta_expediente_organo	25	placsp_licitaciones:b661780602dc4a72	placsp_licitaciones	Dirección General de Seguros y Fondos de Pensiones	3	3	0.0	t	2		R001,R002,R004,R008,R009	
+BOE-A-2024-16165	MAETD-11	202000000014	Ministerio de Asuntos Económicos y Trans	control_interno,ejecucion,publicidad	True	ambigua	26											
+BOE-A-2024-16165	MAETD-12	202000000015	Ministerio de Asuntos Económicos y Trans	control_interno,ejecucion,publicidad	True	exacta_expediente_organo	26	placsp_licitaciones:f505dece77086419	placsp_licitaciones	Dirección General de Seguros y Fondos de Pensiones	3	3	0.0	t	2		R001,R002,R004,R008,R009	
+BOE-A-2024-16165	MINHAC-11	2787	Ministerio de Hacienda	control_interno,publicidad	True	ambigua_o_colision	2											
+BOE-A-2024-16165	MINHAC-12	2788	Ministerio de Hacienda	control_interno,publicidad	True	ambigua_o_colision	4											
+BOE-A-2024-16165	MITMAU-01	SETMA2020029	Ministerio de Transportes, Movilidad y A	control_interno	True	exacta_expediente_organo	1	placsp_licitaciones:31407ac4d0517d54	placsp_licitaciones	Secretaría de Estado de Transportes, Movilidad y A	3	3	0.0	t	2		R001,R002,R004,R008,R009,R010	
+BOE-A-2024-16165	MISAN-19	202009COV046	Ministerio de Sanidad	control_interno,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:49e0dd60e61e35d9	placsp_licitaciones	Secretaría de Estado de Sanidad	3	3	0.0	t	2		R001,R002,R004,R008,R009	
+BOE-A-2024-16165	MISAN-32	202009PJ0008	Ministerio de Sanidad	control_interno,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:a88a080a23cd85ed	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	66.5	t	3	R006,R008	R001,R004,R009	
+BOE-A-2024-16165	MISAN-79	2020/00008PJ	Ministerio de Sanidad	control_interno,transparencia	True	posible	1											
+BOE-A-2024-16165	MAETD-15	202000000523	Ministerio de Asuntos Económicos y Trans	control_interno,pagos/otros,publicidad	True	muy_probable	1	placsp_licitaciones:dc3615a330473807	placsp_licitaciones	Secretaría de Estado de Digitalización e Inteligen	3	3	0.0	t	2		R001,R002,R004,R008,R009,R010	
+BOE-A-2024-16165	MAETD-01	20202020EMER	Ministerio de Asuntos Económicos y Trans	control_interno,publicidad,transparencia	True	no_localizada (prefijo corto descartado)	0											
+BOE-A-2024-16165	MAETD-05	202000000099 (20/507)	Ministerio de Asuntos Económicos y Trans	control_interno,publicidad	True	no_localizada (prefijo corto descartado)	0											
+BOE-A-2024-16165	MAETD-06	202000000095 (20/502)	Ministerio de Asuntos Económicos y Trans	control_interno,publicidad	True	no_localizada (prefijo corto descartado)	0											
+BOE-A-2024-16165	MITES-01	10000200/2020	Ministerio de Trabajo y Economía Social	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MISAN-22	202009COV043	Ministerio de Sanidad	control_interno,publicidad	True	muy_probable	1	placsp_licitaciones:57692c41bf4292aa	placsp_licitaciones	Dirección General de Cartera Básica de Servicios d	3	3	0.0	t	2		R001,R002,R004,R008,R009	
+BOE-A-2024-16165	MISAN-25	202009PJ0013	Ministerio de Sanidad	criterios_adjudicacion,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:c943e9b20af44f9c	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	66.5	t	3	R006,R008	R001,R002,R004,R009,R010	
+BOE-A-2024-16165	MISAN-27	202009PJ0021	Ministerio de Sanidad	control_interno,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:f0ae0afd346814d1	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	99.7	t	2	R006,R008	R001,R002,R003,R004,R009,R010	
+BOE-A-2024-16165	MITERD-07	M1.904.078/9B11	Ministerio para la Transición Ecológica 	pagos/otros,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MITES-12	70000068/2020	Ministerio de Trabajo y Economía Social	publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MISAN-30	202009PJ0024/30	Ministerio de Sanidad	control_interno,ejecucion,publicidad	True	no_localizada	0											
+BOE-A-2024-16165	MISAN-64	202007COV006	Ministerio de Sanidad	publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:96d20549468f1c2d	placsp_licitaciones	Dirección General de Salud Pública, Calidad e Inno	3	3	31.6	t	3	R008	R001,R004,R009,R010	
+BOE-A-2024-16165	MISAN-71	202007COV009	Ministerio de Sanidad	publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:47ddb97070349254	placsp_licitaciones	Dirección General de Salud Pública, Calidad e Inno	3	3	31.6	t	3	R008	R001,R004,R009,R010	
+BOE-A-2024-16165	MAETD-18	202000000187	Ministerio de Asuntos Económicos y Trans	publicidad,transparencia	True	exacta_expediente_organo	5	placsp_licitaciones:346b718a454eae08	placsp_licitaciones	Dirección General de Análisis Macroeconómico	3	3	0.0	t	2		R001,R002,R004,R008,R009,R010	
+BOE-A-2024-16165	MISAN-06	202009COV034	Ministerio de Sanidad	publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MISAN-08	202009COV036	Ministerio de Sanidad	publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MISAN-18	202009COV044	Ministerio de Sanidad	publicidad	True	muy_probable	1	placsp_licitaciones:d80262f8394a1c7c	placsp_licitaciones	Secretaría de Estado de Sanidad	3	3	0.0	t	2		R001,R002,R004,R008,R009	
+BOE-A-2024-16165	MISAN-29	202009PJ0006	Ministerio de Sanidad	control_interno,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:0cc4bd04cc370c5b	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	49.7	t	2	R008	R001,R002,R003,R004,R009,R010	
+BOE-A-2024-16165	MISAN-31	202000000147	Ministerio de Sanidad	pagos/otros,publicidad	True	exacta_expediente_organo	8	placsp_licitaciones:132eea2a5a9b0396	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	33.1	t	3	R008	R001,R002,R004,R009,R010	
+BOE-A-2024-16165	MISAN-51	202009COV019	Ministerio de Sanidad	publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:6a5b662a3cc62d62	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	66.5	t	3	R006,R008	R001,R004,R009	
+BOE-A-2024-16165	MISAN-60	202009COV040	Ministerio de Sanidad	modificaciones,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:49e8a0da0770dc28	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	33.1	t	3	R008	R001,R004,R009	
+BOE-A-2024-16165	MISAN-62	202009COV047	Ministerio de Sanidad	control_interno,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:132eeb9f1df731f1	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	33.1	t	3	R008	R001,R004,R009	
+BOE-A-2024-16165	MAETD-02	2020EMERG002	Ministerio de Asuntos Económicos y Trans	publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MAETD-03	2020EMERG003	Ministerio de Asuntos Económicos y Trans	publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MAPA-01	20200000546Y	Ministerio de Agricultura, Pesca y Alime	publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:db09b37943b4dd6f	placsp_licitaciones	Junta de Contratación del Ministerio de Agricultur	3	3	0.0	t	3		R001,R004,R009,R010	
+BOE-A-2024-16165	MINCOTUR-01	202000000012	Ministerio de Industria, Comercio y Turi	publicidad,transparencia	True	exacta_expediente_organo	28	placsp_menores:d7d15b08b446aff1	placsp_menores	Subdirección General de Oficinas Económicas y Come	6	1	0.0	t	3		R001,R002,R008,R010	
+BOE-A-2024-16165	MAETD-04	2020EMERG004	Ministerio de Asuntos Económicos y Trans	transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MAETD-17	202000000013	Ministerio de Asuntos Económicos y Trans	transparencia	True	exacta_expediente_organo	25	placsp_licitaciones:210aad7f656bb397	placsp_licitaciones	Secretaría General del Tesoro y Financiación Inter	3	3	0.0	t	3		R001,R002,R004,R009	
+BOE-A-2024-16165	MISAN-20	202150COV006	Ministerio de Sanidad	transparencia	True	muy_probable	1	placsp_licitaciones:9a960887178aa752	placsp_licitaciones	Secretaría General de Salud Digital, Información e	3	3	0.0	t	2		R001,R002,R004,R008,R009	
+BOE-A-2024-16165	MISAN-73	2020/00002PJ	Ministerio de Sanidad	transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MISAN-78	2020/00007PJ	Ministerio de Sanidad	transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MITES-09	30000006/2020	Ministerio de Trabajo y Economía Social	transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MITES-11	3000009/2020	Ministerio de Trabajo y Economía Social	transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MITERD-10	20P80437	Ministerio para la Transición Ecológica 	transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MITERD-13	20P80437	Ministerio para la Transición Ecológica 	transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MITERD-15	20P80437	Ministerio para la Transición Ecológica 	transparencia	True	no_localizada	0											
+BOE-A-2024-16165	MINHAC-09	202000000021	Ministerio de Hacienda	ninguna_especifica	False	posible	25											
+BOE-A-2024-16165	MINHAC-10	202000000024	Ministerio de Hacienda	ninguna_especifica	False	muy_probable	21	placsp_licitaciones:c0bf37d4e3d74309	placsp_licitaciones	Comisionado para el Mercado de Tabacos	3	3	0.0	t	2		R001,R002,R004,R008,R009	
+BOE-A-2024-16165	MINCOTUR-02	AC20.043.01	Ministerio de Industria, Comercio y Turi	ninguna_especifica	False	no_localizada	0											
+BOE-A-2024-16165	MISAN-36	202009COV003	Ministerio de Sanidad	ninguna_especifica	False	exacta_expediente_organo	1	placsp_licitaciones:ccc2154b1c991f15	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	33.1	t	3	R008	R001,R002,R004,R009	
+BOE-A-2024-16165	MISAN-37	202009COV004	Ministerio de Sanidad	ninguna_especifica	False	exacta_expediente_organo	1	placsp_licitaciones:ba3e3db469f4d8b0	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	33.1	t	3	R008	R001,R002,R004,R009	
+BOE-A-2024-16165	MISAN-38	202009COV005	Ministerio de Sanidad	ninguna_especifica	False	exacta_expediente_organo	1	placsp_licitaciones:261019c4a03cce9f	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	33.1	t	3	R008	R001,R002,R004,R009	
+BOE-A-2024-16165	MISAN-39	202009COV006	Ministerio de Sanidad	ninguna_especifica	False	exacta_expediente_organo	1	placsp_licitaciones:7a188beefeab9b69	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	33.1	t	3	R008	R001,R002,R004,R009	
+BOE-A-2024-16165	MISAN-41	202009COV009	Ministerio de Sanidad	ninguna_especifica	False	exacta_expediente_organo	1	placsp_licitaciones:d6de5be84c6e9082	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	33.1	t	3	R008	R001,R002,R004,R009	
+BOE-A-2024-16165	MISAN-46	202009COV014	Ministerio de Sanidad	ninguna_especifica	False	exacta_expediente_organo	1	placsp_licitaciones:76f739612ff863e2	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	33.1	t	3	R008	R001,R002,R004,R009	
+BOE-A-2024-16165	MISAN-47	202009COV016	Ministerio de Sanidad	ninguna_especifica	False	exacta_expediente_organo	1	placsp_licitaciones:5b0a27b76c46aca7	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	33.1	t	3	R008	R001,R004,R009	
+BOE-A-2024-16165	MISAN-48	202009COV017	Ministerio de Sanidad	ninguna_especifica	False	exacta_expediente_organo	1	placsp_licitaciones:473c429a8590f787	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	33.1	t	3	R008	R001,R004,R009	
+BOE-A-2024-16165	MISAN-52	202009COV020	Ministerio de Sanidad	ninguna_especifica	False	no_localizada	0											
+BOE-A-2024-16165	MISAN-53	202009COV020	Ministerio de Sanidad	ninguna_especifica	False	no_localizada	0											
+BOE-A-2024-16165	MISAN-54	202009COV021	Ministerio de Sanidad	ninguna_especifica	False	exacta_expediente_organo	1	placsp_licitaciones:2784a5d334d42f11	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	33.1	t	3	R008	R001,R004,R009	
+BOE-A-2024-16165	MISAN-55	202009COV022	Ministerio de Sanidad	ninguna_especifica	False	no_localizada	0											
+BOE-A-2024-16165	MISAN-56	202009COV023	Ministerio de Sanidad	ninguna_especifica	False	no_localizada	0											
+BOE-A-2024-16165	MISAN-59	202009COV027	Ministerio de Sanidad	ninguna_especifica	False	exacta_expediente_organo	1	placsp_licitaciones:3e6d9e24ab4071c3	placsp_licitaciones	Dirección General de Cartera Común de Servicios de	3	3	33.1	t	3	R008	R001,R002,R004,R009	
+BOE-A-2024-16165	MITERD-09	20P80437	Ministerio para la Transición Ecológica 	ninguna_especifica	False	no_localizada	0											
+BOE-A-2024-16165	MITERD-11	20P80437	Ministerio para la Transición Ecológica 	ninguna_especifica	False	no_localizada	0											
+BOE-A-2024-16165	MITERD-12	20P80437	Ministerio para la Transición Ecológica 	ninguna_especifica	False	no_localizada	0											
+BOE-A-2024-16165	MITERD-14	20P80437	Ministerio para la Transición Ecológica 	ninguna_especifica	False	no_localizada	0											
+BOE-A-2024-16165	MITMAU-03	202017320214	Ministerio de Transportes, Movilidad y A	ninguna_especifica	False	exacta_expediente_organo	1	placsp_licitaciones:8421d922d132818b	placsp_licitaciones	Dirección General de la Marina Mercante	3	3	0.0	t	2		R001,R002,R004,R008,R009,R010	
+BOE-A-2024-16158	Anexo 1 nº 18	Covid25 (nº TCu 20200103)	Instituto Nacional de Gestión Sanitaria 	control_interno,publicidad	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 20	Covid27 (nº TCu 20200106)	Instituto Nacional de Gestión Sanitaria 	control_interno	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 27	Covid50 (nº TCu 20200119)	Instituto Nacional de Gestión Sanitaria 	control_interno	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 44	Covid 66 (nº TCu 20200602)	Instituto Nacional de Gestión Sanitaria 	control_interno,transparencia	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 48	Covid12 (nº TCu 20200606)	Instituto Nacional de Gestión Sanitaria 	control_interno,publicidad	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 49	Covid 22 (nº TCu 20200607)	Instituto Nacional de Gestión Sanitaria 	control_interno,ejecucion,publicidad	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 2	Covid35 (nº TCu 20200108)	Instituto Nacional de Gestión Sanitaria 	control_interno	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 13	Covid8 (nº TCu 20200092)	Instituto Nacional de Gestión Sanitaria 	control_interno,ejecucion,publicidad	True	muy_probable_variante_expediente	0	placsp_licitaciones:e1dc0c969d6f1944	placsp_licitaciones	Dirección del Instituto Nacional de Gestión Sanita	3	3	45.2	t	3	R006,R008	R001,R004,R009,R010	
+BOE-A-2024-16158	Anexo 1 nº 21	Covid33 (nº TCu 20200107)	Instituto Nacional de Gestión Sanitaria 	control_interno,ejecucion,publicidad	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 40	Covid62 (nº TCu 20200156)	Instituto Nacional de Gestión Sanitaria 	control_interno,ejecucion,pagos/otros	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 42	Covid67 (nº TCu 20200170)	Instituto Nacional de Gestión Sanitaria 	control_interno	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 45	Covid 41 (nº TCu 20200603)	Instituto Nacional de Gestión Sanitaria 	control_interno	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 46	Covid 43 (nº TCu 20200604)	Instituto Nacional de Gestión Sanitaria 	control_interno,ejecucion,modificaciones	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 47	Covid 7 (nº TCu 20200605)	Instituto Nacional de Gestión Sanitaria 	control_interno,publicidad	True	muy_probable_variante_expediente	0	placsp_licitaciones:f4f07670603a7d41	placsp_licitaciones	Dirección del Instituto Nacional de Gestión Sanita	3	3	45.2	t	3	R006,R008	R001,R004,R009	
+BOE-A-2024-16158	Anexo 1 nº 1	Covid23 (nº TCu 20200101)	Instituto Nacional de Gestión Sanitaria 	control_interno,ejecucion,publicidad	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 8	Covid 69 (nº TCu 20200561)	Instituto Nacional de Gestión Sanitaria 	control_interno,transparencia	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 9	Covid 83 (nº TCu 20200563)	Instituto Nacional de Gestión Sanitaria 	control_interno,ejecucion,publicidad,transparencia	True	muy_probable_variante_expediente	0	placsp_licitaciones:5505c34ec78b4229	placsp_licitaciones	Dirección del Instituto Nacional de Gestión Sanita	3	3	32.5	t	3	R008	R001,R004,R009	
+BOE-A-2024-16158	Anexo 1 nº 10	Covid 87 (nº TCu 20200564)	Instituto Nacional de Gestión Sanitaria 	control_interno,publicidad,transparencia	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 11	Covid 86 (nº TCu 20200565)	Instituto Nacional de Gestión Sanitaria 	control_interno,publicidad	True	muy_probable_variante_expediente	0	placsp_licitaciones:2dee035d90c31f20	placsp_licitaciones	Dirección del Instituto Nacional de Gestión Sanita	3	3	32.5	t	3	R008	R001,R004,R009	
+BOE-A-2024-16158	Anexo 1 nº 15	Covid17 (nº TCu 20200096)	Instituto Nacional de Gestión Sanitaria 	control_interno,ejecucion,publicidad	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 16	Covid18 (nº TCu 20200097)	Instituto Nacional de Gestión Sanitaria 	control_interno,ejecucion,pagos/otros	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 17	Covid21 (nº TCu 20200100)	Instituto Nacional de Gestión Sanitaria 	control_interno,ejecucion	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 19	Covid26 (nº TCu 20200104)	Instituto Nacional de Gestión Sanitaria 	control_interno,ejecucion,publicidad	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 28	Covid51 (nº TCu 20200120)	Instituto Nacional de Gestión Sanitaria 	control_interno,ejecucion	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 32	Covid28 (nº TCu 20200129)	Instituto Nacional de Gestión Sanitaria 	control_interno,ejecucion,pagos/otros	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 33	Covid29 (nº TCu 20200130)	Instituto Nacional de Gestión Sanitaria 	control_interno,ejecucion	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 36	Covid32 (nº TCu 20200133)	Instituto Nacional de Gestión Sanitaria 	control_interno,ejecucion	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 37	Covid34 (nº TCu 20200134)	Instituto Nacional de Gestión Sanitaria 	control_interno	False	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 41	Covid63 (nº TCu 20200157)	Instituto Nacional de Gestión Sanitaria 	control_interno,ejecucion	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 12	Covid1 (nº TCu 20200091)	Instituto Nacional de Gestión Sanitaria 	ejecucion,publicidad	True	muy_probable_variante_expediente	0	placsp_licitaciones:2d712540494c42d4	placsp_licitaciones	Dirección del Instituto Nacional de Gestión Sanita	3	3	45.2	t	3	R006,R008	R001,R004,R009	
+BOE-A-2024-16158	Anexo 1 nº 35	Covid31 (nº TCu 20200132)	Instituto Nacional de Gestión Sanitaria 	ejecucion,publicidad	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 39	Covid61 (nº TCu 20200145)	Instituto Nacional de Gestión Sanitaria 	modificaciones	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 14	Covid16 (nº TCu 20200095)	Instituto Nacional de Gestión Sanitaria 	ejecucion	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 24	Covid42 (nº TCu 20200114)	Instituto Nacional de Gestión Sanitaria 	ejecucion	True	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 26	Covid46 (nº TCu 20200117)	Instituto Nacional de Gestión Sanitaria 	ejecucion	True	ambigua	0											
+BOE-A-2024-16158	Anexo 3 nº 1	2020/8203 (nº TCu 20200089)	Gerencia de Informática de la Seguridad 	ejecucion,publicidad	True	ambigua	0											
+BOE-A-2024-16158	Anexo 3 nº 2	2020/8204 (nº TCu 20200136)	Gerencia de Informática de la Seguridad 	publicidad	False	ambigua	0											
+BOE-A-2024-16158	Anexo 3 nº 3	2020/8205 (nº TCu 20200137)	Gerencia de Informática de la Seguridad 	publicidad	False	ambigua	0											
+BOE-A-2024-16158	Anexo 3 nº 4	2020/8201 (nº TCu 20200330)	Gerencia de Informática de la Seguridad 	publicidad	False	ambigua	0											
+BOE-A-2024-16158	Anexo 4 nº 1	A202000839 (nº TCu 20200619)	ASEPEYO, Mutua Colaboradora con la Segur	control_interno,ejecucion,publicidad	False	no_localizada	0											
+BOE-A-2024-16158	Anexo 4 nº 2	A202000822 (nº TCu 20200620)	ASEPEYO, Mutua Colaboradora con la Segur	control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16158	Anexo 4 nº 3	A202000888 (nº TCu 20200621)	ASEPEYO, Mutua Colaboradora con la Segur	control_interno,ejecucion,publicidad	False	no_localizada	0											
+BOE-A-2024-16158	Anexo 4 nº 4	A202001228 (nº TCu 20200622)	ASEPEYO, Mutua Colaboradora con la Segur	control_interno,ejecucion,publicidad	True	no_localizada	0											
+BOE-A-2024-16158	Anexo 4 nº 5	A202001229 (nº TCu 20200623)	ASEPEYO, Mutua Colaboradora con la Segur	control_interno,ejecucion,publicidad	False	no_localizada	0											
+BOE-A-2024-16158	Anexo 4 nº 6	A202001227 (nº TCu 20200624)	ASEPEYO, Mutua Colaboradora con la Segur	control_interno,ejecucion,publicidad	False	no_localizada	0											
+BOE-A-2024-16158	Anexo 4 nº 7	A202001919 (nº TCu 20200625)	ASEPEYO, Mutua Colaboradora con la Segur	control_interno,ejecucion,publicidad	False	no_localizada	0											
+BOE-A-2024-16158	Anexo 5 nº 1	17759 (2020/AS/SUM/0033-EMER) (nº TCu 20	Mutua de Accidentes de Zaragoza (MAZ), M	control_interno,ejecucion,publicidad	True	no_localizada	0											
+BOE-A-2024-16158	Anexo 5 nº 2	17850 (2020/NSP/SUM/0012-EMER) (nº TCu 2	Mutua de Accidentes de Zaragoza (MAZ), M	control_interno,ejecucion	True	no_localizada	0											
+BOE-A-2024-16158	Anexo 5 nº 3	17896 (2020/NSP/SUM/0017-EMER) (nº TCu 2	Mutua de Accidentes de Zaragoza (MAZ), M	control_interno,ejecucion	True	no_localizada	0											
+BOE-A-2024-16158	Anexo 5 nº 4	17898 (2020/NSP/SUM/0019-EMER) (nº TCu 2	Mutua de Accidentes de Zaragoza (MAZ), M	control_interno,ejecucion	True	no_localizada	0											
+BOE-A-2024-16158	Anexo 5 nº 5	17933 (2020/NSP/SUM/0022-EMER) (nº TCu 2	Mutua de Accidentes de Zaragoza (MAZ), M	control_interno,ejecucion	True	no_localizada	0											
+BOE-A-2024-16158	Anexo 5 nº 6	17810 (2020/NSP/SUM/0007-EMER) (nº TCu 2	Mutua de Accidentes de Zaragoza (MAZ), M	control_interno,ejecucion	True	no_localizada	0											
+BOE-A-2024-16158	Anexo 6 nº 1	CG- 2020/2821/0138 (nº TCu 20200616)	IBERMUTUA, MCSS nº 274	control_interno,publicidad	True	no_localizada	0											
+BOE-A-2024-16158	Anexo 6 nº 2	CG- 2020/2821/0142 (nº TCu 20200617)	IBERMUTUA, MCSS nº 274	control_interno,publicidad	True	no_localizada	0											
+BOE-A-2024-16158	(no en anexos; analizado en II		Mutual Midat Cyclops, MCSS nº 1	control_interno,ejecucion	True	sin_expediente	0											
+BOE-A-2024-16158	(no en anexos)	Covid 64	Instituto Nacional de Gestión Sanitaria 	transparencia	True	no_localizada	0											
+BOE-A-2024-16158	(no en anexos)	Covid 71	Instituto Nacional de Gestión Sanitaria 	transparencia	True	no_localizada	0											
+BOE-A-2024-16158	(no en anexos)	2020/8207	Gerencia de Informática de la Seguridad 	transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:6d33cb244f73064b	placsp_licitaciones	Gerencia de Informática de la Seguridad Social	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16158	(no en anexos)	R202000004	Mutual Midat Cyclops, MCSS nº 1	transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:baffea9887f42801	placsp_licitaciones	Dirección General de la Mutual Midat Cyclops, Mutu	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16158	(no en anexos)	2020/8202	Gerencia de Informática de la Seguridad 	transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:6fb4d27a3f5e8e31	placsp_licitaciones	Gerencia de Informática de la Seguridad Social	3	3	0.0	t	3		R001,R004,R009,R010	
+BOE-A-2024-16158	(no en anexos)	2020/8208	Gerencia de Informática de la Seguridad 	transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:7b9cfbcfc8107c19	placsp_licitaciones	Gerencia de Informática de la Seguridad Social	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16158	(no en anexos)	CG-2020/2821/0122	IBERMUTUA, MCSS nº 274	transparencia	True	posible	1											
+BOE-A-2024-16158	(no en anexos)	CG-2020/2821/0130	IBERMUTUA, MCSS nº 274	transparencia	True	no_localizada	0											
+BOE-A-2024-16158	(no en anexos)	CG-2020/2821/0133	IBERMUTUA, MCSS nº 274	transparencia	True	posible	1											
+BOE-A-2024-16158	(no en anexos)	CG-2020/2821/0152	IBERMUTUA, MCSS nº 274	transparencia	True	posible	1											
+BOE-A-2024-16158	(no en anexos)	CG-2020/2821/0153	IBERMUTUA, MCSS nº 274	transparencia	True	posible	1											
+BOE-A-2024-16158	(no en anexos)	CG-2020/2821/0167	IBERMUTUA, MCSS nº 274	transparencia	True	posible	1											
+BOE-A-2024-16158	(no en anexos)	COVID 20	Instituto Nacional de Gestión Sanitaria 	transparencia	True	no_localizada	0											
+BOE-A-2024-16158	(no en anexos)	COVID 56	Instituto Nacional de Gestión Sanitaria 	transparencia	True	no_localizada	0											
+BOE-A-2024-16158	(no en anexos)	COVID 74	Instituto Nacional de Gestión Sanitaria 	transparencia	True	no_localizada	0											
+BOE-A-2024-16158	(no en anexos)	COVID 78	Instituto Nacional de Gestión Sanitaria 	transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:2de41e152d8b175f	placsp_licitaciones	Dirección del Instituto Nacional de Gestión Sanita	3	3	32.5	t	3	R008	R001,R004,R009	
+BOE-A-2024-16158	Anexo 1 nº 43	Covid 80 (nº TCu 20200567)	Instituto Nacional de Gestión Sanitaria 	transparencia	True	muy_probable_variante_expediente	0	placsp_licitaciones:3890c65a9d031936	placsp_licitaciones	Dirección del Instituto Nacional de Gestión Sanita	3	3	32.5	t	3	R008	R001,R004,R009	
+BOE-A-2024-16158	(no en anexos)	COVID 81	Instituto Nacional de Gestión Sanitaria 	transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:a6e6a188054bcba9	placsp_licitaciones	Dirección del Instituto Nacional de Gestión Sanita	3	1	32.5	t	3	R008	R001,R004,R009	
+BOE-A-2024-16158	Anexo 1 nº 3	Covid45 (nº TCu 20200116)	Instituto Nacional de Gestión Sanitaria 	ninguna_especifica	False	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 4	Covid48Bis (nº TCu 20200122)	Instituto Nacional de Gestión Sanitaria 	ninguna_especifica	False	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 5	Covid49 (nº TCu 20200123)	Instituto Nacional de Gestión Sanitaria 	ninguna_especifica	False	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 6	Covid59 (nº TCu 20200143)	Instituto Nacional de Gestión Sanitaria 	ninguna_especifica	False	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 7	Covid60 (nº TCu 20200144)	Instituto Nacional de Gestión Sanitaria 	ninguna_especifica	False	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 22	Covid36 (nº TCu 20200109)	Instituto Nacional de Gestión Sanitaria 	ninguna_especifica	False	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 23	Covid39 (nº TCu 20200112)	Instituto Nacional de Gestión Sanitaria 	ninguna_especifica	False	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 25	Covid44 (nº TCu 20200115)	Instituto Nacional de Gestión Sanitaria 	ninguna_especifica	False	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 29	Covid52Bis (nº TCu 20200121)	Instituto Nacional de Gestión Sanitaria 	ninguna_especifica	False	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 30	Covid53 (nº TCu 20200124)	Instituto Nacional de Gestión Sanitaria 	ninguna_especifica	False	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 31	Covid54 (nº TCu 20200125)	Instituto Nacional de Gestión Sanitaria 	ninguna_especifica	False	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 34	Covid30 (nº TCu 20200131)	Instituto Nacional de Gestión Sanitaria 	ninguna_especifica	False	ambigua	0											
+BOE-A-2024-16158	Anexo 1 nº 38	Covid58 (nº TCu 20200142)	Instituto Nacional de Gestión Sanitaria 	ninguna_especifica	False	ambigua	0											
+BOE-A-2024-16158	Anexo 2 nº 1	08/OR-891/20 (reg. nº 123/20) (nº TCu 20	Instituto Nacional de la Seguridad Socia	ninguna_especifica	False	no_localizada	0											
+BOE-A-2024-16158	Anexo 2 nº 2	35/PN-1/20 (nº TCu 20200618)	Instituto Nacional de la Seguridad Socia	ninguna_especifica	False	muy_probable_variante_expediente	0	placsp_licitaciones:0e60f52fbf89bc44	placsp_licitaciones	INSS-Dirección provincial de Las Palmas	3	3	0.0	t	2		R001,R002,R004,R008,R009	
+BOE-A-2024-16158	(no en anexos; analizado en II	846/2020 (nº TCu 20200600)	Instituto de Mayores y Servicios Sociale	ninguna_especifica	False	muy_probable_variante_expediente	0	placsp_licitaciones:7ada473f10b7e464	placsp_licitaciones	Subdirección General de Análisis Presupuestario y 	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16162	n.º 26 (Anexo II)	2020/CAR0023	Ministerio de la Presidencia, Relaciones	concurrencia,control_interno,criterios_adjudicacion,ejecucion,justificacion_procedimiento,pagos/otros,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:d72b4b8be80417f3	placsp_licitaciones	Consejo de Administración del Patrimonio Nacional	2	3	23.5	t	3	R001	R002,R004,R009	
+BOE-A-2024-16162	n.º 17 (Anexo II)	EMERG-250-CISA	Ministerio de Ciencia e Innovación	control_interno,criterios_adjudicacion,ejecucion,justificacion_procedimiento,pagos/otros,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16162	n.º 59 (Anexo II)	EMERG-249-CISA	Ministerio de Ciencia e Innovación	concurrencia,control_interno,ejecucion,justificacion_procedimiento,pagos/otros,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16162	n.º 98 (Anexo II)	50CV000323	Ministerio de Ciencia e Innovación	control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16162	n.º 53 (Anexo II)	2020C1AJ0247	Ministerio de Cultura y Deporte	control_interno,justificacion_procedimiento,publicidad,transparencia	True	muy_probable	1	placsp_licitaciones:d5a8bafad1aafea3	placsp_licitaciones	Dirección General del Libro y Fomento de la Lectur	3	3	0.0	t	2		R001,R002,R004,R008,R009	
+BOE-A-2024-16162	n.º 50 (Anexo II)	2020/SP01010020/00000200	Ministerio de Defensa	control_interno,criterios_adjudicacion,justificacion_procedimiento,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:0f43a5257819e163	placsp_licitaciones	Subdirección General de Servicios Económicos y Pag	3	3	0.0	t	3		R001,R004,R009,R010	
+BOE-A-2024-16162	n.º 71 (Anexo II)	50CV000337	Ministerio de Ciencia e Innovación	control_interno,criterios_adjudicacion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16162	n.º 78 (Anexo II)	50CV000523	Ministerio de Ciencia e Innovación	concurrencia,control_interno,criterios_adjudicacion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16162	n.º 82 (Anexo II)	50CV000554	Ministerio de Ciencia e Innovación	control_interno,criterios_adjudicacion,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16162	n.º 91 (Anexo II)	50CV000520	Ministerio de Ciencia e Innovación	concurrencia,control_interno,criterios_adjudicacion,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16162	n.º 93 (Anexo II)	50CV000521	Ministerio de Ciencia e Innovación	control_interno,criterios_adjudicacion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16162	n.º 100 (Anexo II)	50CV000510	Ministerio de Ciencia e Innovación	concurrencia,control_interno,criterios_adjudicacion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16162	n.º 58 (Anexo II)	2020/SP01400010/00000942	Ministerio de Defensa	control_interno,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:96296f37b03b9672	placsp_licitaciones	Inspección General de Sanidad de la Defensa	1	3	21.8	t	3	R001	R004,R009	
+BOE-A-2024-16162	n.º 76 (Anexo II)	A/0017/T/20/2	Ministerio del Interior	control_interno,criterios_adjudicacion,ejecucion,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:34027cf9a7923240	placsp_licitaciones	Jefatura de Asuntos Económicos de la Guardia Civil	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16162	n.º 95 (Anexo II)	283936	Ministerio de Ciencia e Innovación	concurrencia,control_interno,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:6c0ca07d9562b7c2	placsp_licitaciones	Dirección General del Centro de Investigaciones En	3	3	0.0	t	3		R001,R002,R004,R009	
+BOE-A-2024-16162	n.º 1 (Anexo II)	20V019 Ampliación	Ministerio del Interior	control_interno,criterios_adjudicacion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:7fa8eb4f25b1179b	placsp_licitaciones	Subdirección General de Gestión Económica y Patrim	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16162	n.º 3 (Anexo II)	1DGT00001616	Ministerio del Interior	control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16162	n.º 6 (Anexo II)	202000000001	Ministerio de Asuntos Exteriores, Unión 	control_interno,pagos/otros	True	ambigua	29											
+BOE-A-2024-16162	n.º 24 (Anexo II)	Z20CO010/05/E	Ministerio del Interior	control_interno,criterios_adjudicacion,pagos/otros,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16162	n.º 29 (Anexo II)	202000000000	Ministerio de Asuntos Exteriores, Unión 	control_interno,criterios_adjudicacion,publicidad,transparencia	True	exacta_expediente_organo	20	placsp_licitaciones:c70d8754c7ee8d50	placsp_licitaciones	Junta de Contratación del Ministerio de Asuntos Ex	3	3	0.0	t	2		R001,R002,R004,R008,R009,R010	
+BOE-A-2024-16162	n.º 64 (Anexo II)	1DGT00001624	Ministerio del Interior	control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16162	n.º 73 (Anexo II)	T/0043/T/20/6	Ministerio del Interior	control_interno,ejecucion,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOE-A-2024-16162	n.º 74 (Anexo II)	R/0044/T/20/6	Ministerio del Interior	control_interno,ejecucion,justificacion_procedimiento,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:ad3be51728e9e0da	placsp_licitaciones	Jefatura de Asuntos Económicos de la Guardia Civil	9	3	22.6	t	3	R001	R004,R009	
+BOE-A-2024-16162	n.º 77 (Anexo II)	20200000128	Ministerio de Cultura y Deporte	control_interno,criterios_adjudicacion,pagos/otros,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16162	n.º 88 (Anexo II)	EMERGECOVID2/26	Ministerio del Interior	control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:64ad4ef3629db2c9	placsp_licitaciones	División Económica y Técnica (Cuerpo Nacional de P	3	3	30.8	t	3	R008	R001,R004,R009	
+BOE-A-2024-16162	n.º 90 (Anexo II)	2020-016	Ministerio de Educación y Formación Prof	control_interno,publicidad,transparencia	True	posible	4											
+BOE-A-2024-16162	n.º 94 (Anexo II)	EMERGECOVID2/02	Ministerio del Interior	control_interno,criterios_adjudicacion,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:49c801f596bfaf12	placsp_licitaciones	División Económica y Técnica (Cuerpo Nacional de P	3	3	30.8	t	3	R008	R001,R004,R009,R010	
+BOE-A-2024-16162	n.º 2 (Anexo II)	20V019	Ministerio del Interior	control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:574f35c35208752e	placsp_licitaciones	Subdirección General de Gestión Económica y Patrim	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16162	n.º 5 (Anexo II)	4023020034100 (20209c44)	Ministerio de Defensa	control_interno,criterios_adjudicacion,pagos/otros	True	muy_probable_variante_expediente	0	placsp_licitaciones:fb4e13b4c0161585	placsp_licitaciones	Dirección de Adquisiciones del Mando de Apoyo Logí	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16162	n.º 7 (Anexo II)	2091120054500	Ministerio de Defensa	control_interno,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:79c885e3f1322c84	placsp_licitaciones	Jefatura de Asuntos Económicos del Mando de Apoyo 	9	3	0.0	t	3		R004,R009	
+BOE-A-2024-16162	n.º 8 (Anexo II)	A/0016/T/20/2	Ministerio del Interior	control_interno,ejecucion	True	exacta_expediente_organo	1	placsp_licitaciones:e7c40a5f9d0d404c	placsp_licitaciones	Jefatura de Asuntos Económicos de la Guardia Civil	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16162	n.º 10 (Anexo II)	2091120032400	Ministerio de Defensa	concurrencia,control_interno,criterios_adjudicacion,ejecucion	True	exacta_expediente_organo	1	placsp_licitaciones:e5bad1d263dafbef	placsp_licitaciones	Jefatura de Asuntos Económicos del Mando de Apoyo 	1	3	20.7	t	3	R001	R004,R009	
+BOE-A-2024-16162	n.º 12 (Anexo II)	2091120057900	Ministerio de Defensa	control_interno,ejecucion,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:5ec38d8e66676b18	placsp_licitaciones	Jefatura de Asuntos Económicos del Mando de Apoyo 	9	1	0.0	t	3		R004,R009	
+BOE-A-2024-16162	n.º 14 (Anexo II)	2091120049800	Ministerio de Defensa	control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:1bace7e39ad07cb8	placsp_licitaciones	Jefatura de Asuntos Económicos del Mando de Apoyo 	9	1	7.5	t	3	R001	R004,R009,R010	
+BOE-A-2024-16162	n.º 15 (Anexo II)	A/0034/T/20/2	Ministerio del Interior	concurrencia,control_interno,criterios_adjudicacion,ejecucion,publicidad	True	muy_probable	1	placsp_licitaciones:60e3ef69b373ef22	placsp_licitaciones	Jefatura de Asuntos Económicos de la Guardia Civil								
+BOE-A-2024-16162	n.º 16 (Anexo II)	20020200097	Ministerio del Interior	control_interno,criterios_adjudicacion	True	no_localizada	0											
+BOE-A-2024-16162	n.º 31 (Anexo II)	228/20	Ministerio de la Presidencia, Relaciones	control_interno,ejecucion,pagos/otros,publicidad,transparencia	True	exacta_expediente_organo	6	placsp_licitaciones:2298763f8bf49394	placsp_licitaciones	Subsecretaría del Ministerio de la Presidencia, Re	3	3	0.0	t	2		R001,R002,R004,R008,R009	
+BOE-A-2024-16162	n.º 36 (Anexo II)	2091120030000	Ministerio de Defensa	concurrencia,control_interno,criterios_adjudicacion,ejecucion,modificaciones,pagos/otros	True	exacta_expediente_organo	1	placsp_licitaciones:2f668e71c7bf90d9	placsp_licitaciones	Jefatura de Asuntos Económicos del Mando de Apoyo 	3	3	0.0	t	3		R001,R004,R009,R010	
+BOE-A-2024-16162	n.º 37 (Anexo II)	2091120054700	Ministerio de Defensa	concurrencia,control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:6a4dfbcf5494f7fa	placsp_licitaciones	Jefatura de Asuntos Económicos del Mando de Apoyo 	9	3	6.4	t	3	R001	R004,R009,R010	
+BOE-A-2024-16162	n.º 39 (Anexo II)	2091120054600	Ministerio de Defensa	control_interno,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:0679a5f3b8356d90	placsp_licitaciones	Jefatura de Asuntos Económicos del Mando de Apoyo 	9	3	0.0	t	3		R004,R009,R010	
+BOE-A-2024-16162	n.º 40 (Anexo II)	4023020028900 (20209C33)	Ministerio de Defensa	control_interno,pagos/otros,publicidad	True	muy_probable_variante_expediente	0	placsp_licitaciones:d7da6c4aa0409f53	placsp_licitaciones	Dirección de Adquisiciones del Mando de Apoyo Logí	3	3	0.0	t	3		R001,R004,R009,R010	
+BOE-A-2024-16162	n.º 45 (Anexo II)	2020/SP01491010/00000315	Ministerio de Defensa	control_interno,criterios_adjudicacion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:528cd1a5705a6558	placsp_licitaciones	Inspección General de Sanidad de la Defensa	1	3	20.7	t	3	R001	R004,R009,R010	
+BOE-A-2024-16162	n.º 46 (Anexo II)	A/0039/T/20/2	Ministerio del Interior	concurrencia,control_interno,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:6121395634f99251	placsp_licitaciones	Jefatura de Asuntos Económicos de la Guardia Civil	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16162	n.º 49 (Anexo II)	2091120023500	Ministerio de Defensa	concurrencia,control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:3e09383ea8c31024	placsp_licitaciones	Jefatura de Asuntos Económicos del Mando de Apoyo 	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16162	n.º 55 (Anexo II)	2020/SP01491010/00000533	Ministerio de Defensa	control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:a5d9c1ce235e99fb	placsp_licitaciones	Inspección General de Sanidad de la Defensa	1	3	20.7	t	3	R001	R004,R009	
+BOE-A-2024-16162	n.º 62 (Anexo II)	2091120054400	Ministerio de Defensa	control_interno,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:1cace85fac549ac7	placsp_licitaciones	Jefatura de Asuntos Económicos del Mando de Apoyo 	9	3	0.0	t	3		R004,R009	
+BOE-A-2024-16162	n.º 63 (Anexo II)	020020200097-bis	Ministerio del Interior	control_interno,criterios_adjudicacion,ejecucion	True	exacta_expediente_organo	1	placsp_licitaciones:27baff84b5840cf0	placsp_licitaciones	Subdirección General de Servicios Penitenciarios	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16162	n.º 65 (Anexo II)	ASU/2020/116	Ministerio de Justicia	control_interno,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:305c456888acee65	placsp_licitaciones	Junta de Contratación del Ministerio de Justicia	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16162	n.º 66 (Anexo II)	EMERGECOVID2/03	Ministerio del Interior	control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:8c21d6912a640faf	placsp_licitaciones	División Económica y Técnica (Cuerpo Nacional de P	3	3	30.8	t	3	R008	R001,R004,R009	
+BOE-A-2024-16162	n.º 67 (Anexo II)	NSU/2020/143	Ministerio de Justicia	control_interno,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:05bccdb151626409	placsp_licitaciones	Junta de Contratación del Ministerio de Justicia	3	3	0.0	t	3		R001,R004,R009,R010	
+BOE-A-2024-16162	n.º 68 (Anexo II)	2020CGP00026	Ministerio de Cultura y Deporte	control_interno,criterios_adjudicacion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:410ab7f1c432b71a	placsp_licitaciones	Dirección General del Instituto Nacional de las Ar	2	3	22.5	t	3	R001	R002,R004,R009,R010	
+BOE-A-2024-16162	n.º 69 (Anexo II)	2003820002600	Ministerio de Defensa	control_interno,criterios_adjudicacion,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:69aa547d8aef2488	placsp_licitaciones	Jefatura de Intendencia de Asuntos Económicos Cent	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16162	n.º 70 (Anexo II)	EMERGECOVID2/13	Ministerio del Interior	concurrencia,control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:d7322e8e1c7d14db	placsp_licitaciones	División Económica y Técnica (Cuerpo Nacional de P	3	3	30.8	t	3	R008	R001,R004,R009,R010	
+BOE-A-2024-16162	n.º 79 (Anexo II)	A/0029/T/20/2	Ministerio del Interior	concurrencia,control_interno,ejecucion,publicidad	True	no_localizada	0											
+BOE-A-2024-16162	n.º 80 (Anexo II)	E/0020/T/20/2	Ministerio del Interior	control_interno,criterios_adjudicacion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:079ff802d8fa32ad	placsp_licitaciones	Jefatura de Asuntos Económicos de la Guardia Civil	3	3	0.0	t	3		R001,R004,R009,R010	
+BOE-A-2024-16162	n.º 83 (Anexo II)	283650	Ministerio de Ciencia e Innovación	concurrencia,control_interno,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:f1b2684b99ea6793	placsp_licitaciones	Dirección General del Centro de Investigaciones En	3	3	0.0	t	3		R001,R002,R004,R009,R010	
+BOE-A-2024-16162	n.º 89 (Anexo II)	CtEmer01_2020	Ministerio de Educación y Formación Prof	control_interno,criterios_adjudicacion,ejecucion,publicidad	True	no_localizada	0											
+BOE-A-2024-16162	n.º 92 (Anexo II)	01/2021	Ministerio de Asuntos Exteriores, Unión 	control_interno,pagos/otros,publicidad	True	ambigua	306											
+BOE-A-2024-16162	n.º 97 (Anexo II)	02/2021	Ministerio de Asuntos Exteriores, Unión 	control_interno,criterios_adjudicacion,pagos/otros,publicidad	True	ambigua	205											
+BOE-A-2024-16162	n.º 18 (Anexo II)	2091120006600	Ministerio de Defensa	concurrencia,control_interno,criterios_adjudicacion,ejecucion,modificaciones,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:b7838ecf00142762	placsp_licitaciones	Jefatura de Asuntos Económicos del Mando de Apoyo 	3	3	0.0	t	2		R001,R002,R004,R008,R009,R010	
+BOE-A-2024-16162	n.º 19 (Anexo II)	NSU/2020/095	Ministerio de Justicia	control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:50e917961d174389	placsp_licitaciones	Junta de Contratación del Ministerio de Justicia	3	3	0.0	t	3		R001,R004,R009,R010	
+BOE-A-2024-16162	n.º 21 (Anexo II)	2091120014900	Ministerio de Defensa	concurrencia,control_interno,criterios_adjudicacion,ejecucion,pagos/otros	True	exacta_expediente_organo	1	placsp_licitaciones:f4ff58ecd53479d1	placsp_licitaciones	Jefatura de Asuntos Económicos del Mando de Apoyo 	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16162	n.º 22 (Anexo II)	2020/SP01400010/00000326	Ministerio de Defensa	control_interno,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:5076c6e28e375a62	placsp_licitaciones	Inspección General de Sanidad de la Defensa	1	3	21.8	t	3	R001	R004,R009	
+BOE-A-2024-16162	n.º 27 (Anexo II)	535/2020	Ministerio de Defensa	concurrencia,control_interno,criterios_adjudicacion,pagos/otros,publicidad	True	exacta_expediente_organo	16	placsp_licitaciones:55ef440b495e2a9b	placsp_licitaciones	Dirección de Gestión Económica de la Jefatura de A	1	3	20.7	t	3	R001	R002,R004,R009	
+BOE-A-2024-16162	n.º 32 (Anexo II)	2020/SP01491010/00000345	Ministerio de Defensa	control_interno,criterios_adjudicacion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:dd9d80e84667ecc1	placsp_licitaciones	Inspección General de Sanidad de la Defensa	1	3	20.7	t	3	R001	R004,R009,R010	
+BOE-A-2024-16162	n.º 34 (Anexo II)	2091120013200	Ministerio de Defensa	control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:b2301f157748cade	placsp_licitaciones	Jefatura de Asuntos Económicos del Mando de Apoyo 	3	3	0.0	t	3		R001,R004,R009,R010	
+BOE-A-2024-16162	n.º 38 (Anexo II)	20911200499 00	Ministerio de Defensa	control_interno,ejecucion,pagos/otros,publicidad	True	no_localizada	0											
+BOE-A-2024-16162	n.º 42 (Anexo II)	2091120006400	Ministerio de Defensa	concurrencia,control_interno,criterios_adjudicacion,pagos/otros,publicidad	True	no_localizada	0											
+BOE-A-2024-16162	n.º 43 (Anexo II)	ASU/2020/104	Ministerio de Justicia	control_interno,ejecucion	True	exacta_expediente_organo	1	placsp_licitaciones:1370f20e7057c2f1	placsp_licitaciones	Junta de Contratación del Ministerio de Justicia	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16162	n.º 47 (Anexo II)	NSU/2020/084	Ministerio de Justicia	control_interno,criterios_adjudicacion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:9081012f11353665	placsp_licitaciones	Junta de Contratación del Ministerio de Justicia	3	3	0.0	t	3		R001,R004,R009,R010	
+BOE-A-2024-16162	n.º 54 (Anexo II)	2091120007400	Ministerio de Defensa	concurrencia,control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:fa9418bdd222598d	placsp_licitaciones	Jefatura de Asuntos Económicos del Mando de Apoyo 	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16162	n.º 56 (Anexo II)	2091120008200	Ministerio de Defensa	control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:d158f3bcc0a05b73	placsp_licitaciones	Jefatura de Asuntos Económicos del Mando de Apoyo 	3	3	0.0	t	3		R001,R004,R009,R010	
+BOE-A-2024-16162	n.º 57 (Anexo II)	2091120005800	Ministerio de Defensa	control_interno,criterios_adjudicacion,ejecucion,modificaciones,pagos/otros,publicidad	True	no_localizada	0											
+BOE-A-2024-16162	n.º 81 (Anexo II)	201CO0370000	Ministerio de Justicia	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16162	n.º 86 (Anexo II)	2020/SP01491010/00000337	Ministerio de Defensa	control_interno,criterios_adjudicacion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:09e698b164b5c2d1	placsp_licitaciones	Inspección General de Sanidad de la Defensa	1	3	20.7	t	3	R001	R004,R009	
+BOE-A-2024-16162	n.º 9 (Anexo II)	1.3038.20.811.12	Ministerio de Defensa	concurrencia,control_interno,criterios_adjudicacion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:1c98fd833a6f8b8f	placsp_licitaciones	Jefatura de la Sección de Asuntos Económicos de la	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16162	n.º 35 (Anexo II)	20V019 tris	Ministerio del Interior	control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:f55c19ac2d0c675c	placsp_licitaciones	Subdirección General de Gestión Económica y Patrim	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16162	n.º 11 (Anexo II)	1004220028800	Ministerio de Defensa	criterios_adjudicacion,pagos/otros,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:bc1e884c18713f6b	placsp_licitaciones	Jefatura de la Sección Económico Financiera de la 	1	3	20.7	t	3	R001	R004,R009	
+BOE-A-2024-16162	n.º 20 (Anexo II)	2091120006300	Ministerio de Defensa	concurrencia,control_interno,criterios_adjudicacion,publicidad	True	no_localizada	0											
+BOE-A-2024-16162	n.º 23 (Anexo II)	2091120013700	Ministerio de Defensa	concurrencia,control_interno,criterios_adjudicacion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:b061a8f3e52561ab	placsp_licitaciones	Jefatura de Asuntos Económicos del Mando de Apoyo 	3	3	0.0	t	3		R001,R004,R009,R010	
+BOE-A-2024-16162	n.º 25 (Anexo II)	20V019 bis	Ministerio del Interior	control_interno,criterios_adjudicacion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:d8e6199020846021	placsp_licitaciones	Subdirección General de Gestión Económica y Patrim	3	3	0.0	t	3		R001,R004,R009,R010	
+BOE-A-2024-16162	n.º 28 (Anexo II)	2020/SP01491010/00000924	Ministerio de Defensa	control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:67a5ad93a40f5b1a	placsp_licitaciones	Inspección General de Sanidad de la Defensa	1	3	20.7	t	3	R001	R004,R009	
+BOE-A-2024-16162	n.º 33 (Anexo II)	1DGT00001669	Ministerio del Interior	control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad,transparencia	True	no_localizada	0											
+BOE-A-2024-16162	n.º 41 (Anexo II)	2091120015700	Ministerio de Defensa	control_interno,criterios_adjudicacion,ejecucion,pagos/otros	True	exacta_expediente_organo	1	placsp_licitaciones:9575924c88361483	placsp_licitaciones	Jefatura de Asuntos Económicos del Mando de Apoyo 	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16162	n.º 44 (Anexo II)	20911016600	Ministerio de Defensa	control_interno,criterios_adjudicacion,ejecucion,pagos/otros	True	no_localizada	0											
+BOE-A-2024-16162	n.º 48 (Anexo II)	NSU/2020/113	Ministerio de Justicia	concurrencia,control_interno,criterios_adjudicacion,ejecucion,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:6b87f06fe9751c11	placsp_licitaciones	Junta de Contratación del Ministerio de Justicia	3	3	0.0	t	3		R001,R004,R009,R010	
+BOE-A-2024-16162	n.º 51 (Anexo II)	2091120012000	Ministerio de Defensa	control_interno,criterios_adjudicacion,ejecucion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:383f3c8e6a2a0766	placsp_licitaciones	Jefatura de Asuntos Económicos del Mando de Apoyo 	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16162	n.º 60 (Anexo II)	2020/SP01491010/00000884	Ministerio de Defensa	control_interno,criterios_adjudicacion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:25674ef8677e8e24	placsp_licitaciones	Inspección General de Sanidad de la Defensa	1	3	20.7	t	3	R001	R004,R009	
+BOE-A-2024-16162	n.º 84 (Anexo II)	EMERGECOVID2/05	Ministerio del Interior	control_interno,criterios_adjudicacion,ejecucion,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:30683fe5d33329f2	placsp_licitaciones	División Económica y Técnica (Cuerpo Nacional de P	3	3	30.8	t	3	R008	R001,R004,R009,R010	
+BOE-A-2024-16162	n.º 85 (Anexo II)	202000000566	Ministerio de Asuntos Exteriores, Unión 	concurrencia,control_interno,criterios_adjudicacion,pagos/otros,publicidad	True	exacta_expediente_organo	2	placsp_licitaciones:b3793fc558796492	placsp_licitaciones	Junta de Contratación del Ministerio de Asuntos Ex	3	3	0.0	t	2		R001,R002,R004,R008,R009	placsp_menores:2f68a6be3ce0e317
+BOE-A-2024-16162	n.º 87 (Anexo II)	2020CGP00014	Ministerio de Cultura y Deporte	control_interno,criterios_adjudicacion,pagos/otros,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:a1277d7a248b57ad	placsp_licitaciones	Dirección General del Instituto Nacional de las Ar	3	3	0.0	t	3		R001,R002,R004,R009	
+BOE-A-2024-16162	n.º 96 (Anexo II)	2020/ASG0009	Ministerio de la Presidencia, Relaciones	concurrencia,control_interno,criterios_adjudicacion,pagos/otros,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:366414e5386376d9	placsp_licitaciones	Consejo de Administración del Patrimonio Nacional	3	3	0.0	t	3		R001,R002,R004,R009	
+BOE-A-2024-16162	n.º 99 (Anexo II)	NSU/2020/114	Ministerio de Justicia	control_interno,criterios_adjudicacion,pagos/otros,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:4e44123957b522b0	placsp_licitaciones	Junta de Contratación del Ministerio de Justicia	3	3	0.0	t	3		R001,R004,R009,R010	
+BOE-A-2024-16162	n.º 30 (Anexo II)	10021/20/00689/00	Ministerio de Defensa	control_interno,criterios_adjudicacion,pagos/otros,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:85756ead5f7f8b93	placsp_licitaciones	Jefatura de la Sección de Asuntos Económicos de la	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16162	n.º 61 (Anexo II)	020020200097-ter	Ministerio del Interior	control_interno,criterios_adjudicacion,ejecucion,publicidad	True	exacta_expediente_organo	1	placsp_licitaciones:a8a5808fa4bac54d	placsp_licitaciones	Subdirección General de Servicios Penitenciarios	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16162	n.º 13 (Anexo II)	202082000004	Ministerio de Política Territorial	control_interno,criterios_adjudicacion,ejecucion,publicidad,transparencia	True	exacta_expediente_organo	1	placsp_licitaciones:4f653017d023fd96	placsp_licitaciones	Secretaría General de Coordinación Territorial	3	3	0.0	t	2		R001,R002,R004,R008,R009	
+BOE-A-2024-16162	n.º 52 (Anexo II)	305/20	Ministerio de Ciencia e Innovación	concurrencia,control_interno,transparencia	True	exacta_expediente_organo	5	placsp_licitaciones:4d43ac86dd47fa8f	placsp_licitaciones	Presidencia de la Agencia Estatal Consejo Superior	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16162	n.º 4 (Anexo II)	202004CE0004	Ministerio de Igualdad	control_interno,pagos/otros	True	exacta_expediente_organo	1	placsp_licitaciones:978c4d883122627b	placsp_licitaciones	Secretaría de Estado de Igualdad y Contra la Viole	3	3	0.0	t	2		R001,R002,R004,R008,R009,R010	
+BOE-A-2024-16162	n.º 72 (Anexo II)	202004CE0003	Ministerio de Igualdad	control_interno,pagos/otros	True	muy_probable	1	placsp_licitaciones:3ddb62f1cd8df012	placsp_licitaciones	Delegación del Gobierno Contra la Violencia de Gen	3	3	0.0	t	2		R001,R002,R004,R008,R009,R010	
+BOE-A-2024-16162	n.º 75 (Anexo II)	4023020013200(20209C16)	Ministerio de Defensa	ninguna_especifica	False	muy_probable_variante_expediente	0	placsp_licitaciones:09bcf44bd29980e7	placsp_licitaciones	Dirección de Adquisiciones del Mando de Apoyo Logí	3	3	0.0	t	3		R001,R004,R009	
+BOE-A-2024-16163	Cantabria-36		Comunidad Autónoma de Cantabria	justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-44		Comunidad Autónoma de Cantabria	ejecucion,justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-49		Comunidad Autónoma de Cantabria	justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-53		Comunidad Autónoma de Cantabria	control_interno,justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-8		Comunidad Autónoma de Castilla-La Mancha	ejecucion,justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-9		Comunidad Autónoma de Castilla-La Mancha	justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-16		Comunidad Autónoma de Castilla-La Mancha	justificacion_procedimiento,pagos/otros	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-17		Comunidad Autónoma de Castilla-La Mancha	justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-18		Comunidad Autónoma de Castilla-La Mancha	justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-19		Comunidad Autónoma de Castilla-La Mancha	justificacion_procedimiento,pagos/otros	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-20		Comunidad Autónoma de Castilla-La Mancha	justificacion_procedimiento,pagos/otros	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-21		Comunidad Autónoma de Castilla-La Mancha	justificacion_procedimiento,pagos/otros	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-22		Comunidad Autónoma de Castilla-La Mancha	concurrencia,justificacion_procedimiento,pagos/otros	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-23		Comunidad Autónoma de Castilla-La Mancha	justificacion_procedimiento,pagos/otros	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-93		Comunidad Autónoma de Castilla-La Mancha	justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-95		Comunidad Autónoma de Castilla-La Mancha	justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-97 | nota: in		Comunidad Autónoma de Castilla-La Mancha	justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-3		Comunidad Autónoma de Extremadura	justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-5		Comunidad Autónoma de Extremadura	justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-6		Comunidad Autónoma de Extremadura	justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-7		Comunidad Autónoma de Extremadura	justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-8		Comunidad Autónoma de Extremadura	justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-9		Comunidad Autónoma de Extremadura	justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-10		Comunidad Autónoma de Extremadura	justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-11		Comunidad Autónoma de Extremadura	justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-27		Comunidad Autónoma de La Rioja	control_interno,justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-28		Comunidad Autónoma de La Rioja	control_interno,justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-29		Comunidad Autónoma de La Rioja	control_interno,justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-30		Comunidad Autónoma de La Rioja	justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-106		Comunidad Autónoma de la Región de Murci	ejecucion,justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-117		Comunidad Autónoma de la Región de Murci	justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-130		Comunidad Autónoma de la Región de Murci	justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-116		Comunidad Autónoma de la Región de Murci	control_interno,ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Melilla-2		Ciudad Autónoma de Melilla	concurrencia,ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Melilla-9		Ciudad Autónoma de Melilla	control_interno,ejecucion,modificaciones,pagos/otros	True	sin_expediente	0											
+BOE-A-2024-16163	Melilla-10		Ciudad Autónoma de Melilla	control_interno,ejecucion,modificaciones,pagos/otros	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-3		Comunidad Autónoma de Cantabria	control_interno,ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-15		Comunidad Autónoma de Cantabria	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-18 | nota: citado en		Comunidad Autónoma de Cantabria	modificaciones	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-25		Comunidad Autónoma de Cantabria	ejecucion,justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-26		Comunidad Autónoma de Cantabria	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-34		Comunidad Autónoma de Cantabria	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-31		Comunidad Autónoma de Cantabria	control_interno	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-40		Comunidad Autónoma de Cantabria	ejecucion,justificacion_procedimiento	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-56		Comunidad Autónoma de Cantabria	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-60		Comunidad Autónoma de Cantabria	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-1		Comunidad Autónoma de Castilla-La Mancha	control_interno	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-1 | nota: inf		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-65 | nota: in		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-66 | nota: in		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-67 | nota: in		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-68 | nota: in		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-28		Comunidad Autónoma de Extremadura	control_interno,ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-47		Comunidad Autónoma de Extremadura	control_interno	True	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-48		Comunidad Autónoma de Extremadura	fraccionamiento	True	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-49		Comunidad Autónoma de Extremadura	fraccionamiento	True	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-50		Comunidad Autónoma de Extremadura	fraccionamiento	True	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-55 | nota: informe		Comunidad Autónoma de Extremadura	fraccionamiento	True	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-56 | nota: informe		Comunidad Autónoma de Extremadura	fraccionamiento	True	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-9		Comunidad Autónoma de La Rioja	modificaciones	True	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-22		Comunidad Autónoma de La Rioja	justificacion_procedimiento,modificaciones	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-18		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-63		Comunidad Autónoma de la Región de Murci	control_interno	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-96		Comunidad Autónoma de la Región de Murci	control_interno	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-97		Comunidad Autónoma de la Región de Murci	control_interno,fraccionamiento	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-98		Comunidad Autónoma de la Región de Murci	control_interno,fraccionamiento	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-99		Comunidad Autónoma de la Región de Murci	control_interno,fraccionamiento	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-100		Comunidad Autónoma de la Región de Murci	control_interno,fraccionamiento	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-101		Comunidad Autónoma de la Región de Murci	control_interno,fraccionamiento	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-110		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-115		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-120		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-123		Comunidad Autónoma de la Región de Murci	control_interno,ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-126		Comunidad Autónoma de la Región de Murci	control_interno,ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-127		Comunidad Autónoma de la Región de Murci	control_interno	True	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-1		Ciudad Autónoma de Ceuta	ejecucion,publicidad	True	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-2		Ciudad Autónoma de Ceuta	ejecucion,publicidad	True	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-3		Ciudad Autónoma de Ceuta	ejecucion,publicidad	True	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-4		Ciudad Autónoma de Ceuta	ejecucion,publicidad	True	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-6		Ciudad Autónoma de Ceuta	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-7		Ciudad Autónoma de Ceuta	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-8		Ciudad Autónoma de Ceuta	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-9		Ciudad Autónoma de Ceuta	ejecucion,modificaciones	True	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-18		Ciudad Autónoma de Ceuta	control_interno,ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-20		Ciudad Autónoma de Ceuta	control_interno,ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-22 | nota: el contrato 2		Ciudad Autónoma de Ceuta	control_interno	True	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-16		Ciudad Autónoma de Ceuta	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-17		Ciudad Autónoma de Ceuta	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-14		Ciudad Autónoma de Ceuta	ejecucion,pagos/otros,transparencia	True	sin_expediente	0											
+BOE-A-2024-16163	Melilla-5		Ciudad Autónoma de Melilla	concurrencia,ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Melilla-6		Ciudad Autónoma de Melilla	justificacion_procedimiento,pagos/otros	True	sin_expediente	0											
+BOE-A-2024-16163	Melilla-8		Ciudad Autónoma de Melilla	control_interno,ejecucion,pagos/otros	True	sin_expediente	0											
+BOE-A-2024-16163	Melilla-13		Ciudad Autónoma de Melilla	control_interno,ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Melilla-14		Ciudad Autónoma de Melilla	control_interno	True	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-5		Ciudad Autónoma de Ceuta	ejecucion,publicidad	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-10 | nota: informe d		Comunidad Autónoma de Cantabria	publicidad	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-41 | nota: informe d		Comunidad Autónoma de Cantabria	publicidad	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-45 | nota: informe d		Comunidad Autónoma de Cantabria	publicidad	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-48 | nota: informe d		Comunidad Autónoma de Cantabria	publicidad	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-50 | nota: informe d		Comunidad Autónoma de Cantabria	publicidad	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-59 | nota: informe d		Comunidad Autónoma de Cantabria	publicidad	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-61 | nota: informe d		Comunidad Autónoma de Cantabria	publicidad	True	sin_expediente	0											
+BOE-A-2024-16163	Melilla-12		Ciudad Autónoma de Melilla	ejecucion,publicidad	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-1		Comunidad Autónoma de Cantabria	modificaciones	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-5		Comunidad Autónoma de Cantabria	ejecucion,modificaciones	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-8 | nota: informe ci		Comunidad Autónoma de Cantabria	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-10		Comunidad Autónoma de Cantabria	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-16		Comunidad Autónoma de Cantabria	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-19		Comunidad Autónoma de Cantabria	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-23		Comunidad Autónoma de Cantabria	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-27		Comunidad Autónoma de Cantabria	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-42		Comunidad Autónoma de Cantabria	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-48		Comunidad Autónoma de Cantabria	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-50		Comunidad Autónoma de Cantabria	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-51		Comunidad Autónoma de Cantabria	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-52		Comunidad Autónoma de Cantabria	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-54		Comunidad Autónoma de Cantabria	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-55		Comunidad Autónoma de Cantabria	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-56 | nota: informe a		Comunidad Autónoma de Cantabria	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-6		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-27		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-28		Comunidad Autónoma de Castilla-La Mancha	pagos/otros	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-34		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-36		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-38		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-44		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-46		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-47		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-48		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-49		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-50		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-54		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-57		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-58		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-59		Comunidad Autónoma de Castilla-La Mancha	pagos/otros	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-60		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-61		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-63		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-69		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-71		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-72		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-76		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-78		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-84		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-92 | nota: in		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-97		Comunidad Autónoma de Castilla-La Mancha	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-24		Comunidad Autónoma de Extremadura	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-25		Comunidad Autónoma de Extremadura	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-35		Comunidad Autónoma de Extremadura	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-36		Comunidad Autónoma de Extremadura	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-41		Comunidad Autónoma de Extremadura	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-8		Comunidad Autónoma de La Rioja	modificaciones	True	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-10		Comunidad Autónoma de La Rioja	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-11		Comunidad Autónoma de La Rioja	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-12		Comunidad Autónoma de La Rioja	ejecucion,modificaciones,pagos/otros	True	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-13		Comunidad Autónoma de La Rioja	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-14		Comunidad Autónoma de La Rioja	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-15 | nota: informe cit		Comunidad Autónoma de La Rioja	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-16		Comunidad Autónoma de La Rioja	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-18		Comunidad Autónoma de La Rioja	modificaciones	True	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-24		Comunidad Autónoma de La Rioja	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-28 | nota: informe cit		Comunidad Autónoma de La Rioja	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-21		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-23		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-25		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-26		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-93		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-94		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-27		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-28		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-40		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-45		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-71		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-78		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-79		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-85 | nota: el texto men		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-86 | nota: el texto men		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-87 | nota: el texto men		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-88 | nota: el texto men		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-89 | nota: el texto men		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-90 | nota: el texto men		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-91 | nota: el texto men		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-92 | nota: el texto men		Comunidad Autónoma de la Región de Murci	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-83 | nota: categorizaci		Comunidad Autónoma de la Región de Murci	fraccionamiento	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-84 | nota: categorizaci		Comunidad Autónoma de la Región de Murci	fraccionamiento	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-85 | nota: categorizaci		Comunidad Autónoma de la Región de Murci	fraccionamiento	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-86 | nota: categorizaci		Comunidad Autónoma de la Región de Murci	fraccionamiento	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-87 | nota: categorizaci		Comunidad Autónoma de la Región de Murci	fraccionamiento	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-88 | nota: categorizaci		Comunidad Autónoma de la Región de Murci	fraccionamiento	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-89 | nota: categorizaci		Comunidad Autónoma de la Región de Murci	fraccionamiento	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-90 | nota: categorizaci		Comunidad Autónoma de la Región de Murci	fraccionamiento	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-91 | nota: categorizaci		Comunidad Autónoma de la Región de Murci	fraccionamiento	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-92 | nota: categorizaci		Comunidad Autónoma de la Región de Murci	fraccionamiento	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-90		Comunidad Autónoma de la Región de Murci	pagos/otros	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-91		Comunidad Autónoma de la Región de Murci	pagos/otros	True	sin_expediente	0											
+BOE-A-2024-16163	Murcia-92		Comunidad Autónoma de la Región de Murci	pagos/otros	True	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-1 | nota: sin actas/fact		Ciudad Autónoma de Ceuta	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-3 | nota: sin actas/fact		Ciudad Autónoma de Ceuta	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-10		Ciudad Autónoma de Ceuta	pagos/otros	True	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-12		Ciudad Autónoma de Ceuta	ejecucion	True	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-2		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-4		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-6		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-7		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-9		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-11		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-12		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-13		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-14		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-17		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-20		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-21		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-22		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-24		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-28		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-29		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-30		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-32		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-33		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-35		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-37		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-38		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-39		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-43		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-46		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-47		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-57		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-58		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Cantabria-62		Comunidad Autónoma de Cantabria	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-2		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-3		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-4		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-5		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-7		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-10		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-11		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-12		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-13		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-14		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-15		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-24		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-25		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-26		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-29		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-30		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-31		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-32		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-33		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-35		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-37		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-39		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-40		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-41		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-42		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-43		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-45		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-51		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-52		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-53		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-55		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-56		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-62		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-64		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-70		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-73		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-74		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-75		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-77		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-79		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-80		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-81		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-82		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-83		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-85		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-86		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-87		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-88		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-89		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-90		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-91		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-94		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-96		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-98		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-99		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-100		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-101		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-102		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	CastillaLaMancha-103		Comunidad Autónoma de Castilla-La Mancha	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-1		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-2		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-4		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-12		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-13		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-14		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-15		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-16		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-17		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-18		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-19		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-20		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-21		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-22		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-23		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-26		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-27		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-29		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-30		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-31		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-32		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-33		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-34		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-37		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-38		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-39		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-40		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-42		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-43		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-44		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-45		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-46		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-51		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-52		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-53		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-54		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-57		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-58		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-59		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-60		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-61		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Extremadura-62		Comunidad Autónoma de Extremadura	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-1		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-2		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-3		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-4		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-5		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-6		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-7		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-8		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-9		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-10		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-11		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-12		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-13		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-14		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-15		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-16		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-17		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-19		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-20		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-22		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-24		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-29		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-30		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-31		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-32		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-33		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-34		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-35		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-36		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-37		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-38		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-39		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-41		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-42		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-43		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-44		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-46		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-47		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-48		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-49		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-50		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-51		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-52		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-53		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-54		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-55		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-56		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-57		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-58		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-59		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-60		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-61		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-62		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-64		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-65		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-66		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-67		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-68		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-69		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-70		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-72		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-73		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-74		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-75		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-76		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-77		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-80		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-81		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-82		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-95		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-102		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-103		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-104		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-105		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-107		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-108		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-109		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-111		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-112		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-113		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-114		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-118		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-119		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-121		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-122		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-124		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-125		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-128		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Murcia-129		Comunidad Autónoma de la Región de Murci	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-1		Comunidad Autónoma de La Rioja	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-2		Comunidad Autónoma de La Rioja	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-3		Comunidad Autónoma de La Rioja	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-4		Comunidad Autónoma de La Rioja	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-5		Comunidad Autónoma de La Rioja	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-6		Comunidad Autónoma de La Rioja	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-7		Comunidad Autónoma de La Rioja	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-17		Comunidad Autónoma de La Rioja	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-19		Comunidad Autónoma de La Rioja	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-20		Comunidad Autónoma de La Rioja	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-21		Comunidad Autónoma de La Rioja	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-23		Comunidad Autónoma de La Rioja	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-25		Comunidad Autónoma de La Rioja	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	LaRioja-26		Comunidad Autónoma de La Rioja	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-11		Ciudad Autónoma de Ceuta	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-13		Ciudad Autónoma de Ceuta	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-15		Ciudad Autónoma de Ceuta	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Ceuta-19		Ciudad Autónoma de Ceuta	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Melilla-1		Ciudad Autónoma de Melilla	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Melilla-3		Ciudad Autónoma de Melilla	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Melilla-4		Ciudad Autónoma de Melilla	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Melilla-7		Ciudad Autónoma de Melilla	ninguna_especifica	False	sin_expediente	0											
+BOE-A-2024-16163	Melilla-11		Ciudad Autónoma de Melilla	ninguna_especifica	False	sin_expediente	0											
+BOJA-2024-171-00306898	Nº 1 / clave interna TUR-01 / 	2020 44224	CONSEJERÍA DE TURISMO, REGENERACIÓN, JUS	concurrencia,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 2 / clave interna TUR-02 / 	2020/423878	CONSEJERÍA DE TURISMO, REGENERACIÓN, JUS	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 3 / clave interna TUR-03 / 	828376	CONSEJERÍA DE TURISMO, REGENERACIÓN, JUS	ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 4 / clave interna TUR-04 / 	2020/298950	CONSEJERÍA DE TURISMO, REGENERACIÓN, JUS	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 5 / clave interna PRE-01 / 	521875	CONSEJERÍA DE LA PRESIDENCIA, ADMINISTRA	concurrencia,control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 6 / clave interna PRE-02 / 	2020 522270	CONSEJERÍA DE LA PRESIDENCIA, ADMINISTRA	concurrencia,control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 7 / clave interna PRE-03 / 	522294	CONSEJERÍA DE LA PRESIDENCIA, ADMINISTRA	concurrencia,control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 8 / clave interna PRE-04 / 	2020 522772	CONSEJERÍA DE LA PRESIDENCIA, ADMINISTRA	concurrencia,control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 9 / clave interna PRE-05 / 	2020 539358	CONSEJERÍA DE LA PRESIDENCIA, ADMINISTRA	concurrencia,control_interno,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 10 / clave interna PRE-06 /	298942	CONSEJERÍA DE LA PRESIDENCIA, ADMINISTRA	concurrencia,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 11 / clave interna PRE-07 /	336659	CONSEJERÍA DE LA PRESIDENCIA, ADMINISTRA	concurrencia,control_interno,ejecucion,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 12 / clave interna HAC-01 /	366733/2020	CONSEJERÍA DE HACIENDA, INDUSTRÍA Y ENER	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 13 / clave interna HAC-02 /	371935	CONSEJERÍA DE HACIENDA, INDUSTRÍA Y ENER	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 14 / clave interna HAC-03 /	2020/239661	CONSEJERÍA DE HACIENDA, INDUSTRÍA Y ENER	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 15 / clave interna HAC-04 /	460176	CONSEJERÍA DE HACIENDA, INDUSTRÍA Y ENER	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 16 / clave interna HAC-05 /	284037/2020	CONSEJERÍA DE HACIENDA, INDUSTRÍA Y ENER	concurrencia,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 17 / clave interna EDU-01 /	733864/2020 LOT 1,3,4,5,6	CONSEJERÍA DE EDUCACIÓN Y DEPORTE	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 18 / clave interna EDU-02 /	733807/2020 LOT 2,9,11,15	CONSEJERÍA DE EDUCACIÓN Y DEPORTE	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 19 / clave interna EDU-03 /	733910/2020 LOT 10	CONSEJERÍA DE EDUCACIÓN Y DEPORTE	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 20 / clave interna EDU-04 /	CONTR 2020/774863 LOTE 9	CONSEJERÍA DE EDUCACIÓN Y DEPORTE	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 21 / clave interna EDU-05 /	516808/2020	CONSEJERÍA DE EDUCACIÓN Y DEPORTE	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 22 / clave interna EDU-06 /	LOTE 1196	CONSEJERÍA DE EDUCACIÓN Y DEPORTE	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 23 / clave interna EDU-07 /	LOTE 1197	CONSEJERÍA DE EDUCACIÓN Y DEPORTE	concurrencia,control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 24 / clave interna EDU-08 /	751612 LOTE 3082	CONSEJERÍA DE EDUCACIÓN Y DEPORTE	control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 25 / clave interna EDU-09 /	1940	CONSEJERÍA DE EDUCACIÓN Y DEPORTE	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	ambigua_o_colision	4											
+BOJA-2024-171-00306898	Nº 26 / clave interna EDU-10 /	751612 LOTE 2632	CONSEJERÍA DE EDUCACIÓN Y DEPORTE	concurrencia,control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 27 / clave interna AGRI-01 	2020 635578	CONSEJERÍA DE AGRICULTURA, GANADERÍA, PE	concurrencia,control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 28 / clave interna AGRI-02 	2020 714580	CONSEJERÍA DE AGRICULTURA, GANADERÍA, PE	concurrencia,control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 29 / clave interna AGRI-03 	696658/2020 LOTE 1918 (1)	CONSEJERÍA DE AGRICULTURA, GANADERÍA, PE	ejecucion,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 30 / clave interna AGRI-04 	696698/2020 LOTE 1919 (2)	CONSEJERÍA DE AGRICULTURA, GANADERÍA, PE	ejecucion,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 31 / clave interna AGRI-05 	696698/2020 LOTE 1921 (4)	CONSEJERÍA DE AGRICULTURA, GANADERÍA, PE	control_interno,ejecucion,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 32 / clave interna ECO-01 /	2020 230189	CONSEJERÍA DE ECONOMÍA, CONOCIMIENTO EMP	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 33 / clave interna ECO-03 /	543246	CONSEJERÍA DE ECONOMÍA, CONOCIMIENTO EMP	control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 34 / clave interna CSyF-01 	341529	CONSEJERÍA DE SALUD Y FAMILIAS	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 35 / clave interna CSyF-02 	654750	CONSEJERÍA DE SALUD Y FAMILIAS	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 36 / clave interna CSyF-03 	778464	CONSEJERÍA DE SALUD Y FAMILIAS	control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 37 / clave interna CSyF-04 	891878	CONSEJERÍA DE SALUD Y FAMILIAS	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 38 / clave interna CSyF-05 	353664	CONSEJERÍA DE SALUD Y FAMILIAS	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 39 / clave interna CSyF-06 	891875	CONSEJERÍA DE SALUD Y FAMILIAS	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 40 / clave interna IGU-01 /	71/2020	CONSEJERÍA DE IGUALDAD, POLÍTICAS SOCIAL	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	exacta_expediente_organo	68	vc_roc_contratos:b79721681bff392b	vc_roc_contratos	VICEPRESIDENCIA Y CONSELLERIA DE IGUALDAD Y POLÍTI			0.0	t	3		R001,R008,R010	
+BOJA-2024-171-00306898	Nº 41 / clave interna IGU-02 /	128/2020	CONSEJERÍA DE IGUALDAD, POLÍTICAS SOCIAL	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad	True	posible	66											
+BOJA-2024-171-00306898	Nº 42 / clave interna IGU-03 /	120/2020	CONSEJERÍA DE IGUALDAD, POLÍTICAS SOCIAL	concurrencia,control_interno,ejecucion,publicidad	True	posible	57											
+BOJA-2024-171-00306898	Nº 43 / clave interna IGU-04 /	2020/453401	CONSEJERÍA DE IGUALDAD, POLÍTICAS SOCIAL	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 44 / clave interna IGU-05 /	586492	CONSEJERÍA DE IGUALDAD, POLÍTICAS SOCIAL	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 45 / clave interna IGU-06 /	439201/2020	CONSEJERÍA DE IGUALDAD, POLÍTICAS SOCIAL	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 46 / clave interna IGU-07 /	416009	CONSEJERÍA DE IGUALDAD, POLÍTICAS SOCIAL	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 47 / clave interna FOMENTO-	CONTR 356372	CONSEJERÍA DE FOMENTO INFRAESTRUCTURAS Y	control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 48 / clave interna IAAP-01 	CONTR 369894	INSTITUTO ANDALUZ DE ADMINISTRACIÓN PÚBL	control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 49 / clave interna IECA-01 	2020 304161	INSTITUTO DE ESTADÍSTICA Y CARTOGRAFÍA D	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 50 / clave interna IAM-01 /	2020/361278	INSTITUTO ANDALUZ DE LA MUJER	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 51 / clave interna SAS-01 /	LOTE 916	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 52 / clave interna SAS-02 /	LOTE 1979	SERVICIO ANDALUZ DE SALUD	control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 53 / clave interna SAS-03 /	LOTE 202000000000478	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 54 / clave interna SAS-04 /	LOTE 2291	SERVICIO ANDALUZ DE SALUD	control_interno,ejecucion,publicidad	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 55 / clave interna SAS-05 /	LOTE 1030	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 56 / clave interna SAS-07 /	LOTE 2281	SERVICIO ANDALUZ DE SALUD	control_interno,ejecucion,publicidad	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 57 / clave interna SAS-09 /	LOTE 2355	SERVICIO ANDALUZ DE SALUD	control_interno,ejecucion,publicidad	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 58 / clave interna SAS-10 /	LOTE 1583	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 59 / clave interna SAS-11 /	586	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	posible	12											
+BOJA-2024-171-00306898	Nº 60 / clave interna SAS-12 /	Exp 992 LOTE 2324	SERVICIO ANDALUZ DE SALUD	control_interno,ejecucion,publicidad	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 61 / clave interna SAS-13 /	LOTE 3418/2020 (9)	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 62 / clave interna SAS-14 /	LOTE 3730	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 63 / clave interna SAS-15 /	LOTE 2363	SERVICIO ANDALUZ DE SALUD	control_interno,ejecucion,publicidad	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 64 / clave interna SAS-16 /	805802/2020	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 65 / clave interna SAS-17 /	2142/2020 lote 6	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 66 / clave interna SAS-18 /	LOTE 1492	SERVICIO ANDALUZ DE SALUD	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 67 / clave interna SAS-19 /	LOTE 1476	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 68 / clave interna SAS-20 /	87	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	posible	30											
+BOJA-2024-171-00306898	Nº 69 / clave interna SAS-21 /	2808	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	ambigua_o_colision	4											
+BOJA-2024-171-00306898	Nº 70 / clave interna SAS-22 /	LOTE 1590	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 71 / clave interna SAS-23 /	LOTE 41	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 72 / clave interna SAS-24 /	LOTE 1813	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 73 / clave interna SAS-25 /	LOTE 1646	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 74 / clave interna SAS-26 /	LOTE 1443	SERVICIO ANDALUZ DE SALUD	concurrencia,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 75 / clave interna SAS-27 /	LOTE 2103	SERVICIO ANDALUZ DE SALUD	control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 76 / clave interna SAS-28 /	LOTE 2709	SERVICIO ANDALUZ DE SALUD	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 77 / clave interna SAS-29 /	LOTE 2831	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 78 / clave interna SAS-30 /	LOTE 3057 (LOTE 2)	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 79 / clave interna SAS-31 /	LOTE 735123	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 80 / clave interna SAS-32 /	LOTE 3120	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 81 / clave interna SAS-33 /	CONT 735045	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 82 / clave interna SAS-34 /	LOTE 3805	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 83 / clave interna SAS-35 /	LOTE 1377	SERVICIO ANDALUZ DE SALUD	concurrencia,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 84 / clave interna SAS-36 /	LOTE 2518 (Lote 1)	SERVICIO ANDALUZ DE SALUD	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 85 / clave interna SAS-37 /	LOTE 2829	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 86 / clave interna SAS-38 /	LOTE 1550	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 87 / clave interna SAS-39 /	705783/2020	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 88 / clave interna SAS-42 /	LOTE 696661	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 89 / clave interna SAS-43 /	856392/2020	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 90 / clave interna SAS-44 /	827417/2020	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 91 / clave interna SAS-45 /	697043/2020	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 92 / clave interna SAS-46 /	LOTE 3701	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 93 / clave interna SAS-47 /	LOTE 552607	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 94 / clave interna SAS-48 /	LOTE 543263	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 95 / clave interna SAS-49 /	LOTE 553706	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 96 / clave interna SAS-50 /	LOTE 967870	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 97 / clave interna SAS-51 /	LOTE 976875	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 98 / clave interna SAS-52 /	LOTE 925609	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 99 / clave interna SAS-53 /	LOTE 162607	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 100 / clave interna SAS-54 	CONTR 837915	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 101 / clave interna SAS-55 	LOTE 543328	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 102 / clave interna SAS-58 	CONTR 573046	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 103 / clave interna SAS-59 	LOTE 409415	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 104 / clave interna SAS-60 	3688 (LOTE 4 de 5)	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 105 / clave interna SAS-61 	CONTR 885340	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 106 / clave interna SAS-62 	LOTE 2947 (LOT 1)	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 107 / clave interna SAS-63 	LOTE 1373	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 108 / clave interna SAS-66 	LOTE 1631	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 109 / clave interna SAS-67 	LOTE 1526	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 110 / clave interna SAS-68 	LOTE 1526	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 111 / clave interna SAS-69 	LOTE 1365	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 112 / clave interna SAS-70 	CONTR 3880	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 113 / clave interna SAS-71 	LOTE 829	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 114 / clave interna SAS-72 	2132	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,publicidad,transparencia	True	posible	3											
+BOJA-2024-171-00306898	Nº 115 / clave interna SAS-73 	58420 (LOTE:1010)	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 116 / clave interna SAS-74 	LOTE 2568	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 117 / clave interna SAS-75 	CONT 3712	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 118 / clave interna SAS-76 	CONT 86 (LOTE 3)	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 119 / clave interna SAS-77 	CONT 55 LOTE 5)	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 120 / clave interna SAS-78 	EXP 408 LOTE 841	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 121 / clave interna SAS-79 	LOTE 976070	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 122 / clave interna SAS-80 	LOTE 1362	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 123 / clave interna SAS-81 	LOTE 3239	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 124 / clave interna SAS-82 	LOTE 2500	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 125 / clave interna SAS-83 	1836/2020 LOTE 3	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 126 / clave interna SAS-84 	LOTE 1634	SERVICIO ANDALUZ DE SALUD	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 127 / clave interna SAS-85 	LOTE 1630	SERVICIO ANDALUZ DE SALUD	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 128 / clave interna SAS-86 	LOTE 811885	SERVICIO ANDALUZ DE SALUD	control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 129 / clave interna SAS-87 	LOTE 961611	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 130 / clave interna SAS-88 	LOTE 5061	SERVICIO ANDALUZ DE SALUD	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 131 / clave interna AGA-01 	304372/2020	AGENCIA DE GESTIÓN AGRARIA Y PESQUERA DE	concurrencia,control_interno,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 132 / clave interna AGA-02 	329998/2020	AGENCIA DE GESTIÓN AGRARIA Y PESQUERA DE	concurrencia,control_interno,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 133 / clave interna AGA-03 	324161	AGENCIA DE GESTIÓN AGRARIA Y PESQUERA DE	concurrencia,control_interno,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 134 / clave interna AGA-04 	705522/2020	AGENCIA DE GESTIÓN AGRARIA Y PESQUERA DE	concurrencia,control_interno,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 135 / clave interna APESBG-	2020/CDE75-0	AGENCIA PÚBLICA EMPRESARIAL SANITARIA BA	concurrencia,ejecucion,justificacion_procedimiento	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 136 / clave interna APESBG-	2020/CDE38-0	AGENCIA PÚBLICA EMPRESARIAL SANITARIA BA	control_interno,ejecucion,justificacion_procedimiento,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 137 / clave interna APESBG-	2020CDE-70-13	AGENCIA PÚBLICA EMPRESARIAL SANITARIA BA	control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 138 / clave interna APESBG-	2020CDE60	AGENCIA PÚBLICA EMPRESARIAL SANITARIA BA	publicidad	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 139 / clave interna APESBG-	2020/CDE/59	AGENCIA PÚBLICA EMPRESARIAL SANITARIA BA	control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 140 / clave interna APESBG-	2020/CDE-81	AGENCIA PÚBLICA EMPRESARIAL SANITARIA BA	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 141 / clave interna APESBG-	2020CDE83	AGENCIA PÚBLICA EMPRESARIAL SANITARIA BA	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 142 / clave interna APESBG-	2020CDE40	AGENCIA PÚBLICA EMPRESARIAL SANITARIA BA	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 143 / clave interna APESBG-	2020CDE79	AGENCIA PÚBLICA EMPRESARIAL SANITARIA BA	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 144 / clave interna APESHCS	1428	AGENCIA PÚBLICA EMPRESARIAL SANITARIA CO	concurrencia,control_interno	True	ambigua_o_colision	9											
+BOJA-2024-171-00306898	Nº 145 / clave interna APESHCS	1445	AGENCIA PÚBLICA EMPRESARIAL SANITARIA CO	concurrencia,control_interno,publicidad,transparencia	True	ambigua_o_colision	8											
+BOJA-2024-171-00306898	Nº 146 / clave interna APESHCS	1431	AGENCIA PÚBLICA EMPRESARIAL SANITARIA CO	control_interno,justificacion_procedimiento,transparencia	True	ambigua_o_colision	6											
+BOJA-2024-171-00306898	Nº 147 / clave interna APESHCS	1446	AGENCIA PÚBLICA EMPRESARIAL SANITARIA CO	concurrencia,control_interno,publicidad,transparencia	True	posible	4											
+BOJA-2024-171-00306898	Nº 148 / clave interna APESHCS	1510	AGENCIA PÚBLICA EMPRESARIAL SANITARIA CO	concurrencia,control_interno,publicidad,transparencia	True	ambigua_o_colision	7											
+BOJA-2024-171-00306898	Nº 149 / clave interna APESHCS	1429	AGENCIA PÚBLICA EMPRESARIAL SANITARIA CO	concurrencia,control_interno,ejecucion,transparencia	True	ambigua_o_colision	9											
+BOJA-2024-171-00306898	Nº 150 / clave interna APESHCS	1430	AGENCIA PÚBLICA EMPRESARIAL SANITARIA CO	concurrencia,control_interno,transparencia	True	ambigua_o_colision	7											
+BOJA-2024-171-00306898	Nº 151 / clave interna APESHCS	1489	AGENCIA PÚBLICA EMPRESARIAL SANITARIA CO	concurrencia,control_interno,justificacion_procedimiento,transparencia	True	ambigua_o_colision	6											
+BOJA-2024-171-00306898	Nº 152 / clave interna APESHCS	1464	AGENCIA PÚBLICA EMPRESARIAL SANITARIA CO	control_interno,publicidad,transparencia	True	ambigua_o_colision	6											
+BOJA-2024-171-00306898	Nº 153 / clave interna APESAG-	12345678/20	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 154 / clave interna APESAG-	EM78APESHAG120	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 155 / clave interna APESAG-	EM96APESHAG1234567820	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 156 / clave interna APESAG-	EM80APESHAG1234567820	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 157 / clave interna APESAG-	EM68APESHAG1234567820	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 158 / clave interna APESAG-	EM55APESHAG1234567820	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 159 / clave interna APESAG-	EM72APESHAG1234567820	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 160 / clave interna APESAG-	EM60/APESHAG12345678/20	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 161 / clave interna APESAG-	EM27/APESHAG-12345678/20	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 162 / clave interna APESAG-	EM43/APESHAG-12345678/20	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 163 / clave interna APESAG-	EM63/APESHAG-6/20	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 164 / clave interna APESHPA	4600005700	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 165 / clave interna APESHPA	4600005572	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad	True	ambigua_o_colision	1											
+BOJA-2024-171-00306898	Nº 166 / clave interna APESHPA	400005627	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 167 / clave interna APESHPA	4600005712	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 168 / clave interna APESHPA	4600005714	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 169 / clave interna APESHPA	4600005576	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 170 / clave interna APESHPA	4600005576	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 171 / clave interna APESHPA	4900005687	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 172 / clave interna APESHPA	4600005443	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 173 / clave interna APESHPA	4500432397	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,publicidad	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 174 / clave interna APESHPA	4500416682	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,publicidad	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 175 / clave interna APESHPA	4500416623	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 176 / clave interna APESHPA	4500420546	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 177 / clave interna APESHPA	4500429960	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 178 / clave interna APESHPA	4500416432	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 179 / clave interna APESHPA	4600005367	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 180 / clave interna APESHPA	4500422683	AGENCIA PÚBLICA EMPRESARIAL SANITARIA HO	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 181 / clave interna EPES-01	E/20000020/000	EMPRESA PÚBLICA DE EMERGENCIAS SANITARIA	control_interno,justificacion_procedimiento,publicidad	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 182 / clave interna EPES-02	E/20001220/000	EMPRESA PÚBLICA DE EMERGENCIAS SANITARIA	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 183 / clave interna EPES-03	E/20001260/000	EMPRESA PÚBLICA DE EMERGENCIAS SANITARIA	control_interno,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 184 / clave interna EPES-04	E/20001230/000	EMPRESA PÚBLICA DE EMERGENCIAS SANITARIA	control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 185 / clave interna EPES-05	E/20001060/000	EMPRESA PÚBLICA DE EMERGENCIAS SANITARIA	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 186 / clave interna EPES-06	E/20001050/000	EMPRESA PÚBLICA DE EMERGENCIAS SANITARIA	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 187 / clave interna APAE-01	00090/ISE/2020/SC	AGENCIA PÚBLICA ANDALUZA DE EDUCACIÓN	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 188 / clave interna APAE-02	00081/ISE/2020/SC	AGENCIA PÚBLICA ANDALUZA DE EDUCACIÓN	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 189 / clave interna APAE-03	00088/ISE/2020/SC	AGENCIA PÚBLICA ANDALUZA DE EDUCACIÓN	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 190 / clave interna APAE-04	00103/ISE/2020/SC	AGENCIA PÚBLICA ANDALUZA DE EDUCACIÓN	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 191 / clave interna APAE-05	00146/ISE/2020/SC	AGENCIA PÚBLICA ANDALUZA DE EDUCACIÓN	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 192 / clave interna APAE-06	00126/ISE/2020/SC	AGENCIA PÚBLICA ANDALUZA DE EDUCACIÓN	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 193 / clave interna ASSDA-0	CA-08/2020	AGENCIA DE SERVICIOS SOCIALES Y DEPENDEN	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 194 / clave interna ASSDA-0	CA-09/2020	AGENCIA DE SERVICIOS SOCIALES Y DEPENDEN	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 195 / clave interna ASSDA-0	CA-10/2020	AGENCIA DE SERVICIOS SOCIALES Y DEPENDEN	concurrencia,control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 196 / clave interna ASSDA-0	CA-11/2020	AGENCIA DE SERVICIOS SOCIALES Y DEPENDEN	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	posible	1											
+BOJA-2024-171-00306898	Nº 197 / clave interna ASSDA-0	CA-12/2020	AGENCIA DE SERVICIOS SOCIALES Y DEPENDEN	concurrencia,control_interno,ejecucion,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 198 / clave interna ASSDA-0	CA-13/2020-1	AGENCIA DE SERVICIOS SOCIALES Y DEPENDEN	concurrencia,control_interno,ejecucion,publicidad	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 199 / clave interna AOPA-01	50000012957	AGENCIA DE OBRA PÚBLICA DE LA JUNTA DE A	control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 200 / clave interna AOPA-02	50000012958	AGENCIA DE OBRA PÚBLICA DE LA JUNTA DE A	control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											
+BOJA-2024-171-00306898	Nº 201 / clave interna AOPA-03	50000012959	AGENCIA DE OBRA PÚBLICA DE LA JUNTA DE A	control_interno,ejecucion,justificacion_procedimiento,publicidad,transparencia	True	no_localizada	0											

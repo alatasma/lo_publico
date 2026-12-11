@@ -1,0 +1,43 @@
+source_id: pv_contratos_menores_api
+region: PV
+name: "País Vasco — API de Contrataciones (recurso contracts), contratos MENORES adjudicados en 2025"
+publisher: "Gobierno Vasco — Open Data Euskadi / KontratazioA (Contratación pública en Euskadi)"
+landing_url: "https://opendata.euskadi.eus/api-procurements?api=procurements"
+licence: "Sin licencia explícita en la API ni en su descriptor OpenAPI (info sin campo license). Aviso legal de Open Data Euskadi (https://www.euskadi.eus/gobierno-vasco/-/informacion-legal-opendata/): 'estará sujeta a la licencia Creative Commons que aparece en su página principal. Según el tipo de datos ... la licencia claramente establecida para cada conjunto de datos. Esta licencia podrá ser de dos tipos: Licencia de reconocimiento de autoría (establecida en una licencia Creative Commons Reconocimiento 4.0) o licencia libre y gratuita de reutilización de la información pública.' Condiciones: no alterar el contenido, no desnaturalizar el sentido, citar la fuente."
+licence_class: no_clara
+attribution: "Gobierno Vasco — Open Data Euskadi, API de Contrataciones (KontratazioA). Origen de los datos: Gobierno Vasco. Datos descargados el día de la última actualización indicada en downloads.jsonl."
+publication_candidate: PENDIENTE
+notes: >-
+  PENDIENTE: misma situación de licencia que pv_contratos_api (CC BY 4.0 'o' licencia libre de reutilización según conjunto; la API no declara cuál aplica).
+  Solo recurso contracts (NUNCA companies, que expone NIF completos). Contratos menores (minor-contract=true) con award-date 2025 (el filtro .lt=2026-01-01 es inclusivo).
+  Alcance: 84.661 filas en 1.694 páginas de 50 (pausa 1 s). 2024 se excluye porque 2024+2025 requerirían ~3.400 peticiones (> 2.500, tope fijado). En los menores
+  el NIF de autónomos puede venir enmascarado (XXXXX112F) y socialReason lleva el nombre completo: ver pv_contratos_api.md (privacidad).
+download:
+  kind: paged_json
+  url: "https://api.euskadi.eus/procurements/contracts?award-date.gt=2025-01-01&award-date.lt=2026-01-01&minor-contract=true&orderBy=awardDate&orderType=ASC&itemsOfPage=50&currentPage={page}"
+  page_size: 50
+  max_pages: 1694
+  empty_below_bytes: 200
+  pause: 1.0
+parse:
+  format: json
+  json: {records_path: "items"}
+amount_semantics: ambos          # awardAmount = con IVA; awardAmountWithoutVAT = sin IVA (nombres del descriptor OpenAPI)
+budget_semantics: desconocido    # la API contracts no publica presupuesto
+mapping:
+  record_id: "id"
+  file_number: "id"
+  title: "object"
+  contract_type: "contractType.name"
+  procedure: "contractProcedureType.name"
+  status: "contractProcedureStatus.name"
+  cpv: "CPV"
+  url: "mainEntityOfPage"
+  is_minor: {col: "minorContract", true_values: ["true"]}
+  award_date: {col: "awardDate", formats: ["%Y-%m-%d"]}
+  formalization_date: {col: "companySignatureDate", formats: ["%Y-%m-%d"]}
+  award_amount_tax_excl: "awardAmountWithoutVAT"
+  award_amount_tax_incl: "awardAmount"
+  supplier_tax_id: "CIF"
+  supplier_name: "socialReason"
+process_key: [file_number]

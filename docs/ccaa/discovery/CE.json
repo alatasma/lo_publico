@@ -1,0 +1,37 @@
+{
+  "code": "CE",
+  "name": "Ciudad Autonoma de Ceuta",
+  "sources": [
+    {
+      "name": "Contratos (Transparencia - Economica) CONTRATOS_2020..2023 y CONTRATOS_MENORES_2020..2023",
+      "landing_url": "https://www.ceuta.es/ceuta/economica/contratos",
+      "publisher": "Ciudad Autonoma de Ceuta",
+      "covers": [
+        "contratos",
+        "contratos menores"
+      ],
+      "years": "2020-2023 (no se ven 2024/2025)",
+      "format": "XLSX (descarga directa; CONTRATOS_2023.xlsx ~28,5 MB)",
+      "access_url": "https://www.ceuta.es/ceuta/economica/contratos/finish/1936-contratos/22414-contratos-2023",
+      "api": false,
+      "licence": "Sin licencia de reutilizacion; aviso legal: contenidos propiedad de la Ciudad Autonoma de Ceuta, protegidos por propiedad intelectual",
+      "licence_url": "https://www.ceuta.es/ceuta/aviso-legal",
+      "licence_class": "unclear",
+      "update_frequency": "desconocida (ultimo ano publicado 2023)",
+      "fields": [
+        "no verificado"
+      ],
+      "personal_data_risk": "No verificado (menores pueden incluir personas fisicas)",
+      "verified": true
+    }
+  ],
+  "own_platform": "No: PLACSP (enlace en la propia pagina de contratos)",
+  "aggregated_in_placsp": "si",
+  "recommended_source": "Ninguna publicable; solo XLSX en transparencia sin licencia",
+  "blockers": [
+    "No hay portal de datos abiertos de Ceuta ni entrada con contratos en datos.gob.es.",
+    "Aviso legal: copyright de la Ciudad Autonoma; ninguna licencia abierta.",
+    "Ultimo ano publicado 2023.",
+    "Esquema de los XLSX no verificado (no descargados)."
+  ]
+}

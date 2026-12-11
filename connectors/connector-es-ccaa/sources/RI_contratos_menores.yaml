@@ -1,0 +1,38 @@
+source_id: ri_contratos_menores
+region: RI
+name: "La Rioja — Contratos menores 2018-2026 (Gobierno de La Rioja)"
+publisher: "Gobierno de La Rioja"
+landing_url: "https://datos.gob.es/catalogo/a17002943-contratos-menores-2026-comunidad-autonoma-de-la-rioja"
+licence: "Creative Commons Attribution 4.0 (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ — leída en la ficha oficial del dataset en datos.gob.es (catálogo nacional que recoge los metadatos DCAT publicados por el Gobierno de La Rioja, publicador a17002943): campo Licencia = https://creativecommons.org/licenses/by/4.0/. La página de licencia/soporte del propio portal larioja.org no es accesible (403 Cloudflare) y el portal ias1.larioja.org/opendata es una SPA sin texto de licencia legible por HTTP"
+licence_class: CC-BY-4.0
+attribution: "Gobierno de La Rioja — Dato Abierto (ias1.larioja.org/opendata). Contratos menores. CC BY 4.0."
+publication_candidate: AUTORIZADO
+notes: "Un dataset (CSV) por año natural, particiones sin solapamiento. Licencia verificada vía datos.gob.es (ver licence). IMPORTE_EJERCICIO es el importe imputado al ejercicio (puede ser negativo: ajustes); no consta IVA ni si es importe de adjudicación -> desconocido. Sin NIF enmascarado fiable ni órgano con NIF. Nombres de personas físicas presentes (stage seudonimiza el NIF)."
+download:
+  kind: urls
+  items:
+    - {url: "https://ias1.larioja.org/opendata/download?r=Y2Q9MzY3fGNmPTAz", period: "2018", filename: "ri_contratos_menores_2018.csv"}
+    - {url: "https://ias1.larioja.org/opendata/download?r=Y2Q9Mzc5fGNmPTAz", period: "2019", filename: "ri_contratos_menores_2019.csv"}
+    - {url: "https://ias1.larioja.org/opendata/download?r=Y2Q9NDA2fGNmPTAz", period: "2020", filename: "ri_contratos_menores_2020.csv"}
+    - {url: "https://ias1.larioja.org/opendata/download?r=Y2Q9ODY2fGNmPTAz", period: "2021", filename: "ri_contratos_menores_2021.csv"}
+    - {url: "https://ias1.larioja.org/opendata/download?r=Y2Q9OTEwfGNmPTAz", period: "2022", filename: "ri_contratos_menores_2022.csv"}
+    - {url: "https://ias1.larioja.org/opendata/download?r=Y2Q9OTYzfGNmPTAz", period: "2023", filename: "ri_contratos_menores_2023.csv"}
+    - {url: "https://ias1.larioja.org/opendata/download?r=Y2Q9OTc5fGNmPTAz", period: "2024", filename: "ri_contratos_menores_2024.csv"}
+    - {url: "https://ias1.larioja.org/opendata/download?r=Y2Q9MTE1MXxjZj0wMw%3D%3D", period: "2025", filename: "ri_contratos_menores_2025.csv"}
+    - {url: "https://ias1.larioja.org/opendata/download?r=Y2Q9MTE3NXxjZj0wMw%3D%3D", period: "2026", filename: "ri_contratos_menores_2026.csv"}
+parse:
+  format: csv
+  csv: {delimiter: ";", encoding: "cp1252"}
+amount_semantics: desconocido
+budget_semantics: desconocido
+mapping:
+  file_number: "COD_CONTRATO"
+  title: "CONCEPTO"
+  body_name: "DEPARTAMENTO"
+  contract_type: "TIPO_EXPEDIENTE"
+  is_minor: {const: true}
+  award_date: {col: "FECHA", formats: ["%Y/%m/%d"]}
+  award_amount_tax_incl: "IMPORTE_EJERCICIO"
+  supplier_name: "TERC_NOMBRE"
+  supplier_tax_id: "TERC_CIF"
+process_key: [file_number, body_name]

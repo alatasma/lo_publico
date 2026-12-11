@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.part
+# Todos los datos (RAW, derivados, metadatos, clave de seudonimización, logs) quedan fuera de Git:
+# se regeneran desde las fuentes oficiales, RAW no debe redistribuirse y las capas derivadas contienen datos personales.
+data/
+**/.pseudonym_key
+*.enc
+# Salidas de auditoría: regenerables con audit/*.py; pueden contener nombres de entidades y muestras de registros.
+audit/out/
+
+# portal
+app/frontend/node_modules/
+app/frontend/.next/
+app/frontend/tsconfig.tsbuildinfo
+app/frontend/public/maplibre/
+
+# local
+.DS_Store
+.stabilization-backup-*/
+*.orig-*

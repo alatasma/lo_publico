@@ -1,0 +1,68 @@
+{
+ "schema": "lp_risk_run_20261209t032937z",
+ "computed_at": "2026-12-10T14:15:45+0100",
+ "tables": {
+  "aw": {
+   "rows": 10059084,
+   "content_hash_sum": "-4133917192006958949885"
+  },
+  "coarse": {
+   "rows": 67,
+   "content_hash_sum": "-56166940391471841097"
+  },
+  "in_award": {
+   "rows": 10059084,
+   "content_hash_sum": "-22822674888739859609830"
+  },
+  "in_proc": {
+   "rows": 9479853,
+   "content_hash_sum": "40629281990107018277722"
+  },
+  "placeholder_date": {
+   "rows": 6,
+   "content_hash_sum": "-19445290549040147259"
+  },
+  "proc": {
+   "rows": 9479853,
+   "content_hash_sum": "-18190112657335927278772"
+  },
+  "score": {
+   "rows": 9479853,
+   "content_hash_sum": "-12536176387776119953663"
+  },
+  "signal": {
+   "rows": 94798530,
+   "content_hash_sum": "-19548054812358829362032"
+  },
+  "src_cif": {
+   "rows": 331286,
+   "content_hash_sum": "4155797333138259201393"
+  },
+  "src_first_cif": {
+   "rows": 8594071,
+   "content_hash_sum": "17394842592129360438920"
+  },
+  "src_result": {
+   "rows": 10393669,
+   "content_hash_sum": "-4414584654161411532036"
+  }
+ },
+ "run_row": [
+  "20261209T032937Z",
+  "real",
+  "lp_risk_run_20261209t032937z",
+  "irc-0.3.0-experimental",
+  "858877cdc5d84b993b7cdd9668f940b7f98a26cceb20ee5302515329c2a98190",
+  "340f2de2f36164d99c63653b4b3721bb81151677d104c304d279d97e4d180bb1",
+  "lp_rel",
+  "2026-12-09 04:29:37.374769+01",
+  "2026-12-09 04:29:37.374769+01",
+  "{\"score\": {\"processes\": 9479853, \"calculable\": 5848422, \"irc_p50_p90_p99\": [0.0, 27.1, 50.0]}, \"correlations\": [{\"a\": \"R001\", \"b\": \"R002\", \"phi\": 0.055, \"n_both_evaluable\": 639497}, {\"a\": \"R001\", \"b\": \"R003\", \"phi\": 0.041, \"n_both_evaluable\": 1037702}, {\"a\": \"R001\", \"b\": \"R004\", \"phi\": null, \"n_both_evaluable\": 0}, {\"a\": \"R001\", \"b\": \"R006\", \"phi\": 0.015, \"n_both_evaluable\": 865067}, {\"a\": \"R001\", \"b\": \"R008\", \"phi\": null, \"n_both_evaluable\": 1127660}, {\"a\": \"R001\", \"b\": \"R009\", \"phi\": null, \"n_both_evaluable\": 0}, {\"a\": \"R001\", \"b\": \"R010\", \"phi\": 0.037, \"n_both_evaluable\": 670187}, {\"a\": \"R002\", \"b\": \"R003\", \"phi\": 0.134, \"n_both_evaluable\": 4892797}, {\"a\": \"R002\", \"b\": \"R004\", \"phi\": -0.006, \"n_both_evaluable\": 2592007}, {\"a\": \"R002\", \"b\": \"R006\", \"phi\": 0.039, \"n_both_evaluable\": 2946325}, {\"a\": \"R002\", \"b\": \"R008\", \"phi\": -0.015, \"n_both_evaluable\": 1027248}, {\"a\": \"R002\", \"b\": \"R009\", \"phi\": 0.095, \"n_both_evaluable\": 2596868}, {\"a\": \"R002\", \"b\": \"R010\", \"phi\": 0.039, \"n_both_evaluable\": 3323316}, {\"a\": \"R003\", \"b\": \"R004\", \"phi\": -0.022, \"n_both_evaluable\": 2941514}, {\"a\": \"R003\", \"b\": \"R006\", \"phi\": 0.007, \"n_both_evaluable\": 3752134}, {\"a\": \"R003\", \"b\": \"R008\", \"phi\": 0.003, \"n_both_evaluable\": 1530409}, {\"a\": \"R003\", \"b\": \"R009\", \"phi\": 0.198, \"n_both_evaluable\": 2947088}, {\"a\": \"R003\", \"b\": \"R010\", \"phi\": 0.072, \"n_both_evaluable\": 3817947}, {\"a\": \"R004\", \"b\": \"R006\", \"phi\": 0.009, \"n_both_evaluable\": 2611633}, {\"a\": \"R004\", \"b\": \"R008\", \"phi\": null, \"n_both_evaluable\": 0}, {\"a\": \"R004\", \"b\": \"R009\", \"phi\": 0.022, \"n_both_evaluable\": 2937154}, {\"a\": \"R004\", \"b\": \"R010\", \"phi\": -0.054, \"n_both_evaluable\": 1813637}, {\"a\": \"R006\", \"b\": \"R008\", \"phi\": 0.054, \"n_both_evaluable\": 1302199}, {\"a\": \"R006\", \"b\": \"R009\", \"phi\": 0.056, \"n_both_evaluable\": 2036688}, {\"a\": \"R006\", \"b\": \"R010\", \"phi\": -0.016, \"n_both_evaluable\": 2277910}, {\"a\": \"R008\", \"b\": \"R009\", \"phi\": null, \"n_both_evaluable\": 0}, {\"a\": \"R008\", \"b\": \"R010\", \"phi\": -0.034, \"n_both_evaluable\": 1017037}, {\"a\": \"R009\", \"b\": \"R010\", \"phi\": 0.012, \"n_both_evaluable\": 1815278}], \"status_counts\": [[\"R001\", \"activada\", 419715], [\"R001\", \"no_activada\", 708866], [\"R001\", \"no_evaluable\", 8351272], [\"R002\", \"activada\", 23986], [\"R002\", \"no_activada\", 4868811], [\"R002\", \"no_evaluable\", 4587056], [\"R003\", \"activada\", 58710], [\"R003\", \"no_activada\", 5755646], [\"R003\", \"no_evaluable\", 3665497], [\"R004\", \"activada\", 305089], [\"R004\", \"no_activada\", 4256798], [\"R004\", \"no_evaluable\", 4917966], [\"R005\", \"no_evaluable\", 9479853], [\"R006\", \"activada\", 181037], [\"R006\", \"no_activada\", 4519589], [\"R006\", \"no_evaluable\", 4779227], [\"R007\", \"no_evaluable\", 9479853], [\"R008\", \"activada\", 99920], [\"R008\", \"no_activada\", 1922016], [\"R008\", \"no_evaluable\", 7457917], [\"R009\", \"activada\", 90379], [\"R009\", \"no_activada\", 2856709], [\"R009\", \"no_evaluable\", 6532765], [\"R010\", \"activada\", 219490], [\"R010\", \"no_activada\", 3598457], [\"R010\", \"no_evaluable\", 5661906]]}",
+  false
+ ],
+ "current_views": {
+  "current_signal": "SELECT process_id,\n    indicator,\n    status,\n    intensity,\n    reason,\n    evidence,\n    comparison\n   FROM lp_risk_run_20261209t032937z.signal;",
+  "current_score": "SELECT process_id,\n    calculable,\n    irc,\n    families,\n    (families_evaluable)::integer AS families_evaluable,\n    signals_activated,\n    signals_not_activated,\n    signals_not_evaluable,\n    coverage,\n    data_quality\n   FROM lp_risk_run_20261209t032937z.score;",
+  "current_run": "SELECT run_id,\n    methodology_version,\n    finished_at\n   FROM lp_risk.run\n  WHERE (run_id = '20261209T032937Z'::text);"
+ }
+}

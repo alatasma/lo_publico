@@ -1,0 +1,39 @@
+source_id: md_ayto_madrid_contratos
+region: MD
+name: "Ayuntamiento de Madrid (municipal, no Comunidad de Madrid) — Actividad contractual (Registro de Contratos)"
+publisher: "Ayuntamiento de Madrid (datos.madrid.es)"
+landing_url: "https://datos.madrid.es/dataset/216876-0-contratos-actividad"
+licence: "CC BY 4.0 (license_id 'cc-by', 'Creative Commons Attribution 4.0 International (CC BY 4.0)') — https://creativecommons.org/licenses/by/4.0/legalcode.es — leída en la API CKAN oficial del dataset (https://datos.madrid.es/api/3/action/package_show?id=216876-0-contratos-actividad) y en la ficha https://datos.madrid.es/dataset/216876-0-contratos-actividad"
+licence_class: CC-BY-4.0
+attribution: "Ayuntamiento de Madrid — Portal de datos abiertos (datos.madrid.es). Actividad contractual. CC BY 4.0."
+publication_candidate: AUTORIZADO
+notes: "MUNICIPAL: Ayuntamiento de Madrid (y organismos/empresas municipales: EMT, EMVS, Madrid Destino, distritos), NO el Gobierno de la Comunidad de Madrid. Recurso 'Contratos inscritos en el Registro de Contratos' por año de inscripción, 2021-2026 (2023 en md_ayto_madrid_contratos_2023 por tener 3 filas de título antes de la cabecera). Excluidos: 2021 'formalizados en 2020' y recursos de acuerdo marco/derivados, modificados, prorrogados, penalidades, cesiones, resoluciones, homologación (otros esquemas); años 2015-2020 con esquema antiguo. Importes IVA incluido (cabeceras 'IVA INC.'); presupuesto con IVA sin campo estándar (no se mapea). El adjudicatario viene como '(CIF) RAZÓN SOCIAL PYME: SI'. Cabecera duplicada 'PROCEDIMIENTO DE ADJUDICACION' (2022+: la 1ª columna trae el valor y la 2ª está vacía): el framework resuelve la última, por lo que procedure sale vacío salvo en 2021. Fechas con año de 2 o 4 dígitos según fichero."
+download:
+  kind: urls
+  items:
+    - {url: "https://datos.madrid.es/dataset/216876-0-contratos-actividad/resource/216876-4-contratos-actividad-csv/download/216876-4-contratos-actividad-csv.csv", period: "2021", filename: "md_ayto_madrid_contratos_2021.csv"}
+    - {url: "https://datos.madrid.es/dataset/216876-0-contratos-actividad/resource/216876-3-contratos-actividad-csv/download/216876-3-contratos-actividad-csv.csv", period: "2022", filename: "md_ayto_madrid_contratos_2022.csv"}
+    - {url: "https://datos.madrid.es/dataset/216876-0-contratos-actividad/resource/216876-0-contratos-actividad-csv/download/216876-0-contratos-actividad-csv.csv", period: "2024", filename: "md_ayto_madrid_contratos_2024.csv"}
+    - {url: "https://datos.madrid.es/dataset/216876-0-contratos-actividad/resource/216876-125-contratos-actividad-csv/download/216876-125-contratos-actividad-csv.csv", period: "2025", filename: "md_ayto_madrid_contratos_2025.csv"}
+    - {url: "https://datos.madrid.es/dataset/216876-0-contratos-actividad/resource/216876-2-contratos-actividad-csv/download/contratos_inscritos_2026.csv", period: "2026", filename: "md_ayto_madrid_contratos_2026.csv"}
+parse:
+  format: csv
+  csv: {delimiter: ";"}
+amount_semantics: con_iva
+budget_semantics: con_iva
+mapping:
+  record_id: "N. DE REGISTRO DE CONTRATO"
+  file_number: "N. DE EXPEDIENTE"
+  title: "OBJETO DEL CONTRATO"
+  body_name: "CENTRO - SECCION"
+  contract_type: "TIPO DE CONTRATO"
+  procedure: "PROCEDIMIENTO DE ADJUDICACION"
+  n_tenders: "N. DE LICITADORES"
+  estimated_value: "VALOR ESTIMADO"
+  award_amount_tax_incl: "IMPORTE ADJUDICACION IVA INC."
+  award_date: {col: "FECHA DE ADJUDICACION", formats: ["%d/%m/%y", "%d/%m/%Y"]}
+  formalization_date: {col: "FECHA DE FORMALIZACION", formats: ["%d/%m/%y", "%d/%m/%Y"]}
+  publication_date: {col: "FECHA DE INSCRIPCION", formats: ["%d/%m/%y", "%d/%m/%Y"]}
+  supplier_tax_id: {col: "ADJUDICATARIO", split_regex: "^\\(([^)]+)\\)", group: 1}
+  supplier_name: {col: "ADJUDICATARIO", split_regex: "^\\([^)]*\\)\\s*(.*?)(?:\\s+PYME:.*)?$", group: 1}
+process_key: [record_id]

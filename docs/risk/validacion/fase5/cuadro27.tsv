@@ -1,0 +1,74 @@
+ayuntamiento	cadena	codigo	objeto	tipo	proveedor	fecha	importe_iva	pagina_pdf
+Aranda de Duero	ARA-1	MEN/SUMIN/2023000016	Suministro de botellas de aire comprimido SPEIS Bomberos	Suministro	A	22/08/2023	6045.16	62
+Aranda de Duero	ARA-1	MEN/SUMIN/2023000022	Suministro de elementos de intercomunicación para máscaras SPEIS Bomberos	Suministro	A	22/08/2023	14077.14	62
+Arroyo de la Encomienda	ARR-1	CM231030	Reposición de luces de navidad y repuestos de enganche	Suministro	A	30/10/2023	2268.75	62
+Arroyo de la Encomienda	ARR-1	CM2311291	Alquiler iluminación navideña 2023-2024 para farolas y calles	Suministro	A	29/11/2023	18147.58	62
+Arroyo de la Encomienda	ARR-2	CM2305165	Suministro material riego ayuntamiento	Servicios	A	16/05/2023	18133.07	62
+Arroyo de la Encomienda	ARR-2	CM23062117	Suministro material riego programa mixto	Servicios	A	21/06/2023	2533.70	62
+Arroyo de la Encomienda	ARR-2	CM2311292	Suministro material para riego	Suministro	B	29/11/2023	7643.44	62
+Arroyo de la Encomienda	ARR-2	CM230724	Suministro material riego para programa mixto	Suministro	B	24/07/2023	118.87	62
+Béjar	BEJ-1	309/2023	Redacción de proyecto básico y de ejecución de reforma de museo	Servicios	A		14700.00	62
+Béjar	BEJ-1	1746/2023	Redacción de memoria de musealización e instalaciones del museo	Servicios	A		14450.50	62
+Béjar	BEJ-2	691/2023	Reparación camión de recogida de residuos	Servicios	A		9719.47	63
+Béjar	BEJ-2	690/2023	Reparación camión recogida de residuos	Servicios	A		181.70	63
+Béjar	BEJ-2	1909/2023	Servicio de reparación de camión de recogida de residuos	Servicios	A		2689.82	63
+Béjar	BEJ-2	1908/2023	Servicio de reparación de camión de recogida de residuos	Servicios	A		4050.60	63
+Béjar	BEJ-2	2387/2023	Reparación camión recogida residuos	Servicios	A		511.65	63
+Béjar	BEJ-2	3606/2023	Reparación vehículo recogida de residuos	Servicios	A		4356.23	63
+Béjar	BEJ-2	3607/2023	Reparación vehículo recogida residuos	Servicios	A		7927.44	63
+Béjar	BEJ-3	1060/2022	Redacción de estudios previos y tramitaciones para instalación fotovoltaica híbrida	Servicio	A		10829.50	63
+Béjar	BEJ-3	1060/2023	Redacción de estudios previos y tramitaciones para instalación fotovoltaica híbrida	Servicio	A	17/01/2023	10829.50	63
+Béjar	BEJ-4	114/2023	Suministro material de oficina programa mixto AFE	Suministro	A		10406.97	63
+Béjar	BEJ-4	1142/2023	Adquisición de material de oficina para el programa mixto AFE	Suministro	A	29/03/2023	10406.97	63
+Béjar	BEJ-5	1119/2023	Suministro de material para actuaciones en redes de saneamiento	Suministro	A		14950.91	63
+Béjar	BEJ-5	1118/2023	Suministro de material para actuaciones en redes de abastecimiento	Suministro	A		14900.00	63
+La Bañeza	BAN-1	212/2023	Refuerzo de limpieza de parques y zonas ajardinadas febrero-marzo	Servicios	A	09/02/2023	18146.22	63
+La Bañeza	BAN-1	1025/2023	Refuerzo dos meses del servicio de limpieza y mantenimiento de zonas verdes	Servicios	A	28/04/2023	18146.22	64
+La Bañeza	BAN-1	1026/2023	Refuerzo dos meses del servicio de limpieza de jardines y parques	Servicios	A	28/04/2023	18146.23	64
+Laguna de Duero	LAG-1	157161	Proyecto de integración de servicios web	Servicios	A		18066.18	64
+Laguna de Duero	LAG-1	157155	Reposición y mejora del almacenamiento del sistema informático	Servicios	A		18119.97	64
+Miranda de Ebro	MIR-1	2023/00004683L	Material contraincendios para el SPEIS municipal	Suministro	A		8224.79	64
+Miranda de Ebro	MIR-1	2023/00005724W	Adquisición de cascos integrales para fuego estructural SPEIS	Suministro	A		18141.05	64
+Miranda de Ebro	MIR-2	2023/00002567L	Asistencia técnica para redacción de estudio de detalle en plaza	Servicios	A		3630.00	64
+Miranda de Ebro	MIR-2	2023/00002593E	Asistencia técnica para proyecto de normalización y convenio urbanístico en plaza	Servicios	B		17998.75	64
+Ponferrada	PON-1	INT22/2023/1317	Suministro cámara LPR control de acceso ZBE	Suministro	A	12/06/2023	3617.90	64
+Ponferrada	PON-1	INT22/2023/1318	Adaptación del software del sistema de control de accesos a la ZBE	Suministro	A	12/06/2023	15790.50	64
+Ponferrada	PON-2	INT22/2023/1703	Motosierra salvamento	Suministros	A	03/08/2023	9719.47	64
+Ponferrada	PON-2	INT22/2023/1762	Azadas dobles	Suministros	A	03/08/2023	181.70	65
+Ponferrada	PON-2	INT22/2023/1720	Embarcación trineo	Suministros	A	03/08/2023	2689.82	65
+Ponferrada	PON-2	INT22/2023/1721	Trajes secos vadeadores y complementos	Suministros	A	03/08/2023	4050.60	65
+Ponferrada	PON-2	INT22/2023/1700	Motobomba	Suministros	A	01/08/2023	511.65	65
+Ponferrada	PON-2	INT22/2023/1696	Escaleras	Suministros	A	01/08/2023	1058.56	65
+Ponferrada	PON-2	INT22/2023/1704	Accesorios cascos	Suministros	B	03/08/2023	1331.00	65
+Ponferrada	PON-2	INT22/2023/1687	Proporcionadores de espuma automáticos	Suministros	B	03/08/2023	12584.00	65
+Ponferrada	PON-2	INT22/2023/1694	Material extinción de incendios forestales	Suministros	B	03/08/2023	3926.84	65
+Ponferrada	PON-2	INT22/2023/1685	Ventilador a batería	Suministros	B	03/08/2023	6134.70	65
+Ponferrada	PON-2	INT22/2023/1787	Máscaras y pulmoautomáticos	Suministro	C	03/08/2023	13252.04	65
+Ponferrada	PON-2	INT22/2023/1788	Botellas de aire respirable y complementos	Suministro	C	03/08/2023	15455.02	65
+Ponferrada	PON-2	INT22/2023/1857	Trajes de protección química	Suministro	D	03/08/2023	9068.71	65
+Ponferrada	PON-2	INT22/2023/1697	Mangueras	Suministro	D	03/08/2023	14379.64	65
+Santa Marta de Tormes	SMT-1	4374/2022	Intervención letrada en procedimiento abreviado	Servicios	A		1530.65	65
+Santa Marta de Tormes	SMT-1	147/2023	Intervención letrada en procedimiento abreviado	Servicios	A		1669.80	65
+Santa Marta de Tormes	SMT-1	887/2023	Intervención letrada en procedimiento abreviado	Servicios	A		1224.52	65
+Santa Marta de Tormes	SMT-1	892/2023	Intervención letrada en diligencias previas	Servicios	A		1167.65	65
+Santa Marta de Tormes	SMT-1	1706/2023	Recurso extraordinario de revisión ante TSJ	Servicios	A		1759.34	65
+Santa Marta de Tormes	SMT-1	2336/2023	Dirección letrada en pieza separada de ejecución	Servicios	A		2593.94	65
+Santa Marta de Tormes	SMT-1	2564/2023	Dirección letrada procedimiento ordinario	Servicios	A		3718.09	66
+Santa Marta de Tormes	SMT-1	3377/2023	Personación y defensa en procedimiento ordinario	Servicios	A		2861.65	66
+Santa Marta de Tormes	SMT-1	3837/2023	Intervención letrada en procedimiento ordinario	Servicios	A		3290.90	66
+Santa Marta de Tormes	SMT-2	4317/2022	Desmontaje y montaje de carpa y ampliación de dos módulos	Servicios	A		2541.00	66
+Santa Marta de Tormes	SMT-2	501/2023	Alquiler de carpa de 10 x 40	Suministros	A		3388.00	66
+Santa Marta de Tormes	SMT-2	2560/2023	Transporte, montaje y desmontaje de carpa municipal	Servicios	A		1210.00	66
+Santa Marta de Tormes	SMT-2	3778/2023	Carpa modular de 10x20	Suministros	A		15790.15	66
+Santa Marta de Tormes	SMT-3	420.9/2023	Mantenimiento sistema informático enero	Servicios	A		2666.66	66
+Santa Marta de Tormes	SMT-3	599.12/2023	Mantenimiento sistema informático febrero	Servicios	A		2666.66	66
+Santa Marta de Tormes	SMT-3	1450.9/2023	Mantenimiento sistemas informáticos marzo	Servicios	A		2666.66	66
+Santa Marta de Tormes	SMT-3	1450.10/2023	Mantenimiento sistemas informáticos abril	Servicios	A		2666.66	66
+Santa Marta de Tormes	SMT-3	2489.1/2023	Mantenimiento sistemas informáticos junio	Servicios	A		2666.66	66
+Santa Marta de Tormes	SMT-3	1955.4/2023	Mantenimiento sistemas informáticos mayo	Servicios	A		2666.66	66
+Santa Marta de Tormes	SMT-3	2781.12/2023	Mantenimiento de sistemas informáticos julio	Servicios	A		2666.66	66
+Santa Marta de Tormes	SMT-3	2796.22/2023	Mantenimiento de sistemas informáticos agosto	Servicios	A		2666.66	66
+Santa Marta de Tormes	SMT-3	3556.1/2023	Mantenimiento sistemas informáticos septiembre	Servicios	A		2666.66	66
+Santa Marta de Tormes	SMT-3	3914.1/2023	Mantenimiento sistemas informáticos octubre	Servicios	A		2666.66	67
+Santa Marta de Tormes	SMT-3	4307.8/2023	Mantenimiento sistemas informáticos noviembre	Servicios	A		2666.66	67
+Santa Marta de Tormes	SMT-3	4489.22/2023	Mantenimiento de sistemas informáticos diciembre	Servicios	A		2666.66	67

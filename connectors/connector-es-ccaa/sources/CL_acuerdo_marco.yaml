@@ -1,0 +1,32 @@
+source_id: cl_acuerdo_marco
+region: CL
+name: "Castilla y León — Contratos basados en acuerdo marco (Junta de Castilla y León)"
+publisher: "Junta de Castilla y León"
+landing_url: "https://analisis.datosabiertos.jcyl.es/explore/dataset/contratos-basados-en-acuerdo-marco/"
+licence: "CC BY 4.0 ES — https://creativecommons.org/licenses/by/4.0/deed.es_ES — leída en los metadatos oficiales del dataset en el portal Opendatasoft de la Junta (API catalog/datasets/contratos-basados-en-acuerdo-marco: license='CC BY 4.0 ES', license_url='https://creativecommons.org/licenses/by/4.0/deed.es_ES')"
+licence_class: CC-BY-4.0
+attribution: "Junta de Castilla y León — Portal de Datos Abiertos (analisis.datosabiertos.jcyl.es). Contratos basados en acuerdo marco. CC BY 4.0."
+publication_candidate: AUTORIZADO
+notes: "Export CSV completo de Opendatasoft (un único fichero, periodo 'all'). Sin CPV, lugar ni NIF del órgano. NIF de autónomos NO enmascarado en origen (el stage lo seudonimiza). Importes IVA incluido; el presupuesto de licitación también es IVA incluido y no se mapea (no hay campo estándar budget con IVA). no_de_invitaciones_cursadas = invitaciones, no ofertas: no se mapea."
+download:
+  kind: urls
+  items:
+    - {url: "https://analisis.datosabiertos.jcyl.es/api/explore/v2.1/catalog/datasets/contratos-basados-en-acuerdo-marco/exports/csv?delimiter=%3B", period: "all", filename: "cl_acuerdo_marco.csv"}
+parse:
+  format: csv
+  csv: {delimiter: ";", encoding: "utf-8-sig"}
+amount_semantics: con_iva
+budget_semantics: con_iva
+mapping:
+  file_number: "codigo_contrato"
+  title: "titulo"
+  body_name: "organo"
+  contract_type: "tipo_de_contrato"
+  procedure: "procedimiento_de_adjudicacion"
+  url: "enlace_de_publicacion"
+  award_amount_tax_incl: "presupuesto_de_adjudicacion_iva_incluido"
+  award_date: {col: "fecha_de_adjudicacion", formats: ["%Y-%m-%d"]}
+  supplier_name: "identidad_del_adjudicatario"
+  supplier_tax_id: "nif_adjudicatario"
+
+process_key: [file_number, body_name]

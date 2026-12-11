@@ -1,0 +1,315 @@
+ayuntamiento	n_auditoria	referencia	tipo	fecha	importe_iva
+Aranda de Duero	1	MEN/SUMIN/2023000006	Suministros	14/06/2023	8.076,75
+Aranda de Duero	2	MEN/SUMIN/2023000005	Suministros	16/06/2023	10.147,54
+Aranda de Duero	3	MEN/SERV/2023000010	Servicios	27/07/2023	17.903,47
+Aranda de Duero	4	MEN/SERV/2023000009	Servicios	02/08/2023	16.819,00
+Aranda de Duero	5	MEN/SUMIN/2023000025	Suministros	22/08/2023	18.134,27
+Aranda de Duero	6	MEN/SUMIN/2023000022	Suministros	22/08/2023	14.077,14
+Aranda de Duero	7	MEN/SUMIN/2023000016	Suministros	22/08/2023	6.045,16
+Aranda de Duero	8	MEN/SUMIN/2023000003	Suministros	08/09/2023	6.835,29
+Aranda de Duero	9	MEN/SERV/2023000026	Servicios	14/09/2023	18.143,95
+Aranda de Duero	10	MEN/SERV/2023000033	Servicios	21/09/2023	7.117,28
+Aranda de Duero	11	MEN/SERV/2023000035	Servicios	06/10/2023	7.812,00
+Aranda de Duero	12	MEN/OBR/2023000018	Obras	06/11/2023	11.398,20
+Aranda de Duero	13	MEN/OBR/2023000052	Obras	22/11/2023	20.986,24
+Aranda de Duero	14	MEN/SUMIN/2023000058	Suministros	30/11/2023	16.940,00
+Aranda de Duero	15	MEN/SUMIN/2023000060	Suministros	26/12/2023	8.000,00
+Aranda de Duero	16	OTROS/OBR/2023000001	Obras		47.603,82
+Aranda de Duero	17	2022/25551Y	Servicios		12.800,00
+Aranda de Duero	18	2022/00025582Z	Servicios		11.022,00
+Aranda de Duero	19	FAC58	Servicios	22/12/2023	7.018,00
+Aranda de Duero	20	2023/00011905H	Servicios		6.045,45
+Aranda de Duero	21	EMIT10	Servicios		5.203,00
+Aranda de Duero	22	2022/00025607Q	Servicios		5.094,10
+Aranda de Duero	23	2382	Suministros		11.398,20
+Aranda de Duero	24	2023/00002836N	Suministros		7.865,00
+Arroyo de la Encomienda	1	CM23010128	Servicios	01/01/2023	18.150,00
+Arroyo de la Encomienda	2	CM23010122	Servicios	01/01/2023	7.657,61
+Arroyo de la Encomienda	3	CM23010130	Servicios	01/01/2023	5.445,00
+Arroyo de la Encomienda	4	CM2303021	Servicios	02/03/2023	5.142,50
+Arroyo de la Encomienda	5	CM2303222	Suministros	22/03/2023	10.000,00
+Arroyo de la Encomienda	6	CM2304176	Servicios	17/04/2023	6.151,92
+Arroyo de la Encomienda	7	CM2305165	Suministros	16/05/2023	18.133,07
+Arroyo de la Encomienda	8	CM2305264	Servicios	26/05/2023	7.441,50
+Arroyo de la Encomienda	9	CM2305261	Suministros	26/05/2023	18.077,40
+Arroyo de la Encomienda	10	CM23062121	Suministros	21/06/2023	11.000,00
+Arroyo de la Encomienda	11	CM2309018	Obras	01/09/2023	48.369,12
+Arroyo de la Encomienda	12	CM2309017	Obras	01/09/2023	34.625,36
+Arroyo de la Encomienda	13	CM2310092	Obras	09/10/2023	14.459,50
+Arroyo de la Encomienda	14	CM231016	Suministros	16/10/2023	12.773,39
+Arroyo de la Encomienda	15	CM2310191	Obras	19/10/2023	10.490,70
+Arroyo de la Encomienda	16	CM231019	Servicios	19/10/2023	9.874,63
+Arroyo de la Encomienda	17	CM2311091	Servicios	09/11/2023	6.500,00
+Arroyo de la Encomienda	18	CM2311172	Obras	17/11/2023	47.190,00
+Arroyo de la Encomienda	19	CM231124	Suministros	24/11/2023	6.288,97
+Arroyo de la Encomienda	20	CM2311272	Obras	27/11/2023	47.392,07
+Arroyo de la Encomienda	21	CM2311275	Suministros	27/11/2023	7.076,03
+Arroyo de la Encomienda	22	CM2311292	Suministros	29/11/2023	7.643,44
+Arroyo de la Encomienda	23	CM231211	Obras	11/12/2023	17.242,50
+Arroyo de la Encomienda	24	CM2312191	Servicios	19/12/2023	14.999,00
+Arroyo de la Encomienda	25	CM23122228	Suministros	22/12/2023	18.150,00
+Arroyo de la Encomienda	26	CM231227	Obras	27/12/2023	12.651,76
+Arroyo de la Encomienda	27	CM2312271	Servicios	27/12/2023	12.394,03
+Arroyo de la Encomienda	28	CM23122911	Servicios	29/12/2023	8.200,00
+Astorga	1	2382	Obras		41.765,00
+Astorga	2	1693	Obras		36.165,97
+Astorga	3	805	Obras		14.850,00
+Astorga	4	305	Obras		13.988,93
+Astorga	5	452	Privado		14.500,00
+Astorga	6	158	Privado		7.260,00
+Astorga	7	191	Privado		5.555,00
+Astorga	8	1299	Servicios		18.089,50
+Astorga	9	537	Servicios		17.659,95
+Astorga	10	1328	Servicios		8.470,00
+Astorga	11	1036	Servicios		7.999,92
+Astorga	12	791	Servicios		7.562,50
+Astorga	13	2412	Servicios		6.776,00
+Astorga	14	986	Servicios		5.971,35
+Astorga	15	849	Servicios		5.094,10
+Astorga	16	1928	Suministros		17.787,00
+Astorga	17	746	Suministros		15.604,16
+Astorga	18	1885	Suministros		14.520,00
+Béjar	1	887/2023	Obras		10.903,03
+Béjar	2	689/2023	Obras		20.000,00
+Béjar	3	483/2023	Obras		14.995,00
+Béjar	4	3956/2023	Obras		20.167,28
+Béjar	5	3742/2023	Obras		12.792,50
+Béjar	6	3707/2023	Obras		14.410,50
+Béjar	7	341/2023	Obras		8.308,25
+Béjar	8	1962/2023	Obras		39.200,00
+Béjar	9	1400/2023	Obras		35.115,05
+Béjar	10	691/2023	Servicios		9.719,47
+Béjar	11	507/2023	Servicios		12.000,00
+Béjar	12	3455/2023	Servicios		14.686,00
+Béjar	13	2943/2023	Servicios		14.876,03
+Béjar	14	2611/2023	Servicios		5.940,00
+Béjar	15	2197/2023	Servicios		6.499,00
+Béjar	16	2182/2023	Servicios		14.900,00
+Béjar	17	1626/2023	Servicios		13.000,00
+Béjar	18	931/2023	Suministros		9.845,00
+Béjar	19	729/2023	Suministros		7.000,00
+Béjar	20	3979/2022	Suministros		4.324,48
+Béjar	21	3955/2023	Suministros		5.541,92
+Béjar	22	3561/2023	Suministros		5.742,63
+Béjar	23	2170/2023	Suministros		13.767,50
+Béjar	24	2117/2023	Suministros		8.441,56
+Béjar	25	1119/2023	Suministros		14.950,91
+Béjar	26	1118/2023	Suministros		14.900,00
+Benavente	1	2023/74/S020204	Obras	30/03/2023	14.520,00
+Benavente	2	2023/129/S020204	Servicios	23/05/2023	18.089,50
+Benavente	3	2023/199/S020204	Suministros	07/08/2023	16.456,00
+Benavente	5	2023/209/S020204	Obras	14/09/2023	10.982,26
+Benavente	8	2023/261/S020204	Servicios	06/11/2023	7.659,30
+Benavente	9	2023/331/S020204	Suministros	24/11/2023	14.991,90
+Benavente	10	2023/333/S020204	Suministros	29/12/2023	7.030,10
+Benavente	11	2023/210/S020204	Privado		15.300,00
+Benavente	12	2023/75/S020204	Servicios		14.520,00
+Benavente	13	2023/88/S020204	Servicios		
+Ciudad Rodrigo	1	137/2023	Obras		41.765,00
+Ciudad Rodrigo	2	218/2023	Obras		36.165,97
+Ciudad Rodrigo	3	161/2023	Obras		14.850,00
+Ciudad Rodrigo	4	1025/2023	Servicios	03/08/2023	9.102,04
+Ciudad Rodrigo	5	1296/2023	Suministros	09/08/2023	8.353,84
+Ciudad Rodrigo	6	1333/2022	Obras	16/08/2023	14.204,19
+Ciudad Rodrigo	7	1756/2023	Obras	13/11/2023	48.270,08
+Ciudad Rodrigo	8	1959/2023	Obras	18/12/2023	17.968,50
+Ciudad Rodrigo	9	1761/2023	Suministros	19/12/2023	6.651,79
+Ciudad Rodrigo	10	1980/2023	Obras	26/12/2023	11.191,67
+Ciudad Rodrigo	11	239/2023	Obras		24.301,18
+Ciudad Rodrigo	12	241/2023	Obras		16.793,59
+Ciudad Rodrigo	13	856/2023	Obras		10.285,00
+Ciudad Rodrigo	14	1927/2022	Servicios		18.041,10
+Ciudad Rodrigo	15	1561/2023	Servicios		13.499,91
+Ciudad Rodrigo	16	711/2023	Servicios		6.621,12
+Ciudad Rodrigo	17	2152/2022	Servicios		5.432,90
+Ciudad Rodrigo	18	237/2023	Suministros		13.632,27
+Ciudad Rodrigo	19	820/2023	Suministros		9.833,67
+Ciudad Rodrigo	20	236/2023	Suministros		8.664,08
+La Bañeza	1	3217/2022	Obras	13/01/2023	24.933,04
+La Bañeza	2	3219/2022	Obras	13/01/2023	24.321,00
+La Bañeza	3	3221/2022	Obras	09/02/2023	48.279,00
+La Bañeza	4	212/2023	Servicios	09/02/2023	18.146,22
+La Bañeza	5	175/2023	Servicios	09/02/2023	6.050,00
+La Bañeza	6	199/2023	Suministros	09/02/2023	7.018,00
+La Bañeza	7	220/2023	Servicios	10/02/2023	15.972,00
+La Bañeza	8	1026/2023	Servicios	28/04/2023	18.146,23
+La Bañeza	9	1025/2023	Servicios	28/04/2023	18.146,22
+La Bañeza	10	1023/2023	Servicios	28/04/2023	5.982,42
+La Bañeza	11	683/2023	Servicios	29/06/2023	17.159,87
+La Bañeza	12	3220/2022	Obras	27/10/2023	45.927,27
+La Bañeza	13	2672/2023	Obras	09/11/2023	37.500,00
+La Bañeza	14	2674/2023	Obras	13/11/2023	32.074,68
+La Bañeza	15	2821/2023	Suministros	07/12/2023	5.263,98
+La Bañeza	16	2817/2023	Obras	12/12/2023	27.442,80
+La Bañeza	17	3071/2023	Suministros	29/12/2023	16.497,00
+Laguna de Duero	1	159731	Obras		48.398,52
+Laguna de Duero	2	149878	Obras		45.800,00
+Laguna de Duero	3	159305	Obras		39.999,65
+Laguna de Duero	4	159408	Obras		39.869,50
+Laguna de Duero	5	159697	Obras		30.504,10
+Laguna de Duero	6	156415	Obras		10.249,38
+Laguna de Duero	7	153459	Servicios		7.250,00
+Laguna de Duero	8	154458	Servicios		18.137,90
+Laguna de Duero	9	157155	Servicios		18.119,97
+Laguna de Duero	10	139052	Servicios		18.029,00
+Laguna de Duero	11	154459	Servicios		18.029,00
+Laguna de Duero	12	143103	Servicios		17.787,00
+Laguna de Duero	13	141849	Servicios		15.488,00
+Laguna de Duero	14	145775	Servicios		13.975,50
+Laguna de Duero	15	139049	Servicios		10.890,00
+Laguna de Duero	16	145819	Servicios		10.311,79
+Laguna de Duero	17	157795	Servicios		8.345,37
+Laguna de Duero	18	135050	Servicios		7.865,00
+Laguna de Duero	19	152579	Servicios		7.000,00
+Laguna de Duero	20	145812	Servicios		5.688,21
+Laguna de Duero	21	146475	Suministros		16.158,78
+Laguna de Duero	22	151852	Suministros		11.004,93
+Laguna de Duero	23	154480	Suministros		9.746,55
+Laguna de Duero	24	156976	Suministros		7.935,18
+Laguna de Duero	25	150373	Suministros		7.603,71
+Laguna de Duero	26	156474	Suministros		7.471,75
+Medina del Campo	1	2023/94V	Privado	12/01/2023	13.310,00
+Medina del Campo	2	2023/900S	Servicios	14/03/2023	13.611,59
+Medina del Campo	3	2023/1449M	Privado	14/04/2023	18.029,00
+Medina del Campo	4	2023/1560R	Privado	14/04/2023	8.724,10
+Medina del Campo	5	2023/372Q	Servicios	14/04/2023	13.306,00
+Medina del Campo	6	2023/3708X	Servicios	14/08/2023	13.939,20
+Medina del Campo	7	2023/3814R	Servicios	14/08/2023	11.797,50
+Medina del Campo	8	2023/3725G	Servicios	28/08/2023	17.847,50
+Medina del Campo	9	2023/3944Q	Suministros	29/08/2023	18.143,95
+Medina del Campo	10	2023/4022W	Servicios	31/08/2023	17.424,00
+Medina del Campo	11	2023/4111E	Servicios	01/09/2023	10.600,00
+Medina del Campo	12	2023/5042X	Privado	31/10/2023	6.800,00
+Medina del Campo	13	2023-5441H	Servicios	04/12/2023	12.100,00
+Medina del Campo	14	2023/5694H	Servicios	29/12/2023	12.705,00
+Medina del Campo	15	2023/5211H	Servicios	29/12/2023	8.882,16
+Medina del Campo	16	2023/1581E	Obras		48.398,91
+Medina del Campo	17	2023/1582T	Obras		48.300,00
+Medina del Campo	18	2023/6128S	Obras		47.568,00
+Medina del Campo	19	2021/4964B	Obras		18.144,53
+Medina del Campo	20	2023/3615D	Obras		10.925,68
+Medina del Campo	21	2023/504X	Suministros		17.442,15
+Medina del Campo	22	2023/5382M	Suministros		15.730,00
+Medina del Campo	23	2023/4568L	Suministros		14.744,70
+Medina del Campo	24	2023/5442L	Suministros		13.552,00
+Medina del Campo	25	2023/2611V	Suministros		10.188,20
+Medina del Campo	26	2023/3819Y	Suministros		8.100,95
+Miranda de Ebro	1	2023/00004931Z	Obras		48.081,77
+Miranda de Ebro	2	2023/00004826R	Obras		48.037,00
+Miranda de Ebro	3	2023/00004840S	Obras		47.238,40
+Miranda de Ebro	4	2023/00009418Q	Obras		46.675,76
+Miranda de Ebro	5	2023/00008981Q	Obras		39.559,74
+Miranda de Ebro	6	2023/00008454H	Obras		15.516,17
+Miranda de Ebro	7	2023/00004487F	Obras		14.120,00
+Miranda de Ebro	8	2023/00008769B	Servicios		16.940,00
+Miranda de Ebro	9	2023/00002299G	Servicios		15.606,53
+Miranda de Ebro	10	2023/00004811D	Servicios		14.641,00
+Miranda de Ebro	11	2023/00002593E	Servicios		12.100,00
+Miranda de Ebro	12	2023/1601L	Servicios		11.900,35
+Miranda de Ebro	13	2023/00004038H	Servicios		11.800,02
+Miranda de Ebro	14	2023/00003169T	Servicios		10.285,00
+Miranda de Ebro	15	2023/00001588Y	Servicios		9.680,00
+Miranda de Ebro	16	2023/00000691J	Servicios		6.528,60
+Miranda de Ebro	17	2023/00006613V	Servicios		5.989,50
+Miranda de Ebro	18	2023/00004453L	Servicios		5.953,20
+Miranda de Ebro	19	2023/00004994P	Servicios		5.082,05
+Miranda de Ebro	20	2023/00005724W	Suministros		18.141,05
+Miranda de Ebro	21	2023/00007750G	Suministros		18.053,20
+Miranda de Ebro	22	2023/00006323A	Suministros		17.998,75
+Miranda de Ebro	23	2023/00009658A	Suministros		13.721,40
+Miranda de Ebro	24	2023/00009295P	Suministros		9.663,06
+Miranda de Ebro	25	2023/00009333T	Suministros		9.473,09
+Miranda de Ebro	26	2023/00004683L	Suministros		8.224,79
+Ponferrada	1	INT22/2022/2528	Suministros	11/01/2023	14.520,00
+Ponferrada	2	INT22/2023/39	Servicios	13/01/2023	11.979,00
+Ponferrada	3	INT22/2022/2447	Servicios	17/01/2023	18.137,90
+Ponferrada	4	INT22/2023/117	Suministros	27/01/2023	12.584,00
+Ponferrada	5	INT22/2023/726	Servicios	21/03/2023	13.915,00
+Ponferrada	6	INT22/2023/848	Obras	10/04/2023	30.068,50
+Ponferrada	7	INT22/2023/824	Servicios	12/04/2023	5.500,00
+Ponferrada	8	INT22/2023/40	Servicios	18/04/2023	10.890,00
+Ponferrada	9	INT22/2023/938	Suministros	19/04/2023	8.351,03
+Ponferrada	10	INT22/2023/1013	Servicios	25/04/2023	18.148,79
+Ponferrada	11	INT22/2023/1074	Servicios	09/05/2023	6.776,00
+Ponferrada	12	INT22/2023/1141	Obras	10/05/2023	13.915,00
+Ponferrada	13	INT22/2023/1229	Suministros	29/05/2023	15.488,00
+Ponferrada	14	INT22/2023/1327	Suministros	31/05/2023	17.930,99
+Ponferrada	15	INT22/2023/1322	Suministros	05/06/2023	10.384,27
+Ponferrada	16	INT22/2023/1464	Obras	16/06/2023	45.978,79
+Ponferrada	17	INT22/2023/1683	Servicios	17/07/2023	5.000,00
+Ponferrada	18	INT22/2023/1727	Servicios	18/07/2023	15.125,00
+Ponferrada	19	INT22/2023/1788	Suministros	03/08/2023	15.455,02
+Ponferrada	20	INT22/2023/1697	Suministros	03/08/2023	14.379,64
+Ponferrada	21	INT22/2023/1916	Servicios	04/08/2023	18.148,79
+Ponferrada	22	INT22/2023/2034	Servicios	25/08/2023	17.787,00
+Ponferrada	23	INT22/2023/2054	Suministros	29/08/2023	18.089,50
+Ponferrada	24	INT22/2023/2088	Obras	11/09/2023	12.674,75
+Ponferrada	25	INT22/2023/2356	Obras	20/10/2023	42.225,90
+Ponferrada	26	INT22/2023/2354	Obras	20/10/2023	36.363,45
+Ponferrada	27	INT22/2023/2569	Servicios	06/11/2023	15.730,00
+Ponferrada	28	INT22/2023/2666	Servicios	15/11/2023	13.915,00
+Ponferrada	29	INT22/2023/2958	Obras	30/11/2023	47.190,00
+Ponferrada	30	INT22/2023/2155	Obras	01/12/2023	48.137,20
+Ponferrada	31	INT22/2023/2866	Obras	04/12/2023	19.983,15
+Ponferrada	32	INT22/2023/2443	Servicios	05/12/2023	7.623,00
+Ponferrada	33	INT22/2023/2865	Obras	13/12/2023	44.902,60
+Ponferrada	34	INT22/2023/2937	Servicios	27/12/2023	8.415,79
+Ponferrada	35	INT22/2023/3103	Suministros	27/12/2023	6.035,72
+Ponferrada	36	INT22/2023/3119	Obras	29/12/2023	48.279,00
+San Andrés del Rabanedo	1	125/23	Servicios	16/11/2023	6.037,90
+San Andrés del Rabanedo	2	98/23	Obras		38.493,97
+San Andrés del Rabanedo	3	120/23	Obras		24.447,91
+San Andrés del Rabanedo	4	42/23	Obras		13.993,65
+San Andrés del Rabanedo	5	79/23	Servicios		18.089,50
+San Andrés del Rabanedo	6	84/23	Servicios		17.242,50
+San Andrés del Rabanedo	7	82/23	Servicios		16.335,00
+San Andrés del Rabanedo	8	7/23	Servicios		14.471,60
+San Andrés del Rabanedo	9	4/23	Servicios		12.960,00
+San Andrés del Rabanedo	10	10/23	Servicios		
+San Andrés del Rabanedo	11	107/23	Servicios		7.151,10
+San Andrés del Rabanedo	12	43/23	Servicios		6.500,00
+San Andrés del Rabanedo	13	138/23	Servicios		6.025,80
+San Andrés del Rabanedo	14	67/23	Servicios		5.000,00
+San Andrés del Rabanedo	15	141/23	Suministros		17.999,99
+San Andrés del Rabanedo	16	30/23	Suministros		17.774,90
+San Andrés del Rabanedo	17	179/22	Suministros		16.988,40
+San Andrés del Rabanedo	18	39/23	Suministros		16.940,00
+San Andrés del Rabanedo	19	32/23	Suministros		15.654,98
+San Andrés del Rabanedo	20	48/23	Suministros		11.494,56
+San Andrés del Rabanedo	21	51/23	Suministros		8.097,32
+San Andrés del Rabanedo	22	99/23	Suministros		7.710,96
+San Andrés del Rabanedo	23	198/22	Suministros		
+San Andrés del Rabanedo	24	119/23	Suministros		5.086,42
+Santa Marta de Tormes	1	2794/2023	Obras		47.949,00
+Santa Marta de Tormes	2	3407/2023	Obras		47.307,29
+Santa Marta de Tormes	3	1598/2023	Obras		39.998,97
+Santa Marta de Tormes	4	4371/2023	Obras		31.211,87
+Santa Marta de Tormes	5	2888/2023	Obras		22.397,64
+Santa Marta de Tormes	6	1809/2023	Obras		18.675,50
+Santa Marta de Tormes	7	4370/2023	Obras		13.588,30
+Santa Marta de Tormes	8	2783/2023	Servicios		13.441,89
+Santa Marta de Tormes	9	2559/2023	Servicios		11.100,00
+Santa Marta de Tormes	10	556/2023	Servicios		11.100,00
+Santa Marta de Tormes	11	371/2023	Servicios		10.648,00
+Santa Marta de Tormes	12	4382/2023	Servicios		9.872,39
+Santa Marta de Tormes	13	2238.1/2017	Servicios		9.225,00
+Santa Marta de Tormes	14	589/2023	Servicios		9.075,00
+Santa Marta de Tormes	15	1040.2/2027	Servicios		6.831,50
+Santa Marta de Tormes	16	1040.5/2017	Servicios		6.831,50
+Santa Marta de Tormes	17	4131/2022	Suministros		16.351,34
+Santa Marta de Tormes	18	666/2023	Suministros		13.796,42
+Santa Marta de Tormes	19	2021/2023	Suministros		11.977,76
+Santa Marta de Tormes	20	1408/2023	Suministros		9.888,12
+Villaquilambre	1	2023/14	Obras		15.579,00
+Villaquilambre	2	2023/16	Servicios		18.148,79
+Villaquilambre	3	2023/11	Servicios		15.849,79
+Villaquilambre	4	2023/1	Servicios		11.999,99
+Villaquilambre	5	2023/12	Servicios		11.679,53
+Villaquilambre	6	2023/5	Servicios		7.139,00
+Villaquilambre	7	2023/4	Servicios		6.050,00
+Villaquilambre	8	2023/13	Suministros		14.084,40
+Villaquilambre	9	2023/6	Suministros		11.253,00
+Villaquilambre	10	2023/8	Suministros		9.894,94
+Villaquilambre	11	2023/14	Suministros		8.709,22
+Villaquilambre	12	2023/15	Suministros		6.413,00
+Villaquilambre	13	2023/9	Suministros	15/09/2025	

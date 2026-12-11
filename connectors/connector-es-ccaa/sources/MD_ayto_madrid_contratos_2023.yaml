@@ -1,0 +1,35 @@
+source_id: md_ayto_madrid_contratos_2023
+region: MD
+name: "Ayuntamiento de Madrid (municipal, no Comunidad de Madrid) — Actividad contractual 2023 (Registro de Contratos)"
+publisher: "Ayuntamiento de Madrid (datos.madrid.es)"
+landing_url: "https://datos.madrid.es/dataset/216876-0-contratos-actividad"
+licence: "CC BY 4.0 (license_id 'cc-by', 'Creative Commons Attribution 4.0 International (CC BY 4.0)') — https://creativecommons.org/licenses/by/4.0/legalcode.es — leída en la API CKAN oficial del dataset (https://datos.madrid.es/api/3/action/package_show?id=216876-0-contratos-actividad) y en la ficha https://datos.madrid.es/dataset/216876-0-contratos-actividad"
+licence_class: CC-BY-4.0
+attribution: "Ayuntamiento de Madrid — Portal de datos abiertos (datos.madrid.es). Actividad contractual 2023. CC BY 4.0."
+publication_candidate: AUTORIZADO
+notes: "Complemento de md_ayto_madrid_contratos (mismo esquema) para el fichero 2023, que lleva 3 filas de título antes de la cabecera (skip_rows 3). Municipal (Ayuntamiento de Madrid), no Comunidad de Madrid."
+download:
+  kind: urls
+  items:
+    - {url: "https://datos.madrid.es/dataset/216876-0-contratos-actividad/resource/216876-1-contratos-actividad-csv/download/216876-1-contratos-actividad-csv.csv", period: "2023", filename: "md_ayto_madrid_contratos_2023_2023.csv"}
+parse:
+  format: csv
+  csv: {delimiter: ";", skip_rows: 3}
+amount_semantics: con_iva
+budget_semantics: con_iva
+mapping:
+  record_id: "N. DE REGISTRO DE CONTRATO"
+  file_number: "N. DE EXPEDIENTE"
+  title: "OBJETO DEL CONTRATO"
+  body_name: "CENTRO - SECCION"
+  contract_type: "TIPO DE CONTRATO"
+  procedure: "PROCEDIMIENTO DE ADJUDICACION"
+  n_tenders: "N. DE LICITADORES"
+  estimated_value: "VALOR ESTIMADO"
+  award_amount_tax_incl: "IMPORTE ADJUDICACION IVA INC."
+  award_date: {col: "FECHA DE ADJUDICACION", formats: ["%d/%m/%y", "%d/%m/%Y"]}
+  formalization_date: {col: "FECHA DE FORMALIZACION", formats: ["%d/%m/%y", "%d/%m/%Y"]}
+  publication_date: {col: "FECHA DE INSCRIPCION", formats: ["%d/%m/%y", "%d/%m/%Y"]}
+  supplier_tax_id: {col: "ADJUDICATARIO", split_regex: "^\\(([^)]+)\\)", group: 1}
+  supplier_name: {col: "ADJUDICATARIO", split_regex: "^\\([^)]*\\)\\s*(.*?)(?:\\s+PYME:.*)?$", group: 1}
+process_key: [record_id]

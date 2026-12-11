@@ -1,0 +1,79 @@
+{
+  "code": "CN",
+  "name": "Canarias",
+  "sources": [
+    {
+      "name": "Contratos adjudicados y formalizados del Gobierno de Canarias (desde 01/01/2020)",
+      "landing_url": "https://datos.canarias.es/catalogos/general/dataset/contratos-adjudicados-y-formalizados-del-gobierno-de-canarias",
+      "publisher": "Gobierno de Canarias - Consejería de Hacienda y Relaciones con la UE",
+      "covers": [
+        "adjudicaciones",
+        "formalizados",
+        "menores"
+      ],
+      "years": "2020 - actualidad (modificado 2026-12-01)",
+      "format": "CSV (;) ~58,7 MB + diccionario de datos CSV",
+      "access_url": "https://datos.canarias.es/catalogos/general/dataset/c915a5c5-a0da-4e3d-8a97-039f46add0ac/resource/96154b4a-5212-46c7-8bd9-36599a8165b9/download/contratos_desde_01_01_2020.csv",
+      "api": true,
+      "licence": "Aviso Legal del Gobierno de Canarias (campo CKAN gobcan-aviso-legal); por defecto CC BY 4.0 segun aviso legal",
+      "licence_url": "https://datos.canarias.es/portal/aviso-legal-y-condiciones-de-uso",
+      "licence_class": "CC BY 4.0 (por defecto, via aviso legal)",
+      "update_frequency": "Mensual",
+      "fields": [
+        "objeto_contrato",
+        "entidad_adjudicadora",
+        "procedimiento_contratacion",
+        "tramitacion_tipo",
+        "lote",
+        "adjudicacion_fecha",
+        "adjudicataria_nif",
+        "importe_ofertado",
+        "expediente_numero",
+        "licitacion_enlace",
+        "licitacion_estado",
+        "clasificacion_cpv",
+        "contrato_tipo",
+        "publicacion_fecha",
+        "publicacion_medio",
+        "licitacion_resultado",
+        "pliego_enlace",
+        "perfil_contratante_enlace",
+        "financiacion_europea",
+        "fuente_financiacion_id",
+        "fuente_financiacion",
+        "localizador_programa_ue",
+        "formula_revision_precios"
+      ],
+      "personal_data_risk": "Medio: adjudicataria_nif incluye NIF de personas fisicas en contratos menores (ej. NIF tipo 43667730E); no hay nombre, pero el NIF es dato personal. Valorar seudonimizar/omitir NIF de persona fisica.",
+      "verified": true
+    },
+    {
+      "name": "Contratos adjudicados y formalizados del Gobierno de Canarias. 2019",
+      "landing_url": "https://datos.canarias.es/catalogos/general/dataset/contratos-adjudicados-y-formalizados-del-gobierno-de-canarias-2019",
+      "publisher": "Gobierno de Canarias",
+      "covers": [
+        "adjudicaciones",
+        "formalizados"
+      ],
+      "years": "2019",
+      "format": "CSV (no verificado)",
+      "access_url": "https://datos.canarias.es/catalogos/general/dataset/contratos-adjudicados-y-formalizados-del-gobierno-de-canarias-2019",
+      "api": true,
+      "licence": "gobcan-aviso-legal",
+      "licence_url": "https://datos.canarias.es/portal/aviso-legal-y-condiciones-de-uso",
+      "licence_class": "CC BY 4.0 (por defecto, via aviso legal)",
+      "update_frequency": "cerrado (no verificado)",
+      "fields": [],
+      "personal_data_risk": "Medio (igual que el dataset principal)",
+      "verified": false
+    }
+  ],
+  "own_platform": "No: usa PLACSP (perfil de contratante en contrataciondelestado.es, sindicacion /sindicacion/Canarias/...)",
+  "aggregated_in_placsp": "si",
+  "recommended_source": "datos.canarias.es - Contratos adjudicados y formalizados del Gobierno de Canarias (CKAN API)",
+  "blockers": [
+    "Discrepancia de licencia: la ficha de datos.gob.es de la iniciativa indica CC0 1.0, el campo licencia del dataset apunta al Aviso Legal y este fija CC BY 4.0 por defecto. Pedir confirmacion escrita o citar el aviso legal.",
+    "Solo Gobierno de Canarias y su sector publico: no incluye cabildos ni ayuntamientos canarios.",
+    "No incluye importes de adjudicacion ni adjudicatario nombre (solo NIF e importe ofertado/en pliegos): campo 'importe_ofertado' ambiguo."
+  ]
+}

@@ -1,0 +1,2 @@
+Paso 0: 73707/73707 coinciden; discrepancias {}
+variantes 96 | objetivos 1747 | con candidatos 1680

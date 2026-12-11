@@ -1,0 +1,180 @@
+# Índice de Riesgo en la Contratación (IRC) — metodología versionada.
+# El IRC mide CONCENTRACIÓN DE SEÑALES ESTADÍSTICAS observables en un procedimiento. NO es una probabilidad de corrupción,
+# fraude ni ilegalidad, y no sustituye una investigación, una auditoría ni una resolución judicial.
+methodology_version: "irc-0.3.0-experimental"
+status: EXPERIMENTAL            # no publicable hasta superar la validación metodológica y jurídica (ver docs/risk)
+unit: procedimiento             # nunca empresas, organismos, administraciones ni personas
+competitive_procedure_codes: ["1", "2", "4", "5", "8", "9", "10", "13"]   # CODICE SyndicationTenderingProcessCode
+non_competitive_negotiated_code: "3"                                          # Negociado sin publicidad
+plausible_years: [2012, 2026]
+# Comparabilidad: un 'órgano' con más procesos al año que este límite agrupa en la fuente muchas unidades de contratación
+# (caso detectado: Servicio Andaluz de Salud en los contratos menores de la Junta, 22.000–99.000 procesos/año). Los indicadores que
+# comparan 'el mismo órgano' (R002, R003, R006, R009, R010) no son evaluables para él.
+max_body_processes_per_year: 10000
+# v0.3: reglas de calidad de fechas y de comparabilidad (validación con datos de todas las comunidades)
+placeholder_date: {min_processes: 200, daily_mean_multiple: 50}   # fecha de relleno -> no plausible
+batch_dating: {min_same_day: 10, min_share: 0.5}                 # órgano-año con fechas por lotes -> R006 no evaluable
+min_bodies_per_source_r010: 5                                    # fuente con órgano agregado -> R010 no evaluable
+changelog:
+  - {version: "irc-0.3.0-experimental", date: "2026-12-08", changes: "Ámbito ampliado a todas las comunidades (vistas vigentes lp_rel: Andalucía, fuentes autonómicas y PLACSP nacional). Las comparaciones siguen dentro de la misma fuente. Normalización de los literales de procedimiento autonómicos (castellano y catalán) a CODICE; literales ambiguos (p. ej. «negociado» sin más, «otros», «emergencia») quedan sin código y los indicadores que dependen del procedimiento no se evalúan. Contrato menor: literal explícito o, si no lo hay, la marca del conjunto de menores de la fuente; un literal no menor prevalece sobre esa marca. Validación con datos reales de todas las comunidades y correcciones: (1) R001 evaluaba procesos sin procedimiento (comparación con NULL): ahora no evaluable; (2) fechas de relleno (≥ 200 procesos y > 50 veces la media diaria de la fuente; p. ej. 06/01/2024 en Asturias, 30/12 en los menores de La Rioja) se tratan como no plausibles; (3) R006 no evaluable en órgano-año con fechas por lotes (≥ 50 % de procesos en días con ≥ 10); (4) R010 no evaluable en fuentes con menos de 5 órganos (p. ej. Melilla publica la ciudad como un único órgano)."}
+  - {version: "irc-0.2.0-experimental", date: "2026-12-08", changes: "Validación con datos reales (v0.1): R009 se activaba en el 64 % y R010 en el 49 % de los contratos menores de la Junta, y R006 en el 14 % de las licitaciones de la Junta. Causas: un órgano agregado (SAS) en la fuente, fechas de anuncio usadas como eventos y dependencia medida en una sola fuente. Cambios: regla de órgano agregado; R006 solo con fechas de adjudicación o formalización; R010 con el total del proveedor en todas las fuentes."}
+  - {version: "irc-0.1.0-experimental", date: "2026-12-08", changes: "Primera definición. Corrección de R008 (mínimo absoluto 0,25) tras las pruebas sintéticas."}
+
+# Umbrales de contrato menor (importe sin IVA), según la fecha de referencia del expediente.
+minor_thresholds:
+  - {from: "2018-03-09", to: null, legal_basis: "Ley 9/2017 (LCSP), art. 118.1", obras: 40000, servicios: 15000, suministros: 15000}
+  - {from: "2011-12-16", to: "2018-03-08", legal_basis: "RDLeg 3/2011 (TRLCSP), art. 138.3", obras: 50000, servicios: 18000, suministros: 18000}
+
+indicators:
+  R001:
+    name: Licitador único
+    status: implementado
+    family: competencia
+    hypothesis: "Una sola oferta en un procedimiento abierto a la competencia puede indicar barreras de entrada, pliegos restrictivos o escasa publicidad efectiva."
+    definition: "El procedimiento competitivo tiene al menos un resultado adjudicado con exactamente una oferta recibida."
+    formula: "activado si ∃ resultado adjudicado con ofertas_recibidas = 1. Intensidad = (lotes con 1 oferta / lotes adjudicados) × (1 − tasa de oferta única del grupo comparable)."
+    variables: [procedure_code, received_tender_quantity, result_kind]
+    reference_period: "año de referencia del procedimiento"
+    comparison_group: "misma fuente × tipo de contrato × procedimiento × año"
+    activation_threshold: "ofertas_recibidas = 1"
+    justification: "Indicador estándar en la literatura de integridad de la contratación (oferta única en procedimientos competitivos). La intensidad se reduce cuando la oferta única es habitual en el grupo, para no penalizar mercados estrechos."
+    limitations: "No distingue causas legítimas (mercado de proveedor único, especificidad técnica). Requiere el nº de ofertas por resultado."
+    data_requirements: "nº de ofertas en todos los resultados adjudicados; procedimiento competitivo (no aplica a menores, negociado sin publicidad, derivados de acuerdo marco)."
+  R002:
+    name: Concentración de adjudicatarios
+    status: implementado
+    family: concentracion
+    hypothesis: "Una concentración muy alta de adjudicaciones en pocos proveedores dentro de un organismo y categoría puede reflejar una competencia limitada."
+    definition: "El adjudicatario es el principal proveedor de un grupo organismo × tipo × año cuya concentración (HHI por número de adjudicaciones) es alta."
+    formula: "HHI = Σ s_i², con s_i = adjudicaciones del proveedor i / adjudicaciones del grupo. Activado si HHI ≥ 0,25 y el adjudicatario es el de mayor cuota. Intensidad = (HHI − 0,25) / 0,75."
+    variables: [body_key, contract_type, year, supplier (NIF válido)]
+    reference_period: "año natural"
+    comparison_group: "mismo órgano de contratación × tipo de contrato × año (mínimo 20 adjudicaciones con proveedor identificado)"
+    activation_threshold: "HHI ≥ 0,25 (umbral convencional de mercado 'muy concentrado')"
+    justification: "El HHI es la medida estándar de concentración. Se calcula sobre NÚMERO de adjudicaciones, no importes, porque los importes agregados no están validados."
+    limitations: "Un mercado local pequeño o un servicio muy especializado pueden concentrarse legítimamente. Proveedores identificados solo por nombre quedan fuera."
+    data_requirements: "proveedor con NIF válido, órgano, tipo, fecha."
+  R003:
+    name: Repetición de adjudicatarios
+    status: implementado
+    family: concentracion
+    hypothesis: "La adjudicación recurrente al mismo proveedor por el mismo órgano y en el mismo tipo de contrato, con una frecuencia poco habitual, merece revisión."
+    definition: "Nº de adjudicaciones previas (365 días) del mismo órgano al mismo proveedor en el mismo tipo de contrato."
+    formula: "k = adjudicaciones previas en 365 días. Activado si k ≥ max(10, p99 de k en el grupo comparable). Intensidad = min(1, k / (2 × umbral))."
+    variables: [body_key, supplier (NIF válido), contract_type, reference_date]
+    reference_period: "365 días anteriores a la fecha de referencia"
+    comparison_group: "misma fuente × tipo de contrato × año"
+    activation_threshold: "k ≥ max(10, percentil 99 del grupo)"
+    justification: "Umbral relativo (p99) para adaptarse a cada mercado, con un mínimo absoluto para evitar señales con números pequeños."
+    limitations: "Contratos de suministro recurrente (p. ej. reposición) generan repetición legítima. Correlacionado con R002 y R010: en el índice se agrupan en una familia y cuenta solo el máximo."
+    data_requirements: "proveedor con NIF válido, órgano, fecha plausible."
+  R004:
+    name: Proximidad a umbrales
+    status: implementado
+    family: importe_umbral
+    hypothesis: "Importes justo por debajo del umbral del contrato menor pueden indicar ajuste del importe para evitar un procedimiento con más publicidad."
+    definition: "Contrato menor cuyo importe adjudicado sin IVA está en el 5 % inmediatamente inferior al umbral vigente en su fecha."
+    formula: "activado si 0,95·U ≤ importe < U, con U el umbral del contrato menor vigente en la fecha de referencia. Intensidad = (importe − 0,95·U) / (0,05·U)."
+    variables: [importe adjudicado sin IVA, contract_type, reference_date, amount_scope]
+    reference_period: "fecha de referencia del contrato"
+    comparison_group: "misma fuente × tipo × año: se informa la proporción en la banda [0,95U, U) frente a [0,85U, 0,90U) (ratio de acumulación)"
+    activation_threshold: "banda del 5 % bajo el umbral"
+    justification: "Umbrales legales por fecha (LCSP desde 09/03/2018; TRLCSP antes). La comparación con una banda inferior de igual anchura muestra si hay acumulación anómala en el grupo."
+    limitations: "Solo contratos menores de obras, servicios y suministros con importe individual fiable. No se evalúan los umbrales de procedimiento simplificado ni de regulación armonizada (tabla por fechas pendiente de verificar en el BOE)."
+    data_requirements: "importe individual con semántica 'resultado', tipo de contrato y fecha."
+  R005:
+    name: Modificaciones contractuales
+    status: no_implementado
+    family: modificaciones
+    hypothesis: "Modificaciones frecuentes o de gran magnitud respecto al precio original pueden indicar una licitación infravalorada."
+    definition: "Frecuencia e importe relativo de las modificaciones respecto al importe de adjudicación."
+    formula: "pendiente: (Σ importe modificaciones) / importe adjudicado; nº de modificaciones."
+    variables: [modificaciones (importe, fecha), importe adjudicado]
+    reference_period: "vida del contrato"
+    comparison_group: "tipo de contrato × tramo de importe × año"
+    activation_threshold: "pendiente de definir con datos"
+    justification: "—"
+    limitations: "Las fuentes publicadas (Junta) no informan de modificaciones. PLACSP solo publica anuncios de modificación (23.141) sin importes. La ausencia de anuncio no prueba la ausencia de modificación."
+    data_requirements: "importes de modificaciones: no disponibles. El Registro de Contratos y SiREC podrían aportarlos (autorización pendiente)."
+  R006:
+    name: Concentración temporal
+    status: implementado
+    family: temporal
+    hypothesis: "Muchas adjudicaciones de un órgano concentradas en una misma semana, muy por encima de su ritmo habitual, pueden reflejar urgencias o agotamiento de crédito que merecen revisión."
+    definition: "Semana con un nº de adjudicaciones del órgano muy superior a su media semanal del año."
+    formula: "Solo procesos cuya fecha de referencia es de adjudicación o formalización. n_sem = adjudicaciones del órgano en la semana ISO. λ = adjudicaciones del año / 52. Activado si n_sem ≥ 10 y n_sem ≥ 5·λ. Intensidad = min(1, (n_sem/λ − 5) / 15 + 0,25)."
+    variables: [body_key, reference_date]
+    reference_period: "semana ISO dentro del año"
+    comparison_group: "el propio órgano en el mismo año (estacionalidad propia)"
+    activation_threshold: "n_sem ≥ 10 y ≥ 5 veces la media semanal"
+    justification: "Compara al órgano consigo mismo, no con otros. El mínimo absoluto evita señales en órganos pequeños."
+    limitations: "Los cierres de ejercicio y la publicación por lotes de la fuente producen picos legítimos. Si la fecha de referencia es la de anuncio y no la de adjudicación, se indica."
+    data_requirements: "fecha de referencia plausible y órgano."
+  R007:
+    name: Variaciones de precios
+    status: no_implementado
+    family: precio
+    hypothesis: "Precios muy superiores a los de objetos comparables pueden indicar sobreprecio."
+    definition: "Comparación del importe con objetos suficientemente similares (características, unidades, periodo, contexto)."
+    formula: "pendiente"
+    variables: [objeto normalizado, unidades, cantidades, importe]
+    reference_period: "—"
+    comparison_group: "objetos equivalentes"
+    activation_threshold: "pendiente"
+    justification: "—"
+    limitations: "Las fuentes no informan de cantidades ni unidades. El título no basta para garantizar la comparabilidad, y los importes agregados no están validados. Implementarlo ahora produciría comparaciones injustas."
+    data_requirements: "cantidades, unidades, CPV a 8 dígitos y pliegos: no disponibles de forma estructurada."
+  R008:
+    name: Distribución por procedimiento
+    status: implementado
+    family: competencia
+    hypothesis: "Un uso del procedimiento negociado sin publicidad muy superior al de órganos comparables merece revisión."
+    definition: "Procedimiento negociado sin publicidad de un órgano cuya proporción anual de este procedimiento está en el 10 % superior de los órganos comparables."
+    formula: "s = procesos NSP / procesos no menores del órgano en el año. Activado si el proceso es NSP, el órgano tiene ≥ 10 procesos no menores y s ≥ max(p90 del grupo; 0,25). Intensidad = rango percentil de s."
+    variables: [procedure_code, body_key, year]
+    reference_period: "año"
+    comparison_group: "órganos de la misma fuente y año con ≥ 10 procesos no menores"
+    activation_threshold: "s ≥ max(percentil 90; 0,25)"
+    justification: "Comparación con pares para no confundir el uso legítimo (urgencias, exclusividad) con patrones atípicos. Mínimo absoluto de 0,25: cuando casi ningún par usa el procedimiento, el percentil 90 cae a valores mínimos y un uso aislado activaría la señal (detectado en las pruebas sintéticas)."
+    limitations: "Los pares pueden no ser homogéneos (mezcla de entidades de distinta naturaleza). No evalúa contratos menores."
+    data_requirements: "procedimiento y órgano."
+  R009:
+    name: Fragmentación potencial
+    status: implementado
+    family: importe_umbral
+    hypothesis: "Varios contratos menores del mismo órgano al mismo proveedor, de objeto parecido y cercanos en el tiempo, cuya suma supera el umbral, pueden estar relacionados."
+    definition: "Contrato menor con al menos otros 2 contratos menores del mismo órgano, proveedor y tipo en ±45 días, con objeto similar, y cuya suma supera el umbral vigente."
+    formula: "Activado si |grupo| ≥ 3 y Σ importes del grupo ≥ U, con cada importe < U. Similitud de objeto: trigramas ≥ 0,4. Intensidad = min(1, Σ importes / (2·U))."
+    variables: [body_key, supplier (NIF válido), contract_type, reference_date, título, importe]
+    reference_period: "±45 días"
+    comparison_group: "contratos menores del mismo órgano y proveedor"
+    activation_threshold: "≥ 3 contratos relacionados y suma ≥ umbral"
+    justification: "Operativiza el patrón descrito por los órganos de control (contratos menores sucesivos con el mismo objeto). Es una señal de relación potencial, NO una afirmación de fraccionamiento ilegal, que requiere analizar la unidad funcional del objeto."
+    limitations: "La similitud de títulos no prueba la unidad del objeto. Las compras recurrentes legítimas (consumibles) se activarán."
+    data_requirements: "importe individual fiable, proveedor con NIF válido, título, fecha."
+  R010:
+    name: Dependencia del proveedor
+    status: implementado
+    family: concentracion
+    hypothesis: "Un proveedor que obtiene casi todos sus contratos de un único órgano presenta una relación de dependencia que puede merecer revisión."
+    definition: "Proporción de las adjudicaciones del proveedor en el año que proceden de este órgano."
+    formula: "d = adjudicaciones del proveedor por este órgano / adjudicaciones del proveedor en el año (todas las fuentes, por NIF). Activado si el proveedor tiene ≥ 10 adjudicaciones en el año y d ≥ max(0,8; p90 del grupo). Intensidad = d."
+    variables: [supplier (NIF válido), body_key, year]
+    reference_period: "año"
+    comparison_group: "proveedores con ≥ 10 adjudicaciones en el año (todas las fuentes)"
+    activation_threshold: "d ≥ max(0,8; percentil 90)"
+    justification: "Mide la dependencia desde el lado del proveedor (complementa R002, que la mide desde el órgano). Solo con proveedores identificados por NIF válido."
+    limitations: "Las empresas locales o especializadas dependen legítimamente de un comprador. La cobertura parcial de fuentes (solo una fuente) sobrestima la dependencia."
+    data_requirements: "proveedor con NIF válido y órgano."
+
+# Índice compuesto experimental
+composite:
+  families: {competencia: [R001, R008], concentracion: [R002, R003, R010], importe_umbral: [R004, R009], temporal: [R006],
+             modificaciones: [R005], precio: [R007]}
+  family_aggregation: max       # señales correlacionadas de una misma familia no se suman: cuenta la más intensa
+  weights: equal                # pesos iguales por familia: no hay evidencia empírica para ponderar distinto
+  weights_justification: "Sin un conjunto de casos validados no hay base para estimar pesos. La ponderación igual es la opción por defecto documentada en la guía OCDE/JRC de indicadores compuestos y se revisará con validación externa."
+  score: "IRC = 100 × Σ puntuación_familia / nº de familias evaluables"
+  min_evaluable_families: 2     # con menos: "Índice no calculable: información insuficiente"
+  missing_is_not_zero: true
+  correlation_check: "phi de Pearson entre activaciones (sobre procesos donde ambos indicadores son evaluables); |phi| > 0,7 entre familias distintas bloquea la publicación del índice hasta revisar"

@@ -1,0 +1,87 @@
+cadena	codigo	ayuntamiento	clase	n_cand	process_id	source	folder_id	fecha_db	amt_sin_iva	pagado	ev_codigo	ev_importe	ev_objeto	ev_fecha	ev_nif	is_deleted
+ARA-1	MEN/SUMIN/2023000016	Aranda de Duero	exacta	1	placsp_menores:78e1cb6628274d28	placsp_menores	MEN/SUMIN/2023000016	2023-08-22	4996.00	6045.16	True	True	True	True	False	f
+ARA-1	MEN/SUMIN/2023000022	Aranda de Duero	exacta	1	placsp_menores:deeb86cce9ca5891	placsp_menores	MEN/SUMIN/2023000022	2023-08-22	11634.00	14077.14	True	True	True	True	False	f
+ARR-1	CM231030	Arroyo de la Encomienda	no_localizada	0												
+ARR-1	CM2311291	Arroyo de la Encomienda	no_localizada	0												
+ARR-2	CM2305165	Arroyo de la Encomienda	posible	1	placsp_licitaciones:be7e6d69bc13296a	placsp_licitaciones	2023/3842 (PASS)	2023-12-05	15000.00	18150.00	False	True	True	False	False	f
+ARR-2	CM23062117	Arroyo de la Encomienda	no_localizada	0												
+ARR-2	CM2311292	Arroyo de la Encomienda	ambigua	2	placsp_licitaciones:6d6d6e785a18d4ae	placsp_licitaciones	2022/6199 (PASS)	2023-02-15	6276.67	7594.77	False	True	True	False	False	f
+ARR-2	CM2311292	Arroyo de la Encomienda	ambigua	2	placsp_licitaciones:be7e6d69bc13296a	placsp_licitaciones	2023/3842 (PASS)	2023-12-05	15000.00	18150.00	False	False	True	True	False	f
+ARR-2	CM230724	Arroyo de la Encomienda	no_localizada	0												
+BEJ-1	309/2023	Béjar	exacta	1	placsp_menores:1433e16529f5dcd5	placsp_menores	309/2023	2023-01-26	14700.00	17787.00	True	False	True		False	f
+BEJ-1	1746/2023	Béjar	exacta	1	placsp_menores:9ddac7fc6c3a1af0	placsp_menores	1746/2023	2023-05-04	14450.50	17485.10	True	False	True		False	f
+BEJ-2	691/2023	Béjar	exacta	1	placsp_menores:0c2f6c7cfe36d303	placsp_menores	691/2023	2023-03-01	9719.47	11760.56	True	False	True		False	f
+BEJ-2	690/2023	Béjar	exacta	1	placsp_menores:fe3bedb1968f5926	placsp_menores	690/2023	2023-03-01	181.70	219.86	True	False	True		False	f
+BEJ-2	1909/2023	Béjar	exacta	1	placsp_menores:430e81f28e67fa9b	placsp_menores	1909/2023	2023-05-10	2689.20	3254.68	True	False	True		False	f
+BEJ-2	1908/2023	Béjar	exacta	1	placsp_menores:ef408748f4db767d	placsp_menores	1908/2023	2023-05-10	4050.60	4901.23	True	False	True		False	f
+BEJ-2	2387/2023	Béjar	exacta	1	placsp_menores:294c07aa17b419b5	placsp_menores	2387/2023	2023-06-16	511.65	619.10	True	False	True		False	f
+BEJ-2	3606/2023	Béjar	exacta	1	placsp_menores:0c2967f65d37929e	placsp_menores	3606/2023	2023-10-24	4356.23	5271.04	True	False	True		False	f
+BEJ-2	3607/2023	Béjar	exacta	1	placsp_menores:83d6f17de5a171b6	placsp_menores	3607/2023	2023-10-24	7927.44	9592.20	True	False	True		False	f
+BEJ-3	1060/2022	Béjar	exacta	1	placsp_menores:b74fd58162982273	placsp_menores	1060/2022	2023-01-17	8950.00	10829.50	True	True	True		False	f
+BEJ-3	1060/2023	Béjar	exacta	1	placsp_menores:cea838cf76a198d6	placsp_menores	1060/2023	2023-01-17	8950.00	10829.50	True	True	True	True	False	f
+BEJ-4	114/2023	Béjar	exacta	1	placsp_menores:2a16cafb4ac0b21b	placsp_menores	114/2023	2023-03-29	8600.80	10406.97	True	True	True		False	f
+BEJ-4	1142/2023	Béjar	exacta	1	placsp_menores:a5e368f24ddb2643	placsp_menores	1142/2023	2023-03-29	8600.80	10406.97	True	True	True	True	False	f
+BEJ-5	1119/2023	Béjar	exacta	1	placsp_menores:729f4576248cc3a4	placsp_menores	1119/2023	2023-03-29	14950.91	18090.60	True	False	True		False	f
+BEJ-5	1118/2023	Béjar	exacta	1	placsp_menores:9c655b915ac9c749	placsp_menores	1118/2023	2023-03-29	14900.00	18029.00	True	False	True		False	f
+BAN-1	212/2023	La Bañeza	exacta	1	placsp_menores:99fc38665bbb7033	placsp_menores	212/2023	2023-01-31	14996.88	18146.22	True	True	True	True	False	f
+BAN-1	1025/2023	La Bañeza	exacta	1	placsp_menores:5f9f20ac4d9f4923	placsp_menores	1025/2023	2023-04-26	14996.88	18146.22	True	True	True	True	False	f
+BAN-1	1026/2023	La Bañeza	exacta	1	placsp_menores:0db08c86498f81b4	placsp_menores	1026/2023	2023-04-26	14996.88	18146.23	True	True	True	True	False	f
+LAG-1	157161	Laguna de Duero	exacta	1	placsp_menores:ae7f6f8eed75b4a6	placsp_menores	157161	2023-11-15	14930.73	18066.18	True	True	True		False	f
+LAG-1	157155	Laguna de Duero	exacta	1	placsp_menores:5981bad5022263a9	placsp_menores	157155	2023-11-14	14975.18	18119.97	True	True	True		False	f
+MIR-1	2023/00004683L	Miranda de Ebro	exacta	1	placsp_menores:6ff9d30da75aee87	placsp_menores	2023/00004683L	2023-06-15	6797.35	8224.79	True	True	True		False	f
+MIR-1	2023/00005724W	Miranda de Ebro	exacta	1	placsp_menores:bef81f3e7050570c	placsp_menores	2023/00005724W	2023-08-09	14992.60	18141.05	True	True	True		False	f
+MIR-2	2023/00002567L	Miranda de Ebro	exacta	1	placsp_menores:5de735a9744a1ab1	placsp_menores	2023/00002567L	2023-05-23	9000.00	10890.00	True	False	True		False	f
+MIR-2	2023/00002593E	Miranda de Ebro	exacta	1	placsp_menores:4b50231155c7072a	placsp_menores	2023/00002593E	2023-05-23	10000.00	12100.00	True	False	True		False	f
+PON-1	INT22/2023/1317	Ponferrada	no_localizada	0												
+PON-1	INT22/2023/1318	Ponferrada	no_localizada	0												
+PON-2	INT22/2023/1703	Ponferrada	no_localizada	0												
+PON-2	INT22/2023/1762	Ponferrada	no_localizada	0												
+PON-2	INT22/2023/1720	Ponferrada	no_localizada	0												
+PON-2	INT22/2023/1721	Ponferrada	ambigua	2	placsp_licitaciones:8176b6d27aa40960	placsp_licitaciones	2023/0048	2023-08-23	79335.00	95995.35	False	False	True	True	False	f
+PON-2	INT22/2023/1721	Ponferrada	ambigua	2	placsp_licitaciones:aa5934e467df9917	placsp_licitaciones	2023/0033	2023-07-13			False	False	True	True	False	f
+PON-2	INT22/2023/1700	Ponferrada	no_localizada	0												
+PON-2	INT22/2023/1696	Ponferrada	no_localizada	0												
+PON-2	INT22/2023/1704	Ponferrada	no_localizada	0												
+PON-2	INT22/2023/1687	Ponferrada	no_localizada	0												
+PON-2	INT22/2023/1694	Ponferrada	ambigua	7	placsp_licitaciones:0f062e75c6e3cb30	placsp_licitaciones	2023/0014	2023-08-16	38017.00	46000.57	False	False	True	True	False	f
+PON-2	INT22/2023/1694	Ponferrada	ambigua	7	placsp_licitaciones:5a0172f1f1d2c18d	placsp_licitaciones	2023/0046	2023-08-17	4952.35	5992.34	False	False	True	True	False	f
+PON-2	INT22/2023/1694	Ponferrada	ambigua	7	placsp_licitaciones:5ae0c5398762122e	placsp_licitaciones	2023/0045	2023-08-04	31727.00	38389.67	False	False	True	True	False	f
+PON-2	INT22/2023/1694	Ponferrada	ambigua	7	placsp_licitaciones:6b39f8838c76e937	placsp_licitaciones	2023/0043	2023-08-04	29171.90	35298.00	False	False	True	True	False	f
+PON-2	INT22/2023/1694	Ponferrada	ambigua	7	placsp_licitaciones:8176b6d27aa40960	placsp_licitaciones	2023/0048	2023-08-23	79335.00	95995.35	False	False	True	True	False	f
+PON-2	INT22/2023/1694	Ponferrada	ambigua	7	placsp_licitaciones:b2e6a6161ffb7d17	placsp_licitaciones	2023/0019	2023-07-26	11570.25	14000.00	False	False	True	True	False	f
+PON-2	INT22/2023/1694	Ponferrada	ambigua	7	placsp_licitaciones:c9655043eae1a861	placsp_licitaciones	2023/0042	2023-08-16	2622.32	3173.00	False	False	True	True	False	f
+PON-2	INT22/2023/1685	Ponferrada	no_localizada	0												
+PON-2	INT22/2023/1787	Ponferrada	no_localizada	0												
+PON-2	INT22/2023/1788	Ponferrada	posible	1	placsp_licitaciones:aa5934e467df9917	placsp_licitaciones	2023/0033	2023-07-13			False	False	True	True	False	f
+PON-2	INT22/2023/1857	Ponferrada	ambigua	3	placsp_licitaciones:57c91766ad8c5c9a	placsp_licitaciones	2023/0044	2023-08-16	42731.10	51704.13	False	False	True	True	False	f
+PON-2	INT22/2023/1857	Ponferrada	ambigua	3	placsp_licitaciones:5c5cffdc1579a6ca	placsp_licitaciones	2023/0032	2023-08-30	23295.00	28186.95	False	False	True	True	False	f
+PON-2	INT22/2023/1857	Ponferrada	ambigua	3	placsp_licitaciones:8176b6d27aa40960	placsp_licitaciones	2023/0048	2023-08-23	79335.00	95995.35	False	False	True	True	False	f
+PON-2	INT22/2023/1697	Ponferrada	no_localizada	0												
+SMT-1	4374/2022	Santa Marta de Tormes	exacta	1	placsp_menores:5efd9fe5d0cc2243	placsp_menores	4374/2022	2022-12-20	1265.00	1530.65	True	True	True		False	f
+SMT-1	147/2023	Santa Marta de Tormes	exacta	1	placsp_menores:1864cce2578e4564	placsp_menores	147/2023	2023-01-27	1380.00	1669.80	True	True	True		False	f
+SMT-1	887/2023	Santa Marta de Tormes	exacta	1	placsp_menores:77edff6bee8780a6	placsp_menores	887/2023	2023-03-08	1012.00	1224.52	True	True	True		False	f
+SMT-1	892/2023	Santa Marta de Tormes	exacta	1	placsp_menores:6c864488444f266f	placsp_menores	892/2023	2023-03-23	965.00	1167.65	True	True	True		False	f
+SMT-1	1706/2023	Santa Marta de Tormes	exacta	1	placsp_menores:0a56ee0e6273534e	placsp_menores	1706/2023	2023-05-05	1454.00	1759.34	True	True	True		False	f
+SMT-1	2336/2023	Santa Marta de Tormes	exacta	1	placsp_menores:52dfda4141a81c32	placsp_menores	2336/2023	2023-06-23	2143.75	2593.94	True	True	True		False	f
+SMT-1	2564/2023	Santa Marta de Tormes	exacta	1	placsp_menores:45a2f572c24d4220	placsp_menores	2564/2023	2023-07-06	3072.80	3718.09	True	True	True		False	f
+SMT-1	3377/2023	Santa Marta de Tormes	exacta	1	placsp_menores:7c3feea88a853249	placsp_menores	3377/2023	2023-09-14	2365.00	2861.65	True	True	True		False	f
+SMT-1	3837/2023	Santa Marta de Tormes	exacta	1	placsp_menores:96308a568fb9ce32	placsp_menores	3837/2023	2023-10-24	2719.75	3290.90	True	True	True		False	f
+SMT-2	4317/2022	Santa Marta de Tormes	exacta	1	placsp_menores:9bd61e3e576006a4	placsp_menores	4317/2022	2022-12-21	2100.00	2541.00	True	True	True		False	f
+SMT-2	501/2023	Santa Marta de Tormes	exacta	1	placsp_menores:c5c8cb892e61e2a5	placsp_menores	501/2023	2023-02-13	2800.00	3388.00	True	True	True		False	f
+SMT-2	2560/2023	Santa Marta de Tormes	exacta	1	placsp_menores:c8742e981a3bbcbf	placsp_menores	2560/2023	2023-07-06	1000.00	1210.00	True	True	True		False	f
+SMT-2	3778/2023	Santa Marta de Tormes	exacta	1	placsp_menores:ad02c1c23a03575f	placsp_menores	3778/2023	2023-10-27	13049.71	15790.15	True	True	True		False	f
+SMT-3	420.9/2023	Santa Marta de Tormes	posible	1	placsp_menores:e86ef7ba5f126b85	placsp_menores	1542/2022	2022-05-18	2110.51	2553.72	False	True	True		False	f
+SMT-3	599.12/2023	Santa Marta de Tormes	ambigua	2	placsp_menores:9921f340e7c9a58c	placsp_menores	296/2023	2023-01-26	2100.00	2541.00	False	True	True		False	f
+SMT-3	599.12/2023	Santa Marta de Tormes	ambigua	2	placsp_menores:e86ef7ba5f126b85	placsp_menores	1542/2022	2022-05-18	2110.51	2553.72	False	True	True		False	f
+SMT-3	1450.9/2023	Santa Marta de Tormes	ambigua	2	placsp_menores:72923d2bf09c0369	placsp_menores	850/2024	2024-02-28	2300.00	2783.00	False	True	True		False	f
+SMT-3	1450.9/2023	Santa Marta de Tormes	ambigua	2	placsp_menores:e86ef7ba5f126b85	placsp_menores	1542/2022	2022-05-18	2110.51	2553.72	False	True	True		False	f
+SMT-3	1450.10/2023	Santa Marta de Tormes	posible	1	placsp_menores:e86ef7ba5f126b85	placsp_menores	1542/2022	2022-05-18	2110.51	2553.72	False	True	True		False	f
+SMT-3	2489.1/2023	Santa Marta de Tormes	posible	1	placsp_menores:e86ef7ba5f126b85	placsp_menores	1542/2022	2022-05-18	2110.51	2553.72	False	True	True		False	f
+SMT-3	1955.4/2023	Santa Marta de Tormes	posible	1	placsp_menores:e86ef7ba5f126b85	placsp_menores	1542/2022	2022-05-18	2110.51	2553.72	False	True	True		False	f
+SMT-3	2781.12/2023	Santa Marta de Tormes	ambigua	2	placsp_menores:d4813d309c34f00b	placsp_menores	2577/2024	2024-06-26	2770.00	2770.00	False	True	True		False	f
+SMT-3	2781.12/2023	Santa Marta de Tormes	ambigua	2	placsp_menores:e86ef7ba5f126b85	placsp_menores	1542/2022	2022-05-18	2110.51	2553.72	False	True	True		False	f
+SMT-3	2796.22/2023	Santa Marta de Tormes	posible	1	placsp_menores:e86ef7ba5f126b85	placsp_menores	1542/2022	2022-05-18	2110.51	2553.72	False	True	True		False	f
+SMT-3	3556.1/2023	Santa Marta de Tormes	posible	1	placsp_menores:e86ef7ba5f126b85	placsp_menores	1542/2022	2022-05-18	2110.51	2553.72	False	True	True		False	f
+SMT-3	3914.1/2023	Santa Marta de Tormes	posible	1	placsp_menores:e86ef7ba5f126b85	placsp_menores	1542/2022	2022-05-18	2110.51	2553.72	False	True	True		False	f
+SMT-3	4307.8/2023	Santa Marta de Tormes	posible	1	placsp_menores:e86ef7ba5f126b85	placsp_menores	1542/2022	2022-05-18	2110.51	2553.72	False	True	True		False	f
+SMT-3	4489.22/2023	Santa Marta de Tormes	posible	1	placsp_menores:e86ef7ba5f126b85	placsp_menores	1542/2022	2022-05-18	2110.51	2553.72	False	True	True		False	f

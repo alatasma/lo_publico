@@ -1,0 +1,9688 @@
+[
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:5f77f225b54f7d5b",
+"placsp_licitaciones:0faa68badaad7354",
+"placsp_licitaciones:d6b195260b7cc561",
+"placsp_licitaciones:aed6ffeb2f8f7ebe",
+"placsp_licitaciones:0f5397853485b009"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c4eaf75e2f9bd590",
+"placsp_licitaciones:46575f2ea4c1bfd2",
+"placsp_licitaciones:3c123082c3450bb6",
+"placsp_licitaciones:4d392c03fb748631",
+"placsp_licitaciones:02ff81845d8001fc"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:fd47de3be87f1a7c"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 1,
+"found": 3,
+"ids": [
+"placsp_licitaciones:ce4099379fa666db",
+"placsp_licitaciones:8da15ec3758cc7d2",
+"placsp_licitaciones:755bf2dbcc5ee219"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:6804794bfc478bc4",
+"placsp_licitaciones:3b22cd4eba06c4ea",
+"placsp_licitaciones:ce9e88723e033d39",
+"placsp_licitaciones:378b11c4966c0188",
+"placsp_licitaciones:09c9ae29face2927"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:07c6809d036e5e43"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:185c1d766da79da3",
+"placsp_licitaciones:676535575e2ecd29",
+"placsp_licitaciones:24808c1212677b52",
+"placsp_licitaciones:bb81300250e927c3",
+"placsp_licitaciones:d695863b13e17828"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c4eaf75e2f9bd590",
+"placsp_licitaciones:46575f2ea4c1bfd2",
+"placsp_licitaciones:3c123082c3450bb6",
+"placsp_licitaciones:4d392c03fb748631",
+"placsp_licitaciones:02ff81845d8001fc"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:da9d0238f67ff0ad"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": null,
+"found": 2,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0214060953c5ad40",
+"placsp_licitaciones:e4a5e66e88704141",
+"placsp_licitaciones:3da060cbec7b1797",
+"placsp_licitaciones:b73c079c5d0ca7d0",
+"placsp_licitaciones:205dcf92c7ef45d8"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:5e6b829e29a11579"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:5cf3aed9319deca5",
+"placsp_licitaciones:9c23746cb61c37d8",
+"placsp_licitaciones:3ade699b7d388b93"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:a161ac0bdc2d8932",
+"placsp_licitaciones:28a457ba3d9dda7c",
+"placsp_licitaciones:53edac112f9cf9c9",
+"placsp_licitaciones:30d5df46fdb90daa",
+"placsp_licitaciones:dafdf4aa0b78c3d4"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:0d3a29fcb7038224"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:399598a11dd35a67",
+"placsp_licitaciones:ab7f59e565df1ccc",
+"placsp_licitaciones:e9932e8635a8fbb8"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:64e5fb80730bb96c",
+"placsp_licitaciones:8b407143feb73a55",
+"placsp_licitaciones:6234149419d8b26f",
+"placsp_licitaciones:4b42cc792b7b6259",
+"placsp_licitaciones:09a55a87a507a24d"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:7335186e1a528cfe"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 3,
+"found": 5,
+"ids": [
+"placsp_licitaciones:fe09474eba0ca5e4",
+"placsp_licitaciones:c8111b67401abdd0",
+"placsp_licitaciones:3c763dc3723daeb7",
+"placsp_licitaciones:10a8870cb7b3f21b",
+"placsp_licitaciones:81cff8d556ebe223"
+]
+},
+"C2": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:8ed57423bb546426",
+"placsp_licitaciones:4d1ce5cd7b60ae3b",
+"placsp_licitaciones:1675a42764edadd9",
+"placsp_licitaciones:5f3681192ce8f881",
+"placsp_licitaciones:37ac76a9170ecd0c"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:276036c2e3a45cb0"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 3,
+"found": 4,
+"ids": [
+"placsp_licitaciones:f8e6ebdc92f83b00",
+"placsp_licitaciones:1c81b0dfedd43d1b",
+"placsp_licitaciones:886584f3f5e18978",
+"placsp_licitaciones:b95541911bdee32f"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:a761adce34636e18",
+"placsp_licitaciones:7dc0339d4855c962",
+"placsp_licitaciones:fd9d2c23abc94324",
+"placsp_licitaciones:cd0d721b704c057b",
+"placsp_licitaciones:27c7a3e0bf20fadf"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:dbf7e1aae82964ad"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 2,
+"found": 4,
+"ids": [
+"placsp_licitaciones:5db45251b6f93351",
+"placsp_licitaciones:5ba4e5546d0b199e",
+"placsp_licitaciones:8bcebc5ac5258bd6",
+"placsp_licitaciones:3284dd86c6e3dbcd"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0214060953c5ad40",
+"placsp_licitaciones:e4a5e66e88704141",
+"placsp_licitaciones:3da060cbec7b1797",
+"placsp_licitaciones:b73c079c5d0ca7d0",
+"placsp_licitaciones:205dcf92c7ef45d8"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:8f921f7aca7135e3"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": null,
+"found": 0,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0214060953c5ad40",
+"placsp_licitaciones:cbd600643746d777",
+"placsp_licitaciones:30951e2f0149e541",
+"placsp_licitaciones:b1d6e869e11d352e",
+"placsp_licitaciones:b73c079c5d0ca7d0"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:e4e8a4af808104e2"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:33932fb4ed05e47d",
+"placsp_licitaciones:55874fc53abc2e2b",
+"placsp_licitaciones:029e074b567ddac2",
+"placsp_licitaciones:821b126c0b4206a3",
+"placsp_licitaciones:56da38e2482dbada"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0214060953c5ad40",
+"placsp_licitaciones:cbd600643746d777",
+"placsp_licitaciones:30951e2f0149e541",
+"placsp_licitaciones:b1d6e869e11d352e",
+"placsp_licitaciones:b73c079c5d0ca7d0"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:398b0fffbd501b9e"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:03e7fc13ea5c2676",
+"placsp_licitaciones:9bd0cb7d5fe3276c",
+"placsp_licitaciones:ee7f700a1ae999f2",
+"placsp_licitaciones:c6745951630898f5",
+"placsp_licitaciones:df5c7a4f25a101d6"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:a761adce34636e18",
+"placsp_licitaciones:8ffb1ad4e1e6d5ac",
+"placsp_licitaciones:cd0d721b704c057b",
+"placsp_licitaciones:27c7a3e0bf20fadf",
+"placsp_licitaciones:34dd00c6307150f4"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:1fa7a9f1f47778b7"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:185c1d766da79da3",
+"placsp_licitaciones:676535575e2ecd29",
+"placsp_licitaciones:24808c1212677b52",
+"placsp_licitaciones:bb81300250e927c3",
+"placsp_licitaciones:d695863b13e17828"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c4eaf75e2f9bd590",
+"placsp_licitaciones:46575f2ea4c1bfd2",
+"placsp_licitaciones:3c123082c3450bb6",
+"placsp_licitaciones:4d392c03fb748631",
+"placsp_licitaciones:02ff81845d8001fc"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:2a0916ab5414a9bb"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:185c1d766da79da3",
+"placsp_licitaciones:676535575e2ecd29",
+"placsp_licitaciones:24808c1212677b52",
+"placsp_licitaciones:bb81300250e927c3",
+"placsp_licitaciones:d695863b13e17828"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c4eaf75e2f9bd590",
+"placsp_licitaciones:46575f2ea4c1bfd2",
+"placsp_licitaciones:3c123082c3450bb6",
+"placsp_licitaciones:4d392c03fb748631",
+"placsp_licitaciones:02ff81845d8001fc"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:135964d5cd217334"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:24808c1212677b52",
+"placsp_licitaciones:bb81300250e927c3",
+"placsp_licitaciones:d695863b13e17828"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:46575f2ea4c1bfd2",
+"placsp_licitaciones:3c123082c3450bb6",
+"placsp_licitaciones:4d392c03fb748631",
+"placsp_licitaciones:02ff81845d8001fc",
+"placsp_licitaciones:565e11a73cb84ed6"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:e34cb4699bec43aa"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:24808c1212677b52",
+"placsp_licitaciones:bb81300250e927c3",
+"placsp_licitaciones:d695863b13e17828"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:46575f2ea4c1bfd2",
+"placsp_licitaciones:3c123082c3450bb6",
+"placsp_licitaciones:4d392c03fb748631",
+"placsp_licitaciones:02ff81845d8001fc",
+"placsp_licitaciones:565e11a73cb84ed6"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:2079cb33cc1aad57"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:03e7fc13ea5c2676",
+"placsp_licitaciones:ee7f700a1ae999f2",
+"placsp_licitaciones:c6745951630898f5",
+"placsp_licitaciones:df5c7a4f25a101d6",
+"placsp_licitaciones:5c34f16f54cdab59"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:a761adce34636e18",
+"placsp_licitaciones:8ffb1ad4e1e6d5ac",
+"placsp_licitaciones:1cd4f793bc88e9fe",
+"placsp_licitaciones:cd0d721b704c057b",
+"placsp_licitaciones:27c7a3e0bf20fadf"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:b210b12cf03b1208"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:c50b27a64080630f",
+"placsp_licitaciones:dc044c0ffde84612",
+"placsp_licitaciones:c576e96e7dd15599"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:04e2e5c5c5adf037",
+"placsp_licitaciones:507ed601ca040ba5",
+"placsp_licitaciones:3942b8130180f296",
+"placsp_licitaciones:1eb747e618997cae",
+"placsp_licitaciones:9afd0af4174e71ad"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:90a4eeb866112a24"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:df5c7a4f25a101d6",
+"placsp_licitaciones:5c34f16f54cdab59",
+"placsp_licitaciones:fbe13485a55de45e",
+"placsp_licitaciones:4a7b91fa717d28a5"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:8ffb1ad4e1e6d5ac",
+"placsp_licitaciones:1cd4f793bc88e9fe",
+"placsp_licitaciones:f1d0100ce96bd6b5",
+"placsp_licitaciones:fd338c4c178b9356",
+"placsp_licitaciones:f9701b4cabd5be18"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:2bb45bc52d554469"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 1,
+"found": 4,
+"ids": [
+"placsp_licitaciones:6cd1cb0d7fa2091c",
+"placsp_licitaciones:b5fbcbf5bf3a731c",
+"placsp_licitaciones:56e5c3d614afd42f",
+"placsp_licitaciones:0ab6c0c090a92d05"
+]
+},
+"C2": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:e562a44556f23c36",
+"placsp_licitaciones:77b2847c69a8e29c",
+"placsp_licitaciones:3d0cfdc58314bfbe",
+"placsp_licitaciones:15b4adbe112eaa88"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:95fa2eb09faa06a7"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 2,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e6e9015e6d369394",
+"placsp_licitaciones:b3046ec1913bf580",
+"placsp_licitaciones:10448237ecd77cfc",
+"placsp_licitaciones:f3d8a119d8c0eb55",
+"placsp_licitaciones:364e8cf2d69efe0d"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:04e2e5c5c5adf037",
+"placsp_licitaciones:39b386bc58985755",
+"placsp_licitaciones:507ed601ca040ba5",
+"placsp_licitaciones:d306d658a05cf053",
+"placsp_licitaciones:109a6e4b67b65a49"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:c2001da3145d5481"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 2,
+"found": 4,
+"ids": [
+"placsp_licitaciones:47edc45656b4bac9",
+"placsp_licitaciones:b2ae0c9d8305da62",
+"placsp_licitaciones:fddd23071830f0ce",
+"placsp_licitaciones:3daebf58cf89a419"
+]
+},
+"C2": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:f2dd700236027361",
+"placsp_licitaciones:6d4e80db259aa718",
+"placsp_licitaciones:0b85c4c6d2d0bc87",
+"placsp_licitaciones:61cf0cfe50a1682e",
+"placsp_licitaciones:2369da7523eba190"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:c003e91d3bdf1599"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:46aed942272ba9cc",
+"placsp_licitaciones:ab2e5c6a062ced4c",
+"placsp_licitaciones:c116e913fd3582af"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:46575f2ea4c1bfd2",
+"placsp_licitaciones:3c123082c3450bb6",
+"placsp_licitaciones:4d392c03fb748631",
+"placsp_licitaciones:aa47672cab79771f",
+"placsp_licitaciones:a4ef8d3ebce4e4f7"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:3f413a064e03a49c"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 3,
+"found": 5,
+"ids": [
+"placsp_licitaciones:fe09474eba0ca5e4",
+"placsp_licitaciones:c8111b67401abdd0",
+"placsp_licitaciones:3c763dc3723daeb7",
+"placsp_licitaciones:10a8870cb7b3f21b",
+"placsp_licitaciones:81cff8d556ebe223"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1cd4f793bc88e9fe",
+"placsp_licitaciones:f1d0100ce96bd6b5",
+"placsp_licitaciones:f9701b4cabd5be18",
+"placsp_licitaciones:84cfa4f7f449aa5c",
+"placsp_licitaciones:047a50ad04bef336"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:c32b3e626a6c3fa0"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0962b76d07a390fd",
+"placsp_licitaciones:48227c8625ce1a13",
+"placsp_licitaciones:03f2c0dc5a4dc573",
+"placsp_licitaciones:cd441057f1265ee9",
+"placsp_licitaciones:82ffff89db0ed26f"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d5f987680796445b",
+"placsp_licitaciones:02db46623aec6aeb",
+"placsp_licitaciones:5e0816df65e6439f",
+"placsp_licitaciones:b516295532e4fee4",
+"placsp_licitaciones:1ce6a5da16e477df"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:f7a9ed11a149fe31"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:8fc37dfeacab8633",
+"placsp_licitaciones:a5dbbabe5fbf050c",
+"placsp_licitaciones:89968660c4e477be",
+"placsp_licitaciones:778bbe1913290e5d",
+"placsp_licitaciones:5fe91ef3d5945e49"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:04e2e5c5c5adf037",
+"placsp_licitaciones:39b386bc58985755",
+"placsp_licitaciones:507ed601ca040ba5",
+"placsp_licitaciones:3942b8130180f296",
+"placsp_licitaciones:d306d658a05cf053"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:f00ec9dc83f33533"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:fc8b1802cbf317bc",
+"placsp_licitaciones:6a583a7fcd799e8d",
+"placsp_licitaciones:54d6742b94794777",
+"placsp_licitaciones:08c9479372d4d6e4"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0214060953c5ad40",
+"placsp_licitaciones:cbd600643746d777",
+"placsp_licitaciones:30951e2f0149e541",
+"placsp_licitaciones:b1d6e869e11d352e",
+"placsp_licitaciones:b73c079c5d0ca7d0"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:84b6b567fd38b135"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": null,
+"found": 0,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:97f06ce5b912adaf",
+"placsp_licitaciones:5da2b95e45ee2bf2",
+"placsp_licitaciones:44e83369414a47ac",
+"placsp_licitaciones:3740faa9414fdb18",
+"placsp_licitaciones:240c245d660428ee"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:c793d4167a14c11f"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:572303962cd50ffb",
+"placsp_licitaciones:ab981f8e8a5d3f90",
+"placsp_licitaciones:3fba87bf4e9041b0",
+"placsp_licitaciones:a1fe6b61a183918e",
+"placsp_licitaciones:798f29451f163b80"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:64e5fb80730bb96c",
+"placsp_licitaciones:8b407143feb73a55",
+"placsp_licitaciones:39b386bc58985755",
+"placsp_licitaciones:09a55a87a507a24d",
+"placsp_licitaciones:507ed601ca040ba5"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:6981f3ba203caf96"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:247bd2f34b24c3c3",
+"placsp_licitaciones:39aca6e83fa832df",
+"placsp_licitaciones:f4363a805b0ac42d",
+"placsp_licitaciones:5401fa04f5e61d30",
+"placsp_licitaciones:586c39fdc688c56a"
+]
+},
+"C2": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:34cf141a8de84851",
+"placsp_licitaciones:890213aeee3bc8dc",
+"placsp_licitaciones:89bfa8632ba68236",
+"placsp_licitaciones:722398441a7ea7b6",
+"placsp_licitaciones:f0dad50763984275"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:3c204645f1b695a1"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:247bd2f34b24c3c3",
+"placsp_licitaciones:39aca6e83fa832df",
+"placsp_licitaciones:586c39fdc688c56a",
+"placsp_licitaciones:942ba4802dec2597",
+"placsp_licitaciones:fd71b1c3f852407d"
+]
+},
+"C2": {
+"L": 2,
+"found": 5,
+"ids": [
+"placsp_licitaciones:b35d45a72ecf3ac8",
+"placsp_licitaciones:0e484039a38359d8",
+"placsp_licitaciones:34cf141a8de84851",
+"placsp_licitaciones:890213aeee3bc8dc",
+"placsp_licitaciones:b02e2c013a33de14"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:4c516a9125545cb8"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:d67c3aafcfa8fc39",
+"placsp_licitaciones:77001f2b11d1bf5a",
+"placsp_licitaciones:edcc99c2b46589c4"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:63f02e17baf706ab",
+"placsp_licitaciones:9a550418b60b7ca5",
+"placsp_licitaciones:ed7a8b022ca8b8ec",
+"placsp_licitaciones:e11b2f8cab74eef5",
+"placsp_licitaciones:e7caa698d8938284"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:59b030b5027144ec"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 2,
+"found": 3,
+"ids": [
+"placsp_licitaciones:50b8a131a10cd09b",
+"placsp_licitaciones:c8cd8b76a0488579",
+"placsp_licitaciones:887d821599a36530"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:6d0515ad3be88ae8",
+"placsp_licitaciones:05749541e596b48d",
+"placsp_licitaciones:bb80c8b5f585f166",
+"placsp_licitaciones:125ebf8fcdde77ca",
+"placsp_licitaciones:2d83976dbbfe18cc"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:025db2815abd23f6"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 2,
+"found": 3,
+"ids": [
+"placsp_licitaciones:50b8a131a10cd09b",
+"placsp_licitaciones:c8cd8b76a0488579",
+"placsp_licitaciones:887d821599a36530"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:6d0515ad3be88ae8",
+"placsp_licitaciones:bb80c8b5f585f166",
+"placsp_licitaciones:125ebf8fcdde77ca",
+"placsp_licitaciones:2d83976dbbfe18cc",
+"placsp_licitaciones:a8f14e7ac06a5012"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:4f3cd1fa08d9e183"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:401aecdb2da453ac",
+"placsp_licitaciones:7c144058eb5dfe8e",
+"placsp_licitaciones:6de04a9113e7dbf5",
+"placsp_licitaciones:9d34aeea70f725d7",
+"placsp_licitaciones:3519fc03465190a9"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:8ffb1ad4e1e6d5ac",
+"placsp_licitaciones:1cd4f793bc88e9fe",
+"placsp_licitaciones:cd0d721b704c057b",
+"placsp_licitaciones:27c7a3e0bf20fadf",
+"placsp_licitaciones:f1d0100ce96bd6b5"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:81375b5415d5ea47"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:eef8817ad8551ec3",
+"placsp_licitaciones:537ed2d8cacdb9e2",
+"placsp_licitaciones:05cf3dd5fdc2de58"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c1ded9c411c87dfe",
+"placsp_licitaciones:f54c2bf812cd936d",
+"placsp_licitaciones:9fd3e0290f69aa9d",
+"placsp_licitaciones:8042e063f4eef3f0",
+"placsp_licitaciones:d6cb9ab6e6edf77c"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:ad1bad65b8ead1ca"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:aa3d76559253438c",
+"placsp_licitaciones:685cd16a4a3b0f55",
+"placsp_licitaciones:b58ee8f0b16b5278",
+"placsp_licitaciones:8fe574957d901359"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9f44373fb45008f8",
+"placsp_licitaciones:2cf4e25fae4e5703",
+"placsp_licitaciones:cbd600643746d777",
+"placsp_licitaciones:30951e2f0149e541",
+"placsp_licitaciones:b1d6e869e11d352e"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:22f04db054eefe45"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:b87f5f1a4ff7c94f",
+"placsp_licitaciones:f8950e2937257933",
+"placsp_licitaciones:877b120947f32ea8",
+"placsp_licitaciones:03bea05abb80d335",
+"placsp_licitaciones:e80461dff0412d51"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:64e5fb80730bb96c",
+"placsp_licitaciones:8b407143feb73a55",
+"placsp_licitaciones:6234149419d8b26f",
+"placsp_licitaciones:39b386bc58985755",
+"placsp_licitaciones:09a55a87a507a24d"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:1d4a93bd683acd18"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:8dd2d75ae76e8f91",
+"placsp_licitaciones:d5924c4714adbbbe",
+"placsp_licitaciones:7e941bb8db894c8d",
+"placsp_licitaciones:994c2f899fe830cb",
+"placsp_licitaciones:94fb442c9a46d277"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:a761adce34636e18",
+"placsp_licitaciones:8ffb1ad4e1e6d5ac",
+"placsp_licitaciones:1cd4f793bc88e9fe",
+"placsp_licitaciones:cd0d721b704c057b",
+"placsp_licitaciones:27c7a3e0bf20fadf"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:d84aeaac44066ee8"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:8dd2d75ae76e8f91",
+"placsp_licitaciones:d5924c4714adbbbe",
+"placsp_licitaciones:94fb442c9a46d277",
+"placsp_licitaciones:fcfb9f6b9b22e4f4"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c5f58c36814a214a",
+"placsp_licitaciones:2c805008343d7357",
+"placsp_licitaciones:f47768010674afe7",
+"placsp_licitaciones:2652c4b686f7cb96",
+"placsp_licitaciones:f2dcd1afee106294"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:97121645933310a0"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:040754798418accd",
+"placsp_licitaciones:b0d36769d017c543",
+"placsp_licitaciones:aef4db168538d909",
+"placsp_licitaciones:46d7e82f89f86eeb",
+"placsp_licitaciones:dffe691323208d97"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:f9701b4cabd5be18",
+"placsp_licitaciones:0fa521a6775e4529",
+"placsp_licitaciones:6d4e80db259aa718",
+"placsp_licitaciones:b620a7ff80ffdc3c",
+"placsp_licitaciones:3216c54e0999c264"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:438a14b72ab2d5c2"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 2,
+"found": 5,
+"ids": [
+"placsp_licitaciones:3f56176fe2a76116",
+"placsp_licitaciones:71e298be7fb31f14",
+"placsp_licitaciones:35b7f1db2754d957",
+"placsp_licitaciones:3d93d928f69cc257",
+"placsp_licitaciones:3d70a83f43a131a2"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:68a527836414dfc9",
+"placsp_licitaciones:0244ee2ebcec4713",
+"placsp_licitaciones:597a36eac17a22a7",
+"placsp_licitaciones:60795a22dc9078c1",
+"placsp_licitaciones:9dedee064be8db9e"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:8dfae2969a846062"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d6ba3f2b1663166a",
+"placsp_licitaciones:07ec4d1907f986cb",
+"placsp_licitaciones:10277b00e0f95f33",
+"placsp_licitaciones:130da459927d05c1",
+"placsp_licitaciones:92597f11840240c6"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:cbd600643746d777",
+"placsp_licitaciones:30951e2f0149e541",
+"placsp_licitaciones:b1d6e869e11d352e",
+"placsp_licitaciones:32a1db8c40013bc8",
+"placsp_licitaciones:b73c079c5d0ca7d0"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:3b86e3c902a7a201"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d6ba3f2b1663166a",
+"placsp_licitaciones:07ec4d1907f986cb",
+"placsp_licitaciones:10277b00e0f95f33",
+"placsp_licitaciones:130da459927d05c1",
+"placsp_licitaciones:92597f11840240c6"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:cbd600643746d777",
+"placsp_licitaciones:30951e2f0149e541",
+"placsp_licitaciones:b1d6e869e11d352e",
+"placsp_licitaciones:32a1db8c40013bc8",
+"placsp_licitaciones:b73c079c5d0ca7d0"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:5f6b131ffbb0ff82"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c32cf1fb4fbe12d2",
+"placsp_licitaciones:26f7ef4506d32410",
+"placsp_licitaciones:2ec9076eac9a6d4d",
+"placsp_licitaciones:53a56310717a2bb0",
+"placsp_licitaciones:5f62ec86656bdc5b"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c1ded9c411c87dfe",
+"placsp_licitaciones:f54c2bf812cd936d",
+"placsp_licitaciones:a63e41b5983fb34c",
+"placsp_licitaciones:9fd3e0290f69aa9d",
+"placsp_licitaciones:8042e063f4eef3f0"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:fb6fb69c32ba9beb"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c32cf1fb4fbe12d2",
+"placsp_licitaciones:26f7ef4506d32410",
+"placsp_licitaciones:2ec9076eac9a6d4d",
+"placsp_licitaciones:53a56310717a2bb0",
+"placsp_licitaciones:5f62ec86656bdc5b"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:04e2e5c5c5adf037",
+"placsp_licitaciones:507ed601ca040ba5",
+"placsp_licitaciones:3942b8130180f296",
+"placsp_licitaciones:1eb747e618997cae",
+"placsp_licitaciones:9afd0af4174e71ad"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:a342a11abd658f0d"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 2,
+"found": 4,
+"ids": [
+"placsp_licitaciones:e36dc2d8dd4016fd",
+"placsp_licitaciones:9e9fd61059dd39c7",
+"placsp_licitaciones:ad3dbdbd2b32c03b",
+"placsp_licitaciones:e1de2632b459da4b"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:8942de3945199cc9",
+"placsp_licitaciones:77a7417479e00df4",
+"placsp_licitaciones:943a9f54bc38da57",
+"placsp_licitaciones:5f45842bed8da818",
+"placsp_licitaciones:a3a60e011b16b8e9"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:8940b9f12a2ea8e1"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:850e256373998a1a",
+"placsp_licitaciones:5e0b44c6003b64ee",
+"placsp_licitaciones:50593a4ff21136c6",
+"placsp_licitaciones:e905bc9d1319127d",
+"placsp_licitaciones:df5d6fb0cc3cc581"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:64e5fb80730bb96c",
+"placsp_licitaciones:8b407143feb73a55",
+"placsp_licitaciones:39b386bc58985755",
+"placsp_licitaciones:09a55a87a507a24d",
+"placsp_licitaciones:507ed601ca040ba5"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:43c8f23446a039a4"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:8063292f6c764678",
+"placsp_licitaciones:ac169115bf1a1828",
+"placsp_licitaciones:190bf2387bced281",
+"placsp_licitaciones:4a91fe579c62c65e",
+"placsp_licitaciones:b2d1fb7bc8223527"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:64e5fb80730bb96c",
+"placsp_licitaciones:8b407143feb73a55",
+"placsp_licitaciones:6234149419d8b26f",
+"placsp_licitaciones:39b386bc58985755",
+"placsp_licitaciones:09a55a87a507a24d"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:13d2eae8116688e3"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:2f24034cdfadaf95",
+"placsp_licitaciones:919d237db4b7107e",
+"placsp_licitaciones:5adbb65c099ed29e",
+"placsp_licitaciones:03635953985da974",
+"placsp_licitaciones:be4704b90fb7ada2"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0214060953c5ad40",
+"placsp_licitaciones:cbd600643746d777",
+"placsp_licitaciones:30951e2f0149e541",
+"placsp_licitaciones:b1d6e869e11d352e",
+"placsp_licitaciones:b73c079c5d0ca7d0"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:27dedf764b07addc"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:a6d4269847258d75",
+"placsp_licitaciones:ffd354448fb0b724",
+"placsp_licitaciones:b5d11209268f6fb8",
+"placsp_licitaciones:8bf30207d546564a"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:63f02e17baf706ab",
+"placsp_licitaciones:9a550418b60b7ca5",
+"placsp_licitaciones:ed7a8b022ca8b8ec",
+"placsp_licitaciones:e11b2f8cab74eef5",
+"placsp_licitaciones:e7caa698d8938284"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:7062ded36d5d0b2f"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0e6229f6e8aa90bb",
+"placsp_licitaciones:93b305e79c4014a8",
+"placsp_licitaciones:9ce8bbaf812cf66d",
+"placsp_licitaciones:563b14af97238ceb",
+"placsp_licitaciones:7eac8c2770656c9f"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:97f06ce5b912adaf",
+"placsp_licitaciones:5da2b95e45ee2bf2",
+"placsp_licitaciones:44e83369414a47ac",
+"placsp_licitaciones:3740faa9414fdb18",
+"placsp_licitaciones:1ea4a29965f98bcb"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:24b63c1e3c879c82"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:8739440e15aa2001",
+"placsp_licitaciones:5005188e7485dfd5",
+"placsp_licitaciones:9984351f32d628e4",
+"placsp_licitaciones:5659ddb87268c357",
+"placsp_licitaciones:e4b6bbddd741c7b2"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1cd4f793bc88e9fe",
+"placsp_licitaciones:f1d0100ce96bd6b5",
+"placsp_licitaciones:f9701b4cabd5be18",
+"placsp_licitaciones:84cfa4f7f449aa5c",
+"placsp_licitaciones:047a50ad04bef336"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:4b8caa6d83a41d36"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d0ccc757a05a882c",
+"placsp_licitaciones:f526027ec7acde04",
+"placsp_licitaciones:e36dc2d8dd4016fd",
+"placsp_licitaciones:c0414af3edfd7598",
+"placsp_licitaciones:53aa597902d6ee5d"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c69f470f5471246b",
+"placsp_licitaciones:d444347b5387c518",
+"placsp_licitaciones:3ba2fc93abd5bd41",
+"placsp_licitaciones:20a40ccd1571b340",
+"placsp_licitaciones:fbfce819a97ee108"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:2054c2265796c592"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:03e7fc13ea5c2676",
+"placsp_licitaciones:ee7f700a1ae999f2",
+"placsp_licitaciones:c6745951630898f5",
+"placsp_licitaciones:df5c7a4f25a101d6",
+"placsp_licitaciones:5c34f16f54cdab59"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:a761adce34636e18",
+"placsp_licitaciones:8ffb1ad4e1e6d5ac",
+"placsp_licitaciones:1cd4f793bc88e9fe",
+"placsp_licitaciones:cd0d721b704c057b",
+"placsp_licitaciones:27c7a3e0bf20fadf"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:760de6df58a78cf4"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 2,
+"found": 4,
+"ids": [
+"placsp_licitaciones:ce27630ad4ffec81",
+"placsp_licitaciones:7340ebd9c63cb7ca",
+"placsp_licitaciones:a73d7aa794898c38",
+"placsp_licitaciones:f81b0acec0fd6891"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:958da410db721111",
+"placsp_licitaciones:44e83369414a47ac",
+"placsp_licitaciones:3740faa9414fdb18",
+"placsp_licitaciones:1ea4a29965f98bcb",
+"placsp_licitaciones:b211f33f414ef77d"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:ee905f5de2147550"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:24808c1212677b52",
+"placsp_licitaciones:bb81300250e927c3",
+"placsp_licitaciones:d695863b13e17828"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:46575f2ea4c1bfd2",
+"placsp_licitaciones:3c123082c3450bb6",
+"placsp_licitaciones:4d392c03fb748631",
+"placsp_licitaciones:02ff81845d8001fc",
+"placsp_licitaciones:aa47672cab79771f"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:14e6e6660c8c620f"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:bb0e0f5e790e00be",
+"placsp_licitaciones:59925d394488305f",
+"placsp_licitaciones:25e1b8229f3e66e7",
+"placsp_licitaciones:3e16aefe923cc0ca",
+"placsp_licitaciones:2bba2a479a395ef9"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:04e2e5c5c5adf037",
+"placsp_licitaciones:39b386bc58985755",
+"placsp_licitaciones:507ed601ca040ba5",
+"placsp_licitaciones:3942b8130180f296",
+"placsp_licitaciones:d306d658a05cf053"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:0d6dcee06fdd1438"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:bb0e0f5e790e00be",
+"placsp_licitaciones:557d24f6cfd210f5",
+"placsp_licitaciones:3e16aefe923cc0ca",
+"placsp_licitaciones:9dc4606dff2d5c11",
+"placsp_licitaciones:8f0711f8d7e93a4f"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:04e2e5c5c5adf037",
+"placsp_licitaciones:39b386bc58985755",
+"placsp_licitaciones:507ed601ca040ba5",
+"placsp_licitaciones:d306d658a05cf053",
+"placsp_licitaciones:109a6e4b67b65a49"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:895fa57c976cc920"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:cce2fa5e5b9071c2",
+"placsp_licitaciones:301282c20c4640a1",
+"placsp_licitaciones:31342312f4529469",
+"placsp_licitaciones:9bfae324f49f4cea"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:97f06ce5b912adaf",
+"placsp_licitaciones:39d79abb7840fcd6",
+"placsp_licitaciones:82ecb8c026f7806d",
+"placsp_licitaciones:e68854e62a1813ea",
+"placsp_licitaciones:240c245d660428ee"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:a8d31a3617151709"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 2,
+"found": 5,
+"ids": [
+"placsp_licitaciones:256f9a279ca99b60",
+"placsp_licitaciones:7ac75262c21f5f61",
+"placsp_licitaciones:a90a662ab4967dd9",
+"placsp_licitaciones:164c459cdb9a5a39",
+"placsp_licitaciones:647f36651dc2d055"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:97f06ce5b912adaf",
+"placsp_licitaciones:5da2b95e45ee2bf2",
+"placsp_licitaciones:82ecb8c026f7806d",
+"placsp_licitaciones:e68854e62a1813ea",
+"placsp_licitaciones:240c245d660428ee"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:7695b7cdb8d79228"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c32cf1fb4fbe12d2",
+"placsp_licitaciones:26f7ef4506d32410",
+"placsp_licitaciones:2ec9076eac9a6d4d",
+"placsp_licitaciones:53a56310717a2bb0",
+"placsp_licitaciones:5f62ec86656bdc5b"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:04e2e5c5c5adf037",
+"placsp_licitaciones:39b386bc58985755",
+"placsp_licitaciones:507ed601ca040ba5",
+"placsp_licitaciones:3942b8130180f296",
+"placsp_licitaciones:e726a57311a7527d"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:cb797057b45d74d6"
+},
+{
+"case": "TCu1331",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dbd9eca13c249422",
+"placsp_licitaciones:52bc70e822c9a1dd",
+"placsp_licitaciones:ff31417adee11dcf",
+"placsp_licitaciones:ee0a7d13059cb0ac",
+"placsp_licitaciones:434864732e423720"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:64e5fb80730bb96c",
+"placsp_licitaciones:39b386bc58985755",
+"placsp_licitaciones:09a55a87a507a24d",
+"placsp_licitaciones:507ed601ca040ba5",
+"placsp_licitaciones:d306d658a05cf053"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:4ff36217b5d69c69"
+},
+{
+"case": "TCu1333",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:0b01c1e9a7ca2622",
+"placsp_menores:bd01941d97e14f53",
+"placsp_menores:c526b3b38c3fd05e",
+"placsp_menores:3612fc9d892c14a6",
+"placsp_menores:1845b6fb70da7acc"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:f60b1b220d1cb6ab",
+"placsp_menores:42b7fd20c73df1e1",
+"placsp_menores:3d9e8f2f0a24d992",
+"placsp_menores:1ca69b0a1532cecf",
+"placsp_menores:82c63038eab3fed3"
+]
+}
+},
+"h": "H1",
+"pid": "placsp_menores:fe0ee719ebf45fc8"
+},
+{
+"case": "TCu1333",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:0b01c1e9a7ca2622",
+"placsp_menores:15cfe37eb6a8ebb0",
+"placsp_menores:b4ff166fdda0e29e",
+"placsp_menores:1845b6fb70da7acc",
+"placsp_menores:4d4900c00e48e30a"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:86a122c3b3717842",
+"placsp_menores:4bd46287d9522f8e",
+"placsp_menores:69e787ea1dbd5a59",
+"placsp_menores:352d7be30b1b1087",
+"placsp_menores:f60b1b220d1cb6ab"
+]
+}
+},
+"h": "H1",
+"pid": "placsp_menores:092252cef764f67d"
+},
+{
+"case": "TCu1333",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:0b01c1e9a7ca2622",
+"placsp_menores:bd01941d97e14f53",
+"placsp_menores:15cfe37eb6a8ebb0",
+"placsp_menores:c526b3b38c3fd05e",
+"placsp_menores:b4ff166fdda0e29e"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:86a122c3b3717842",
+"placsp_menores:4bd46287d9522f8e",
+"placsp_menores:f60b1b220d1cb6ab",
+"placsp_menores:42b7fd20c73df1e1",
+"placsp_menores:3d9e8f2f0a24d992"
+]
+}
+},
+"h": "H1",
+"pid": "placsp_menores:0f717f6358509efb"
+},
+{
+"case": "TCu1333",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:0b01c1e9a7ca2622",
+"placsp_menores:bd01941d97e14f53",
+"placsp_menores:c526b3b38c3fd05e",
+"placsp_menores:3612fc9d892c14a6",
+"placsp_menores:1845b6fb70da7acc"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:f60b1b220d1cb6ab",
+"placsp_menores:42b7fd20c73df1e1",
+"placsp_menores:3d9e8f2f0a24d992",
+"placsp_menores:1ca69b0a1532cecf",
+"placsp_menores:82c63038eab3fed3"
+]
+}
+},
+"h": "H1",
+"pid": "placsp_menores:0e42b240399e9f34"
+},
+{
+"case": "TCu1333",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:0b01c1e9a7ca2622",
+"placsp_menores:bd01941d97e14f53",
+"placsp_menores:c526b3b38c3fd05e",
+"placsp_menores:3612fc9d892c14a6",
+"placsp_menores:1845b6fb70da7acc"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:f60b1b220d1cb6ab",
+"placsp_menores:42b7fd20c73df1e1",
+"placsp_menores:3d9e8f2f0a24d992",
+"placsp_menores:1ca69b0a1532cecf",
+"placsp_menores:82c63038eab3fed3"
+]
+}
+},
+"h": "H1",
+"pid": "placsp_menores:51654ef7526ac9ff"
+},
+{
+"case": "TCu1333",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:0b01c1e9a7ca2622",
+"placsp_menores:bd01941d97e14f53",
+"placsp_menores:c526b3b38c3fd05e",
+"placsp_menores:3612fc9d892c14a6",
+"placsp_menores:1845b6fb70da7acc"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:f60b1b220d1cb6ab",
+"placsp_menores:42b7fd20c73df1e1",
+"placsp_menores:3d9e8f2f0a24d992",
+"placsp_menores:1ca69b0a1532cecf",
+"placsp_menores:82c63038eab3fed3"
+]
+}
+},
+"h": "H1",
+"pid": "placsp_menores:c35a08dffeb93aba"
+},
+{
+"case": "TCu1333",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:0b01c1e9a7ca2622",
+"placsp_menores:bd01941d97e14f53",
+"placsp_menores:c526b3b38c3fd05e",
+"placsp_menores:3612fc9d892c14a6",
+"placsp_menores:1845b6fb70da7acc"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:f60b1b220d1cb6ab",
+"placsp_menores:42b7fd20c73df1e1",
+"placsp_menores:3d9e8f2f0a24d992",
+"placsp_menores:1ca69b0a1532cecf",
+"placsp_menores:82c63038eab3fed3"
+]
+}
+},
+"h": "H1",
+"pid": "placsp_menores:c682e2ae7547d892"
+},
+{
+"case": "TCu1333",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:0b01c1e9a7ca2622",
+"placsp_menores:bd01941d97e14f53",
+"placsp_menores:c526b3b38c3fd05e",
+"placsp_menores:3612fc9d892c14a6",
+"placsp_menores:1845b6fb70da7acc"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:f60b1b220d1cb6ab",
+"placsp_menores:42b7fd20c73df1e1",
+"placsp_menores:3d9e8f2f0a24d992",
+"placsp_menores:1ca69b0a1532cecf",
+"placsp_menores:82c63038eab3fed3"
+]
+}
+},
+"h": "H1",
+"pid": "placsp_menores:31091f307ba55c6a"
+},
+{
+"case": "TCu1333",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:0b01c1e9a7ca2622",
+"placsp_menores:bd01941d97e14f53",
+"placsp_menores:c526b3b38c3fd05e",
+"placsp_menores:3612fc9d892c14a6",
+"placsp_menores:1845b6fb70da7acc"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:f60b1b220d1cb6ab",
+"placsp_menores:42b7fd20c73df1e1",
+"placsp_menores:3d9e8f2f0a24d992",
+"placsp_menores:1ca69b0a1532cecf",
+"placsp_menores:82c63038eab3fed3"
+]
+}
+},
+"h": "H1",
+"pid": "placsp_menores:7ea2dceb117a6dc0"
+},
+{
+"case": "TCu1333",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:0b01c1e9a7ca2622",
+"placsp_menores:bd01941d97e14f53",
+"placsp_menores:c526b3b38c3fd05e",
+"placsp_menores:3612fc9d892c14a6",
+"placsp_menores:1845b6fb70da7acc"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:f60b1b220d1cb6ab",
+"placsp_menores:42b7fd20c73df1e1",
+"placsp_menores:3d9e8f2f0a24d992",
+"placsp_menores:1ca69b0a1532cecf",
+"placsp_menores:82c63038eab3fed3"
+]
+}
+},
+"h": "H1",
+"pid": "placsp_menores:d545434ff0f813a3"
+},
+{
+"case": "TCu1333",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:0b01c1e9a7ca2622",
+"placsp_menores:15cfe37eb6a8ebb0",
+"placsp_menores:b4ff166fdda0e29e",
+"placsp_menores:1845b6fb70da7acc",
+"placsp_menores:4d4900c00e48e30a"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:86a122c3b3717842",
+"placsp_menores:4bd46287d9522f8e",
+"placsp_menores:69e787ea1dbd5a59",
+"placsp_menores:352d7be30b1b1087",
+"placsp_menores:f60b1b220d1cb6ab"
+]
+}
+},
+"h": "H1",
+"pid": "placsp_menores:ff335afdfe7910b1"
+},
+{
+"case": "TCu1333",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:0b01c1e9a7ca2622",
+"placsp_menores:bd01941d97e14f53",
+"placsp_menores:15cfe37eb6a8ebb0",
+"placsp_menores:c526b3b38c3fd05e",
+"placsp_menores:b4ff166fdda0e29e"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:86a122c3b3717842",
+"placsp_menores:4bd46287d9522f8e",
+"placsp_menores:69e787ea1dbd5a59",
+"placsp_menores:352d7be30b1b1087",
+"placsp_menores:f60b1b220d1cb6ab"
+]
+}
+},
+"h": "H1",
+"pid": "placsp_menores:03c97dac2e24ae41"
+},
+{
+"case": "TCu1333",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:0b01c1e9a7ca2622",
+"placsp_menores:bd01941d97e14f53",
+"placsp_menores:c526b3b38c3fd05e",
+"placsp_menores:3612fc9d892c14a6",
+"placsp_menores:1845b6fb70da7acc"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:f60b1b220d1cb6ab",
+"placsp_menores:42b7fd20c73df1e1",
+"placsp_menores:3d9e8f2f0a24d992",
+"placsp_menores:1ca69b0a1532cecf",
+"placsp_menores:82c63038eab3fed3"
+]
+}
+},
+"h": "H1",
+"pid": "placsp_menores:eb1b6eae1b7558c3"
+},
+{
+"case": "TCu1333",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:0b01c1e9a7ca2622",
+"placsp_menores:bd01941d97e14f53",
+"placsp_menores:c526b3b38c3fd05e",
+"placsp_menores:3612fc9d892c14a6",
+"placsp_menores:1845b6fb70da7acc"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:f60b1b220d1cb6ab",
+"placsp_menores:42b7fd20c73df1e1",
+"placsp_menores:3d9e8f2f0a24d992",
+"placsp_menores:1ca69b0a1532cecf",
+"placsp_menores:82c63038eab3fed3"
+]
+}
+},
+"h": "H1",
+"pid": "placsp_menores:98c164d32d5e0e09"
+},
+{
+"case": "TCu1333",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:2effa35c46a5ec3f",
+"placsp_menores:7d7d70f33a9070b3",
+"placsp_menores:1dc21ab319a63d50",
+"placsp_menores:61553e81971d808e",
+"placsp_menores:334505850cde7755"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:99cc34c9edd728b6",
+"placsp_menores:faccabf76ed8bde1",
+"placsp_menores:b1711424ee5d0e88",
+"placsp_menores:2edf15566d4463e2",
+"placsp_menores:7dcf4d3081e49e78"
+]
+}
+},
+"h": "H1",
+"pid": "placsp_menores:6e1affbde05b5d22"
+},
+{
+"case": "TCu1333",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:b438178a2c4e1654",
+"placsp_menores:2effa35c46a5ec3f",
+"placsp_menores:7d7d70f33a9070b3",
+"placsp_menores:61553e81971d808e",
+"placsp_menores:334505850cde7755"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:99cc34c9edd728b6",
+"placsp_menores:faccabf76ed8bde1",
+"placsp_menores:b1711424ee5d0e88",
+"placsp_menores:2edf15566d4463e2",
+"placsp_menores:7dcf4d3081e49e78"
+]
+}
+},
+"h": "H1",
+"pid": "placsp_menores:5eaa82455b36f9f2"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:ba8eff9292accee5",
+"placsp_licitaciones:d1a3032fac4521a1",
+"placsp_licitaciones:cf531a837dff72d3",
+"placsp_licitaciones:658f3a189492df76",
+"placsp_licitaciones:8dd743b080ab0c34"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:75c344af8cf70407",
+"placsp_licitaciones:7315e187eb018834",
+"placsp_licitaciones:a5d57b4a3575ac30",
+"placsp_licitaciones:45a9d48d85e82522",
+"placsp_licitaciones:a594d23cab2521ca"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:a46f4f0c84dfa320"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:fb74f63ff72ad9c0",
+"placsp_licitaciones:36cf223f85c2df46",
+"placsp_licitaciones:53b69b78d8f6f7f6"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:b7cda1c11ec8ec54",
+"placsp_licitaciones:0a33d0af231c2dac",
+"placsp_licitaciones:cfceb4031c1dc616",
+"placsp_licitaciones:ff8e6ccdbda7beae",
+"placsp_licitaciones:f5e81f9ba69e7379"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:ea2c2c0fda79e965"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1287d5de8c5029c9",
+"placsp_licitaciones:9961d4b84f879a8b",
+"placsp_licitaciones:b2678dc296ae1252",
+"placsp_licitaciones:eab88e1f6394c708",
+"placsp_licitaciones:6e97f0c6082ab62e"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0d98ab383c51b1f6",
+"placsp_licitaciones:5ef36c109aaaba2f",
+"placsp_licitaciones:8ad7cefa2514a525",
+"placsp_licitaciones:f203ab67552bf982",
+"placsp_licitaciones:af69b8d84c41440f"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:81a013991fe18efb"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1287d5de8c5029c9",
+"placsp_licitaciones:9961d4b84f879a8b",
+"placsp_licitaciones:b2678dc296ae1252",
+"placsp_licitaciones:eab88e1f6394c708",
+"placsp_licitaciones:6e97f0c6082ab62e"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:64e5fb80730bb96c",
+"placsp_licitaciones:8b407143feb73a55",
+"placsp_licitaciones:6234149419d8b26f",
+"placsp_licitaciones:4b42cc792b7b6259",
+"placsp_licitaciones:09a55a87a507a24d"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:127bcc949acadfb5"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1287d5de8c5029c9",
+"placsp_licitaciones:9961d4b84f879a8b",
+"placsp_licitaciones:b2678dc296ae1252",
+"placsp_licitaciones:eab88e1f6394c708",
+"placsp_licitaciones:6e97f0c6082ab62e"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:64e5fb80730bb96c",
+"placsp_licitaciones:8b407143feb73a55",
+"placsp_licitaciones:6234149419d8b26f",
+"placsp_licitaciones:4b42cc792b7b6259",
+"placsp_licitaciones:09a55a87a507a24d"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:4b5295dae8cac993"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1287d5de8c5029c9",
+"placsp_licitaciones:9961d4b84f879a8b",
+"placsp_licitaciones:b2678dc296ae1252",
+"placsp_licitaciones:eab88e1f6394c708",
+"placsp_licitaciones:6e97f0c6082ab62e"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0d98ab383c51b1f6",
+"placsp_licitaciones:5ef36c109aaaba2f",
+"placsp_licitaciones:8ad7cefa2514a525",
+"placsp_licitaciones:f203ab67552bf982",
+"placsp_licitaciones:af69b8d84c41440f"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:1491948f84ae4e9a"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1287d5de8c5029c9",
+"placsp_licitaciones:9961d4b84f879a8b",
+"placsp_licitaciones:b2678dc296ae1252",
+"placsp_licitaciones:eab88e1f6394c708",
+"placsp_licitaciones:6e97f0c6082ab62e"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0d98ab383c51b1f6",
+"placsp_licitaciones:5ef36c109aaaba2f",
+"placsp_licitaciones:8ad7cefa2514a525",
+"placsp_licitaciones:f203ab67552bf982",
+"placsp_licitaciones:af69b8d84c41440f"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:b5c5fb80cf41c742"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1287d5de8c5029c9",
+"placsp_licitaciones:9961d4b84f879a8b",
+"placsp_licitaciones:b2678dc296ae1252",
+"placsp_licitaciones:eab88e1f6394c708",
+"placsp_licitaciones:6e97f0c6082ab62e"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0d98ab383c51b1f6",
+"placsp_licitaciones:5ef36c109aaaba2f",
+"placsp_licitaciones:8ad7cefa2514a525",
+"placsp_licitaciones:f203ab67552bf982",
+"placsp_licitaciones:af69b8d84c41440f"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:ac9a39b9557204af"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1287d5de8c5029c9",
+"placsp_licitaciones:a32334fed6267e8a",
+"placsp_licitaciones:9961d4b84f879a8b",
+"placsp_licitaciones:ac8fa45f0c735b6a",
+"placsp_licitaciones:464851d89da5e933"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0d98ab383c51b1f6",
+"placsp_licitaciones:5ef36c109aaaba2f",
+"placsp_licitaciones:8ad7cefa2514a525",
+"placsp_licitaciones:f203ab67552bf982",
+"placsp_licitaciones:af69b8d84c41440f"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:a0f12cdb31b47241"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1287d5de8c5029c9",
+"placsp_licitaciones:a32334fed6267e8a",
+"placsp_licitaciones:9961d4b84f879a8b",
+"placsp_licitaciones:464851d89da5e933",
+"placsp_licitaciones:b2678dc296ae1252"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0d98ab383c51b1f6",
+"placsp_licitaciones:5ef36c109aaaba2f",
+"placsp_licitaciones:8ad7cefa2514a525",
+"placsp_licitaciones:f203ab67552bf982",
+"placsp_licitaciones:af69b8d84c41440f"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:317c57f4d3f77988"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1287d5de8c5029c9",
+"placsp_licitaciones:a32334fed6267e8a",
+"placsp_licitaciones:9961d4b84f879a8b",
+"placsp_licitaciones:464851d89da5e933",
+"placsp_licitaciones:b2678dc296ae1252"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0d98ab383c51b1f6",
+"placsp_licitaciones:5ef36c109aaaba2f",
+"placsp_licitaciones:8ad7cefa2514a525",
+"placsp_licitaciones:f203ab67552bf982",
+"placsp_licitaciones:af69b8d84c41440f"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:082c80ca35f8a6ef"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1287d5de8c5029c9",
+"placsp_licitaciones:a32334fed6267e8a",
+"placsp_licitaciones:9961d4b84f879a8b",
+"placsp_licitaciones:464851d89da5e933",
+"placsp_licitaciones:b2678dc296ae1252"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0d98ab383c51b1f6",
+"placsp_licitaciones:5ef36c109aaaba2f",
+"placsp_licitaciones:8ad7cefa2514a525",
+"placsp_licitaciones:f203ab67552bf982",
+"placsp_licitaciones:af69b8d84c41440f"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:4f13caf506cae193"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1287d5de8c5029c9",
+"placsp_licitaciones:a32334fed6267e8a",
+"placsp_licitaciones:9961d4b84f879a8b",
+"placsp_licitaciones:ac8fa45f0c735b6a",
+"placsp_licitaciones:464851d89da5e933"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0d98ab383c51b1f6",
+"placsp_licitaciones:5ef36c109aaaba2f",
+"placsp_licitaciones:8ad7cefa2514a525",
+"placsp_licitaciones:f203ab67552bf982",
+"placsp_licitaciones:af69b8d84c41440f"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:c5a9c1a8cf21b437"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1287d5de8c5029c9",
+"placsp_licitaciones:a32334fed6267e8a",
+"placsp_licitaciones:9961d4b84f879a8b",
+"placsp_licitaciones:ac8fa45f0c735b6a",
+"placsp_licitaciones:464851d89da5e933"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0d98ab383c51b1f6",
+"placsp_licitaciones:5ef36c109aaaba2f",
+"placsp_licitaciones:8ad7cefa2514a525",
+"placsp_licitaciones:f203ab67552bf982",
+"placsp_licitaciones:bb8e005c6650374b"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:acf1c94898e046da"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e779c72c24da8056",
+"placsp_licitaciones:3ffd0d414238ac60",
+"placsp_licitaciones:c84e24fce8dff80f",
+"placsp_licitaciones:f2b969376fbb5a3e",
+"placsp_licitaciones:898ff6cf81444a4c"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:a761adce34636e18",
+"placsp_licitaciones:8ffb1ad4e1e6d5ac",
+"placsp_licitaciones:cd0d721b704c057b",
+"placsp_licitaciones:27c7a3e0bf20fadf",
+"placsp_licitaciones:34dd00c6307150f4"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:1d77321a195e7534"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:ba8eff9292accee5",
+"placsp_licitaciones:cf531a837dff72d3",
+"placsp_licitaciones:8dd743b080ab0c34",
+"placsp_licitaciones:d3af8f670c5019a7",
+"placsp_licitaciones:898ff6cf81444a4c"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:75c344af8cf70407",
+"placsp_licitaciones:7315e187eb018834",
+"placsp_licitaciones:a5d57b4a3575ac30",
+"placsp_licitaciones:45a9d48d85e82522",
+"placsp_licitaciones:a594d23cab2521ca"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:07c38b1df66124d8"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:ba8eff9292accee5",
+"placsp_licitaciones:d1a3032fac4521a1",
+"placsp_licitaciones:cf531a837dff72d3",
+"placsp_licitaciones:658f3a189492df76",
+"placsp_licitaciones:55bb4af16e8a6827"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:75c344af8cf70407",
+"placsp_licitaciones:7315e187eb018834",
+"placsp_licitaciones:a5d57b4a3575ac30",
+"placsp_licitaciones:e49f8b3f1271ba96",
+"placsp_licitaciones:56e455f1c770a0bd"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:6b73d9b60ec75b85"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:cf531a837dff72d3",
+"placsp_licitaciones:d3af8f670c5019a7",
+"placsp_licitaciones:898ff6cf81444a4c"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:75c344af8cf70407",
+"placsp_licitaciones:7315e187eb018834",
+"placsp_licitaciones:a5d57b4a3575ac30",
+"placsp_licitaciones:45a9d48d85e82522",
+"placsp_licitaciones:a594d23cab2521ca"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:7d16679af846f87a"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:aad887310e50ada3",
+"placsp_licitaciones:28bd7e8f86c0594f",
+"placsp_licitaciones:7afce78c68c83500",
+"placsp_licitaciones:3b7dfae227280a57",
+"placsp_licitaciones:6d79565ade6c7fbc"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:af69b8d84c41440f",
+"placsp_licitaciones:d69180ba1a67777a",
+"placsp_licitaciones:edd206e2573bcaa8",
+"placsp_licitaciones:a5f0b50e3167f6c7",
+"placsp_licitaciones:c40e8eed9c6f3245"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:5ae4632e79eaec55"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1287d5de8c5029c9",
+"placsp_licitaciones:9961d4b84f879a8b",
+"placsp_licitaciones:b2678dc296ae1252",
+"placsp_licitaciones:eab88e1f6394c708",
+"placsp_licitaciones:6e97f0c6082ab62e"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0d98ab383c51b1f6",
+"placsp_licitaciones:5ef36c109aaaba2f",
+"placsp_licitaciones:8ad7cefa2514a525",
+"placsp_licitaciones:f203ab67552bf982",
+"placsp_licitaciones:af69b8d84c41440f"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:8cb5e746acb4beb0"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1287d5de8c5029c9",
+"placsp_licitaciones:9961d4b84f879a8b",
+"placsp_licitaciones:b2678dc296ae1252",
+"placsp_licitaciones:eab88e1f6394c708",
+"placsp_licitaciones:6e97f0c6082ab62e"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0d98ab383c51b1f6",
+"placsp_licitaciones:5ef36c109aaaba2f",
+"placsp_licitaciones:8ad7cefa2514a525",
+"placsp_licitaciones:f203ab67552bf982",
+"placsp_licitaciones:af69b8d84c41440f"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:a9642e93e1768316"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1287d5de8c5029c9",
+"placsp_licitaciones:a32334fed6267e8a",
+"placsp_licitaciones:ac8fa45f0c735b6a",
+"placsp_licitaciones:464851d89da5e933",
+"placsp_licitaciones:6e97f0c6082ab62e"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0d98ab383c51b1f6",
+"placsp_licitaciones:5ef36c109aaaba2f",
+"placsp_licitaciones:8ad7cefa2514a525",
+"placsp_licitaciones:f203ab67552bf982",
+"placsp_licitaciones:aba7cf85986b44d9"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:cc37c8e6907ae749"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:50dce32d95543f87",
+"placsp_licitaciones:2f4bbac122c2acf2",
+"placsp_licitaciones:efb888c6c76795bb",
+"placsp_licitaciones:2dde6015559b22f2",
+"placsp_licitaciones:49301dcac63ab00a"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e802c43520cc90c0",
+"placsp_licitaciones:a932503798951db1",
+"placsp_licitaciones:2881b6f9143a2350",
+"placsp_licitaciones:2256b41479a8c6c2",
+"placsp_licitaciones:215c889752446725"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:7b7c9e120e8fe50b"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:50dce32d95543f87",
+"placsp_licitaciones:2f4bbac122c2acf2",
+"placsp_licitaciones:efb888c6c76795bb",
+"placsp_licitaciones:2dde6015559b22f2",
+"placsp_licitaciones:49301dcac63ab00a"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:a932503798951db1",
+"placsp_licitaciones:2256b41479a8c6c2",
+"placsp_licitaciones:215c889752446725",
+"placsp_licitaciones:c4191714e94d11b7",
+"placsp_licitaciones:2d68fc7ac2881372"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:f95b0a02ddde1cbd"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:50dce32d95543f87",
+"placsp_licitaciones:2f4bbac122c2acf2",
+"placsp_licitaciones:efb888c6c76795bb",
+"placsp_licitaciones:2dde6015559b22f2",
+"placsp_licitaciones:49301dcac63ab00a"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e802c43520cc90c0",
+"placsp_licitaciones:a932503798951db1",
+"placsp_licitaciones:2881b6f9143a2350",
+"placsp_licitaciones:2256b41479a8c6c2",
+"placsp_licitaciones:215c889752446725"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:2d33c0f36edafff3"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:fb74f63ff72ad9c0",
+"placsp_licitaciones:36cf223f85c2df46",
+"placsp_licitaciones:53b69b78d8f6f7f6",
+"placsp_licitaciones:cc23ebbcf46a1e1a"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:b7cda1c11ec8ec54",
+"placsp_licitaciones:0a33d0af231c2dac",
+"placsp_licitaciones:cfceb4031c1dc616",
+"placsp_licitaciones:ff8e6ccdbda7beae",
+"placsp_licitaciones:f5e81f9ba69e7379"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:b07af0f20355cf5a"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:fb74f63ff72ad9c0",
+"placsp_licitaciones:36cf223f85c2df46",
+"placsp_licitaciones:53b69b78d8f6f7f6"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:b7cda1c11ec8ec54",
+"placsp_licitaciones:0a33d0af231c2dac",
+"placsp_licitaciones:cfceb4031c1dc616",
+"placsp_licitaciones:ff8e6ccdbda7beae",
+"placsp_licitaciones:f5e81f9ba69e7379"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:4f612740244136c0"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0f5d2820c1fff2fa",
+"placsp_licitaciones:fb74f63ff72ad9c0",
+"placsp_licitaciones:36cf223f85c2df46",
+"placsp_licitaciones:53b69b78d8f6f7f6",
+"placsp_licitaciones:cc23ebbcf46a1e1a"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:b7cda1c11ec8ec54",
+"placsp_licitaciones:0a33d0af231c2dac",
+"placsp_licitaciones:c2c910f72fb1caa1",
+"placsp_licitaciones:cfceb4031c1dc616",
+"placsp_licitaciones:ff8e6ccdbda7beae"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:9d6bc39243a08f6c"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0f5d2820c1fff2fa",
+"placsp_licitaciones:fb74f63ff72ad9c0",
+"placsp_licitaciones:36cf223f85c2df46",
+"placsp_licitaciones:53b69b78d8f6f7f6",
+"placsp_licitaciones:cc23ebbcf46a1e1a"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:b7cda1c11ec8ec54",
+"placsp_licitaciones:0a33d0af231c2dac",
+"placsp_licitaciones:c2c910f72fb1caa1",
+"placsp_licitaciones:cfceb4031c1dc616",
+"placsp_licitaciones:ff8e6ccdbda7beae"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:8ab2fc2a94c54f59"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c579933ff0153d17",
+"placsp_licitaciones:d1ae79919260cc9a",
+"placsp_licitaciones:4ff6322768424051",
+"placsp_licitaciones:3314f3dca4b7be54",
+"placsp_licitaciones:52a6fb2220c9216b"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e62477ae7677f9e2",
+"placsp_licitaciones:fad7c04b6e65e36e",
+"placsp_licitaciones:b7e4f631348673ce",
+"placsp_licitaciones:be45c4cf353e3f90",
+"placsp_licitaciones:0c3f2c6d5c87fee8"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:ec60125196f1a701"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1287d5de8c5029c9",
+"placsp_licitaciones:9961d4b84f879a8b",
+"placsp_licitaciones:b2678dc296ae1252",
+"placsp_licitaciones:eab88e1f6394c708",
+"placsp_licitaciones:6e97f0c6082ab62e"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0d98ab383c51b1f6",
+"placsp_licitaciones:5ef36c109aaaba2f",
+"placsp_licitaciones:8ad7cefa2514a525",
+"placsp_licitaciones:f203ab67552bf982",
+"placsp_licitaciones:af69b8d84c41440f"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:48d897aba58c2b5b"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:aad887310e50ada3",
+"placsp_licitaciones:28bd7e8f86c0594f",
+"placsp_licitaciones:7afce78c68c83500",
+"placsp_licitaciones:d05e2a14c74f66d4",
+"placsp_licitaciones:3b90b0e7ff123af7"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:af69b8d84c41440f",
+"placsp_licitaciones:a55a9504ef12bd77",
+"placsp_licitaciones:d69180ba1a67777a",
+"placsp_licitaciones:edd206e2573bcaa8",
+"placsp_licitaciones:a5f0b50e3167f6c7"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:d67621c5b5bfd80b"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9961d4b84f879a8b",
+"placsp_licitaciones:b2678dc296ae1252",
+"placsp_licitaciones:eab88e1f6394c708",
+"placsp_licitaciones:6e97f0c6082ab62e",
+"placsp_licitaciones:206a0ec830ba86b5"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:5ef36c109aaaba2f",
+"placsp_licitaciones:8ad7cefa2514a525",
+"placsp_licitaciones:f203ab67552bf982",
+"placsp_licitaciones:af69b8d84c41440f",
+"placsp_licitaciones:e824345ee3dde912"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:5315fb936d351cde"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:ba8eff9292accee5",
+"placsp_licitaciones:cf531a837dff72d3",
+"placsp_licitaciones:d3af8f670c5019a7",
+"placsp_licitaciones:898ff6cf81444a4c"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:75c344af8cf70407",
+"placsp_licitaciones:7315e187eb018834",
+"placsp_licitaciones:a5d57b4a3575ac30",
+"placsp_licitaciones:45a9d48d85e82522",
+"placsp_licitaciones:a594d23cab2521ca"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:8df49348bb06ad53"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:ba8eff9292accee5",
+"placsp_licitaciones:d1a3032fac4521a1",
+"placsp_licitaciones:cf531a837dff72d3",
+"placsp_licitaciones:658f3a189492df76",
+"placsp_licitaciones:55bb4af16e8a6827"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4025061b9ddd1e45",
+"placsp_licitaciones:75c344af8cf70407",
+"placsp_licitaciones:7315e187eb018834",
+"placsp_licitaciones:a5d57b4a3575ac30",
+"placsp_licitaciones:e49f8b3f1271ba96"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:089c838d04879881"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 2,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c579933ff0153d17",
+"placsp_licitaciones:d1ae79919260cc9a",
+"placsp_licitaciones:4ff6322768424051",
+"placsp_licitaciones:3314f3dca4b7be54",
+"placsp_licitaciones:52a6fb2220c9216b"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:193ed9ded405c1f5",
+"placsp_licitaciones:4d3c0b0cc058eae6",
+"placsp_licitaciones:3a0472ca0313502a",
+"placsp_licitaciones:b7e4f631348673ce",
+"placsp_licitaciones:81b324f9de411ca3"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:fd8bf336b20978ca"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 2,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c579933ff0153d17",
+"placsp_licitaciones:d1ae79919260cc9a",
+"placsp_licitaciones:4ff6322768424051",
+"placsp_licitaciones:3314f3dca4b7be54",
+"placsp_licitaciones:52a6fb2220c9216b"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:193ed9ded405c1f5",
+"placsp_licitaciones:4d3c0b0cc058eae6",
+"placsp_licitaciones:3a0472ca0313502a",
+"placsp_licitaciones:b7e4f631348673ce",
+"placsp_licitaciones:9896c5ef34f82227"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:54b9f79a22b5dd47"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 2,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c579933ff0153d17",
+"placsp_licitaciones:d1ae79919260cc9a",
+"placsp_licitaciones:4ff6322768424051",
+"placsp_licitaciones:3314f3dca4b7be54",
+"placsp_licitaciones:52a6fb2220c9216b"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:193ed9ded405c1f5",
+"placsp_licitaciones:4d3c0b0cc058eae6",
+"placsp_licitaciones:3a0472ca0313502a",
+"placsp_licitaciones:b7e4f631348673ce",
+"placsp_licitaciones:0c3f2c6d5c87fee8"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:5001cbe96fe9c392"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:aad887310e50ada3",
+"placsp_licitaciones:28bd7e8f86c0594f",
+"placsp_licitaciones:7afce78c68c83500",
+"placsp_licitaciones:d05e2a14c74f66d4",
+"placsp_licitaciones:3b90b0e7ff123af7"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:cd65dfe7eb4a7c96",
+"placsp_licitaciones:933a79f945ad3cb1",
+"placsp_licitaciones:f79119c0be84cc14",
+"placsp_licitaciones:93e24d95881f56a7",
+"placsp_licitaciones:c343416e1da70ec7"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:22019fe5c8fa878f"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 1,
+"found": 3,
+"ids": [
+"placsp_licitaciones:c579933ff0153d17",
+"placsp_licitaciones:d1ae79919260cc9a",
+"placsp_licitaciones:ee327fd72f5d9d32"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:fad7c04b6e65e36e",
+"placsp_licitaciones:193ed9ded405c1f5",
+"placsp_licitaciones:4d3c0b0cc058eae6",
+"placsp_licitaciones:3a0472ca0313502a",
+"placsp_licitaciones:b7e4f631348673ce"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:be94f0e5872afac0"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9961d4b84f879a8b",
+"placsp_licitaciones:b2678dc296ae1252",
+"placsp_licitaciones:eab88e1f6394c708",
+"placsp_licitaciones:206a0ec830ba86b5",
+"placsp_licitaciones:40d53b096e5f5a11"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:af69b8d84c41440f",
+"placsp_licitaciones:e52d4f185fe516ad",
+"placsp_licitaciones:b2bf3161889ad532",
+"placsp_licitaciones:d69180ba1a67777a",
+"placsp_licitaciones:de4c58b17bd312f6"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:15b2a20ce41f36d2"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 2,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e779c72c24da8056",
+"placsp_licitaciones:f1cf45404f39a93e",
+"placsp_licitaciones:3428586b1fda0b21",
+"placsp_licitaciones:3ffd0d414238ac60",
+"placsp_licitaciones:ba8eff9292accee5"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:45a9d48d85e82522",
+"placsp_licitaciones:a594d23cab2521ca",
+"placsp_licitaciones:a2388076eed25638",
+"placsp_licitaciones:2ecbc7364e73dc56",
+"placsp_licitaciones:a43affa4a49a5856"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:70d89ed9096c5d58"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:ba8eff9292accee5",
+"placsp_licitaciones:cf531a837dff72d3",
+"placsp_licitaciones:8dd743b080ab0c34",
+"placsp_licitaciones:d3af8f670c5019a7",
+"placsp_licitaciones:898ff6cf81444a4c"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:75c344af8cf70407",
+"placsp_licitaciones:7315e187eb018834",
+"placsp_licitaciones:a5d57b4a3575ac30",
+"placsp_licitaciones:45a9d48d85e82522",
+"placsp_licitaciones:a594d23cab2521ca"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:2e3a98b95f9662b2"
+},
+{
+"case": "TCu1337",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9961d4b84f879a8b",
+"placsp_licitaciones:b2678dc296ae1252",
+"placsp_licitaciones:eab88e1f6394c708",
+"placsp_licitaciones:206a0ec830ba86b5",
+"placsp_licitaciones:40d53b096e5f5a11"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:5ef36c109aaaba2f",
+"placsp_licitaciones:af69b8d84c41440f",
+"placsp_licitaciones:e824345ee3dde912",
+"placsp_licitaciones:e52d4f185fe516ad",
+"placsp_licitaciones:b2bf3161889ad532"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:aeb5e3c8f15ee1ab"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:7eec9dcf3b9d002e",
+"placsp_licitaciones:9ec62f26468486b2",
+"placsp_licitaciones:36b6839679cf231f",
+"placsp_licitaciones:52f0d2b20205307b",
+"placsp_licitaciones:0ee22e1b5c6442a3"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:a5b1efd6df146b64",
+"placsp_licitaciones:29bf9547c3347284",
+"placsp_licitaciones:71f08381ba76c405",
+"placsp_licitaciones:572481fdd2bb3fae",
+"placsp_licitaciones:3debe837f5ead30d"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:ad00d8ddfcb02585"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": null,
+"found": 0,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d102e1244ecad192",
+"placsp_licitaciones:218b16a8dfff3a5c",
+"placsp_licitaciones:85992959878bc57c",
+"placsp_licitaciones:78e52fb05c8482a3",
+"placsp_licitaciones:3b5576bd44c86dd9"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:b21d9e6097602548"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:18f9cd4abc118930",
+"placsp_licitaciones:c33e7e6e6704b6ef",
+"placsp_licitaciones:07bf17ea3879da8f",
+"placsp_licitaciones:e329a5e3461e25b9"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:7bbddbc0a5728aa7",
+"placsp_licitaciones:90e2cd52f013b680",
+"placsp_licitaciones:a565d2e04fbbe3a0",
+"placsp_licitaciones:d6948827ef5974fb",
+"placsp_licitaciones:59c8020082cb8e90"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:3300643973844c4f"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:18f9cd4abc118930",
+"placsp_licitaciones:c33e7e6e6704b6ef",
+"placsp_licitaciones:07bf17ea3879da8f",
+"placsp_licitaciones:dcba93cefa31c46f",
+"placsp_licitaciones:e329a5e3461e25b9"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d6a16973b1d28c72",
+"placsp_licitaciones:a5b1efd6df146b64",
+"placsp_licitaciones:b544890e36313968",
+"placsp_licitaciones:29bf9547c3347284",
+"placsp_licitaciones:71f08381ba76c405"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:6070fd0542cffbf1"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": null,
+"found": 0,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:21782b1a9afbc028",
+"placsp_licitaciones:6021d9d92805c0b1",
+"placsp_licitaciones:ed649c95b1107440",
+"placsp_licitaciones:eb4d44c13d0b5521",
+"placsp_licitaciones:3ce86461be395bf4"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:5354a91328ec9775"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 2,
+"found": 5,
+"ids": [
+"placsp_licitaciones:18f9cd4abc118930",
+"placsp_licitaciones:e016ab26660b7f03",
+"placsp_licitaciones:aaae81592b6751c1",
+"placsp_licitaciones:e95c00fc16df728b",
+"placsp_licitaciones:2795284558019456"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e16ce45d87b4d5fb",
+"placsp_licitaciones:be8245ba9fa54377",
+"placsp_licitaciones:2f56f2fb59b6e9fa",
+"placsp_licitaciones:1cf0831a6b360192",
+"placsp_licitaciones:5895576416cbb363"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:bb69871e98871100"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 1,
+"found": 4,
+"ids": [
+"placsp_licitaciones:18f9cd4abc118930",
+"placsp_licitaciones:e016ab26660b7f03",
+"placsp_licitaciones:aaae81592b6751c1",
+"placsp_licitaciones:e95c00fc16df728b"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e16ce45d87b4d5fb",
+"placsp_licitaciones:be8245ba9fa54377",
+"placsp_licitaciones:2f56f2fb59b6e9fa",
+"placsp_licitaciones:5c34aad271e840ca",
+"placsp_licitaciones:1cf0831a6b360192"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:027cc3345f319cf8"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:18f9cd4abc118930",
+"placsp_licitaciones:07bf17ea3879da8f",
+"placsp_licitaciones:e329a5e3461e25b9"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:29bf9547c3347284",
+"placsp_licitaciones:572481fdd2bb3fae",
+"placsp_licitaciones:be8245ba9fa54377",
+"placsp_licitaciones:2f56f2fb59b6e9fa",
+"placsp_licitaciones:5c34aad271e840ca"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:7935e07a14a1f99a"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:18f9cd4abc118930",
+"placsp_licitaciones:c33e7e6e6704b6ef",
+"placsp_licitaciones:07bf17ea3879da8f",
+"placsp_licitaciones:dcba93cefa31c46f",
+"placsp_licitaciones:e329a5e3461e25b9"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:de7462ca63d5f175",
+"placsp_licitaciones:7bbddbc0a5728aa7",
+"placsp_licitaciones:90e2cd52f013b680",
+"placsp_licitaciones:439f87733e308a4d",
+"placsp_licitaciones:a3ae642a0ec74a7e"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:2d079fa028ea9c2c"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:c33e7e6e6704b6ef",
+"placsp_licitaciones:07bf17ea3879da8f",
+"placsp_licitaciones:dcba93cefa31c46f",
+"placsp_licitaciones:e329a5e3461e25b9"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d6a16973b1d28c72",
+"placsp_licitaciones:a5b1efd6df146b64",
+"placsp_licitaciones:cf4dc62c09ad1807",
+"placsp_licitaciones:b544890e36313968",
+"placsp_licitaciones:d83c5c1f8028771f"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:4348c831058545e1"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 3,
+"found": 3,
+"ids": [
+"placsp_licitaciones:c01b5d89463b89f0",
+"placsp_licitaciones:1e79136a01f31d6f",
+"placsp_licitaciones:4b09518e9f693734"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:93fa55ef99c64d58",
+"placsp_licitaciones:dd734e9b9290609f",
+"placsp_licitaciones:4c1b31f6cdb41720",
+"placsp_licitaciones:a170430feaa6d8b1",
+"placsp_licitaciones:acc23ed5d77f2eed"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:10b9297344775a68"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 3,
+"found": 3,
+"ids": [
+"placsp_licitaciones:c01b5d89463b89f0",
+"placsp_licitaciones:1e79136a01f31d6f",
+"placsp_licitaciones:4b09518e9f693734"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:3f582e9716b36531",
+"placsp_licitaciones:f7c76e8ced822739",
+"placsp_licitaciones:ad3c5549458575b2",
+"placsp_licitaciones:39c8ea3a9e316893",
+"placsp_licitaciones:920ec52d87917484"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:3e2ec27f4e51ee40"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 2,
+"found": 3,
+"ids": [
+"placsp_licitaciones:c01b5d89463b89f0",
+"placsp_licitaciones:76816ea1b7353900",
+"placsp_licitaciones:1e79136a01f31d6f"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dd734e9b9290609f",
+"placsp_licitaciones:4c1b31f6cdb41720",
+"placsp_licitaciones:9f948cd4f40818e6",
+"placsp_licitaciones:bff7a2bff25bc95b",
+"placsp_licitaciones:f0061ae342e12bf5"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:623ffc9489ce5532"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": null,
+"found": 2,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e16ce45d87b4d5fb",
+"placsp_licitaciones:2f56f2fb59b6e9fa",
+"placsp_licitaciones:952a37ee46bb0199",
+"placsp_licitaciones:08ac004e8bfc168f",
+"placsp_licitaciones:2a7cbcc0ac689b29"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:ee511809dc829ccb"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 2,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0b1a31e0abc4218c",
+"placsp_licitaciones:83ef55763c42665a",
+"placsp_licitaciones:fbfcdbd4f81825cc",
+"placsp_licitaciones:52357af04119737d",
+"placsp_licitaciones:7e217d51e409c14b"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:29bf9547c3347284",
+"placsp_licitaciones:572481fdd2bb3fae",
+"placsp_licitaciones:be8245ba9fa54377",
+"placsp_licitaciones:5c34aad271e840ca",
+"placsp_licitaciones:0a80f917a327ebd5"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:d0c5b8b1a82f27ed"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:83ef55763c42665a",
+"placsp_licitaciones:7e217d51e409c14b",
+"placsp_licitaciones:011e2ac506b28a0c",
+"placsp_licitaciones:72db9b0ab7593471",
+"placsp_licitaciones:b9c4a83617194a51"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:82424ab2c75ec7d0",
+"placsp_licitaciones:6d8838b3d99a707a",
+"placsp_licitaciones:311ed2119f25d4f1",
+"placsp_licitaciones:25c791438d2ae9ed",
+"placsp_licitaciones:37753323b008202a"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:0e89749aa7568130"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:89b58d27364ab8a9",
+"placsp_licitaciones:af38aa1505607226",
+"placsp_licitaciones:96a2184afbf56f0e",
+"placsp_licitaciones:8d130d95c8a7c7be",
+"placsp_licitaciones:475ddd9dfb667496"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:3529b2878f4d4f28",
+"placsp_licitaciones:33293ee1d0111569",
+"placsp_licitaciones:e205377c2f253b6a",
+"placsp_licitaciones:25af5edc119e1145",
+"placsp_licitaciones:b53e25c4dd8e6251"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:d94a34deebe2446a"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": null,
+"found": 1,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c0d9aecd14d2cab2",
+"placsp_licitaciones:9f54e9ee4aea0762",
+"placsp_licitaciones:3b4c294b240235af",
+"placsp_licitaciones:032189c137a8b126",
+"placsp_licitaciones:b7efc826d38178fb"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:9e5d114088d7fc72"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:7e217d51e409c14b",
+"placsp_licitaciones:c251d7b578fe6122",
+"placsp_licitaciones:622afdb87bb41b2f"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:a5b1efd6df146b64",
+"placsp_licitaciones:29bf9547c3347284",
+"placsp_licitaciones:71f08381ba76c405",
+"placsp_licitaciones:572481fdd2bb3fae",
+"placsp_licitaciones:3debe837f5ead30d"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:f8d44b53339097e4"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:89b58d27364ab8a9",
+"placsp_licitaciones:af38aa1505607226",
+"placsp_licitaciones:7daa59c397a12035",
+"placsp_licitaciones:336835e296ef3417",
+"placsp_licitaciones:96a2184afbf56f0e"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:3529b2878f4d4f28",
+"placsp_licitaciones:33293ee1d0111569",
+"placsp_licitaciones:e205377c2f253b6a",
+"placsp_licitaciones:cb083705554be4aa",
+"placsp_licitaciones:25af5edc119e1145"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:ecc0ca68730351cc"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 2,
+"found": 4,
+"ids": [
+"placsp_licitaciones:2efa1764a33b0941",
+"placsp_licitaciones:9f79eaa4ef045c4d",
+"placsp_licitaciones:e4456102043611ab",
+"placsp_licitaciones:64f92a6f64b63b00"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dd734e9b9290609f",
+"placsp_licitaciones:4c1b31f6cdb41720",
+"placsp_licitaciones:a170430feaa6d8b1",
+"placsp_licitaciones:bff7a2bff25bc95b",
+"placsp_licitaciones:acc23ed5d77f2eed"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:233c1e073dd63c4c"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 2,
+"found": 5,
+"ids": [
+"placsp_licitaciones:5b0c5ec86cb8260e",
+"placsp_licitaciones:9b532ea4fc192597",
+"placsp_licitaciones:93d34630499ee78d",
+"placsp_licitaciones:8131c4d0572a3092",
+"placsp_licitaciones:1029387f0209ca51"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4f786c50786fb946",
+"placsp_licitaciones:414678f48c0cfe72",
+"placsp_licitaciones:b57146339b90aef0",
+"placsp_licitaciones:82f95f2588b03a49",
+"placsp_licitaciones:4dde679ace3174b4"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:19c89c41815cae20"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:5117f9334b42f6e1",
+"placsp_licitaciones:2bb7aea7451114d8",
+"placsp_licitaciones:436509a6972e9d5d",
+"placsp_licitaciones:1208b4022b6b1861",
+"placsp_licitaciones:bb7003c87fd3dc16"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:a5b1efd6df146b64",
+"placsp_licitaciones:29bf9547c3347284",
+"placsp_licitaciones:71f08381ba76c405",
+"placsp_licitaciones:572481fdd2bb3fae",
+"placsp_licitaciones:3debe837f5ead30d"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:8a232d069b5914b4"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 3,
+"found": 5,
+"ids": [
+"placsp_licitaciones:5117f9334b42f6e1",
+"placsp_licitaciones:2bb7aea7451114d8",
+"placsp_licitaciones:436509a6972e9d5d",
+"placsp_licitaciones:7264e0d422b42cc7",
+"placsp_licitaciones:73d8ac840d24545f"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:fb3714266f6ac824",
+"placsp_licitaciones:b36cd7055a8904f9",
+"placsp_licitaciones:55226be1c829097b",
+"placsp_licitaciones:bf643699c060835d",
+"placsp_licitaciones:daafd099aa80c40f"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:9ebde9f9e8437281"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:5117f9334b42f6e1",
+"placsp_licitaciones:2bb7aea7451114d8",
+"placsp_licitaciones:436509a6972e9d5d",
+"placsp_licitaciones:0ca346db65e94e82",
+"placsp_licitaciones:1208b4022b6b1861"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:3899bc354d8f0dd1",
+"placsp_licitaciones:659d854770401786",
+"placsp_licitaciones:d3ca0f6185ea5da9",
+"placsp_licitaciones:fa0defb7890f8385",
+"placsp_licitaciones:080e63e5105c58c1"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:927758a88f395575"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:5d43e635835e157a",
+"placsp_licitaciones:52d31af9ee3b3ce1",
+"placsp_licitaciones:088d7b31efc3c256",
+"placsp_licitaciones:67af7cf997e76748"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d6a16973b1d28c72",
+"placsp_licitaciones:a5b1efd6df146b64",
+"placsp_licitaciones:b544890e36313968",
+"placsp_licitaciones:29bf9547c3347284",
+"placsp_licitaciones:71f08381ba76c405"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:e3965f83d746b1cf"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:5117f9334b42f6e1",
+"placsp_licitaciones:2bb7aea7451114d8",
+"placsp_licitaciones:436509a6972e9d5d",
+"placsp_licitaciones:0ca346db65e94e82",
+"placsp_licitaciones:1208b4022b6b1861"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d6a16973b1d28c72",
+"placsp_licitaciones:a5b1efd6df146b64",
+"placsp_licitaciones:b544890e36313968",
+"placsp_licitaciones:29bf9547c3347284",
+"placsp_licitaciones:71f08381ba76c405"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:44c32ba5a5675cbc"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": null,
+"found": 2,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:ae85d3372606b4b5",
+"placsp_licitaciones:6391f8a742684f02",
+"placsp_licitaciones:4229b037fffc260b",
+"placsp_licitaciones:c2d6a149c6cd11b2",
+"placsp_licitaciones:a15428b27e47ae4d"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:dea4c01e7b02df52"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 3,
+"found": 5,
+"ids": [
+"placsp_licitaciones:32b1420f942dd649",
+"placsp_licitaciones:a2610eac056fc20e",
+"placsp_licitaciones:ed964ef3bbab9c63",
+"placsp_licitaciones:e0657483f174d83e",
+"placsp_licitaciones:ca595761932dfaed"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:a5ee383f86d7ad55",
+"placsp_licitaciones:78a4e595fb99b03d",
+"placsp_licitaciones:ef95868bb789b62b",
+"placsp_licitaciones:e42200fc15ba1552",
+"placsp_licitaciones:28f3dce2e6ced3eb"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:b380253b1d76ab64"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:a33adee8ed6e4f02",
+"placsp_licitaciones:c1fdcd558b1ee059",
+"placsp_licitaciones:5e223e6255b216c5",
+"placsp_licitaciones:fba3605727599935",
+"placsp_licitaciones:492cf056580d979c"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:29bf9547c3347284",
+"placsp_licitaciones:572481fdd2bb3fae",
+"placsp_licitaciones:be8245ba9fa54377",
+"placsp_licitaciones:5c34aad271e840ca",
+"placsp_licitaciones:0a80f917a327ebd5"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:7ed1b8d7ddb34cc9"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0f4df442930b6abc",
+"placsp_licitaciones:c1fdcd558b1ee059",
+"placsp_licitaciones:2c4f9a1d09dac7cc",
+"placsp_licitaciones:98e84bf036114932",
+"placsp_licitaciones:5e223e6255b216c5"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d6a16973b1d28c72",
+"placsp_licitaciones:a5b1efd6df146b64",
+"placsp_licitaciones:cf4dc62c09ad1807",
+"placsp_licitaciones:b544890e36313968",
+"placsp_licitaciones:d1c5400a5f9c59ab"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:30d999cb3decc9c7"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:a7acc2b8bbd9db93",
+"placsp_licitaciones:e08bffee7eb2130a",
+"placsp_licitaciones:1931ea0e2afe9581",
+"placsp_licitaciones:1dfaeb7630cd8374",
+"placsp_licitaciones:58c985bffa54a6e8"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dd734e9b9290609f",
+"placsp_licitaciones:4c1b31f6cdb41720",
+"placsp_licitaciones:9f948cd4f40818e6",
+"placsp_licitaciones:79e995f49d6a8841",
+"placsp_licitaciones:bff7a2bff25bc95b"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:7f5799bb31a2d3d6"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:a7acc2b8bbd9db93",
+"placsp_licitaciones:e08bffee7eb2130a",
+"placsp_licitaciones:1931ea0e2afe9581",
+"placsp_licitaciones:ca4736878eeb554c",
+"placsp_licitaciones:1dfaeb7630cd8374"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:ee4602b27c26ecb8",
+"placsp_licitaciones:dd734e9b9290609f",
+"placsp_licitaciones:9f948cd4f40818e6",
+"placsp_licitaciones:79e995f49d6a8841",
+"placsp_licitaciones:887796f23872f769"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:6cd3763e27d92d6f"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:a7acc2b8bbd9db93",
+"placsp_licitaciones:e08bffee7eb2130a",
+"placsp_licitaciones:1931ea0e2afe9581",
+"placsp_licitaciones:ca4736878eeb554c",
+"placsp_licitaciones:1dfaeb7630cd8374"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:ee4602b27c26ecb8",
+"placsp_licitaciones:dd734e9b9290609f",
+"placsp_licitaciones:9f948cd4f40818e6",
+"placsp_licitaciones:79e995f49d6a8841",
+"placsp_licitaciones:887796f23872f769"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:52d2ef820892c50e"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": null,
+"found": 2,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:a7aaef1ddadf8bde",
+"placsp_licitaciones:ffd1fd7a558cd0d2",
+"placsp_licitaciones:2939e16135143673",
+"placsp_licitaciones:c77fd10a36969d93",
+"placsp_licitaciones:c4233917c00a7948"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:d74222cc22d7ace0"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": null,
+"found": 2,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:a7aaef1ddadf8bde",
+"placsp_licitaciones:2939e16135143673",
+"placsp_licitaciones:c77fd10a36969d93",
+"placsp_licitaciones:63393a32d42106fb",
+"placsp_licitaciones:3d299d05038c1fd8"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:2a270f3e08f6e863"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 2,
+"found": 5,
+"ids": [
+"placsp_licitaciones:145b9640ba0bd172",
+"placsp_licitaciones:606dd7f982d18ead",
+"placsp_licitaciones:c1bf887409db81a6",
+"placsp_licitaciones:5d6876ead15bc0c0",
+"placsp_licitaciones:9c4ad94ae69f8f35"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4f786c50786fb946",
+"placsp_licitaciones:414678f48c0cfe72",
+"placsp_licitaciones:b57146339b90aef0",
+"placsp_licitaciones:c2e1a6973e30e08b",
+"placsp_licitaciones:75c2b30deb3282d3"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:5a272ee2d004e1c5"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 2,
+"found": 3,
+"ids": [
+"placsp_licitaciones:893f30fb66f19a3d",
+"placsp_licitaciones:157701e4bca5c7df",
+"placsp_licitaciones:4c054d7e936cd40a"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d6a16973b1d28c72",
+"placsp_licitaciones:a5b1efd6df146b64",
+"placsp_licitaciones:b544890e36313968",
+"placsp_licitaciones:29bf9547c3347284",
+"placsp_licitaciones:71f08381ba76c405"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:ad711b7e9dad640e"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": null,
+"found": 2,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:64258bbc8d70f112",
+"placsp_licitaciones:d475030e5ad0f21e",
+"placsp_licitaciones:97a85f15126ab925",
+"placsp_licitaciones:8bbd77be84d5e8a2",
+"placsp_licitaciones:9355eae826a04b61"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:542734fb74b47185"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:de959d8dfc815243",
+"placsp_licitaciones:9f7fb85a4d2f8bb8",
+"placsp_licitaciones:bd1a4dccc4bcc103",
+"placsp_licitaciones:7e16e3fd13e9f99a",
+"placsp_licitaciones:68d91b1822c97647"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:142ba98f86d395bb",
+"placsp_licitaciones:e5f9a244e38f8631",
+"placsp_licitaciones:9642b57bc12e875f",
+"placsp_licitaciones:749cc5954b33563f",
+"placsp_licitaciones:c6ddf581dd1c8776"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:3bc5ecfc90ab2e72"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 2,
+"found": 5,
+"ids": [
+"placsp_licitaciones:3bf8a19be888cf0d",
+"placsp_licitaciones:74e5b88632b6cd10",
+"placsp_licitaciones:67b16f52cfc4b1e2",
+"placsp_licitaciones:c79ac2ef89057a0d",
+"placsp_licitaciones:49b3093c117593fa"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:142ba98f86d395bb",
+"placsp_licitaciones:e5f9a244e38f8631",
+"placsp_licitaciones:9642b57bc12e875f",
+"placsp_licitaciones:da341ee55bee9a0e",
+"placsp_licitaciones:749cc5954b33563f"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:b0587233feb6a874"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:de959d8dfc815243",
+"placsp_licitaciones:9f7fb85a4d2f8bb8",
+"placsp_licitaciones:5e258a5dc3a4be6d",
+"placsp_licitaciones:bd1a4dccc4bcc103",
+"placsp_licitaciones:7e16e3fd13e9f99a"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:89643fe321cafed7",
+"placsp_licitaciones:142ba98f86d395bb",
+"placsp_licitaciones:e5f9a244e38f8631",
+"placsp_licitaciones:c16c0f2d511f9f26",
+"placsp_licitaciones:9642b57bc12e875f"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:e0747dfc680edf0d"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 2,
+"found": 4,
+"ids": [
+"placsp_licitaciones:266bd245b93c4410",
+"placsp_licitaciones:834f648230c3afaa",
+"placsp_licitaciones:fe08e7abda8bc735",
+"placsp_licitaciones:82f27690f2873fd1"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:047947eb59ea1c9a",
+"placsp_licitaciones:d2ca14e9d7b86a9d",
+"placsp_licitaciones:0b9fdc9871ea95ad",
+"placsp_licitaciones:2c050630b5b3d85f",
+"placsp_licitaciones:6fb9ff5b9a69fd65"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:528ed49edae8c1b6"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 2,
+"found": 5,
+"ids": [
+"placsp_licitaciones:2ddea081cd3507b6",
+"placsp_licitaciones:266bd245b93c4410",
+"placsp_licitaciones:834f648230c3afaa",
+"placsp_licitaciones:fe08e7abda8bc735",
+"placsp_licitaciones:5e9add463babfd28"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e16ce45d87b4d5fb",
+"placsp_licitaciones:be8245ba9fa54377",
+"placsp_licitaciones:2f56f2fb59b6e9fa",
+"placsp_licitaciones:5c34aad271e840ca",
+"placsp_licitaciones:1cf0831a6b360192"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:1393e5e63ddb1077"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": null,
+"found": 1,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:64258bbc8d70f112",
+"placsp_licitaciones:0207f8e23ed19492",
+"placsp_licitaciones:d475030e5ad0f21e",
+"placsp_licitaciones:97a85f15126ab925",
+"placsp_licitaciones:8bbd77be84d5e8a2"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:3e426a050cfea4d5"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": null,
+"found": 2,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e16ce45d87b4d5fb",
+"placsp_licitaciones:2f56f2fb59b6e9fa",
+"placsp_licitaciones:952a37ee46bb0199",
+"placsp_licitaciones:08ac004e8bfc168f",
+"placsp_licitaciones:2a7cbcc0ac689b29"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:6e8da38e4eac8187"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 2,
+"found": 3,
+"ids": [
+"placsp_licitaciones:c4353eed963d19c8",
+"placsp_licitaciones:50a0692f360bcc68",
+"placsp_licitaciones:dec597f7ace49bc7"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:64258bbc8d70f112",
+"placsp_licitaciones:97a85f15126ab925",
+"placsp_licitaciones:8bbd77be84d5e8a2",
+"placsp_licitaciones:9355eae826a04b61",
+"placsp_licitaciones:647e7a0c7957a434"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:41b7ec57bc88a59a"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d5e2888dac27f7a6",
+"placsp_licitaciones:828fe5d02d54e9ec",
+"placsp_licitaciones:8a07766492e809e1",
+"placsp_licitaciones:81632d29b0a56423",
+"placsp_licitaciones:e3389a1b4f7f1182"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d6a16973b1d28c72",
+"placsp_licitaciones:a5b1efd6df146b64",
+"placsp_licitaciones:b544890e36313968",
+"placsp_licitaciones:29bf9547c3347284",
+"placsp_licitaciones:71f08381ba76c405"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:93c0ef5a28f8d01d"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:7c9c64f66a15ca6d",
+"placsp_licitaciones:1aa460520b0b2ba0",
+"placsp_licitaciones:e61b65806e14d2cb"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d6a16973b1d28c72",
+"placsp_licitaciones:a5b1efd6df146b64",
+"placsp_licitaciones:b544890e36313968",
+"placsp_licitaciones:29bf9547c3347284",
+"placsp_licitaciones:71f08381ba76c405"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:89e09366fddc2ed1"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 2,
+"found": 4,
+"ids": [
+"placsp_licitaciones:c5d6b3b81981f882",
+"placsp_licitaciones:eb538ced31eb0e0e",
+"placsp_licitaciones:5e8a26eb05a64f44",
+"placsp_licitaciones:8ed3743c44130a23"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4f786c50786fb946",
+"placsp_licitaciones:414678f48c0cfe72",
+"placsp_licitaciones:b57146339b90aef0",
+"placsp_licitaciones:c2e1a6973e30e08b",
+"placsp_licitaciones:75c2b30deb3282d3"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:0a081fe9583cad4a"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:8d2d16439dded242",
+"placsp_licitaciones:bca1fcc194e9cbd1",
+"placsp_licitaciones:9d1a29bad8c37cb1",
+"placsp_licitaciones:06c962eedceddbb5",
+"placsp_licitaciones:7608e1e180929f6a"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:142ba98f86d395bb",
+"placsp_licitaciones:e5f9a244e38f8631",
+"placsp_licitaciones:9642b57bc12e875f",
+"placsp_licitaciones:749cc5954b33563f",
+"placsp_licitaciones:c6ddf581dd1c8776"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:09a5582d577858fa"
+},
+{
+"case": "CCYL_DIP",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:8d2d16439dded242",
+"placsp_licitaciones:bca1fcc194e9cbd1",
+"placsp_licitaciones:9d1a29bad8c37cb1",
+"placsp_licitaciones:06c962eedceddbb5",
+"placsp_licitaciones:7608e1e180929f6a"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:89643fe321cafed7",
+"placsp_licitaciones:142ba98f86d395bb",
+"placsp_licitaciones:e5f9a244e38f8631",
+"placsp_licitaciones:c16c0f2d511f9f26",
+"placsp_licitaciones:9642b57bc12e875f"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:edb05c7ed0dabe71"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 3,
+"found": 3,
+"ids": [
+"placsp_licitaciones:3e7f418a43a1bdad",
+"placsp_licitaciones:7d591b4673e38b27",
+"placsp_licitaciones:8d44afeb0136c684"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:2dd9fc9043b99990",
+"placsp_licitaciones:68e0bd54c48fc348",
+"placsp_licitaciones:64ab7cdb1e33f87c",
+"placsp_licitaciones:9b17036c16d88a4b",
+"placsp_licitaciones:df05576a99bb3a45"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:f829474564a0fedb"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 1,
+"found": 3,
+"ids": [
+"placsp_licitaciones:adb816ddda1bd9e0",
+"placsp_licitaciones:9ba4b08508b21fbd",
+"placsp_licitaciones:55e6dcb1f5350874"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:b0711fb4d1fa2b05",
+"placsp_licitaciones:2e9c2fcd5fca5e74",
+"placsp_licitaciones:c1a96e6d7659c574",
+"placsp_licitaciones:f2c8a73391548370",
+"placsp_licitaciones:2be28a212bab77d3"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:acbafb67d69619e6"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 3,
+"found": 5,
+"ids": [
+"placsp_licitaciones:746e25818843fd45",
+"placsp_licitaciones:2e6c694fe83aa2fb",
+"placsp_licitaciones:8d20b3d19d26e1f1",
+"placsp_licitaciones:084013796f5b866e",
+"placsp_licitaciones:4a6dbe8a973d7521"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9c4d798f8d4f6fe1",
+"placsp_licitaciones:5ce266ea45cdf7bc",
+"placsp_licitaciones:6f73f5364940ffcb",
+"placsp_licitaciones:b95a799a0137eeca",
+"placsp_licitaciones:494b7491154794f6"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:81254d71b190716e"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": null,
+"found": 1,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:b0711fb4d1fa2b05",
+"placsp_licitaciones:2e9c2fcd5fca5e74",
+"placsp_licitaciones:c1a96e6d7659c574",
+"placsp_licitaciones:f2c8a73391548370",
+"placsp_licitaciones:2be28a212bab77d3"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:ce8c66936a1dada3"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 2,
+"found": 3,
+"ids": [
+"placsp_licitaciones:b69672f73d0bfd8b",
+"placsp_licitaciones:66075ee6ad03b82b",
+"placsp_licitaciones:eab6a1f40a90c576"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e29130e230d1c2fa",
+"placsp_licitaciones:fef151d34492fbfa",
+"placsp_licitaciones:cfed954f225817be",
+"placsp_licitaciones:e71093aaad02359c",
+"placsp_licitaciones:6ad6b2ba3addefa6"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:56556dc4baeae5c0"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:5497b16f1a0f0643",
+"placsp_licitaciones:0de573eade0ea206",
+"placsp_licitaciones:87552cca16acde18",
+"placsp_licitaciones:52db55f4a8b3f484",
+"placsp_licitaciones:637d7512fbe74e38"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:fef151d34492fbfa",
+"placsp_licitaciones:2dd9fc9043b99990",
+"placsp_licitaciones:6ad6b2ba3addefa6",
+"placsp_licitaciones:b89e9a038bfc22df",
+"placsp_licitaciones:f22d218e42bdd6d1"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:dd9507f5c4027d52"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 3,
+"found": 5,
+"ids": [
+"placsp_licitaciones:ac47db6ee18460b1",
+"placsp_licitaciones:8c4bf14b6f7be9f8",
+"placsp_licitaciones:06d29e4591d2d8f0",
+"placsp_licitaciones:df328fde884e6bc8",
+"placsp_licitaciones:01485132e5a5128b"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1db76ba2af9544ff",
+"placsp_licitaciones:b4aa2331ec028f4d",
+"placsp_licitaciones:70b00fd242ae1c7a",
+"placsp_licitaciones:9c4d798f8d4f6fe1",
+"placsp_licitaciones:2e1de7607a67d2e7"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:6e9a9e4fe83232a1"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 3,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d17f4e32e34d5bb5",
+"placsp_licitaciones:671c93fbf34c9f33",
+"placsp_licitaciones:2f6bc44e40133cfd",
+"placsp_licitaciones:c0cbabbafcc230f3",
+"placsp_licitaciones:38657c0dbf6c552b"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:f16fa4e855eecbcb",
+"placsp_licitaciones:b0711fb4d1fa2b05",
+"placsp_licitaciones:238125a3a2a7d57f",
+"placsp_licitaciones:523147c399c3b73d",
+"placsp_licitaciones:c1a96e6d7659c574"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:64e4d1cadc95bfc0"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:f0c6bd19e28646dd",
+"placsp_licitaciones:6d57754d67b0d9d3",
+"placsp_licitaciones:29c4c55ff72be1e4",
+"placsp_licitaciones:222f8b03ed07e3ba",
+"placsp_licitaciones:13eca6845038cf4f"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e29130e230d1c2fa",
+"placsp_licitaciones:cfed954f225817be",
+"placsp_licitaciones:ba8bdfd9724866b4",
+"placsp_licitaciones:544d3ba9fd70d5a0",
+"placsp_licitaciones:3acc6406295254b9"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:86a81224be63fb42"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:51190a98ffa6041c",
+"placsp_licitaciones:470b35a234809da2",
+"placsp_licitaciones:393235686030e4a8",
+"placsp_licitaciones:f0c6bd19e28646dd",
+"placsp_licitaciones:6d57754d67b0d9d3"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e29130e230d1c2fa",
+"placsp_licitaciones:fef151d34492fbfa",
+"placsp_licitaciones:cfed954f225817be",
+"placsp_licitaciones:e71093aaad02359c",
+"placsp_licitaciones:6ad6b2ba3addefa6"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:c0a6b162aafd9d95"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": null,
+"found": 1,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:2dd9fc9043b99990",
+"placsp_licitaciones:b89e9a038bfc22df",
+"placsp_licitaciones:68e0bd54c48fc348",
+"placsp_licitaciones:64ab7cdb1e33f87c",
+"placsp_licitaciones:9b17036c16d88a4b"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:d26224b9a26db367"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:6fd2914d5e2840bf",
+"placsp_licitaciones:dd4d1d5b432672c9",
+"placsp_licitaciones:17e504419eb9bf14",
+"placsp_licitaciones:8cc27a83a798b3c1",
+"placsp_licitaciones:fc9503629108ee9f"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:2e9c2fcd5fca5e74",
+"placsp_licitaciones:f2c8a73391548370",
+"placsp_licitaciones:2be28a212bab77d3",
+"placsp_licitaciones:cd23be3097414ad5",
+"placsp_licitaciones:08761151f5bbdee3"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:892c9ab1fe39d023"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0e958b80933218e8",
+"placsp_licitaciones:2d9b852f1509b462",
+"placsp_licitaciones:ad691f7560fa63f6",
+"placsp_licitaciones:0bf527efe5bb5bcb",
+"placsp_licitaciones:091608df84de2a75"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:5ce266ea45cdf7bc",
+"placsp_licitaciones:6f73f5364940ffcb",
+"placsp_licitaciones:d5b9aeffca9480a2",
+"placsp_licitaciones:a35234ec45c2102a",
+"placsp_licitaciones:a3fe9dbde802b460"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:9a14119d3ab90abd"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": null,
+"found": 2,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4880a95bcf567347",
+"placsp_licitaciones:0c42701811580cf1",
+"placsp_licitaciones:7599f982cce23598",
+"placsp_licitaciones:34f54b0dcf661f6e",
+"placsp_licitaciones:2f84f603ca90323b"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:4a9259a9e31b47d9"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": null,
+"found": 2,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:8f865c7d486ebe21",
+"placsp_licitaciones:8ce369b3e8e0b4c7",
+"placsp_licitaciones:740906819fe72833",
+"placsp_licitaciones:521bf6741649787d",
+"placsp_licitaciones:dc52d42d50de7a21"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:d8d2f2405d05b9de"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 2,
+"found": 5,
+"ids": [
+"placsp_licitaciones:3932de56818e89d9",
+"placsp_licitaciones:2d19315a9f27c2ec",
+"placsp_licitaciones:3f10187b704c9c3b",
+"placsp_licitaciones:91921a1395a182cf",
+"placsp_licitaciones:150d2403aa700baa"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:21d130c450f5f72f",
+"placsp_licitaciones:fde33a7eea0443a2",
+"placsp_licitaciones:1d347d3296de9bb2",
+"placsp_licitaciones:f5ff81bb1d2b21d1",
+"placsp_licitaciones:82a71cd44f1e98e9"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:631e7b40559e209b"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 1,
+"found": 3,
+"ids": [
+"placsp_licitaciones:3549df4cd6d98e6f",
+"placsp_licitaciones:4e239a26b6472fa4",
+"placsp_licitaciones:71030a102ea2017a"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:cfed954f225817be",
+"placsp_licitaciones:ba8bdfd9724866b4",
+"placsp_licitaciones:544d3ba9fd70d5a0",
+"placsp_licitaciones:8fcc9dfecfcaf8c4",
+"placsp_licitaciones:066dbb96c089a0ef"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:3fae74c43dc34cbe"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 1,
+"found": 3,
+"ids": [
+"placsp_licitaciones:3549df4cd6d98e6f",
+"placsp_licitaciones:4e239a26b6472fa4",
+"placsp_licitaciones:85cf689fc1cc868b"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e29130e230d1c2fa",
+"placsp_licitaciones:cfed954f225817be",
+"placsp_licitaciones:ba8bdfd9724866b4",
+"placsp_licitaciones:544d3ba9fd70d5a0",
+"placsp_licitaciones:3acc6406295254b9"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:a27bd838999b00b0"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:27eff76fc465ce56",
+"placsp_licitaciones:73e616af826269bb",
+"placsp_licitaciones:dfd71213980096c8"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9c4d798f8d4f6fe1",
+"placsp_licitaciones:2e1de7607a67d2e7",
+"placsp_licitaciones:5ce266ea45cdf7bc",
+"placsp_licitaciones:0fd0ffac50b2c95c",
+"placsp_licitaciones:6f73f5364940ffcb"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:8668f402e5e92868"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 3,
+"found": 5,
+"ids": [
+"placsp_licitaciones:019751de4f2bb53a",
+"placsp_licitaciones:e5522265fef806c1",
+"placsp_licitaciones:c513bd2858701509",
+"placsp_licitaciones:19e2d22826b518c0",
+"placsp_licitaciones:3a760e9914626484"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:173d445d7233dea9",
+"placsp_licitaciones:10e308aee51ff447",
+"placsp_licitaciones:8d1913dc7397520d",
+"placsp_licitaciones:35692d715838cec1",
+"placsp_licitaciones:a4b70ea0cd399a7f"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:53f9213925e528b0"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": null,
+"found": 0,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:2dd9fc9043b99990",
+"placsp_licitaciones:68e0bd54c48fc348",
+"placsp_licitaciones:64ab7cdb1e33f87c",
+"placsp_licitaciones:9b17036c16d88a4b",
+"placsp_licitaciones:df05576a99bb3a45"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:d4356ac9f671cf51"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 1,
+"found": 3,
+"ids": [
+"placsp_licitaciones:3503da834901dc54",
+"placsp_licitaciones:51a4d4a309070211",
+"placsp_licitaciones:15e2c993d6ad3995"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:f16fa4e855eecbcb",
+"placsp_licitaciones:b0711fb4d1fa2b05",
+"placsp_licitaciones:523147c399c3b73d",
+"placsp_licitaciones:c1a96e6d7659c574",
+"placsp_licitaciones:263a6cdc8c9cacd2"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:ed246a22c90d2a42"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:2cff5395c081041f",
+"placsp_licitaciones:e7b312cd29e26e03",
+"placsp_licitaciones:ce1621446fdfc640"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4ced70f8b3bcfddc",
+"placsp_licitaciones:628a32c3821076fc",
+"placsp_licitaciones:6f6cfc3641ba6930",
+"placsp_licitaciones:d8fc4cca5bff428f",
+"placsp_licitaciones:21c41d06c35a2d0c"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:5bc75b713979e2d9"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": null,
+"found": 2,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:691e819244b42ee8",
+"placsp_licitaciones:21b56c77ba2ebcfd",
+"placsp_licitaciones:a4b70ea0cd399a7f",
+"placsp_licitaciones:6ddd257b5205839c",
+"placsp_licitaciones:d5140fda32693ced"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:ca1c8a9a2b6d5ffa"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 1,
+"found": 3,
+"ids": [
+"placsp_licitaciones:36793bc2f37fb73d",
+"placsp_licitaciones:98a635c434d2ee35",
+"placsp_licitaciones:3a9159aea05103ac"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:a3fe9dbde802b460",
+"placsp_licitaciones:41ecb29ee17f46ad",
+"placsp_licitaciones:cfdc7af63db6e0d3",
+"placsp_licitaciones:169086dfb103cb84",
+"placsp_licitaciones:bf82c74884907608"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:8976cece9acf83a2"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 1,
+"found": 3,
+"ids": [
+"placsp_licitaciones:091e442055f9eef6",
+"placsp_licitaciones:46d989f381f74219",
+"placsp_licitaciones:89930e3cfe1f320f"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4880a95bcf567347",
+"placsp_licitaciones:0c42701811580cf1",
+"placsp_licitaciones:7599f982cce23598",
+"placsp_licitaciones:34f54b0dcf661f6e",
+"placsp_licitaciones:2f84f603ca90323b"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:fcfa624b832960e8"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": null,
+"found": 0,
+"ids": []
+},
+"C2": {
+"L": 3,
+"found": 5,
+"ids": [
+"placsp_licitaciones:13309f60ed9294c5",
+"placsp_licitaciones:ef7930478c02ac9d",
+"placsp_licitaciones:b9b841aee6801ebf",
+"placsp_licitaciones:ed6675810c94ff75",
+"placsp_licitaciones:e976b0c326109b42"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:55565135ade0b789"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 1,
+"found": 3,
+"ids": [
+"placsp_licitaciones:df629a5e2eea1b33",
+"placsp_licitaciones:215aa9ccd2617a96",
+"placsp_licitaciones:d150432496d0f2f8"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e29130e230d1c2fa",
+"placsp_licitaciones:fef151d34492fbfa",
+"placsp_licitaciones:2dd9fc9043b99990",
+"placsp_licitaciones:e71093aaad02359c",
+"placsp_licitaciones:6ad6b2ba3addefa6"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:929e716de046d5bb"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4346c854757362fb",
+"placsp_licitaciones:90aa3f09c7fd5eaa",
+"placsp_licitaciones:ea80ea77c94600be",
+"placsp_licitaciones:30670325a9978fb0",
+"placsp_licitaciones:19140ce45bb1adee"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:f16fa4e855eecbcb",
+"placsp_licitaciones:b0711fb4d1fa2b05",
+"placsp_licitaciones:523147c399c3b73d",
+"placsp_licitaciones:c1a96e6d7659c574",
+"placsp_licitaciones:263a6cdc8c9cacd2"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:c84d2858a502c770"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 3,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4967ba1e398b3871",
+"placsp_licitaciones:c852afd64f448cfd",
+"placsp_licitaciones:7cf41f33c839f31a",
+"placsp_licitaciones:9ecf506da6ff58f1",
+"placsp_licitaciones:d977650d90632d91"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1db76ba2af9544ff",
+"placsp_licitaciones:b4aa2331ec028f4d",
+"placsp_licitaciones:70b00fd242ae1c7a",
+"placsp_licitaciones:9c4d798f8d4f6fe1",
+"placsp_licitaciones:2e1de7607a67d2e7"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:a0f2fcbb5fb0a720"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 3,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c1401fb0828da44d",
+"placsp_licitaciones:466d31b9daab5786",
+"placsp_licitaciones:df629a5e2eea1b33",
+"placsp_licitaciones:2fc33a4dc065f572",
+"placsp_licitaciones:0e964ef2b33de5a6"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:21b56c77ba2ebcfd",
+"placsp_licitaciones:173d445d7233dea9",
+"placsp_licitaciones:35692d715838cec1",
+"placsp_licitaciones:a4b70ea0cd399a7f",
+"placsp_licitaciones:6ddd257b5205839c"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:5dc6f85a7b09fd00"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 3,
+"found": 5,
+"ids": [
+"placsp_licitaciones:51fd2af70307aa07",
+"placsp_licitaciones:1dcc8cc58d0d20c8",
+"placsp_licitaciones:2f9c04a4d0efd1e7",
+"placsp_licitaciones:1eee07bc2844981a",
+"placsp_licitaciones:ea6eac5100f5be63"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dfa9ab2df144231a",
+"placsp_licitaciones:01d068724c692093",
+"placsp_licitaciones:859b430c326e3189",
+"placsp_licitaciones:3aca2d2b527f6447",
+"placsp_licitaciones:b69bcbe81de169a8"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:62c5940cd999c08f"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:51fd2af70307aa07",
+"placsp_licitaciones:1dcc8cc58d0d20c8",
+"placsp_licitaciones:1eee07bc2844981a",
+"placsp_licitaciones:b69b37c6c3aedad6",
+"placsp_licitaciones:df54e275352ed6ed"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:997b38a30960428e",
+"placsp_licitaciones:66e439b1dbc57309",
+"placsp_licitaciones:778da55fba4df2d3",
+"placsp_licitaciones:a84296ae29671ebd",
+"placsp_licitaciones:1a586513bbaf06b7"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:5cd6022dcac2b2ce"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:be0e6bbb793a7aae",
+"placsp_licitaciones:8ee2e749522d25da",
+"placsp_licitaciones:24f55acb7049e961"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0e8daab3e69785ee",
+"placsp_licitaciones:e3c622328eada1d8",
+"placsp_licitaciones:ac8ccbd7fa8b7afe",
+"placsp_licitaciones:0bc8d87c53b8bca6",
+"placsp_licitaciones:4d510313b889090c"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:704f8af6564c7a28"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:09bf76f940d04556",
+"placsp_licitaciones:307f57706c50eee6",
+"placsp_licitaciones:130e9dadc0c4623c",
+"placsp_licitaciones:4d8526ec91460bfb",
+"placsp_licitaciones:7239664ac84585a8"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:5a3ed009bada17a7",
+"placsp_licitaciones:a694baa13d3797f6",
+"placsp_licitaciones:42fceafa02c146cc",
+"placsp_licitaciones:daacab1d6853d12d",
+"placsp_licitaciones:6f9b1b03c140b5ed"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:ac09d6e1730b0f10"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": null,
+"found": 1,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e1b2f9cfaadb450d",
+"placsp_licitaciones:2cf2869b2abb2421",
+"placsp_licitaciones:9397503d8db5902b",
+"placsp_licitaciones:fe95dc5a019e6d4a",
+"placsp_licitaciones:c72f1982382da75f"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:ef20fc63a6bb0213"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": null,
+"found": 0,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:f16fa4e855eecbcb",
+"placsp_licitaciones:b0711fb4d1fa2b05",
+"placsp_licitaciones:238125a3a2a7d57f",
+"placsp_licitaciones:523147c399c3b73d",
+"placsp_licitaciones:c1a96e6d7659c574"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:6e16d4fc9d2e5f52"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:9a40e315a5e2dca5",
+"placsp_licitaciones:e19fa50958436a25",
+"placsp_licitaciones:edb060a405f38009",
+"placsp_licitaciones:93b9fd0135a88ce9"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:691e819244b42ee8",
+"placsp_licitaciones:21b56c77ba2ebcfd",
+"placsp_licitaciones:a4b70ea0cd399a7f",
+"placsp_licitaciones:6ddd257b5205839c",
+"placsp_licitaciones:d5140fda32693ced"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:1e572bfa3b029f5c"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": null,
+"found": 0,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4880a95bcf567347",
+"placsp_licitaciones:0c42701811580cf1",
+"placsp_licitaciones:7599f982cce23598",
+"placsp_licitaciones:34f54b0dcf661f6e",
+"placsp_licitaciones:2f84f603ca90323b"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:f2f5cbbe015d3ae6"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 1,
+"found": 3,
+"ids": [
+"placsp_licitaciones:3cac3be73812690c",
+"placsp_licitaciones:20a92d60d5c65d5f",
+"placsp_licitaciones:8deb01c94e2d6825"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e29130e230d1c2fa",
+"placsp_licitaciones:fef151d34492fbfa",
+"placsp_licitaciones:cfed954f225817be",
+"placsp_licitaciones:e71093aaad02359c",
+"placsp_licitaciones:6ad6b2ba3addefa6"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:af5433c888247581"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": null,
+"found": 1,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:cb3d45a5b140d34f",
+"placsp_licitaciones:737e102c60d8cc31",
+"placsp_licitaciones:721418adfdcf4b93",
+"placsp_licitaciones:b7aabcb19f1fbb44",
+"placsp_licitaciones:c92a894acc04e13e"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:7104271d67486afa"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 1,
+"found": 3,
+"ids": [
+"placsp_licitaciones:1140dbecf998e1c6",
+"placsp_licitaciones:2e34ff3fb9b017be",
+"placsp_licitaciones:cb2c54d917fd0637"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:5ce266ea45cdf7bc",
+"placsp_licitaciones:a35234ec45c2102a",
+"placsp_licitaciones:a3fe9dbde802b460",
+"placsp_licitaciones:a463b53ec556e173",
+"placsp_licitaciones:732633ecb48ef442"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:88c338dcd3b79410"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 3,
+"found": 5,
+"ids": [
+"placsp_licitaciones:0b4e9010266b36aa",
+"placsp_licitaciones:4d3c2084d71db940",
+"placsp_licitaciones:00860dd276d69d7a",
+"placsp_licitaciones:a4ff8936e1c98196",
+"placsp_licitaciones:cfd3cce051c4aa29"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1af1153ff891cf8a",
+"placsp_licitaciones:21d130c450f5f72f",
+"placsp_licitaciones:fde33a7eea0443a2",
+"placsp_licitaciones:1d347d3296de9bb2",
+"placsp_licitaciones:f5ff81bb1d2b21d1"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:06782996c9de4c4a"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 3,
+"found": 5,
+"ids": [
+"placsp_licitaciones:2d4de5c5a25110d4",
+"placsp_licitaciones:ac23e137dd47223a",
+"placsp_licitaciones:0939bf3be075cfe9",
+"placsp_licitaciones:a9fcfa0e78960271",
+"placsp_licitaciones:794f106b370d151e"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1db76ba2af9544ff",
+"placsp_licitaciones:b4aa2331ec028f4d",
+"placsp_licitaciones:70b00fd242ae1c7a",
+"placsp_licitaciones:9c4d798f8d4f6fe1",
+"placsp_licitaciones:2e1de7607a67d2e7"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:4f5fc776309d3533"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": null,
+"found": 2,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:691e819244b42ee8",
+"placsp_licitaciones:21b56c77ba2ebcfd",
+"placsp_licitaciones:a4b70ea0cd399a7f",
+"placsp_licitaciones:6ddd257b5205839c",
+"placsp_licitaciones:d5140fda32693ced"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:d5bc94930719be74"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:55e1611f929e0f38",
+"placsp_licitaciones:528cc0d5884b50c2",
+"placsp_licitaciones:81ded970311cb1a8",
+"placsp_licitaciones:6d55dc8c91280c37",
+"placsp_licitaciones:4da86c1ccc79c31c"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:41bfba4754b1ba21",
+"placsp_licitaciones:06e3368f72f570f9",
+"placsp_licitaciones:b7a3209c9f4b337a",
+"placsp_licitaciones:cce959e530ad1bf6",
+"placsp_licitaciones:07ee1999474fe627"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:8dcc30e4dafda0e2"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:81ded970311cb1a8",
+"placsp_licitaciones:4da86c1ccc79c31c",
+"placsp_licitaciones:7387a655873689e8"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:6b8eb3c7ae98331b",
+"placsp_licitaciones:4320742c1f651b67",
+"placsp_licitaciones:41bfba4754b1ba21",
+"placsp_licitaciones:06e3368f72f570f9",
+"placsp_licitaciones:b7a3209c9f4b337a"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:d739587f6a67a2a1"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:89a3b64c0e8b01e9",
+"placsp_licitaciones:70342f502eaba6b2",
+"placsp_licitaciones:02a1306993ed9a5b"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e29130e230d1c2fa",
+"placsp_licitaciones:fef151d34492fbfa",
+"placsp_licitaciones:cfed954f225817be",
+"placsp_licitaciones:e71093aaad02359c",
+"placsp_licitaciones:ba8bdfd9724866b4"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:c5aa0392f70b69f6"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:4e67f6d6aa886cae",
+"placsp_licitaciones:9a431080d1e7f996",
+"placsp_licitaciones:5cddd7c11a9288c9"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:f16fa4e855eecbcb",
+"placsp_licitaciones:b0711fb4d1fa2b05",
+"placsp_licitaciones:523147c399c3b73d",
+"placsp_licitaciones:c1a96e6d7659c574",
+"placsp_licitaciones:263a6cdc8c9cacd2"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:15e549f2eec69768"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": null,
+"found": 0,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_agregacion:6a390f68f60afe33",
+"placsp_agregacion:98ed73adcf175d44",
+"placsp_agregacion:e87e0d6833caa75f",
+"placsp_agregacion:7f589be9e4ba6360",
+"placsp_agregacion:702eeb04a00e660f"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_agregacion:46676bcd57e66ba6"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:42cd870b6b6214db",
+"placsp_licitaciones:047398c98338b6eb",
+"placsp_licitaciones:bb108a378e7f9748",
+"placsp_licitaciones:6f75644481625f01",
+"placsp_licitaciones:15b1ca5f63f19676"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:16a235c7beb2f38c",
+"placsp_licitaciones:175990b4367ac84f",
+"placsp_licitaciones:248d9a9a788483be",
+"placsp_licitaciones:1ab399d8154ca716",
+"placsp_licitaciones:9d0d319c113e1131"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:99a19c9dae64b63d"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:cb12f34caf32332d",
+"placsp_licitaciones:e45156444bdea314",
+"placsp_licitaciones:424c2c814dc7b147",
+"placsp_licitaciones:52682280a8a187b2",
+"placsp_licitaciones:d4b9760443533e55"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:cd867a965399d6c8",
+"placsp_licitaciones:98c49ff23e7869e1",
+"placsp_licitaciones:627c947cd89f347a",
+"placsp_licitaciones:97ef4bbec3c37833",
+"placsp_licitaciones:d8e08b8370978c7b"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:ad12983121ebb181"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:7154763b30dd4bc9",
+"placsp_licitaciones:27236ef78fd94d40",
+"placsp_licitaciones:6f2a7ba6533a403e",
+"placsp_licitaciones:0808d344d7015f46",
+"placsp_licitaciones:78e7d078dfc1e780"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:317d9658331ec96f",
+"placsp_licitaciones:2e78822bff2ecf91",
+"placsp_licitaciones:f717335ed7a686d6",
+"placsp_licitaciones:2430cbc4eb983a6e",
+"placsp_licitaciones:bb76a815e6e1c6af"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:291254d6493aa333"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": null,
+"found": 1,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:997b38a30960428e",
+"placsp_licitaciones:1a586513bbaf06b7",
+"placsp_licitaciones:32a31017ff8cd01b",
+"placsp_licitaciones:cc75a92b66c211c9",
+"placsp_licitaciones:8f12d5a4cc6b91ee"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:099a98b382f688ab"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": null,
+"found": 1,
+"ids": []
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:997b38a30960428e",
+"placsp_licitaciones:66e439b1dbc57309",
+"placsp_licitaciones:778da55fba4df2d3",
+"placsp_licitaciones:1a586513bbaf06b7",
+"placsp_licitaciones:3dbc6d63ce9cd994"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:ba7e520f3cb15daa"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c1401fb0828da44d",
+"placsp_licitaciones:2fc33a4dc065f572",
+"placsp_licitaciones:cee706d7821dbeac",
+"placsp_licitaciones:4a4144a360f3bc43",
+"placsp_licitaciones:482930d49e6f2930"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9198e0b1cdfb6cc7",
+"placsp_licitaciones:c8a85bd2bd48ca0b",
+"placsp_licitaciones:f7e97d06745e7a8a",
+"placsp_licitaciones:f79eb26951757832",
+"placsp_licitaciones:38dc46542dd59018"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:9d75824de8b5e3ea"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e717d5b5f3313651",
+"placsp_licitaciones:a94d58d47e11d080",
+"placsp_licitaciones:5c2b7037c9e06824",
+"placsp_licitaciones:87450801908595f2",
+"placsp_licitaciones:ddc352b9424f3c06"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e2f2979408c2bc04",
+"placsp_licitaciones:a6ff645c5e49231c",
+"placsp_licitaciones:115c26eeaf7a8a7e",
+"placsp_licitaciones:b1a2aedc58998ceb",
+"placsp_licitaciones:53752bb5cf35dda8"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:acda23727ab3e41c"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:775042846a0ddd38",
+"placsp_licitaciones:22d3a1b5f2a5539e",
+"placsp_licitaciones:da5230d9e755a3ac",
+"placsp_licitaciones:f5007701c078f40f",
+"placsp_licitaciones:63757ce4f3179bf8"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:8d3b9a4cedaae0ed",
+"placsp_licitaciones:996cc33550ab6027",
+"placsp_licitaciones:d268b1fb1ecf66fd",
+"placsp_licitaciones:ad733f98b137cb4f",
+"placsp_licitaciones:cc6af62db943026d"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:e29da2fed8432eee"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 2,
+"found": 3,
+"ids": [
+"placsp_licitaciones:35110197711aae73",
+"placsp_licitaciones:55b59534a5267898",
+"placsp_licitaciones:20e496a71e3b7ffe"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:175990b4367ac84f",
+"placsp_licitaciones:cd867a965399d6c8",
+"placsp_licitaciones:98c49ff23e7869e1",
+"placsp_licitaciones:627c947cd89f347a",
+"placsp_licitaciones:97ef4bbec3c37833"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:daaafdaee10aa7e5"
+},
+{
+"case": "CCYL_AGI",
+"groups": {
+"C1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:d859ebf2620d77ce",
+"placsp_licitaciones:70342f502eaba6b2",
+"placsp_licitaciones:02a1306993ed9a5b"
+]
+},
+"C2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:16a235c7beb2f38c",
+"placsp_licitaciones:175990b4367ac84f",
+"placsp_licitaciones:248d9a9a788483be",
+"placsp_licitaciones:1ab399d8154ca716",
+"placsp_licitaciones:9d0d319c113e1131"
+]
+}
+},
+"h": "H2",
+"pid": "placsp_licitaciones:9c4f391261691a60"
+},
+{
+"case": "S0016_21",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:952febbc637242b2",
+"placsp_menores:2748d16d21512603",
+"placsp_menores:8d87339226abc909",
+"placsp_menores:33d5796d202ae518",
+"placsp_menores:7de8a371c63faa2d"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:266719a9a1112c71",
+"placsp_menores:ec5d2d13e33145ad",
+"placsp_menores:4a0b582832cbc2fc",
+"placsp_menores:2829486b7683dec4",
+"placsp_menores:198594678957524c"
+],
+"n_pool": 60,
+"n_sanc": 5
+}
+},
+"h": "H1b",
+"pid": "placsp_menores:dd7c0aad5ad5c723"
+},
+{
+"case": "S0016_21",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:94a12a9b77b4c4b7",
+"placsp_menores:952febbc637242b2",
+"placsp_menores:b8e0cbdbb07ce3cb",
+"placsp_menores:f6220d244f8a9140",
+"placsp_menores:8d0aef43f15b6c52"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:266719a9a1112c71",
+"placsp_menores:4a0b582832cbc2fc",
+"placsp_menores:2829486b7683dec4",
+"placsp_menores:0ec27e1f1bb60859",
+"placsp_menores:01c9b1f5fa5b3bd2"
+],
+"n_pool": 50,
+"n_sanc": 7
+}
+},
+"h": "H1b",
+"pid": "placsp_menores:11c837e4ea172119"
+},
+{
+"case": "S0016_21",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:94a12a9b77b4c4b7",
+"placsp_menores:952febbc637242b2",
+"placsp_menores:b8e0cbdbb07ce3cb",
+"placsp_menores:f6220d244f8a9140",
+"placsp_menores:8d0aef43f15b6c52"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:266719a9a1112c71",
+"placsp_menores:4a0b582832cbc2fc",
+"placsp_menores:2829486b7683dec4",
+"placsp_menores:0ec27e1f1bb60859",
+"placsp_menores:01c9b1f5fa5b3bd2"
+],
+"n_pool": 50,
+"n_sanc": 7
+}
+},
+"h": "H1b",
+"pid": "placsp_menores:64dc97b0abec6538"
+},
+{
+"case": "S0016_21",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:94a12a9b77b4c4b7",
+"placsp_menores:952febbc637242b2",
+"placsp_menores:b8e0cbdbb07ce3cb",
+"placsp_menores:f6220d244f8a9140",
+"placsp_menores:8d0aef43f15b6c52"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_menores:266719a9a1112c71",
+"placsp_menores:4a0b582832cbc2fc",
+"placsp_menores:2829486b7683dec4",
+"placsp_menores:0ec27e1f1bb60859",
+"placsp_menores:01c9b1f5fa5b3bd2"
+],
+"n_pool": 50,
+"n_sanc": 7
+}
+},
+"h": "H1b",
+"pid": "placsp_menores:d67454e7beac5454"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9500b457c012286f",
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 5,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:2dd8d9e6a9cc5a79"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9500b457c012286f",
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 5,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:68bbf9ece3c2085f"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:d5e9366c814d4464",
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9500b457c012286f",
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 5,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:1ed41d70cbf58d08"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9500b457c012286f",
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 5,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:94ef883c0f9fef99"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9500b457c012286f",
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 5,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:51d8f8ce12228a9a"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:e5754760f12a29bf",
+"placsp_licitaciones:76aed5f166c9878f"
+]
+},
+"B2": {
+"L": 2,
+"found": 4,
+"ids": [
+"placsp_licitaciones:9a5cd1fd0f943263",
+"placsp_licitaciones:3c95d9cb7b4ea675",
+"placsp_licitaciones:bdbf26735c3bdb9f",
+"placsp_licitaciones:104429ed76b0e8c4"
+],
+"n_pool": 4,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:f6b8e39caf2066d3"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:45aec6dce8352ea7",
+"placsp_licitaciones:4f2e0c3978f75c11",
+"placsp_licitaciones:d25d12d545285f80",
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:b35ebc109ab05f0c"
+]
+},
+"B2": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 4,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:3f20413a99654131"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9500b457c012286f",
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 5,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:1f72f3eeee8a74ea"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d25d12d545285f80",
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:b35ebc109ab05f0c",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b"
+]
+},
+"B2": {
+"L": 1,
+"found": 4,
+"ids": [
+"placsp_licitaciones:9a5cd1fd0f943263",
+"placsp_licitaciones:3c95d9cb7b4ea675",
+"placsp_licitaciones:bdbf26735c3bdb9f",
+"placsp_licitaciones:104429ed76b0e8c4"
+],
+"n_pool": 4,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:9e2e8f47d02d57ec"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:45aec6dce8352ea7",
+"placsp_licitaciones:d25d12d545285f80",
+"placsp_licitaciones:b35ebc109ab05f0c",
+"placsp_licitaciones:82232ca5a948c814",
+"placsp_licitaciones:eb396e5b497da96b"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9a5cd1fd0f943263",
+"placsp_licitaciones:d1cff4d0d81c0c9c",
+"placsp_licitaciones:06987f9ea2589e56",
+"placsp_licitaciones:bdbf26735c3bdb9f",
+"placsp_licitaciones:104429ed76b0e8c4"
+],
+"n_pool": 6,
+"n_sanc": 1
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:a1089e9352163060"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9500b457c012286f",
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 5,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:06019f982fc74bf5"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d25d12d545285f80",
+"placsp_licitaciones:b35ebc109ab05f0c",
+"placsp_licitaciones:82232ca5a948c814",
+"placsp_licitaciones:eb396e5b497da96b",
+"placsp_licitaciones:d49bcfd2f1868db2"
+]
+},
+"B2": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:9a5cd1fd0f943263",
+"placsp_licitaciones:bdbf26735c3bdb9f",
+"placsp_licitaciones:104429ed76b0e8c4"
+],
+"n_pool": 3,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:810cb743e6aad6a5"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d25d12d545285f80",
+"placsp_licitaciones:b35ebc109ab05f0c",
+"placsp_licitaciones:82232ca5a948c814",
+"placsp_licitaciones:d49bcfd2f1868db2",
+"placsp_licitaciones:441fde358c4e2edd"
+]
+},
+"B2": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:9a5cd1fd0f943263",
+"placsp_licitaciones:bdbf26735c3bdb9f",
+"placsp_licitaciones:104429ed76b0e8c4"
+],
+"n_pool": 3,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:64262f34f90cffeb"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:45aec6dce8352ea7",
+"placsp_licitaciones:d25d12d545285f80",
+"placsp_licitaciones:b35ebc109ab05f0c",
+"placsp_licitaciones:82232ca5a948c814",
+"placsp_licitaciones:eb396e5b497da96b"
+]
+},
+"B2": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:9a5cd1fd0f943263",
+"placsp_licitaciones:d1cff4d0d81c0c9c",
+"placsp_licitaciones:bdbf26735c3bdb9f",
+"placsp_licitaciones:104429ed76b0e8c4"
+],
+"n_pool": 5,
+"n_sanc": 1
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:8dc88a385d2020bc"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:45aec6dce8352ea7",
+"placsp_licitaciones:d25d12d545285f80",
+"placsp_licitaciones:b35ebc109ab05f0c",
+"placsp_licitaciones:82232ca5a948c814",
+"placsp_licitaciones:eb396e5b497da96b"
+]
+},
+"B2": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:9a5cd1fd0f943263",
+"placsp_licitaciones:bdbf26735c3bdb9f",
+"placsp_licitaciones:104429ed76b0e8c4"
+],
+"n_pool": 4,
+"n_sanc": 1
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:8ffd3bb8dd6c44ce"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d25d12d545285f80",
+"placsp_licitaciones:b35ebc109ab05f0c",
+"placsp_licitaciones:82232ca5a948c814",
+"placsp_licitaciones:eb396e5b497da96b",
+"placsp_licitaciones:d49bcfd2f1868db2"
+]
+},
+"B2": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:9a5cd1fd0f943263",
+"placsp_licitaciones:bdbf26735c3bdb9f",
+"placsp_licitaciones:104429ed76b0e8c4"
+],
+"n_pool": 4,
+"n_sanc": 1
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:5664336675aa8c4a"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:45aec6dce8352ea7",
+"placsp_licitaciones:d25d12d545285f80",
+"placsp_licitaciones:b35ebc109ab05f0c",
+"placsp_licitaciones:82232ca5a948c814",
+"placsp_licitaciones:eb396e5b497da96b"
+]
+},
+"B2": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:9a5cd1fd0f943263",
+"placsp_licitaciones:d1cff4d0d81c0c9c",
+"placsp_licitaciones:bdbf26735c3bdb9f",
+"placsp_licitaciones:104429ed76b0e8c4"
+],
+"n_pool": 5,
+"n_sanc": 1
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:af2cdc0ae67f2ead"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d5e9366c814d4464",
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4",
+"placsp_licitaciones:46c5de1ea5193d3c"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9500b457c012286f",
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:266aa1ef4119cfcc"
+],
+"n_pool": 7,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:a15563f7450cb83b"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:d5e9366c814d4464",
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9500b457c012286f",
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 5,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:7d57d908c9c7079c"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:45aec6dce8352ea7",
+"placsp_licitaciones:4f2e0c3978f75c11",
+"placsp_licitaciones:d25d12d545285f80",
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:b35ebc109ab05f0c"
+]
+},
+"B2": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 4,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:f015ab0a4ce479fb"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9500b457c012286f",
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 5,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:797f3e8363e43888"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d5e9366c814d4464",
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4",
+"placsp_licitaciones:46c5de1ea5193d3c"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9500b457c012286f",
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:ac2e0bb5573e2d0c"
+],
+"n_pool": 9,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:84c7dcf191c1d86b"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9500b457c012286f",
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 5,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:a738fb83362cfd61"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4f2e0c3978f75c11",
+"placsp_licitaciones:d25d12d545285f80",
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:b35ebc109ab05f0c",
+"placsp_licitaciones:6b57129c9374b36c"
+]
+},
+"B2": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 4,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:32e2188b4fc15926"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4f2e0c3978f75c11",
+"placsp_licitaciones:d25d12d545285f80",
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:b35ebc109ab05f0c",
+"placsp_licitaciones:6b57129c9374b36c"
+]
+},
+"B2": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 4,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:dfd4041ef16ad60e"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:d5e9366c814d4464",
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9500b457c012286f",
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 5,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:c89d63d7b529a342"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4f2e0c3978f75c11",
+"placsp_licitaciones:d25d12d545285f80",
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:b35ebc109ab05f0c",
+"placsp_licitaciones:6b57129c9374b36c"
+]
+},
+"B2": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 3,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:c3bce610f51445cb"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4"
+]
+},
+"B2": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 4,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:005e0484c12c6614"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4f2e0c3978f75c11",
+"placsp_licitaciones:d25d12d545285f80",
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:b35ebc109ab05f0c",
+"placsp_licitaciones:6b57129c9374b36c"
+]
+},
+"B2": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 4,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:9ede308080dac215"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d5e9366c814d4464",
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4",
+"placsp_licitaciones:46c5de1ea5193d3c"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9500b457c012286f",
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 5,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:9ffd3c8805ad5e9a"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d5e9366c814d4464",
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4",
+"placsp_licitaciones:46c5de1ea5193d3c"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9500b457c012286f",
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 5,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:55e44763423f8401"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:45aec6dce8352ea7",
+"placsp_licitaciones:4f2e0c3978f75c11",
+"placsp_licitaciones:d25d12d545285f80",
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:b35ebc109ab05f0c"
+]
+},
+"B2": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 4,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:c0e4c7eac304d250"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:d5e9366c814d4464",
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9500b457c012286f",
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 5,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:47417d82811c7c98"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d5e9366c814d4464",
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4",
+"placsp_licitaciones:46c5de1ea5193d3c"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9500b457c012286f",
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:ac2e0bb5573e2d0c"
+],
+"n_pool": 8,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:42415538eeb4de1f"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:d5e9366c814d4464",
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4",
+"placsp_licitaciones:46c5de1ea5193d3c"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9500b457c012286f",
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:ac2e0bb5573e2d0c"
+],
+"n_pool": 8,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:1d68e6b17c5de183"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:7e36d29b6b098623",
+"placsp_licitaciones:d5e9366c814d4464",
+"placsp_licitaciones:83dcc1e0f21179aa",
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9500b457c012286f",
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:ac2e0bb5573e2d0c"
+],
+"n_pool": 10,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:8811d6bb598d2d37"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4"
+]
+},
+"B2": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 4,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:20a062b7051e1de8"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9500b457c012286f",
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 5,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:9357b0107530b8cd"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:8d15ddc8aea2422c",
+"placsp_licitaciones:0fba11e225f59e9e",
+"placsp_licitaciones:5d2ec07e1d7c71e4"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:9500b457c012286f",
+"placsp_licitaciones:099170e08ea962a8",
+"placsp_licitaciones:c627be955b4225c0",
+"placsp_licitaciones:853ef434d4f7eb7d",
+"placsp_licitaciones:a4ba7265844db1a9"
+],
+"n_pool": 5,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:2ec8303909dca088"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:cb4e1b015cd457b7"
+]
+},
+"B2": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:339af526bdf7b00a",
+"placsp_licitaciones:7a98971c12e2272b",
+"placsp_licitaciones:eeb440d095f288c3",
+"placsp_licitaciones:b8da898a522299f9",
+"placsp_licitaciones:9f3f6868585ab41f"
+],
+"n_pool": 8,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:805404258e6e2cf5"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4f2e0c3978f75c11",
+"placsp_licitaciones:71d5f253e4cc8860",
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:cb4e1b015cd457b7",
+"placsp_licitaciones:c2d0ad3b5883df2d"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:8bb54218b52c04e5",
+"placsp_licitaciones:4c4a79a79e868ef9",
+"placsp_licitaciones:dc044c0ffde84612",
+"placsp_licitaciones:dc7e45b5b533186c",
+"placsp_licitaciones:3c95d9cb7b4ea675"
+],
+"n_pool": 5,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:6bcd76ca087f8c47"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:8e0b50d36084566f",
+"placsp_licitaciones:b780a07d738b1086",
+"placsp_licitaciones:eab8736747a3d6e9",
+"placsp_licitaciones:bc60e434011434ef",
+"placsp_licitaciones:f49f95450c842837"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:a32a281db75ea7f1",
+"placsp_licitaciones:339af526bdf7b00a",
+"placsp_licitaciones:09a5e84903205a0a",
+"placsp_licitaciones:2339cb0636367d1e",
+"placsp_licitaciones:659c21be15794a93"
+],
+"n_pool": 12,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:3a7a05a2a2f29186"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:8e0b50d36084566f",
+"placsp_licitaciones:eab8736747a3d6e9",
+"placsp_licitaciones:f49f95450c842837"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:339af526bdf7b00a",
+"placsp_licitaciones:2339cb0636367d1e",
+"placsp_licitaciones:659c21be15794a93",
+"placsp_licitaciones:a4ed4b43cafedec6",
+"placsp_licitaciones:340d2d9ceb4d32d8"
+],
+"n_pool": 7,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:b0c13d7d057ce991"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:8e0b50d36084566f",
+"placsp_licitaciones:eab8736747a3d6e9",
+"placsp_licitaciones:f49f95450c842837",
+"placsp_licitaciones:59fc61307177bdcc"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:339af526bdf7b00a",
+"placsp_licitaciones:2339cb0636367d1e",
+"placsp_licitaciones:659c21be15794a93",
+"placsp_licitaciones:a4ed4b43cafedec6",
+"placsp_licitaciones:340d2d9ceb4d32d8"
+],
+"n_pool": 7,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:583711c444ff7f84"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:cb4e1b015cd457b7"
+]
+},
+"B2": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:339af526bdf7b00a",
+"placsp_licitaciones:a4ed4b43cafedec6",
+"placsp_licitaciones:340d2d9ceb4d32d8",
+"placsp_licitaciones:2f90081dda7a8818"
+],
+"n_pool": 4,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:d1bc9c35d64e21ca"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:8e0b50d36084566f",
+"placsp_licitaciones:eab8736747a3d6e9",
+"placsp_licitaciones:f49f95450c842837"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:339af526bdf7b00a",
+"placsp_licitaciones:2339cb0636367d1e",
+"placsp_licitaciones:659c21be15794a93",
+"placsp_licitaciones:a4ed4b43cafedec6",
+"placsp_licitaciones:340d2d9ceb4d32d8"
+],
+"n_pool": 7,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:4481530fe36323e5"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:8e0b50d36084566f",
+"placsp_licitaciones:b780a07d738b1086",
+"placsp_licitaciones:eab8736747a3d6e9",
+"placsp_licitaciones:bc60e434011434ef",
+"placsp_licitaciones:f49f95450c842837"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:a32a281db75ea7f1",
+"placsp_licitaciones:339af526bdf7b00a",
+"placsp_licitaciones:09a5e84903205a0a",
+"placsp_licitaciones:2339cb0636367d1e",
+"placsp_licitaciones:659c21be15794a93"
+],
+"n_pool": 12,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:8428c67e58f1a53f"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:cb4e1b015cd457b7"
+]
+},
+"B2": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:339af526bdf7b00a",
+"placsp_licitaciones:a4ed4b43cafedec6",
+"placsp_licitaciones:2f90081dda7a8818"
+],
+"n_pool": 3,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:032ee83bee0da1f9"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4f2e0c3978f75c11",
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:339af526bdf7b00a",
+"placsp_licitaciones:2339cb0636367d1e",
+"placsp_licitaciones:659c21be15794a93",
+"placsp_licitaciones:a4ed4b43cafedec6",
+"placsp_licitaciones:340d2d9ceb4d32d8"
+],
+"n_pool": 7,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:724b5fe182cdbbbb"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:cb4e1b015cd457b7"
+]
+},
+"B2": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:339af526bdf7b00a",
+"placsp_licitaciones:7a98971c12e2272b",
+"placsp_licitaciones:b8da898a522299f9",
+"placsp_licitaciones:ccae5a4f3cc8195f",
+"placsp_licitaciones:a4ed4b43cafedec6"
+],
+"n_pool": 5,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:34ea205c50562963"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:cb4e1b015cd457b7"
+]
+},
+"B2": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:339af526bdf7b00a",
+"placsp_licitaciones:a4ed4b43cafedec6",
+"placsp_licitaciones:340d2d9ceb4d32d8",
+"placsp_licitaciones:2f90081dda7a8818"
+],
+"n_pool": 4,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:51a8288f0777db76"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:cb4e1b015cd457b7"
+]
+},
+"B2": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:339af526bdf7b00a",
+"placsp_licitaciones:a4ed4b43cafedec6",
+"placsp_licitaciones:2f90081dda7a8818"
+],
+"n_pool": 3,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:58d2d0a323c3b5f9"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4f2e0c3978f75c11",
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:5f9b6686893b6027",
+"placsp_licitaciones:44fff56cd753d81b",
+"placsp_licitaciones:d5159cf73f5fa61a",
+"placsp_licitaciones:8b1b26b95bb53ae0"
+],
+"n_pool": 23,
+"n_sanc": 2
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:91a788ad14af9780"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:cb4e1b015cd457b7"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:68a527836414dfc9",
+"placsp_licitaciones:6dc7f8845e3eb66c",
+"placsp_licitaciones:83cfc89b5addd77d",
+"placsp_licitaciones:a795c0f34c14e775",
+"placsp_licitaciones:e54a6cd1a8a0589b"
+],
+"n_pool": 15,
+"n_sanc": 0
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:69e94ae3dc577f11"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:8e0b50d36084566f",
+"placsp_licitaciones:eab8736747a3d6e9",
+"placsp_licitaciones:f49f95450c842837"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:6400fb6ffb2c161e",
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:5f9b6686893b6027",
+"placsp_licitaciones:44fff56cd753d81b",
+"placsp_licitaciones:d5159cf73f5fa61a"
+],
+"n_pool": 28,
+"n_sanc": 4
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:7a122778a3d50efa"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:8e0b50d36084566f",
+"placsp_licitaciones:eab8736747a3d6e9",
+"placsp_licitaciones:f49f95450c842837"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:3cd1a3059d4bb1ee",
+"placsp_licitaciones:6400fb6ffb2c161e",
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:5f9b6686893b6027",
+"placsp_licitaciones:44fff56cd753d81b"
+],
+"n_pool": 31,
+"n_sanc": 4
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:5faabd1541a2d510"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:cb4e1b015cd457b7"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:44fff56cd753d81b",
+"placsp_licitaciones:d5159cf73f5fa61a",
+"placsp_licitaciones:7a9b05637acf56e0",
+"placsp_licitaciones:043595529a117f95"
+],
+"n_pool": 12,
+"n_sanc": 1
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:bbca74937df1d25a"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:cb4e1b015cd457b7"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:44fff56cd753d81b",
+"placsp_licitaciones:d5159cf73f5fa61a",
+"placsp_licitaciones:7a9b05637acf56e0",
+"placsp_licitaciones:043595529a117f95"
+],
+"n_pool": 11,
+"n_sanc": 1
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:d911d5eaf139873e"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:cb4e1b015cd457b7"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:44fff56cd753d81b",
+"placsp_licitaciones:f8f9b88a49fd2d1a",
+"placsp_licitaciones:d5702580da1129db",
+"placsp_licitaciones:9641fd5e5776f8e3"
+],
+"n_pool": 8,
+"n_sanc": 1
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:a4f91452cc0f2ada"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4f2e0c3978f75c11",
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:44fff56cd753d81b",
+"placsp_licitaciones:d5159cf73f5fa61a",
+"placsp_licitaciones:7a9b05637acf56e0",
+"placsp_licitaciones:043595529a117f95"
+],
+"n_pool": 15,
+"n_sanc": 2
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:2240757e2665b507"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:8e0b50d36084566f",
+"placsp_licitaciones:eab8736747a3d6e9",
+"placsp_licitaciones:f49f95450c842837"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:3cd1a3059d4bb1ee",
+"placsp_licitaciones:6400fb6ffb2c161e",
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:5f9b6686893b6027",
+"placsp_licitaciones:44fff56cd753d81b"
+],
+"n_pool": 31,
+"n_sanc": 4
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:7414e6bc70f008fd"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:cb4e1b015cd457b7"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:44fff56cd753d81b",
+"placsp_licitaciones:d5159cf73f5fa61a",
+"placsp_licitaciones:7a9b05637acf56e0",
+"placsp_licitaciones:043595529a117f95"
+],
+"n_pool": 11,
+"n_sanc": 1
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:d32155e9e77d019b"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:cb4e1b015cd457b7"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:44fff56cd753d81b",
+"placsp_licitaciones:d5159cf73f5fa61a",
+"placsp_licitaciones:043595529a117f95",
+"placsp_licitaciones:f8f9b88a49fd2d1a"
+],
+"n_pool": 10,
+"n_sanc": 1
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:990eba295b9672a1"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:cb4e1b015cd457b7"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:44fff56cd753d81b",
+"placsp_licitaciones:d5159cf73f5fa61a",
+"placsp_licitaciones:7a9b05637acf56e0",
+"placsp_licitaciones:043595529a117f95"
+],
+"n_pool": 11,
+"n_sanc": 1
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:97d85c2329eb7448"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4f2e0c3978f75c11",
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:5f9b6686893b6027",
+"placsp_licitaciones:44fff56cd753d81b",
+"placsp_licitaciones:d5159cf73f5fa61a",
+"placsp_licitaciones:7a9b05637acf56e0"
+],
+"n_pool": 19,
+"n_sanc": 2
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:d1db41600c943f4f"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:cb4e1b015cd457b7"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:44fff56cd753d81b",
+"placsp_licitaciones:f8f9b88a49fd2d1a",
+"placsp_licitaciones:d5702580da1129db",
+"placsp_licitaciones:9641fd5e5776f8e3"
+],
+"n_pool": 8,
+"n_sanc": 1
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:e96ed6283a6cdb1f"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:cb4e1b015cd457b7"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:44fff56cd753d81b",
+"placsp_licitaciones:f8f9b88a49fd2d1a",
+"placsp_licitaciones:9641fd5e5776f8e3",
+"placsp_licitaciones:1327eb6fef99c387"
+],
+"n_pool": 7,
+"n_sanc": 1
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:1f361a12414e2f45"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:8e0b50d36084566f",
+"placsp_licitaciones:eab8736747a3d6e9",
+"placsp_licitaciones:f49f95450c842837"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:5f9b6686893b6027",
+"placsp_licitaciones:44fff56cd753d81b",
+"placsp_licitaciones:d5159cf73f5fa61a",
+"placsp_licitaciones:8b1b26b95bb53ae0"
+],
+"n_pool": 24,
+"n_sanc": 3
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:dedce871458ffda5"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:cb4e1b015cd457b7"
+]
+},
+"B2": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:f8f9b88a49fd2d1a",
+"placsp_licitaciones:9641fd5e5776f8e3",
+"placsp_licitaciones:1327eb6fef99c387"
+],
+"n_pool": 4,
+"n_sanc": 1
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:530551eb3d561436"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:cb4e1b015cd457b7"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:44fff56cd753d81b",
+"placsp_licitaciones:d5159cf73f5fa61a",
+"placsp_licitaciones:043595529a117f95",
+"placsp_licitaciones:f8f9b88a49fd2d1a"
+],
+"n_pool": 10,
+"n_sanc": 1
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:490e9ce3f469ab2c"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:cb4e1b015cd457b7"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:44fff56cd753d81b",
+"placsp_licitaciones:d5159cf73f5fa61a",
+"placsp_licitaciones:7a9b05637acf56e0",
+"placsp_licitaciones:043595529a117f95"
+],
+"n_pool": 15,
+"n_sanc": 2
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:369deccd22ba430e"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4f2e0c3978f75c11",
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:5f9b6686893b6027",
+"placsp_licitaciones:44fff56cd753d81b",
+"placsp_licitaciones:d5159cf73f5fa61a",
+"placsp_licitaciones:7a9b05637acf56e0"
+],
+"n_pool": 18,
+"n_sanc": 2
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:83055df7ebafb008"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:1331e3d178510983",
+"placsp_licitaciones:c08b1be8052c362e",
+"placsp_licitaciones:7f1520485b24e685",
+"placsp_licitaciones:ac41cd25cb4b3335",
+"placsp_licitaciones:48c3be845f845c4c"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:63357edc0700f1a0",
+"placsp_licitaciones:4213f5fce156d01b",
+"placsp_licitaciones:9c843725eef2c102",
+"placsp_licitaciones:5f9091de626fe48d",
+"placsp_licitaciones:3cd1a3059d4bb1ee"
+],
+"n_pool": 60,
+"n_sanc": 10
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:58973237e035480e"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:cb4e1b015cd457b7"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:44fff56cd753d81b",
+"placsp_licitaciones:d5159cf73f5fa61a",
+"placsp_licitaciones:7a9b05637acf56e0",
+"placsp_licitaciones:043595529a117f95"
+],
+"n_pool": 14,
+"n_sanc": 2
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:ac745e7c45a24de2"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:8e0b50d36084566f",
+"placsp_licitaciones:eab8736747a3d6e9",
+"placsp_licitaciones:f49f95450c842837"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:3cd1a3059d4bb1ee",
+"placsp_licitaciones:6400fb6ffb2c161e",
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:5f9b6686893b6027",
+"placsp_licitaciones:44fff56cd753d81b"
+],
+"n_pool": 31,
+"n_sanc": 4
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:f1ff20bb900d4a05"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:cb4e1b015cd457b7"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:44fff56cd753d81b",
+"placsp_licitaciones:f8f9b88a49fd2d1a",
+"placsp_licitaciones:9641fd5e5776f8e3",
+"placsp_licitaciones:1327eb6fef99c387"
+],
+"n_pool": 6,
+"n_sanc": 1
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:33c69bf58612d602"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 0,
+"found": 3,
+"ids": [
+"placsp_licitaciones:8e0b50d36084566f",
+"placsp_licitaciones:eab8736747a3d6e9",
+"placsp_licitaciones:f49f95450c842837"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:5f9b6686893b6027",
+"placsp_licitaciones:44fff56cd753d81b",
+"placsp_licitaciones:d5159cf73f5fa61a",
+"placsp_licitaciones:8b1b26b95bb53ae0"
+],
+"n_pool": 26,
+"n_sanc": 3
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:03f8715a574b64dd"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4f2e0c3978f75c11",
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:44fff56cd753d81b",
+"placsp_licitaciones:d5159cf73f5fa61a",
+"placsp_licitaciones:7a9b05637acf56e0",
+"placsp_licitaciones:043595529a117f95"
+],
+"n_pool": 15,
+"n_sanc": 2
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:422d21f3a0d8a062"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:4864c1926d8a8a86",
+"placsp_licitaciones:6b57129c9374b36c",
+"placsp_licitaciones:d1c0abba9d65097b",
+"placsp_licitaciones:a00789b8a568de6a",
+"placsp_licitaciones:cb4e1b015cd457b7"
+]
+},
+"B2": {
+"L": 0,
+"found": 4,
+"ids": [
+"placsp_licitaciones:4d180a2f2835aa21",
+"placsp_licitaciones:f8f9b88a49fd2d1a",
+"placsp_licitaciones:9641fd5e5776f8e3",
+"placsp_licitaciones:1327eb6fef99c387"
+],
+"n_pool": 5,
+"n_sanc": 1
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:18226c0207306291"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c164cb341f811dc1",
+"placsp_licitaciones:3e1f6438acdccf4c",
+"placsp_licitaciones:2916069c4b0e7448",
+"placsp_licitaciones:5fc58cfcbe8135b1",
+"placsp_licitaciones:46237fd1abf2bb48"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dbdea29b8f85ee56",
+"placsp_licitaciones:67c060f9aa9324bb",
+"placsp_licitaciones:42de115206b00aec",
+"placsp_licitaciones:3d83f46c2596c2b4",
+"placsp_licitaciones:45806610a92a77df"
+],
+"n_pool": 17,
+"n_sanc": 5
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:dc48a03df6dc2c38"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c164cb341f811dc1",
+"placsp_licitaciones:2916069c4b0e7448",
+"placsp_licitaciones:5fc58cfcbe8135b1",
+"placsp_licitaciones:46237fd1abf2bb48",
+"placsp_licitaciones:99992f3301fc8a5f"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dbdea29b8f85ee56",
+"placsp_licitaciones:ebb28a78eba117f8",
+"placsp_licitaciones:35ab42095b64063b",
+"placsp_licitaciones:a84e6429ac1d1b7c",
+"placsp_licitaciones:67c060f9aa9324bb"
+],
+"n_pool": 23,
+"n_sanc": 6
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:7a2bca3aedd515f0"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c164cb341f811dc1",
+"placsp_licitaciones:3e1f6438acdccf4c",
+"placsp_licitaciones:2916069c4b0e7448",
+"placsp_licitaciones:5fc58cfcbe8135b1",
+"placsp_licitaciones:46237fd1abf2bb48"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dbdea29b8f85ee56",
+"placsp_licitaciones:ebb28a78eba117f8",
+"placsp_licitaciones:a84e6429ac1d1b7c",
+"placsp_licitaciones:67c060f9aa9324bb",
+"placsp_licitaciones:42de115206b00aec"
+],
+"n_pool": 21,
+"n_sanc": 6
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:85a257acd9282d07"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c164cb341f811dc1",
+"placsp_licitaciones:3e1f6438acdccf4c",
+"placsp_licitaciones:2916069c4b0e7448",
+"placsp_licitaciones:5fc58cfcbe8135b1",
+"placsp_licitaciones:46237fd1abf2bb48"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dbdea29b8f85ee56",
+"placsp_licitaciones:ebb28a78eba117f8",
+"placsp_licitaciones:35ab42095b64063b",
+"placsp_licitaciones:a84e6429ac1d1b7c",
+"placsp_licitaciones:67c060f9aa9324bb"
+],
+"n_pool": 22,
+"n_sanc": 6
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:ce0d9cd91919f068"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c164cb341f811dc1",
+"placsp_licitaciones:2916069c4b0e7448",
+"placsp_licitaciones:5fc58cfcbe8135b1",
+"placsp_licitaciones:46237fd1abf2bb48",
+"placsp_licitaciones:99992f3301fc8a5f"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dbdea29b8f85ee56",
+"placsp_licitaciones:ebb28a78eba117f8",
+"placsp_licitaciones:35ab42095b64063b",
+"placsp_licitaciones:a84e6429ac1d1b7c",
+"placsp_licitaciones:1d66633f9562424e"
+],
+"n_pool": 23,
+"n_sanc": 6
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:6377f3b24dbd87fa"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e44b0faaee403f37",
+"placsp_licitaciones:c164cb341f811dc1",
+"placsp_licitaciones:2916069c4b0e7448",
+"placsp_licitaciones:5fc58cfcbe8135b1",
+"placsp_licitaciones:46237fd1abf2bb48"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dbdea29b8f85ee56",
+"placsp_licitaciones:ebb28a78eba117f8",
+"placsp_licitaciones:35ab42095b64063b",
+"placsp_licitaciones:d581fd6ddc5e438e",
+"placsp_licitaciones:a84e6429ac1d1b7c"
+],
+"n_pool": 34,
+"n_sanc": 6
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:7c628c450d452b91"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:3e1f6438acdccf4c",
+"placsp_licitaciones:2916069c4b0e7448",
+"placsp_licitaciones:5fc58cfcbe8135b1",
+"placsp_licitaciones:46237fd1abf2bb48",
+"placsp_licitaciones:99992f3301fc8a5f"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dbdea29b8f85ee56",
+"placsp_licitaciones:67c060f9aa9324bb",
+"placsp_licitaciones:42de115206b00aec",
+"placsp_licitaciones:3d83f46c2596c2b4",
+"placsp_licitaciones:45806610a92a77df"
+],
+"n_pool": 18,
+"n_sanc": 5
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:501930c9bba2cc9e"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c164cb341f811dc1",
+"placsp_licitaciones:3e1f6438acdccf4c",
+"placsp_licitaciones:2916069c4b0e7448",
+"placsp_licitaciones:5fc58cfcbe8135b1",
+"placsp_licitaciones:46237fd1abf2bb48"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dbdea29b8f85ee56",
+"placsp_licitaciones:ebb28a78eba117f8",
+"placsp_licitaciones:35ab42095b64063b",
+"placsp_licitaciones:a84e6429ac1d1b7c",
+"placsp_licitaciones:67c060f9aa9324bb"
+],
+"n_pool": 22,
+"n_sanc": 6
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:9168cf61a352ec80"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c164cb341f811dc1",
+"placsp_licitaciones:2916069c4b0e7448",
+"placsp_licitaciones:5fc58cfcbe8135b1",
+"placsp_licitaciones:46237fd1abf2bb48",
+"placsp_licitaciones:99992f3301fc8a5f"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dbdea29b8f85ee56",
+"placsp_licitaciones:ebb28a78eba117f8",
+"placsp_licitaciones:35ab42095b64063b",
+"placsp_licitaciones:a84e6429ac1d1b7c",
+"placsp_licitaciones:1d66633f9562424e"
+],
+"n_pool": 24,
+"n_sanc": 6
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:7d0b46ccae366f23"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:e44b0faaee403f37",
+"placsp_licitaciones:feb81c95d85697e2",
+"placsp_licitaciones:c164cb341f811dc1",
+"placsp_licitaciones:4763dbda2d932707",
+"placsp_licitaciones:5fc58cfcbe8135b1"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:782cd4a2dee507c4",
+"placsp_licitaciones:dbdea29b8f85ee56",
+"placsp_licitaciones:ebb28a78eba117f8",
+"placsp_licitaciones:35ab42095b64063b",
+"placsp_licitaciones:d581fd6ddc5e438e"
+],
+"n_pool": 43,
+"n_sanc": 8
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:b742a97f4ca8282f"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c164cb341f811dc1",
+"placsp_licitaciones:3e1f6438acdccf4c",
+"placsp_licitaciones:2916069c4b0e7448",
+"placsp_licitaciones:5fc58cfcbe8135b1",
+"placsp_licitaciones:46237fd1abf2bb48"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dbdea29b8f85ee56",
+"placsp_licitaciones:ebb28a78eba117f8",
+"placsp_licitaciones:35ab42095b64063b",
+"placsp_licitaciones:a84e6429ac1d1b7c",
+"placsp_licitaciones:67c060f9aa9324bb"
+],
+"n_pool": 21,
+"n_sanc": 6
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:8836bb80d54c3dbd"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c164cb341f811dc1",
+"placsp_licitaciones:3e1f6438acdccf4c",
+"placsp_licitaciones:2916069c4b0e7448",
+"placsp_licitaciones:5fc58cfcbe8135b1",
+"placsp_licitaciones:46237fd1abf2bb48"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dbdea29b8f85ee56",
+"placsp_licitaciones:ebb28a78eba117f8",
+"placsp_licitaciones:35ab42095b64063b",
+"placsp_licitaciones:a84e6429ac1d1b7c",
+"placsp_licitaciones:67c060f9aa9324bb"
+],
+"n_pool": 22,
+"n_sanc": 6
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:e7764a18d2bcdf64"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:3e1f6438acdccf4c",
+"placsp_licitaciones:2916069c4b0e7448",
+"placsp_licitaciones:5fc58cfcbe8135b1",
+"placsp_licitaciones:46237fd1abf2bb48",
+"placsp_licitaciones:99992f3301fc8a5f"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dbdea29b8f85ee56",
+"placsp_licitaciones:67c060f9aa9324bb",
+"placsp_licitaciones:42de115206b00aec",
+"placsp_licitaciones:3d83f46c2596c2b4",
+"placsp_licitaciones:45806610a92a77df"
+],
+"n_pool": 17,
+"n_sanc": 4
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:7fa6167abacae808"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c164cb341f811dc1",
+"placsp_licitaciones:3e1f6438acdccf4c",
+"placsp_licitaciones:2916069c4b0e7448",
+"placsp_licitaciones:5fc58cfcbe8135b1",
+"placsp_licitaciones:46237fd1abf2bb48"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dbdea29b8f85ee56",
+"placsp_licitaciones:ebb28a78eba117f8",
+"placsp_licitaciones:35ab42095b64063b",
+"placsp_licitaciones:a84e6429ac1d1b7c",
+"placsp_licitaciones:67c060f9aa9324bb"
+],
+"n_pool": 22,
+"n_sanc": 6
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:43d30ded180452e2"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c164cb341f811dc1",
+"placsp_licitaciones:3e1f6438acdccf4c",
+"placsp_licitaciones:2916069c4b0e7448",
+"placsp_licitaciones:5fc58cfcbe8135b1",
+"placsp_licitaciones:46237fd1abf2bb48"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dbdea29b8f85ee56",
+"placsp_licitaciones:67c060f9aa9324bb",
+"placsp_licitaciones:42de115206b00aec",
+"placsp_licitaciones:3d83f46c2596c2b4",
+"placsp_licitaciones:45806610a92a77df"
+],
+"n_pool": 18,
+"n_sanc": 6
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:bdea8632c27e8271"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c164cb341f811dc1",
+"placsp_licitaciones:3e1f6438acdccf4c",
+"placsp_licitaciones:2916069c4b0e7448",
+"placsp_licitaciones:5fc58cfcbe8135b1",
+"placsp_licitaciones:46237fd1abf2bb48"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dbdea29b8f85ee56",
+"placsp_licitaciones:67c060f9aa9324bb",
+"placsp_licitaciones:42de115206b00aec",
+"placsp_licitaciones:3d83f46c2596c2b4",
+"placsp_licitaciones:45806610a92a77df"
+],
+"n_pool": 17,
+"n_sanc": 5
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:45244b49a116a47d"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:3e1f6438acdccf4c",
+"placsp_licitaciones:2916069c4b0e7448",
+"placsp_licitaciones:5fc58cfcbe8135b1",
+"placsp_licitaciones:46237fd1abf2bb48",
+"placsp_licitaciones:99992f3301fc8a5f"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dbdea29b8f85ee56",
+"placsp_licitaciones:67c060f9aa9324bb",
+"placsp_licitaciones:3d83f46c2596c2b4",
+"placsp_licitaciones:45806610a92a77df",
+"placsp_licitaciones:50ba3f97b195e1bd"
+],
+"n_pool": 15,
+"n_sanc": 4
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:aa7efab8e1c8858e"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:3e1f6438acdccf4c",
+"placsp_licitaciones:2916069c4b0e7448",
+"placsp_licitaciones:5fc58cfcbe8135b1",
+"placsp_licitaciones:46237fd1abf2bb48",
+"placsp_licitaciones:99992f3301fc8a5f"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dbdea29b8f85ee56",
+"placsp_licitaciones:67c060f9aa9324bb",
+"placsp_licitaciones:42de115206b00aec",
+"placsp_licitaciones:3d83f46c2596c2b4",
+"placsp_licitaciones:45806610a92a77df"
+],
+"n_pool": 17,
+"n_sanc": 5
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:c2b527d1cf4601cf"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:3e1f6438acdccf4c",
+"placsp_licitaciones:2916069c4b0e7448",
+"placsp_licitaciones:5fc58cfcbe8135b1",
+"placsp_licitaciones:46237fd1abf2bb48",
+"placsp_licitaciones:99992f3301fc8a5f"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dbdea29b8f85ee56",
+"placsp_licitaciones:67c060f9aa9324bb",
+"placsp_licitaciones:42de115206b00aec",
+"placsp_licitaciones:3d83f46c2596c2b4",
+"placsp_licitaciones:45806610a92a77df"
+],
+"n_pool": 17,
+"n_sanc": 5
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:25be6eea6df8c95b"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:c164cb341f811dc1",
+"placsp_licitaciones:3e1f6438acdccf4c",
+"placsp_licitaciones:2916069c4b0e7448",
+"placsp_licitaciones:5fc58cfcbe8135b1",
+"placsp_licitaciones:46237fd1abf2bb48"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dbdea29b8f85ee56",
+"placsp_licitaciones:ebb28a78eba117f8",
+"placsp_licitaciones:a84e6429ac1d1b7c",
+"placsp_licitaciones:67c060f9aa9324bb",
+"placsp_licitaciones:42de115206b00aec"
+],
+"n_pool": 21,
+"n_sanc": 6
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:1ab994aac3b0a8f1"
+},
+{
+"case": "S0013_19",
+"groups": {
+"B1": {
+"L": 1,
+"found": 5,
+"ids": [
+"placsp_licitaciones:3e1f6438acdccf4c",
+"placsp_licitaciones:2916069c4b0e7448",
+"placsp_licitaciones:5fc58cfcbe8135b1",
+"placsp_licitaciones:46237fd1abf2bb48",
+"placsp_licitaciones:99992f3301fc8a5f"
+]
+},
+"B2": {
+"L": 0,
+"found": 5,
+"ids": [
+"placsp_licitaciones:dbdea29b8f85ee56",
+"placsp_licitaciones:67c060f9aa9324bb",
+"placsp_licitaciones:42de115206b00aec",
+"placsp_licitaciones:3d83f46c2596c2b4",
+"placsp_licitaciones:45806610a92a77df"
+],
+"n_pool": 18,
+"n_sanc": 5
+}
+},
+"h": "H3",
+"pid": "placsp_licitaciones:761105faf20ade28"
+}
+]

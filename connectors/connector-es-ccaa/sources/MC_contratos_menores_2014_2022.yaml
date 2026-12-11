@@ -1,0 +1,35 @@
+source_id: mc_contratos_menores_2014_2022
+region: MC
+name: "Región de Murcia — Contratos menores CARM (pagos contabilizados) 2014-2022, sin nº de expediente"
+publisher: "Comunidad Autónoma de la Región de Murcia — Consejería de Hacienda (portal Datos Abiertos)"
+landing_url: "https://datos.gob.es/catalogo/a14002961-contratos-menores-carm-2025"
+licence: 'Aviso legal del portal de Datos Abiertos de la Región de Murcia (https://datosabiertos.regiondemurcia.es/avisolegal; licencia enlazada en la ficha de datos.gob.es): "Reutilización: el uso de documentos que obran en poder de organismos y entidades del sector público de la Región de Murcia, por personas físicas o jurídicas, con fines comerciales o no comerciales". Condiciones propias (Ley 37/2007): citar la fuente (Origen de los datos), mencionar la fecha de última actualización, no desnaturalizar el sentido. No es CC BY 4.0/CC0.'
+licence_class: otra
+attribution: "Origen de los datos: Comunidad Autónoma de la Región de Murcia — Contratos menores (datosabiertos.carm.es)."
+publication_candidate: PENDIENTE
+notes: >-
+  PENDIENTE (revisión jurídica): licencia propia del portal. Cada fila es un PAGO contabilizado de un contrato menor (no una adjudicación): sin procedimiento,
+  sin objeto ni expediente en 2014-2022. La fecha de pago contable se mapea a award_date solo como aproximación (no existe fecha de adjudicación).
+  Tres familias de cabecera (2014-2019, 2020-2022); fechas dd/mm/aa hh:mm:ss,ffffff; importes con coma o punto decimal (mezclados en 2019-2022). Separado de 2023-2025 porque
+  aquel tiene CODEXPEDIENTE/OBJETO y otro formato de fecha. Servidor sin Range.
+download:
+  kind: template
+  url: "https://datosabiertos.carm.es/odata/Hacienda/CONTRA_ContratosMenores_{year}.csv"
+  filename: "CONTRA_ContratosMenores_{year}.csv"
+  years: [2014, 2022]
+  pause: 2.0
+parse:
+  format: csv
+  csv: {encoding: "utf-8-sig"}
+amount_semantics: desconocido     # 2014-2019 'IMPORTE(IVAINCLUIDO)' (con IVA), 2020-2022 'VALORCONTABPAGO' sin indicación: se declara desconocido para toda la fuente
+budget_semantics: desconocido
+mapping:
+  body_name: ["CONSEJERIA-OA-DESCRIPCION", "UNIDADDESCRIPCION"]
+  contract_type: ["TIPO_CONTRATO", "TIPOCONTRATO"]
+  cpv: ["CPV_CODIGO", "CPVCODIGO"]
+  is_minor: {const: true}
+  supplier_tax_id: ["ADJUDICATARIO_CIF", "ADJUDICATARIOCODIGO"]
+  supplier_name: ["ADJUDICATARIO_DESCRIPCION", "ADJUDICATARIODESCRIPCION"]
+  award_date: {col: ["FECHA", "FECHACONTABPAGO"], formats: ["%d/%m/%y %H:%M:%S,%f"]}
+  award_amount_tax_incl: ["IMPORTE(IVAINCLUIDO)", "VALORCONTABPAGO"]
+process_key: [body_name, award_date, supplier_name, cpv]   # sin nº de expediente: cada pago es su propio registro

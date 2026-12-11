@@ -1,0 +1,339 @@
+ayuntamiento	n_auditoria	referencia	clase	n_cand	process_id
+Aranda de Duero	1	MEN/SUMIN/2023000006	exacta	1	placsp_menores:3da0a64874bae219
+Aranda de Duero	2	MEN/SUMIN/2023000005	exacta	1	placsp_menores:c2c4e64628180768
+Aranda de Duero	3	MEN/SERV/2023000010	exacta	1	placsp_menores:ef2d4bffbfd4cc2e
+Aranda de Duero	4	MEN/SERV/2023000009	exacta	1	placsp_menores:813efa9b6ff82f61
+Aranda de Duero	5	MEN/SUMIN/2023000025	exacta	1	placsp_menores:5318af43f752cfc3
+Aranda de Duero	6	MEN/SUMIN/2023000022	exacta	1	placsp_menores:deeb86cce9ca5891
+Aranda de Duero	7	MEN/SUMIN/2023000016	exacta	1	placsp_menores:78e1cb6628274d28
+Aranda de Duero	8	MEN/SUMIN/2023000003	exacta	1	placsp_menores:5b15fb2b2af8edb8
+Aranda de Duero	9	MEN/SERV/2023000026	exacta	1	placsp_menores:a9ca920400bd860e
+Aranda de Duero	10	MEN/SERV/2023000033	exacta	1	placsp_menores:f4ae3bd7fc1cad81
+Aranda de Duero	11	MEN/SERV/2023000035	exacta	1	placsp_menores:0f3bba48f48a6315
+Aranda de Duero	12	MEN/OBR/2023000018	exacta	1	placsp_menores:c748678ea39a710f
+Aranda de Duero	13	MEN/OBR/2023000052	exacta	1	placsp_menores:636c3afc72c8dab3
+Aranda de Duero	14	MEN/SUMIN/2023000058	exacta	1	placsp_menores:5ff9b1c977c53e4b
+Aranda de Duero	15	MEN/SUMIN/2023000060	exacta	1	placsp_menores:2aa26393d71161eb
+Aranda de Duero	16	OTROS/OBR/2023000001	exacta	1	placsp_menores:b1a4e52adb8f0b55
+Aranda de Duero	17	2022/25551Y	exacta	1	placsp_menores:8f35b9e5a807dd6a
+Aranda de Duero	18	2022/00025582Z	exacta	1	placsp_menores:456c3b5995982c02
+Aranda de Duero	19	FAC58	muy_probable	1	placsp_menores:2e17e2998e19d3a6
+Aranda de Duero	20	2023/00011905H	no_localizada	0	
+Aranda de Duero	21	EMIT10	muy_probable	1	placsp_menores:e04a86166e8b5785
+Aranda de Duero	22	2022/00025607Q	exacta	1	placsp_menores:f01ea9f438871707
+Aranda de Duero	23	2382	ambigua	2	placsp_menores:47a432b7d31cd06c
+Aranda de Duero	23	2382	ambigua	2	placsp_menores:638ec541e4fe7114
+Aranda de Duero	24	2023/00002836N	ambigua	3	placsp_menores:09e5b7fabd4003d0
+Aranda de Duero	24	2023/00002836N	ambigua	3	placsp_menores:59e9769557a61397
+Aranda de Duero	24	2023/00002836N	ambigua	3	placsp_menores:5b7d2c1ae9c89acc
+Arroyo de la Encomienda	1	CM23010128	no_localizada	0	
+Arroyo de la Encomienda	2	CM23010122	no_localizada	0	
+Arroyo de la Encomienda	3	CM23010130	no_localizada	0	
+Arroyo de la Encomienda	4	CM2303021	no_localizada	0	
+Arroyo de la Encomienda	5	CM2303222	no_localizada	0	
+Arroyo de la Encomienda	6	CM2304176	ambigua	3	placsp_licitaciones:0487f4afa9129a51
+Arroyo de la Encomienda	6	CM2304176	ambigua	3	placsp_licitaciones:1c9472ff4875347d
+Arroyo de la Encomienda	6	CM2304176	ambigua	3	placsp_licitaciones:608a17735677e35b
+Arroyo de la Encomienda	7	CM2305165	posible	1	placsp_licitaciones:be7e6d69bc13296a
+Arroyo de la Encomienda	8	CM2305264	no_localizada	0	
+Arroyo de la Encomienda	9	CM2305261	posible	1	placsp_licitaciones:e63ccee4353021e8
+Arroyo de la Encomienda	10	CM23062121	posible	1	placsp_licitaciones:77673f606c10cb0f
+Arroyo de la Encomienda	11	CM2309018	no_localizada	0	
+Arroyo de la Encomienda	12	CM2309017	no_localizada	0	
+Arroyo de la Encomienda	13	CM2310092	no_localizada	0	
+Arroyo de la Encomienda	14	CM231016	no_localizada	0	
+Arroyo de la Encomienda	15	CM2310191	no_localizada	0	
+Arroyo de la Encomienda	16	CM231019	no_localizada	0	
+Arroyo de la Encomienda	17	CM2311091	no_localizada	0	
+Arroyo de la Encomienda	18	CM2311172	no_localizada	0	
+Arroyo de la Encomienda	19	CM231124	no_localizada	0	
+Arroyo de la Encomienda	20	CM2311272	no_localizada	0	
+Arroyo de la Encomienda	21	CM2311275	no_localizada	0	
+Arroyo de la Encomienda	22	CM2311292	ambigua	2	placsp_licitaciones:6d6d6e785a18d4ae
+Arroyo de la Encomienda	22	CM2311292	ambigua	2	placsp_licitaciones:be7e6d69bc13296a
+Arroyo de la Encomienda	23	CM231211	no_localizada	0	
+Arroyo de la Encomienda	24	CM2312191	no_localizada	0	
+Arroyo de la Encomienda	25	CM23122228	no_localizada	0	
+Arroyo de la Encomienda	26	CM231227	no_localizada	0	
+Arroyo de la Encomienda	27	CM2312271	no_localizada	0	
+Arroyo de la Encomienda	28	CM23122911	no_localizada	0	
+Astorga	1	2382	no_localizada	0	
+Astorga	2	1693	no_localizada	0	
+Astorga	3	805	no_localizada	0	
+Astorga	4	305	no_localizada	0	
+Astorga	5	452	no_localizada	0	
+Astorga	6	158	no_localizada	0	
+Astorga	7	191	no_localizada	0	
+Astorga	8	1299	no_localizada	0	
+Astorga	9	537	no_localizada	0	
+Astorga	10	1328	muy_probable	1	placsp_menores:f6bf6e5e0c615fde
+Astorga	11	1036	no_localizada	0	
+Astorga	12	791	no_localizada	0	
+Astorga	13	2412	no_localizada	0	
+Astorga	14	986	no_localizada	0	
+Astorga	15	849	no_localizada	0	
+Astorga	16	1928	posible	1	placsp_menores:2b7f801f29c63f25
+Astorga	17	746	no_localizada	0	
+Astorga	18	1885	no_localizada	0	
+Béjar	1	887/2023	exacta	1	placsp_menores:96b522fab0cca7c2
+Béjar	2	689/2023	exacta	1	placsp_menores:6c516e4daf58feaf
+Béjar	3	483/2023	exacta	1	placsp_menores:49bcf7fd8f23919f
+Béjar	4	3956/2023	exacta	1	placsp_menores:616b1914b2725792
+Béjar	5	3742/2023	exacta	1	placsp_menores:79a7da4d2672a082
+Béjar	6	3707/2023	exacta	1	placsp_menores:20232f17e4cba4ce
+Béjar	7	341/2023	exacta	1	placsp_menores:a6ee5728a149e413
+Béjar	8	1962/2023	exacta	1	placsp_menores:e1efa3470e2b8b73
+Béjar	9	1400/2023	exacta	1	placsp_menores:0866bc23efe3d252
+Béjar	10	691/2023	exacta	1	placsp_menores:0c2f6c7cfe36d303
+Béjar	11	507/2023	exacta	1	placsp_menores:7fd01086353c87aa
+Béjar	12	3455/2023	exacta	1	placsp_menores:643f00712aeb0a3b
+Béjar	13	2943/2023	exacta	1	placsp_menores:e8fa2d3887983bf5
+Béjar	14	2611/2023	exacta	1	placsp_menores:dffe1f9eef2d9589
+Béjar	15	2197/2023	exacta	1	placsp_menores:ab7a8494626857e4
+Béjar	16	2182/2023	exacta	1	placsp_menores:5d1ce22ca322650f
+Béjar	17	1626/2023	exacta	1	placsp_menores:8f8490874930243e
+Béjar	18	931/2023	exacta	1	placsp_menores:257790156b992dd9
+Béjar	19	729/2023	exacta	1	placsp_menores:702be223e12a95b4
+Béjar	20	3979/2022	exacta	1	placsp_menores:66e87dfd93912d11
+Béjar	21	3955/2023	exacta	1	placsp_menores:1d8a2e15ee8b7f1a
+Béjar	22	3561/2023	exacta	1	placsp_menores:91dce76e96822570
+Béjar	23	2170/2023	exacta	1	placsp_menores:2eda7f00e9d0b5f4
+Béjar	24	2117/2023	exacta	1	placsp_menores:004a547f372e7250
+Béjar	25	1119/2023	exacta	1	placsp_menores:729f4576248cc3a4
+Béjar	26	1118/2023	exacta	1	placsp_menores:9c655b915ac9c749
+Benavente	1	2023/74/S020204	exacta	1	placsp_menores:b0e2c2afd6f18b38
+Benavente	2	2023/129/S020204	exacta	1	placsp_menores:a755e49071e7426d
+Benavente	3	2023/199/S020204	exacta	1	placsp_menores:37cfd56a1bffab06
+Benavente	5	2023/209/S020204	exacta	1	placsp_menores:f9831a2b6a45362d
+Benavente	8	2023/261/S020204	exacta	1	placsp_menores:c4e6bdde7049f5dc
+Benavente	9	2023/331/S020204	exacta	1	placsp_menores:4b15fa188d989f0c
+Benavente	10	2023/333/S020204	exacta	1	placsp_menores:acefccec92e9f579
+Benavente	11	2023/210/S020204	exacta	1	placsp_menores:4dc93c202188d29a
+Benavente	12	2023/75/S020204	exacta	1	placsp_menores:6c3ad9bf3d71b4b6
+Benavente	13	2023/88/S020204	exacta	1	placsp_menores:e0a644fbc4572c15
+Ciudad Rodrigo	1	137/2023	exacta	1	placsp_menores:57e69d20b400d82e
+Ciudad Rodrigo	2	218/2023	exacta	1	placsp_menores:7bc7c68785b1ecef
+Ciudad Rodrigo	3	161/2023	exacta	1	placsp_menores:fde93b69969b60c3
+Ciudad Rodrigo	4	1025/2023	exacta	1	placsp_menores:ad8366ea506bbfed
+Ciudad Rodrigo	5	1296/2023	exacta	1	placsp_menores:c887da186136425e
+Ciudad Rodrigo	6	1333/2022	exacta	1	placsp_menores:3ebff7e3400c28c4
+Ciudad Rodrigo	7	1756/2023	exacta	1	placsp_menores:2a0d4dcfe4d164ee
+Ciudad Rodrigo	8	1959/2023	exacta	1	placsp_menores:cd5d74c266878a9f
+Ciudad Rodrigo	9	1761/2023	exacta	1	placsp_menores:472da54d66d0557a
+Ciudad Rodrigo	10	1980/2023	exacta	1	placsp_menores:fd44ddb9f3caa655
+Ciudad Rodrigo	11	239/2023	exacta	1	placsp_menores:4786a9b8633b4c43
+Ciudad Rodrigo	12	241/2023	exacta	1	placsp_menores:11cef0a68c3b86dd
+Ciudad Rodrigo	13	856/2023	exacta	1	placsp_menores:1b132b2b98efb3bf
+Ciudad Rodrigo	14	1927/2022	exacta	1	placsp_menores:4b444a8f1621cb75
+Ciudad Rodrigo	15	1561/2023	exacta	1	placsp_menores:0af8340cadfacf43
+Ciudad Rodrigo	16	711/2023	exacta	1	placsp_menores:0f99bbe7bebcedb4
+Ciudad Rodrigo	17	2152/2022	exacta	1	placsp_menores:a54ed52c8ecc75c3
+Ciudad Rodrigo	18	237/2023	exacta	1	placsp_menores:563182e560f55600
+Ciudad Rodrigo	19	820/2023	exacta	1	placsp_menores:7631b7d41caf79e7
+Ciudad Rodrigo	20	236/2023	exacta	1	placsp_menores:f27827071e0ae052
+La Bañeza	1	3217/2022	exacta	1	placsp_menores:29721d387cbaa036
+La Bañeza	2	3219/2022	exacta	1	placsp_menores:6c8577dc16a411ab
+La Bañeza	3	3221/2022	exacta	1	placsp_menores:23c7ca18b8a9ee3e
+La Bañeza	4	212/2023	exacta	1	placsp_menores:99fc38665bbb7033
+La Bañeza	5	175/2023	exacta	1	placsp_menores:555f23858ff3e884
+La Bañeza	6	199/2023	exacta	1	placsp_menores:1707854cbab57c29
+La Bañeza	7	220/2023	exacta	1	placsp_menores:18cf8eaff063f7c7
+La Bañeza	8	1026/2023	exacta	1	placsp_menores:0db08c86498f81b4
+La Bañeza	9	1025/2023	exacta	1	placsp_menores:5f9f20ac4d9f4923
+La Bañeza	10	1023/2023	exacta	1	placsp_menores:cabffc7236570fc3
+La Bañeza	11	683/2023	exacta	1	placsp_menores:83d046ffd576772d
+La Bañeza	12	3220/2022	exacta	1	placsp_menores:18b007f87b9b334a
+La Bañeza	13	2672/2023	exacta	1	placsp_menores:e9f741cd58bc0a45
+La Bañeza	14	2674/2023	exacta	1	placsp_menores:64c0263caba6ea0f
+La Bañeza	15	2821/2023	exacta	1	placsp_menores:b2f4aeae28799eab
+La Bañeza	16	2817/2023	exacta	1	placsp_menores:fe04d746ba81e9f6
+La Bañeza	17	3071/2023	exacta	1	placsp_menores:449366bde50def78
+Laguna de Duero	1	159731	exacta	1	placsp_menores:7cc33de96e31d6b5
+Laguna de Duero	2	149878	exacta	1	placsp_menores:0d1db63dc905b51f
+Laguna de Duero	3	159305	exacta	1	placsp_menores:16376d1d2e2c1cda
+Laguna de Duero	4	159408	exacta	1	placsp_menores:71f087b3f15669cd
+Laguna de Duero	5	159697	exacta	1	placsp_menores:0dd09776f533c873
+Laguna de Duero	6	156415	exacta	1	placsp_menores:ff31742782f28b65
+Laguna de Duero	7	153459	exacta	1	placsp_menores:175702a9d5cadc6a
+Laguna de Duero	8	154458	exacta	1	placsp_menores:1dff6ef92669ee63
+Laguna de Duero	9	157155	exacta	1	placsp_menores:5981bad5022263a9
+Laguna de Duero	10	139052	exacta	1	placsp_menores:ad15479bacf1e016
+Laguna de Duero	11	154459	exacta	1	placsp_menores:e4d558f423671e10
+Laguna de Duero	12	143103	exacta	1	placsp_menores:00a292165cb042a7
+Laguna de Duero	13	141849	exacta	1	placsp_menores:8fc74e38512ea2b9
+Laguna de Duero	14	145775	exacta	1	placsp_menores:5e5d15644e559d33
+Laguna de Duero	15	139049	exacta	1	placsp_menores:13fb62854f451dbb
+Laguna de Duero	16	145819	exacta	1	placsp_menores:2404b82856c203e8
+Laguna de Duero	17	157795	exacta	1	placsp_menores:cbc7be82f1c6ead6
+Laguna de Duero	18	135050	exacta	1	placsp_menores:2288b7f6f16f8e54
+Laguna de Duero	19	152579	exacta	1	placsp_menores:6100bf3fa8c328eb
+Laguna de Duero	20	145812	exacta	1	placsp_menores:91c9cc1a9fb8e1ae
+Laguna de Duero	21	146475	exacta	1	placsp_menores:8f97f9643de55a36
+Laguna de Duero	22	151852	exacta	1	placsp_menores:a2da3a11c1914e14
+Laguna de Duero	23	154480	exacta	1	placsp_menores:8272f7e89f4fe68f
+Laguna de Duero	24	156976	exacta	1	placsp_menores:57dec07304672fd6
+Laguna de Duero	25	150373	exacta	1	placsp_menores:339d46238d4f1ff3
+Laguna de Duero	26	156474	exacta	1	placsp_menores:17ff3338b394c26e
+Medina del Campo	1	2023/94V	exacta	1	placsp_menores:a12ef191eebec030
+Medina del Campo	2	2023/900S	exacta	1	placsp_menores:1e74fb38c1adae47
+Medina del Campo	3	2023/1449M	exacta	1	placsp_menores:5a9a106c8e934dbc
+Medina del Campo	4	2023/1560R	exacta	1	placsp_menores:4da9af901e6de75b
+Medina del Campo	5	2023/372Q	exacta	1	placsp_menores:d72f1bf5d17a03f7
+Medina del Campo	6	2023/3708X	exacta	1	placsp_menores:6a9314574ff0cdfd
+Medina del Campo	7	2023/3814R	exacta	1	placsp_menores:4a07b5ec27801209
+Medina del Campo	8	2023/3725G	exacta	1	placsp_menores:5f3e2c1dd53509e1
+Medina del Campo	9	2023/3944Q	exacta	1	placsp_menores:4aef439bce183b6e
+Medina del Campo	10	2023/4022W	exacta	1	placsp_menores:9c658890054f31e9
+Medina del Campo	11	2023/4111E	exacta	1	placsp_menores:99a8b098a277a441
+Medina del Campo	12	2023/5042X	exacta	1	placsp_menores:81d3aa519d992ad2
+Medina del Campo	13	2023-5441H	exacta	1	placsp_menores:e0eb0f5aaf300dbb
+Medina del Campo	14	2023/5694H	exacta	1	placsp_menores:083626c0058859f0
+Medina del Campo	15	2023/5211H	exacta	1	placsp_menores:e9d490d6e2b8ddf7
+Medina del Campo	16	2023/1581E	exacta	1	placsp_menores:a86bdb76e53290c5
+Medina del Campo	17	2023/1582T	exacta	1	placsp_menores:e0570b6eca03ad3a
+Medina del Campo	18	2023/6128S	exacta	1	placsp_menores:f9fdaa4fdcc73d37
+Medina del Campo	19	2021/4964B	no_localizada	0	
+Medina del Campo	20	2023/3615D	exacta	1	placsp_menores:2b9ff684dbaea236
+Medina del Campo	21	2023/504X	exacta	1	placsp_menores:2790e1997d139de8
+Medina del Campo	22	2023/5382M	exacta	1	placsp_menores:977fd121e52eb59e
+Medina del Campo	23	2023/4568L	exacta	1	placsp_menores:4fbfb24b48079ccb
+Medina del Campo	24	2023/5442L	exacta	1	placsp_menores:2f50e2281306102d
+Medina del Campo	25	2023/2611V	exacta	1	placsp_menores:ebdb0cdf90a00415
+Medina del Campo	26	2023/3819Y	exacta	1	placsp_menores:05086a3eecb61745
+Miranda de Ebro	1	2023/00004931Z	exacta	1	placsp_menores:aeed3aeb14f2dd14
+Miranda de Ebro	2	2023/00004826R	exacta	1	placsp_menores:f63f5be2e8297030
+Miranda de Ebro	3	2023/00004840S	exacta	1	placsp_menores:485d0a9c98d9ccdc
+Miranda de Ebro	4	2023/00009418Q	exacta	1	placsp_menores:552ebb9be078a08e
+Miranda de Ebro	5	2023/00008981Q	exacta	1	placsp_menores:6204b0bec1d822c8
+Miranda de Ebro	6	2023/00008454H	exacta	1	placsp_menores:c0b09d5cbc18d708
+Miranda de Ebro	7	2023/00004487F	exacta	1	placsp_menores:d417f458046ce816
+Miranda de Ebro	8	2023/00008769B	exacta	1	placsp_menores:ce5ae376f4116079
+Miranda de Ebro	9	2023/00002299G	exacta	1	placsp_menores:daef875fab11d62c
+Miranda de Ebro	10	2023/00004811D	exacta	1	placsp_menores:2a6b5af1b8538841
+Miranda de Ebro	11	2023/00002593E	exacta	1	placsp_menores:4b50231155c7072a
+Miranda de Ebro	12	2023/1601L	exacta	1	placsp_menores:25bd976523ce6177
+Miranda de Ebro	13	2023/00004038H	exacta	1	placsp_menores:e2128d69f22de8ed
+Miranda de Ebro	14	2023/00003169T	exacta	1	placsp_menores:c2b2cda8ba809767
+Miranda de Ebro	15	2023/00001588Y	exacta	1	placsp_menores:c019e6645ef06c87
+Miranda de Ebro	16	2023/00000691J	exacta	1	placsp_menores:b1e87f86add6e683
+Miranda de Ebro	17	2023/00006613V	exacta	1	placsp_menores:1bc9a1ecc61c8960
+Miranda de Ebro	18	2023/00004453L	exacta	1	placsp_menores:cacc7bd715592fb7
+Miranda de Ebro	19	2023/00004994P	exacta	1	placsp_menores:8bf9b8efcf79cf6c
+Miranda de Ebro	20	2023/00005724W	exacta	1	placsp_menores:bef81f3e7050570c
+Miranda de Ebro	21	2023/00007750G	exacta	1	placsp_menores:00cd1225ddf2a419
+Miranda de Ebro	22	2023/00006323A	exacta	1	placsp_menores:e071a9bc010b7b67
+Miranda de Ebro	23	2023/00009658A	exacta	1	placsp_menores:6b241900d395cd59
+Miranda de Ebro	24	2023/00009295P	exacta	1	placsp_menores:891e23958aa5ab58
+Miranda de Ebro	25	2023/00009333T	exacta	1	placsp_menores:1a2f906114dfdda9
+Miranda de Ebro	26	2023/00004683L	exacta	1	placsp_menores:6ff9d30da75aee87
+Ponferrada	1	INT22/2022/2528	no_localizada	0	
+Ponferrada	2	INT22/2023/39	ambigua	6	placsp_licitaciones:2e2f34db5263f478
+Ponferrada	2	INT22/2023/39	ambigua	6	placsp_licitaciones:7d73b09996265374
+Ponferrada	2	INT22/2023/39	ambigua	6	placsp_licitaciones:90ae7447728599bf
+Ponferrada	2	INT22/2023/39	ambigua	6	placsp_licitaciones:ca1988ff4b3db66d
+Ponferrada	2	INT22/2023/39	ambigua	6	placsp_licitaciones:eac119c7bb03a832
+Ponferrada	2	INT22/2023/39	ambigua	6	placsp_licitaciones:f7480bcda4f39db2
+Ponferrada	3	INT22/2022/2447	no_localizada	0	
+Ponferrada	4	INT22/2023/117	ambigua	7	placsp_licitaciones:2e2f34db5263f478
+Ponferrada	4	INT22/2023/117	ambigua	7	placsp_licitaciones:813c7f9ba4e0753b
+Ponferrada	4	INT22/2023/117	ambigua	7	placsp_licitaciones:90ae7447728599bf
+Ponferrada	4	INT22/2023/117	ambigua	7	placsp_licitaciones:ca1988ff4b3db66d
+Ponferrada	4	INT22/2023/117	ambigua	7	placsp_licitaciones:dd8b41b607d2bdae
+Ponferrada	4	INT22/2023/117	ambigua	7	placsp_licitaciones:eac119c7bb03a832
+Ponferrada	4	INT22/2023/117	ambigua	7	placsp_licitaciones:f7480bcda4f39db2
+Ponferrada	5	INT22/2023/726	no_localizada	0	
+Ponferrada	6	INT22/2023/848	posible	1	placsp_licitaciones:3af4ba486f04e6cc
+Ponferrada	7	INT22/2023/824	no_localizada	0	
+Ponferrada	8	INT22/2023/40	no_localizada	0	
+Ponferrada	9	INT22/2023/938	no_localizada	0	
+Ponferrada	10	INT22/2023/1013	posible	1	placsp_licitaciones:b3ec93ea44561d20
+Ponferrada	11	INT22/2023/1074	no_localizada	0	
+Ponferrada	12	INT22/2023/1141	no_localizada	0	
+Ponferrada	13	INT22/2023/1229	no_localizada	0	
+Ponferrada	14	INT22/2023/1327	no_localizada	0	
+Ponferrada	15	INT22/2023/1322	no_localizada	0	
+Ponferrada	16	INT22/2023/1464	no_localizada	0	
+Ponferrada	17	INT22/2023/1683	no_localizada	0	
+Ponferrada	18	INT22/2023/1727	no_localizada	0	
+Ponferrada	19	INT22/2023/1788	posible	1	placsp_licitaciones:aa5934e467df9917
+Ponferrada	20	INT22/2023/1697	no_localizada	0	
+Ponferrada	21	INT22/2023/1916	no_localizada	0	
+Ponferrada	22	INT22/2023/2034	posible	1	placsp_licitaciones:7d340bc85c1037cc
+Ponferrada	23	INT22/2023/2054	ambigua	2	placsp_licitaciones:36a7dfe006ffe43e
+Ponferrada	23	INT22/2023/2054	ambigua	2	placsp_licitaciones:b28fbf6e719d7dbc
+Ponferrada	24	INT22/2023/2088	no_localizada	0	
+Ponferrada	25	INT22/2023/2356	posible	1	placsp_licitaciones:e76f9aa95073dc2a
+Ponferrada	26	INT22/2023/2354	ambigua	2	placsp_licitaciones:8b3975431d1b2a3f
+Ponferrada	26	INT22/2023/2354	ambigua	2	placsp_licitaciones:e76f9aa95073dc2a
+Ponferrada	27	INT22/2023/2569	no_localizada	0	
+Ponferrada	28	INT22/2023/2666	no_localizada	0	
+Ponferrada	29	INT22/2023/2958	no_localizada	0	
+Ponferrada	30	INT22/2023/2155	no_localizada	0	
+Ponferrada	31	INT22/2023/2866	no_localizada	0	
+Ponferrada	32	INT22/2023/2443	no_localizada	0	
+Ponferrada	33	INT22/2023/2865	no_localizada	0	
+Ponferrada	34	INT22/2023/2937	no_localizada	0	
+Ponferrada	35	INT22/2023/3103	ambigua	3	placsp_licitaciones:35f64e1237ba71e2
+Ponferrada	35	INT22/2023/3103	ambigua	3	placsp_licitaciones:98b91f9fc2afd356
+Ponferrada	35	INT22/2023/3103	ambigua	3	placsp_licitaciones:e8ce0b85ced92c70
+Ponferrada	36	INT22/2023/3119	no_localizada	0	
+San Andrés del Rabanedo	1	125/23	posible	1	placsp_menores:8f8b3871cb6fe045
+San Andrés del Rabanedo	2	98/23	no_localizada	0	
+San Andrés del Rabanedo	3	120/23	no_localizada	0	
+San Andrés del Rabanedo	4	42/23	no_localizada	0	
+San Andrés del Rabanedo	5	79/23	no_localizada	0	
+San Andrés del Rabanedo	6	84/23	no_localizada	0	
+San Andrés del Rabanedo	7	82/23	no_localizada	0	
+San Andrés del Rabanedo	8	7/23	no_localizada	0	
+San Andrés del Rabanedo	9	4/23	no_localizada	0	
+San Andrés del Rabanedo	10	10/23	no_localizada	0	
+San Andrés del Rabanedo	11	107/23	no_localizada	0	
+San Andrés del Rabanedo	12	43/23	no_localizada	0	
+San Andrés del Rabanedo	13	138/23	muy_probable	1	placsp_menores:a049578297eb0716
+San Andrés del Rabanedo	14	67/23	no_localizada	0	
+San Andrés del Rabanedo	15	141/23	muy_probable	1	placsp_menores:a1a3a1b605db8561
+San Andrés del Rabanedo	16	30/23	posible	1	placsp_menores:a1a3a1b605db8561
+San Andrés del Rabanedo	17	179/22	no_localizada	0	
+San Andrés del Rabanedo	18	39/23	no_localizada	0	
+San Andrés del Rabanedo	19	32/23	no_localizada	0	
+San Andrés del Rabanedo	20	48/23	no_localizada	0	
+San Andrés del Rabanedo	21	51/23	no_localizada	0	
+San Andrés del Rabanedo	22	99/23	no_localizada	0	
+San Andrés del Rabanedo	23	198/22	no_localizada	0	
+San Andrés del Rabanedo	24	119/23	muy_probable	1	placsp_menores:743195c0c86ee6be
+Santa Marta de Tormes	1	2794/2023	exacta	1	placsp_menores:4eadb81193c061b3
+Santa Marta de Tormes	2	3407/2023	exacta	1	placsp_menores:5fbcedd3464b687f
+Santa Marta de Tormes	3	1598/2023	exacta	1	placsp_menores:5ad94ca7b15a1277
+Santa Marta de Tormes	4	4371/2023	exacta	1	placsp_menores:3b4b1d524fc304bb
+Santa Marta de Tormes	5	2888/2023	exacta	1	placsp_menores:9072aff548e1549f
+Santa Marta de Tormes	6	1809/2023	exacta	1	placsp_menores:ab01a8419df8db76
+Santa Marta de Tormes	7	4370/2023	exacta	1	placsp_menores:ca7553800a6b3e9d
+Santa Marta de Tormes	8	2783/2023	exacta	1	placsp_menores:f0975ca7a54f845f
+Santa Marta de Tormes	9	2559/2023	exacta	1	placsp_menores:42a2af221a34d5ee
+Santa Marta de Tormes	10	556/2023	exacta	1	placsp_menores:5fbe6ceb42ad4878
+Santa Marta de Tormes	11	371/2023	exacta	1	placsp_menores:181909a780dec1f7
+Santa Marta de Tormes	12	4382/2023	exacta	1	placsp_menores:b1da2f4f3b2ae3b1
+Santa Marta de Tormes	13	2238.1/2017	posible	1	placsp_menores:fcbbed571c6156cf
+Santa Marta de Tormes	14	589/2023	exacta	1	placsp_menores:330bc5a3ca0be70c
+Santa Marta de Tormes	15	1040.2/2027	no_localizada	0	
+Santa Marta de Tormes	16	1040.5/2017	no_localizada	0	
+Santa Marta de Tormes	17	4131/2022	exacta	1	placsp_menores:738dc3c423ebd8cb
+Santa Marta de Tormes	18	666/2023	exacta	1	placsp_menores:26dc14507903cf92
+Santa Marta de Tormes	19	2021/2023	exacta	1	placsp_menores:177b13646ff39edf
+Santa Marta de Tormes	20	1408/2023	exacta	1	placsp_menores:4f46594609bf8a3d
+Villaquilambre	1	2023/14	muy_probable	1	placsp_menores:5587730726900f51
+Villaquilambre	2	2023/16	no_localizada	0	
+Villaquilambre	3	2023/11	posible	1	placsp_licitaciones:9d5201e88ccec9a4
+Villaquilambre	4	2023/1	muy_probable	1	placsp_menores:97eac09eb0304964
+Villaquilambre	5	2023/12	posible	1	placsp_licitaciones:98a27bd7b6e9fd66
+Villaquilambre	6	2023/5	posible	2	placsp_licitaciones:51df366beeb6452b
+Villaquilambre	6	2023/5	posible	2	placsp_licitaciones:ac5cc8f270cca990
+Villaquilambre	7	2023/4	posible	2	placsp_licitaciones:3002bd10f52f5961
+Villaquilambre	7	2023/4	posible	2	placsp_licitaciones:e5e81586db792388
+Villaquilambre	8	2023/13	no_localizada	0	
+Villaquilambre	9	2023/6	exacta	1	placsp_licitaciones:0b33a93d95f4deb5
+Villaquilambre	10	2023/8	muy_probable	1	placsp_menores:1f8dc0c5127b0c9b
+Villaquilambre	11	2023/14	no_localizada	0	
+Villaquilambre	12	2023/15	no_localizada	0	
+Villaquilambre	13	2023/9	posible	2	placsp_licitaciones:a4c5dde2e78eb9b9
+Villaquilambre	13	2023/9	posible	2	placsp_licitaciones:fc8f987bc19d089f

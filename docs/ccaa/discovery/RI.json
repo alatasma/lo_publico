@@ -1,0 +1,125 @@
+{
+  "code": "RI",
+  "name": "La Rioja",
+  "sources": [
+    {
+      "name": "Contratación Pública (contratacion_electronica)",
+      "landing_url": "https://datos.gob.es/catalogo/a17002943-contratacion-publica1",
+      "publisher": "Gobierno de La Rioja (Dato Abierto, ias1.larioja.org/opendata)",
+      "covers": [
+        "licitaciones",
+        "adjudicaciones",
+        "formalizaciones",
+        "renuncias/desistimientos",
+        "lotes"
+      ],
+      "years": "2014-presente (datos con fechas hasta 2026-10)",
+      "format": "CSV (;), XLS, XML, JSON",
+      "access_url": "https://ias1.larioja.org/opendata/download?r=Y2Q9MTc5fGNmPTAz (CSV; ...PTA0 JSON, ...PTAx XLS, ...PTAy XML)",
+      "api": false,
+      "licence": "Creative Commons Attribution 4.0 (campo Licencia en datos.gob.es)",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "licence_class": "CC BY 4.0",
+      "update_frequency": "diario (metadato)",
+      "fields": [
+        "CODIGO_EXPEDIENTE",
+        "ANO_EXPEDIENTE",
+        "ORGANO_CONTRATACION",
+        "UNIDAD_COMPETENTE",
+        "UNIDAD_PROPONENTE",
+        "OBJETO_CONTRATO",
+        "PRESUPUESTO_LICITACION",
+        "VALOR_ESTIMADO",
+        "LUGAR_EJECUCION",
+        "FECHA_INICIO_EJECUCION",
+        "DURACION_MESES/DIAS",
+        "TIPO_CONTRATO",
+        "FORMA_ADJUDICACION",
+        "CRITERIOS_VALORACION",
+        "FECHA_PUBLICA_LICITACION/ADJUDICACION/FORMALIZACION/RENUNCIA/DESISTIMIENTO",
+        "FECHA_HORA_FIN_OFERTAS",
+        "ESTADO_LICITACION",
+        "ENLACE_LICITACION",
+        "CPVS",
+        "ANUNCIOS",
+        "ADJUDICA_NUMERO_LOTE",
+        "ADJUDICA_TIPO_IDEN",
+        "ADJUDICA_IDENTIFICADOR",
+        "ADJUDICA_NOMBRE",
+        "ADJUDICA_IMPORTE",
+        "ADJUDICA_NUM_LICITADORES",
+        "ADJUDICA_RESULTADO",
+        "ADJUDICA_FECHA_RESOLUCION",
+        "ADJUDICA_FECHA_CONTRATO",
+        "IDENTIFICADOR"
+      ],
+      "personal_data_risk": "Medio: ADJUDICA_NOMBRE/IDENTIFICADOR de personas físicas posible (en menores el NIF viene enmascarado)",
+      "verified": true
+    },
+    {
+      "name": "Contratos menores {año} Comunidad Autónoma de La Rioja",
+      "landing_url": "https://datos.gob.es/catalogo/a17002943-contratos-menores-2026-comunidad-autonoma-de-la-rioja",
+      "publisher": "Gobierno de La Rioja",
+      "covers": [
+        "contratos menores"
+      ],
+      "years": "2018-2026 (un dataset por año)",
+      "format": "CSV (;), XML, XLS, JSON",
+      "access_url": "https://ias1.larioja.org/opendata/download?r=Y2Q9MTE3NXxjZj0wMw%3D%3D (2026 CSV; r es base64 de 'cd=1175|cf=03')",
+      "api": false,
+      "licence": "Creative Commons Attribution 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "licence_class": "CC BY 4.0",
+      "update_frequency": "diario (metadato)",
+      "fields": [
+        "COD_CONTRATO",
+        "DEPARTAMENTO",
+        "TIPO_EXPEDIENTE",
+        "TERC_CIF",
+        "TERC_NOMBRE",
+        "CONCEPTO",
+        "FECHA",
+        "IMPORTE_EJERCICIO"
+      ],
+      "personal_data_risk": "Medio-alto: TERC_NOMBRE con nombres de personas físicas (NIF enmascarado ***5096**, nombre visible); importes negativos (ajustes)",
+      "verified": true
+    },
+    {
+      "name": "Coronavirus: contratos de emergencia",
+      "landing_url": "https://datos.gob.es/catalogo/a17002943-coronavirus-contratos-de-emergencia1",
+      "publisher": "Gobierno de La Rioja",
+      "covers": [
+        "emergencia"
+      ],
+      "years": "desde 2020-03-17",
+      "format": "XLS",
+      "access_url": "no verificado",
+      "api": false,
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "licence_class": "CC BY 4.0",
+      "update_frequency": "semanal (histórico)",
+      "fields": [
+        "organismo",
+        "expediente",
+        "descripción",
+        "fecha",
+        "lotes",
+        "empresa",
+        "importe"
+      ],
+      "personal_data_risk": "Bajo",
+      "verified": false
+    }
+  ],
+  "own_platform": "Sí: portal propio larioja.org/contratacion-publica (contratación electrónica); ENLACE_PERFIL_CONTRATANTE apunta a larioja.org, no a PLACSP. Relación con PLACSP no verificada (licitaciones DOUE se anuncian en TED).",
+  "aggregated_in_placsp": "desconocido",
+  "recommended_source": "ias1.larioja.org/opendata: contratacion_electronica.csv (2014-2026, CC BY 4.0) + contratos menores {año} (2018-2026)",
+  "blockers": [
+    "El portal web.larioja.org/dato-abierto y larioja.org están tras Cloudflare/Incapsula (403 a clientes automáticos); solo accesible ias1.larioja.org/opendata/download?r=... y datos.gob.es",
+    "Licencia verificada solo vía metadato datos.gob.es (https://creativecommons.org/licenses/by/4.0/); la página de licencia del portal (soporte-ayuda#uso) no pudo leerse",
+    "CSV en latin-1 con ';', campos de relleno con espacios, importes con ceros a la izquierda y coma decimal",
+    "IDs de descarga (r=base64) no deterministas por catálogo; usar API datos.gob.es para resolver",
+    "Menores incluye nombres de personas físicas"
+  ]
+}

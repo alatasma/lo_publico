@@ -1,0 +1,42 @@
+source_id: nc_registro_contratos
+region: NC
+name: "Navarra — Registro de Contratos (Gobierno de Navarra)"
+publisher: "Gobierno de Navarra"
+landing_url: "https://datosabiertos.navarra.es/dataset/registro-de-contratos"
+licence: "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/ (licencia declarada en el catálogo datosabiertos.navarra.es)"
+licence_class: CC-BY-4.0
+attribution: "Gobierno de Navarra — Portal de Datos Abiertos. Registro de Contratos. CC BY 4.0."
+publication_candidate: AUTORIZADO
+notes: "El CSV usa filas de continuación (lotes y adjudicatarios adicionales sin órgano ni título): se heredan del contrato anterior. CSV 2018 en adelante. Los años 2007-2017 solo están en XLS antiguo (no incorporados en esta versión)."
+download:
+  kind: ckan
+  base: "https://datosabiertos.navarra.es"
+  package: "registro-de-contratos"
+  formats: [csv]
+  resource_name_regex: ".*"
+  period_regex: "(20\\d\\d)"
+parse:
+  format: csv
+  csv: {}
+  fill_down:        # las filas de lotes/adjudicatarios adicionales dejan vacíos los datos comunes del contrato
+    trigger: body_name
+    fields: [body_name, title, contract_type, procedure, estimated_value, budget_tax_exclusive, cpv, award_date, formalization_date, is_minor]
+amount_semantics: desconocido     # 'Importe adjudicación (Euros)': la fuente no indica si incluye IVA -> no se publica como importe
+budget_semantics: desconocido
+mapping:
+  title: "Título"
+  body_name: "Nombre del organismo contratante"
+  contract_type: "Tipo de contrato"
+  procedure: "Procedimiento"
+  is_minor: {col: "Procedimiento", true_contains: ["menor"]}
+  estimated_value: "Valor estimado (Euros)"
+  budget_tax_exclusive: "Importe licitación (Euros)"
+  cpv: "Códigos CPV"
+  lot_id: "Lote"
+  supplier_name: "Adjudicatario"
+  supplier_tax_id: "NIF"
+  award_date: "Fecha de adjudicación"
+  formalization_date: "Fecha de formalización del contrato"
+  award_amount_tax_excl: "Importe adjudicación (Euros)"
+  n_tenders: "Nº de participantes"
+process_key: [body_name, title, award_date]   # la fuente no publica nº de expediente

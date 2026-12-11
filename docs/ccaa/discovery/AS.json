@@ -1,0 +1,86 @@
+{
+  "code": "AS",
+  "name": "Principado de Asturias",
+  "sources": [
+    {
+      "name": "Contratacion publica de la Comunidad Autonoma del Principado de Asturias",
+      "landing_url": "https://datos.gob.es/es/catalogo/a03002951-contratacion-publica-asturias",
+      "publisher": "Principado de Asturias",
+      "covers": [
+        "licitaciones/contratos mayores",
+        "menores",
+        "adjudicaciones",
+        "formalizados",
+        "modificaciones",
+        "resoluciones",
+        "emergencia COVID-19"
+      ],
+      "years": "2016-2020 (menores), 2019-2024 (todos), 2020-2021 COVID",
+      "format": "CSV (~14-45 MB/ano, separador de control, Latin-1), XLSX, ODS; JSON/XML solo menores y COVID",
+      "access_url": "https://descargas.asturias.es/asturias/opendata/SectorPublico/contratacion/dataset-contratacion-centralizada-{2019..2024}.csv ; https://descargas.asturias.es/asturias/opendata/SectorPublico/contratacion/dataset-contratos-menores2016-2020.csv ; https://descargas.asturias.es/asturias/opendata/SectorPublico/contratacion/contratos-emergencia-covid.csv",
+      "api": false,
+      "licence": "CC BY 4.0 (URL en cada distribucion; sin nombre)",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/deed.es_ES",
+      "licence_class": "CC BY 4.0",
+      "update_frequency": "Anual (modificado 2025-08-12; no hay fichero 2025 -> 404 el 2026-12-08)",
+      "fields": [
+        "N INSCRIPCION",
+        "ANO",
+        "N EXPEDIENTE",
+        "ORGANO",
+        "OBJETO",
+        "PRESUPUESTO",
+        "IVA",
+        "CARACTERISTICAS CONTRATO",
+        "ESTADO CONTRATO",
+        "ENTE CONTRATANTE",
+        "ORGANO CONTRATANTE",
+        "ID. PLACE",
+        "CODIGO CPV",
+        "T. TRAMITACION",
+        "PROC. ADJUDICACION",
+        "IMP. ADJ.",
+        "F. ADJ.",
+        "F. FORMALIZACION",
+        "T. MODIFICACION",
+        "IMPORTE MODIFICACION",
+        "NIF/CIF CONTRATISTA",
+        "RAZON SOCIAL CONTRATISTA",
+        "ADJUDICADOS A PYMES",
+        "OFERTAS INCURSAS EN PRESUNCION DE ANORMALIDAD",
+        "PORCENTAJE DE BAJA EN LA ADJUDICACION",
+        "(~100 columnas en total)"
+      ],
+      "personal_data_risk": "Medio-alto: RAZON SOCIAL CONTRATISTA y NIF; contratos menores con personas fisicas (nombre completo + NIF).",
+      "verified": true
+    },
+    {
+      "name": "Perfil del contratante (2015-2017, XLS)",
+      "landing_url": "https://datos.gob.es/es/catalogo/a03002951-perfil-del-contratante",
+      "publisher": "Principado de Asturias",
+      "covers": [
+        "licitaciones"
+      ],
+      "years": "2015-2017",
+      "format": "XLS (ftp.asturias.es)",
+      "access_url": "https://datos.gob.es/es/catalogo/a03002951-perfil-del-contratante",
+      "api": false,
+      "licence": "CC BY 4.0 (segun busqueda; no verificado en ficha)",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/deed.es_ES",
+      "licence_class": "CC BY 4.0",
+      "update_frequency": "cerrado",
+      "fields": [],
+      "personal_data_risk": "Bajo-medio",
+      "verified": false
+    }
+  ],
+  "own_platform": "No: PLACSP (campo ID. PLACE en el dataset); Registro de Contratos autonomico (Decreto 35/2015) alimenta el dataset",
+  "aggregated_in_placsp": "si",
+  "recommended_source": "descargas.asturias.es - Contratacion publica CCAA Principado de Asturias (datasets anuales CSV 2019-2024 + menores 2016-2020)",
+  "blockers": [
+    "Ultimo anio publicado 2024; sin 2025 (404) y metadatos actualizados por ultima vez en 2025-08-12: lag > 1 ano.",
+    "No hay portal CKAN activo (datos.asturias.es no resuelve); la fuente canonica es la ficha de datos.gob.es + ficheros en descargas.asturias.es.",
+    "La ficha da solo la URL de licencia, sin nombre; confirmar en aviso legal (ideas.asturias.es/licencias-terminos-uso: CC BY 4.0 por defecto).",
+    "CSV con codificacion/separador atipicos (separador de control, Latin-1) y ~100 columnas; ficheros grandes (14-45 MB)."
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "code": "NC",
+  "name": "Comunidad Foral de Navarra",
+  "sources": [
+    {
+      "name": "Adjudicaciones licitaciones",
+      "landing_url": "https://datosabiertos.navarra.es/dataset/adjudicaciones-licitaciones",
+      "publisher": "Gobierno de Navarra (Portal de Contratación de Navarra)",
+      "covers": [
+        "adjudicaciones"
+      ],
+      "years": "reciente (2.376 filas); corte 2025 aparte",
+      "format": "CSV (datastore)",
+      "access_url": "https://datosabiertos.navarra.es/dataset/19ebdb19-27c9-4a6f-baf0-4389d93ca685/resource/177017bf-e28e-4e37-9ff8-b53eda79251f/download/downloadfile.aspxcodigoaccesoopendataficherocontratacioncontrataciones_adjudicaciones.csv",
+      "api": true,
+      "licence": "CC BY 4.0",
+      "licence_url": "http://publications.europa.eu/resource/authority/licence/CC_BY_4_0",
+      "licence_class": "CC BY 4.0",
+      "update_frequency": "diaria",
+      "fields": [
+        "Entidad",
+        "Organo",
+        "Denominacion",
+        "TipoContrato",
+        "Procedimiento",
+        "ValorEstimado",
+        "PrecioLicitacion",
+        "ImporteAdjudicacion",
+        "Num_Participantes",
+        "CPV",
+        "Adjudicatarios"
+      ],
+      "personal_data_risk": "bajo (NIF enmascarado)",
+      "verified": true
+    },
+    {
+      "name": "Anuncios licitaciones",
+      "landing_url": "https://datosabiertos.navarra.es/dataset/anuncios-licitaciones",
+      "publisher": "Gobierno de Navarra",
+      "covers": [
+        "licitaciones",
+        "cancelaciones"
+      ],
+      "years": "reciente (1.817 filas)",
+      "format": "CSV (datastore)",
+      "access_url": "https://datosabiertos.navarra.es/dataset/9299f0a6-755b-480c-b97a-78a51582db77/resource/dda1af7c-0dcd-4992-9852-ded6b1e7625d/download/contrataciones_anuncios.csv",
+      "api": true,
+      "licence": "CC BY 4.0",
+      "licence_url": "http://publications.europa.eu/resource/authority/licence/CC_BY_4_0",
+      "licence_class": "CC BY 4.0",
+      "update_frequency": "diaria",
+      "fields": [
+        "Entidad",
+        "Organo",
+        "Modalidad",
+        "TipoContrato",
+        "Procedimiento",
+        "BreveDescripcion",
+        "PrecioLicitacion",
+        "ValorEstimado",
+        "FechaPublicacion",
+        "codigoNUTS",
+        "Estado",
+        "CPV"
+      ],
+      "personal_data_risk": "nulo",
+      "verified": true
+    },
+    {
+      "name": "Registro de contratos (año vigente)",
+      "landing_url": "https://datosabiertos.navarra.es/dataset/registro-de-contratos-ano-vigente",
+      "publisher": "Gobierno de Navarra",
+      "covers": [
+        "contratos formalizados",
+        "lotes",
+        "clausulas sociales"
+      ],
+      "years": "anio vigente (6.526 filas)",
+      "format": "CSV (datastore)",
+      "access_url": "https://datosabiertos.navarra.es/dataset/418f2b03-e3e7-4ad1-bef6-7bfae4ef4a57/resource/f32c7662-3500-44c5-b699-7cab103dd5ab/download/contrataciones_contratos.csv",
+      "api": true,
+      "licence": "CC BY 4.0",
+      "licence_url": "http://publications.europa.eu/resource/authority/licence/CC_BY_4_0",
+      "licence_class": "CC BY 4.0",
+      "update_frequency": "diaria",
+      "fields": [
+        "Nombre del organismo contratante",
+        "Titulo",
+        "Tipo de contrato",
+        "Procedimiento",
+        "Valor estimado",
+        "Importe adjudicacion",
+        "Adjudicatario",
+        "NIF",
+        "Fecha de adjudicacion",
+        "Fecha de formalizacion",
+        "Codigos CPV",
+        "No de participantes"
+      ],
+      "personal_data_risk": "bajo (NIF enmascarado)",
+      "verified": true
+    },
+    {
+      "name": "Registro de Contratos 2007-2024",
+      "landing_url": "https://datosabiertos.navarra.es/dataset/registro-de-contratos",
+      "publisher": "Gobierno de Navarra",
+      "covers": [
+        "contratos formalizados historicos"
+      ],
+      "years": "2007-2024",
+      "format": "CSV (2018-2024), XLS (2007-2017)",
+      "access_url": "https://datosabiertos.navarra.es/dataset/69205fca-90e4-4ff3-be61-e43d0fd9f77c/resource/3d449f28-2502-4c83-aa49-ea9ad9e09292/download/registro-contratos-2024.csv",
+      "api": true,
+      "licence": "CC BY 4.0",
+      "licence_url": "http://publications.europa.eu/resource/authority/licence/CC_BY_4_0",
+      "licence_class": "CC BY 4.0",
+      "update_frequency": "anual",
+      "fields": [
+        "mismo esquema que registro vigente (no verificado para XLS antiguos)"
+      ],
+      "personal_data_risk": "bajo",
+      "verified": true
+    }
+  ],
+  "own_platform": "Portal de Contratación de Navarra",
+  "aggregated_in_placsp": "si",
+  "recommended_source": "datosabiertos.navarra.es: registro-de-contratos + adjudicaciones-licitaciones + anuncios-licitaciones",
+  "blockers": [
+    "NIF enmascarados",
+    "Anuncios sin id de expediente",
+    "Agregacion PLACSP no verificada oficialmente",
+    "Aviso legal del portal 404"
+  ]
+}

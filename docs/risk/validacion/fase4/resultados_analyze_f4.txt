@@ -1,0 +1,177 @@
+# Salidas regeneradas el 2026-12-10 con los scripts copiados en este directorio (analyze.py, cat.py), sin modificar.
+# Entradas: pos.json, sel_final.json (este directorio), scores.tsv, signals.tsv, univ.pkl (no incluidas; véase REPRODUCCION.md).
+
+$ python3 analyze.py "[('H1','TCu1333'),('H1b','S0016_21')]"
+
+### H1 TCu1333  — positivos 16
+  POS: n=16 calc=16 med=33.3 media=23.4 IQR=[0.0,33.3] max=43.4 >0=11/16 (69%) fam_eval med=3.0 (dist {3: 16}) no_eval/10 media=4.2
+   ofertas med=1.0 IQR=[1.0,1.0] n=16 unica=14 eliminados_feed=0/16
+  POS: R001:act 0/16 ne 16 | R002:act 0/16 ne 0 | R003:act 1/16 ne 0 | R004:act 5/16 ne 1 | R005:act 0/16 ne 16 | R006:act 0/16 ne 0 | R007:act 0/16 ne 16 | R008:act 0/16 ne 16 | R009:act 9/16 ne 0 | R010:act 0/16 ne 3
+  [C1] controles 80 (únicos 14), positivos sin controles 0, niveles {0: 16}
+  C1: n=14 calc=14 med=0.0 media=8.9 IQR=[0.0,21.6] max=33.0 >0=4/14 (29%) fam_eval med=3.0 (dist {2: 2, 3: 12}) no_eval/10 media=4.9
+   ofertas med=1.0 IQR=[1.0,2.75] n=14 unica=9 eliminados_feed=0/14
+  C1: R001:act 0/14 ne 14 | R002:act 0/14 ne 2 | R003:act 0/14 ne 2 | R004:act 4/14 ne 0 | R005:act 0/14 ne 14 | R006:act 0/14 ne 0 | R007:act 0/14 ne 14 | R008:act 0/14 ne 14 | R009:act 0/14 ne 2 | R010:act 0/14 ne 6
+  [C1] pareado: n=16 dif.mediana(pos-med.ctrl) med=4.5 media=5.4; pos>ctrl 11, =, 3, < 2
+  [C1] emparejamiento: ratio importe ctrl/pos med=1.00 IQR=[0.40,1.10]; |Δaño| {0: 80}; proc distinto 0/80; órgano distinto 0/80
+  [C2] controles 80 (únicos 14), positivos sin controles 0, niveles {0: 16}
+  C2: n=14 calc=14 med=0.0 media=5.1 IQR=[0.0,0.2] max=28.9 >0=4/14 (29%) fam_eval med=3.0 (dist {2: 2, 3: 12}) no_eval/10 media=5.4
+   ofertas med=2.0 IQR=[1.0,3.0] n=14 unica=7 eliminados_feed=9/14
+  C2: R001:act 0/14 ne 14 | R002:act 0/14 ne 3 | R003:act 0/14 ne 2 | R004:act 3/14 ne 0 | R005:act 0/14 ne 14 | R006:act 1/14 ne 0 | R007:act 0/14 ne 14 | R008:act 0/14 ne 14 | R009:act 0/14 ne 2 | R010:act 0/14 ne 12
+  [C2] pareado: n=16 dif.mediana(pos-med.ctrl) med=33.3 media=23.4; pos>ctrl 11, =, 5, < 0
+  [C2] emparejamiento: ratio importe ctrl/pos med=0.81 IQR=[0.38,1.00]; |Δaño| {0: 80}; proc distinto 0/80; órgano distinto 80/80
+
+### H1b S0016_21  — positivos 4
+  POS: n=4 calc=4 med=33.3 media=33.3 IQR=[33.3,33.3] max=33.3 >0=4/4 (100%) fam_eval med=3.0 (dist {3: 4}) no_eval/10 media=4.0
+   ofertas med=3.0 IQR=[1.75,4.0] n=4 unica=1 eliminados_feed=0/4
+  POS: R001:act 0/4 ne 4 | R002:act 0/4 ne 0 | R003:act 0/4 ne 0 | R004:act 3/4 ne 0 | R005:act 0/4 ne 4 | R006:act 0/4 ne 0 | R007:act 0/4 ne 4 | R008:act 0/4 ne 4 | R009:act 4/4 ne 0 | R010:act 0/4 ne 0
+  [B1] controles 20 (únicos 9), positivos sin controles 0, niveles {0: 4}
+  B1: n=9 calc=9 med=33.3 media=33.2 IQR=[33.3,33.3] max=66.7 >0=8/9 (89%) fam_eval med=3 (dist {3: 9}) no_eval/10 media=4.3
+   ofertas med=3 IQR=[2.0,3.0] n=9 unica=1 eliminados_feed=0/9
+  B1: R001:act 0/9 ne 9 | R002:act 0/9 ne 0 | R003:act 0/9 ne 0 | R004:act 5/9 ne 0 | R005:act 0/9 ne 9 | R006:act 0/9 ne 0 | R007:act 0/9 ne 9 | R008:act 0/9 ne 9 | R009:act 7/9 ne 0 | R010:act 1/9 ne 3
+  [B1] pareado: n=4 dif.mediana(pos-med.ctrl) med=0.0 media=0.0; pos>ctrl 0, =, 4, < 0
+  [B1] emparejamiento: ratio importe ctrl/pos med=1.00 IQR=[1.00,1.00]; |Δaño| {0: 20}; proc distinto 0/20; órgano distinto 0/20
+  [B2] controles 20 (únicos 7), positivos sin controles 0, niveles {0: 4}
+  B2: n=7 calc=7 med=0.0 media=6.4 IQR=[0.0,6.7] max=31.3 >0=2/7 (29%) fam_eval med=3 (dist {2: 2, 3: 5}) no_eval/10 media=5.3
+   ofertas med=1 IQR=[1.0,2.0] n=7 unica=4 eliminados_feed=0/7
+  B2: R001:act 0/7 ne 7 | R002:act 0/7 ne 2 | R003:act 0/7 ne 1 | R004:act 1/7 ne 0 | R005:act 0/7 ne 7 | R006:act 0/7 ne 1 | R007:act 0/7 ne 7 | R008:act 0/7 ne 7 | R009:act 1/7 ne 1 | R010:act 0/7 ne 4
+  [B2] pareado: n=4 dif.mediana(pos-med.ctrl) med=33.3 media=33.3; pos>ctrl 4, =, 0, < 0
+  [B2] emparejamiento: ratio importe ctrl/pos med=0.65 IQR=[0.54,0.97]; |Δaño| {0: 20}; proc distinto 0/20; órgano distinto 20/20
+
+$ python3 analyze.py "[('H2','TCu1331'),('H2','TCu1337'),('H2','CCYL_AGI'),('H2','CCYL_DIP'),('H2',None)]"
+
+### H2 TCu1331  — positivos 63
+  POS: n=63 calc=61 med=0.0 media=6.8 IQR=[0.0,0.0] max=49.7 >0=15/61 (25%) fam_eval med=3 (dist {1: 2, 2: 12, 3: 49}) no_eval/10 media=5.7
+   ofertas med=2 IQR=[1.0,6.0] n=63 unica=27 eliminados_feed=56/63
+  POS: R001:act 10/63 ne 22 | R002:act 0/63 ne 32 | R003:act 0/63 ne 11 | R004:act 0/63 ne 63 | R005:act 0/63 ne 63 | R006:act 4/63 ne 2 | R007:act 0/63 ne 63 | R008:act 1/63 ne 3 | R009:act 0/63 ne 63 | R010:act 0/63 ne 40
+  [C1] controles 264 (únicos 202), positivos sin controles 3, niveles {1: 18, 0: 30, None: 3, 3: 3, 2: 9}
+  C1: n=202 calc=188 med=0.0 media=5.0 IQR=[0.0,0.0] max=49.7 >0=37/188 (20%) fam_eval med=3.0 (dist {1: 14, 2: 41, 3: 147}) no_eval/10 media=6.0
+   ofertas med=2 IQR=[1.0,6.0] n=175 unica=66 eliminados_feed=144/202
+  C1: R001:act 30/202 ne 84 | R002:act 0/202 ne 113 | R003:act 0/202 ne 44 | R004:act 0/202 ne 202 | R005:act 0/202 ne 202 | R006:act 5/202 ne 21 | R007:act 0/202 ne 202 | R008:act 2/202 ne 4 | R009:act 0/202 ne 202 | R010:act 0/202 ne 131
+  [C1] pareado: n=60 dif.mediana(pos-med.ctrl) med=0.0 media=2.1; pos>ctrl 13, =, 40, < 7
+  [C1] emparejamiento: ratio importe ctrl/pos med=0.60 IQR=[0.40,1.02]; |Δaño| {0: 138, 1: 125, 2: 1}; proc distinto 10/264; órgano distinto 0/264
+  [C2] controles 314 (únicos 134), positivos sin controles 0, niveles {0: 59, 1: 3, 2: 1}
+  C2: n=134 calc=128 med=0.0 media=5.9 IQR=[0.0,0.0] max=58.4 >0=28/128 (22%) fam_eval med=3.0 (dist {1: 6, 2: 9, 3: 119}) no_eval/10 media=5.5
+   ofertas med=3 IQR=[1.0,6.0] n=127 unica=49 eliminados_feed=90/134
+  C2: R001:act 18/134 ne 46 | R002:act 0/134 ne 54 | R003:act 3/134 ne 13 | R004:act 0/134 ne 134 | R005:act 0/134 ne 134 | R006:act 8/134 ne 7 | R007:act 0/134 ne 134 | R008:act 5/134 ne 1 | R009:act 0/134 ne 134 | R010:act 0/134 ne 75
+  [C2] pareado: n=61 dif.mediana(pos-med.ctrl) med=0.0 media=5.9; pos>ctrl 15, =, 43, < 3
+  [C2] emparejamiento: ratio importe ctrl/pos med=0.74 IQR=[0.45,1.27]; |Δaño| {0: 297, 1: 17}; proc distinto 0/314; órgano distinto 314/314
+
+### H2 TCu1337  — positivos 44
+  POS: n=44 calc=44 med=0.0 media=3.6 IQR=[0.0,0.0] max=31.9 >0=6/44 (14%) fam_eval med=3.0 (dist {2: 10, 3: 34}) no_eval/10 media=5.3
+   ofertas med=3.0 IQR=[2.0,5.0] n=44 unica=7 eliminados_feed=37/44
+  POS: R001:act 6/44 ne 8 | R002:act 0/44 ne 14 | R003:act 0/44 ne 10 | R004:act 0/44 ne 44 | R005:act 0/44 ne 44 | R006:act 0/44 ne 0 | R007:act 0/44 ne 44 | R008:act 0/44 ne 0 | R009:act 0/44 ne 44 | R010:act 0/44 ne 27
+  [C1] controles 210 (únicos 47), positivos sin controles 0, niveles {0: 34, 1: 6, 2: 4}
+  C1: n=47 calc=47 med=0.0 media=4.0 IQR=[0.0,0.0] max=36.3 >0=8/47 (17%) fam_eval med=3 (dist {2: 11, 3: 36}) no_eval/10 media=5.6
+   ofertas med=2.0 IQR=[1.0,4.0] n=44 unica=12 eliminados_feed=43/47
+  C1: R001:act 8/47 ne 15 | R002:act 0/47 ne 17 | R003:act 0/47 ne 11 | R004:act 0/47 ne 47 | R005:act 0/47 ne 47 | R006:act 0/47 ne 0 | R007:act 0/47 ne 47 | R008:act 0/47 ne 0 | R009:act 0/47 ne 47 | R010:act 0/47 ne 33
+  [C1] pareado: n=44 dif.mediana(pos-med.ctrl) med=0.0 media=3.3; pos>ctrl 6, =, 37, < 1
+  [C1] emparejamiento: ratio importe ctrl/pos med=0.61 IQR=[0.42,1.09]; |Δaño| {0: 156, 1: 49, 2: 1, 3: 4}; proc distinto 0/210; órgano distinto 0/210
+  [C2] controles 220 (únicos 65), positivos sin controles 0, niveles {0: 44}
+  C2: n=65 calc=63 med=0.0 media=6.8 IQR=[0.0,10.8] max=49.0 >0=17/63 (27%) fam_eval med=3 (dist {1: 2, 2: 9, 3: 54}) no_eval/10 media=5.6
+   ofertas med=3.0 IQR=[1.0,5.0] n=64 unica=16 eliminados_feed=39/65
+  C2: R001:act 13/65 ne 16 | R002:act 0/65 ne 36 | R003:act 0/65 ne 8 | R004:act 0/65 ne 65 | R005:act 0/65 ne 65 | R006:act 0/65 ne 2 | R007:act 0/65 ne 65 | R008:act 4/65 ne 3 | R009:act 0/65 ne 65 | R010:act 0/65 ne 37
+  [C2] pareado: n=44 dif.mediana(pos-med.ctrl) med=0.0 media=-1.7; pos>ctrl 6, =, 25, < 13
+  [C2] emparejamiento: ratio importe ctrl/pos med=0.84 IQR=[0.56,1.41]; |Δaño| {0: 220}; proc distinto 0/220; órgano distinto 220/220
+
+### H2 CCYL_AGI  — positivos 60
+  POS: n=60 calc=60 med=0.0 media=4.1 IQR=[0.0,0.0] max=53.0 >0=9/60 (15%) fam_eval med=3.0 (dist {2: 5, 3: 55}) no_eval/10 media=5.0
+   ofertas med=5.0 IQR=[3.0,11.0] n=60 unica=9 eliminados_feed=0/60
+  POS: R001:act 6/60 ne 5 | R002:act 0/60 ne 35 | R003:act 0/60 ne 2 | R004:act 0/60 ne 60 | R005:act 0/60 ne 60 | R006:act 2/60 ne 3 | R007:act 0/60 ne 60 | R008:act 2/60 ne 0 | R009:act 0/60 ne 60 | R010:act 0/60 ne 12
+  [C1] controles 186 (únicos 172), positivos sin controles 15, niveles {3: 10, 1: 17, None: 15, 2: 3, 0: 15}
+  C1: n=172 calc=169 med=0.0 media=3.6 IQR=[0.0,0.0] max=31.8 >0=29/169 (17%) fam_eval med=3.0 (dist {1: 3, 2: 17, 3: 152}) no_eval/10 media=5.1
+   ofertas med=4.5 IQR=[2.0,9.0] n=170 unica=34 eliminados_feed=0/172
+  C1: R001:act 19/172 ne 37 | R002:act 0/172 ne 77 | R003:act 0/172 ne 12 | R004:act 0/172 ne 172 | R005:act 0/172 ne 172 | R006:act 6/172 ne 11 | R007:act 0/172 ne 172 | R008:act 4/172 ne 0 | R009:act 0/172 ne 172 | R010:act 0/172 ne 56
+  [C1] pareado: n=45 dif.mediana(pos-med.ctrl) med=0.0 media=2.3; pos>ctrl 7, =, 35, < 3
+  [C1] emparejamiento: ratio importe ctrl/pos med=0.61 IQR=[0.43,1.15]; |Δaño| {1: 104, 0: 53, 2: 29}; proc distinto 43/186; órgano distinto 0/186
+  [C2] controles 300 (únicos 158), positivos sin controles 0, niveles {0: 59, 3: 1}
+  C2: n=158 calc=151 med=0.0 media=7.2 IQR=[0.0,11.6] max=48.7 >0=45/151 (30%) fam_eval med=3.0 (dist {1: 7, 2: 30, 3: 121}) no_eval/10 media=5.6
+   ofertas med=3 IQR=[1.0,7.0] n=149 unica=44 eliminados_feed=3/158
+  C2: R001:act 30/158 ne 42 | R002:act 0/158 ne 104 | R003:act 0/158 ne 26 | R004:act 0/158 ne 158 | R005:act 0/158 ne 158 | R006:act 4/158 ne 14 | R007:act 0/158 ne 158 | R008:act 12/158 ne 4 | R009:act 0/158 ne 158 | R010:act 1/158 ne 70
+  [C2] pareado: n=60 dif.mediana(pos-med.ctrl) med=0.0 media=1.3; pos>ctrl 7, =, 45, < 8
+  [C2] emparejamiento: ratio importe ctrl/pos med=0.77 IQR=[0.48,1.28]; |Δaño| {0: 295, 1: 5}; proc distinto 5/300; órgano distinto 300/300
+
+### H2 CCYL_DIP  — positivos 52
+  POS: n=52 calc=52 med=0.0 media=4.8 IQR=[0.0,0.0] max=23.5 >0=12/52 (23%) fam_eval med=3.0 (dist {2: 5, 3: 47}) no_eval/10 media=5.2
+   ofertas med=4.0 IQR=[1.75,5.0] n=52 unica=13 eliminados_feed=0/52
+  POS: R001:act 10/52 ne 4 | R002:act 0/52 ne 39 | R003:act 0/52 ne 5 | R004:act 0/52 ne 52 | R005:act 0/52 ne 52 | R006:act 2/52 ne 0 | R007:act 0/52 ne 52 | R008:act 0/52 ne 0 | R009:act 0/52 ne 52 | R010:act 0/52 ne 16
+  [C1] controles 187 (únicos 120), positivos sin controles 10, niveles {1: 9, None: 10, 0: 17, 2: 12, 3: 4}
+  C1: n=120 calc=116 med=0.0 media=7.1 IQR=[0.0,19.7] max=31.9 >0=41/116 (35%) fam_eval med=3.0 (dist {1: 4, 2: 17, 3: 99}) no_eval/10 media=5.5
+   ofertas med=2 IQR=[1.0,5.0] n=115 unica=51 eliminados_feed=1/120
+  C1: R001:act 38/120 ne 29 | R002:act 0/120 ne 65 | R003:act 0/120 ne 21 | R004:act 0/120 ne 120 | R005:act 0/120 ne 120 | R006:act 3/120 ne 4 | R007:act 0/120 ne 120 | R008:act 0/120 ne 0 | R009:act 0/120 ne 120 | R010:act 0/120 ne 57
+  [C1] pareado: n=42 dif.mediana(pos-med.ctrl) med=0.0 media=-2.7; pos>ctrl 6, =, 24, < 12
+  [C1] emparejamiento: ratio importe ctrl/pos med=0.49 IQR=[0.35,0.73]; |Δaño| {0: 97, 1: 85, 2: 5}; proc distinto 12/187; órgano distinto 0/187
+  [C2] controles 260 (únicos 124), positivos sin controles 0, niveles {0: 52}
+  C2: n=124 calc=113 med=0.0 media=4.2 IQR=[0.0,0.0] max=33.3 >0=21/113 (19%) fam_eval med=3.0 (dist {1: 11, 2: 14, 3: 99}) no_eval/10 media=5.9
+   ofertas med=3.0 IQR=[1.0,7.0] n=106 unica=27 eliminados_feed=2/124
+  C2: R001:act 18/124 ne 33 | R002:act 0/124 ne 100 | R003:act 1/124 ne 25 | R004:act 0/124 ne 124 | R005:act 0/124 ne 124 | R006:act 2/124 ne 11 | R007:act 0/124 ne 124 | R008:act 0/124 ne 0 | R009:act 0/124 ne 124 | R010:act 0/124 ne 64
+  [C2] pareado: n=52 dif.mediana(pos-med.ctrl) med=0.0 media=4.2; pos>ctrl 12, =, 39, < 1
+  [C2] emparejamiento: ratio importe ctrl/pos med=0.60 IQR=[0.45,0.96]; |Δaño| {0: 260}; proc distinto 0/260; órgano distinto 260/260
+
+### H2   — positivos 219
+  POS: n=219 calc=217 med=0.0 media=4.9 IQR=[0.0,0.0] max=53.0 >0=42/217 (19%) fam_eval med=3 (dist {1: 2, 2: 32, 3: 185}) no_eval/10 media=5.3
+   ofertas med=4 IQR=[1.0,6.5] n=219 unica=56 eliminados_feed=93/219
+  POS: R001:act 32/219 ne 39 | R002:act 0/219 ne 120 | R003:act 0/219 ne 28 | R004:act 0/219 ne 219 | R005:act 0/219 ne 219 | R006:act 8/219 ne 5 | R007:act 0/219 ne 219 | R008:act 3/219 ne 3 | R009:act 0/219 ne 219 | R010:act 0/219 ne 95
+  [C1] controles 847 (únicos 541), positivos sin controles 28, niveles {1: 50, 0: 96, None: 28, 3: 17, 2: 28}
+  C1: n=541 calc=520 med=0.0 media=4.9 IQR=[0.0,0.0] max=49.7 >0=115/520 (22%) fam_eval med=3 (dist {1: 21, 2: 86, 3: 434}) no_eval/10 media=5.6
+   ofertas med=3.0 IQR=[1.0,7.0] n=504 unica=163 eliminados_feed=188/541
+  C1: R001:act 95/541 ne 165 | R002:act 0/541 ne 272 | R003:act 0/541 ne 88 | R004:act 0/541 ne 541 | R005:act 0/541 ne 541 | R006:act 14/541 ne 36 | R007:act 0/541 ne 541 | R008:act 6/541 ne 4 | R009:act 0/541 ne 541 | R010:act 0/541 ne 277
+  [C1] pareado: n=191 dif.mediana(pos-med.ctrl) med=0.0 media=1.3; pos>ctrl 32, =, 136, < 23
+  [C1] emparejamiento: ratio importe ctrl/pos med=0.58 IQR=[0.39,1.00]; |Δaño| {0: 444, 1: 363, 2: 36, 3: 4}; proc distinto 65/847; órgano distinto 0/847
+  [C2] controles 1094 (únicos 471), positivos sin controles 0, niveles {0: 214, 1: 3, 2: 1, 3: 1}
+  C2: n=471 calc=445 med=0.0 media=6.1 IQR=[0.0,0.0] max=58.4 >0=109/445 (24%) fam_eval med=3 (dist {1: 26, 2: 61, 3: 384}) no_eval/10 media=5.7
+   ofertas med=3.0 IQR=[1.0,7.0] n=436 unica=134 eliminados_feed=126/471
+  C2: R001:act 77/471 ne 137 | R002:act 0/471 ne 289 | R003:act 4/471 ne 71 | R004:act 0/471 ne 471 | R005:act 0/471 ne 471 | R006:act 14/471 ne 34 | R007:act 0/471 ne 471 | R008:act 21/471 ne 8 | R009:act 0/471 ne 471 | R010:act 1/471 ne 241
+  [C2] pareado: n=217 dif.mediana(pos-med.ctrl) med=0.0 media=2.7; pos>ctrl 40, =, 152, < 25
+  [C2] emparejamiento: ratio importe ctrl/pos med=0.73 IQR=[0.48,1.23]; |Δaño| {0: 1072, 1: 22}; proc distinto 5/1094; órgano distinto 1094/1094
+
+$ python3 analyze.py "[('H3','S0013_19',lambda r: P[r['pid']]['cls'].startswith('exacta'),'exactas'),('H3','S0013_19',lambda r: P[r['pid']]['cls']=='muy_probable','muy_probables')]"
+
+### H3 S0013_19 exactas — positivos 97
+  POS: n=97 calc=94 med=0.0 media=3.3 IQR=[0.0,0.0] max=28.0 >0=17/94 (18%) fam_eval med=3 (dist {1: 3, 2: 41, 3: 53}) no_eval/10 media=5.5
+   ofertas med=32 IQR=[29.0,37.0] n=97 unica=0 eliminados_feed=56/97
+  POS: R001:act 0/97 ne 0 | R002:act 0/97 ne 43 | R003:act 0/97 ne 41 | R004:act 0/97 ne 97 | R005:act 0/97 ne 97 | R006:act 17/97 ne 6 | R007:act 0/97 ne 97 | R008:act 0/97 ne 0 | R009:act 0/97 ne 97 | R010:act 0/97 ne 60
+  [B1] controles 441 (únicos 39), positivos sin controles 0, niveles {0: 42, 1: 55}
+  B1: n=39 calc=29 med=0.0 media=4.6 IQR=[0.0,0.0] max=56.6 >0=4/29 (14%) fam_eval med=2 (dist {1: 10, 2: 15, 3: 14}) no_eval/10 media=6.8
+   ofertas med=25.5 IQR=[18.75,32.0] n=22 unica=2 eliminados_feed=27/39
+  B1: R001:act 2/39 ne 17 | R002:act 0/39 ne 25 | R003:act 0/39 ne 25 | R004:act 0/39 ne 39 | R005:act 0/39 ne 39 | R006:act 3/39 ne 10 | R007:act 0/39 ne 39 | R008:act 0/39 ne 0 | R009:act 0/39 ne 39 | R010:act 0/39 ne 31
+  [B1] pareado: n=65 dif.mediana(pos-med.ctrl) med=0.0 media=4.1; pos>ctrl 15, =, 50, < 0
+  [B1] emparejamiento: ratio importe ctrl/pos med=0.89 IQR=[0.52,1.38]; |Δaño| {0: 166, 1: 275}; proc distinto 0/441; órgano distinto 0/441
+  [B2] controles 454 (únicos 60), positivos sin controles 0, niveles {0: 93, 2: 1, 1: 3}
+  B2: n=60 calc=59 med=0.0 media=9.5 IQR=[0.0,19.5] max=83.5 >0=19/59 (32%) fam_eval med=3.0 (dist {1: 1, 2: 22, 3: 37}) no_eval/10 media=5.7
+   ofertas med=4.0 IQR=[1.0,7.0] n=50 unica=13 eliminados_feed=31/60
+  B2: R001:act 17/60 ne 13 | R002:act 0/60 ne 29 | R003:act 2/60 ne 19 | R004:act 0/60 ne 60 | R005:act 0/60 ne 60 | R006:act 1/60 ne 5 | R007:act 0/60 ne 60 | R008:act 0/60 ne 0 | R009:act 0/60 ne 60 | R010:act 2/60 ne 38
+  [B2] pareado: n=94 dif.mediana(pos-med.ctrl) med=0.0 media=0.2; pos>ctrl 16, =, 62, < 16
+  [B2] emparejamiento: ratio importe ctrl/pos med=0.53 IQR=[0.40,0.71]; |Δaño| {0: 439, 1: 15}; proc distinto 0/454; órgano distinto 454/454
+
+### H3 S0013_19 muy_probables — positivos 3
+  POS: n=3 calc=3 med=0.0 media=4.7 IQR=[0.0,7.1] max=14.2 >0=1/3 (33%) fam_eval med=2 (dist {2: 2, 3: 1}) no_eval/10 media=6.0
+   ofertas med=25 IQR=[23.0,29.0] n=3 unica=0 eliminados_feed=2/3
+  POS: R001:act 0/3 ne 0 | R002:act 0/3 ne 2 | R003:act 0/3 ne 2 | R004:act 0/3 ne 3 | R005:act 0/3 ne 3 | R006:act 1/3 ne 0 | R007:act 0/3 ne 3 | R008:act 0/3 ne 0 | R009:act 0/3 ne 3 | R010:act 0/3 ne 2
+  [B1] controles 14 (únicos 14), positivos sin controles 0, niveles {0: 2, 1: 1}
+  B1: n=14 calc=14 med=0.0 media=4.1 IQR=[0.0,0.0] max=37.2 >0=2/14 (14%) fam_eval med=3.0 (dist {2: 4, 3: 10}) no_eval/10 media=5.2
+   ofertas med=24 IQR=[14.0,37.0] n=13 unica=1 eliminados_feed=6/14
+  B1: R001:act 1/14 ne 1 | R002:act 0/14 ne 4 | R003:act 0/14 ne 4 | R004:act 0/14 ne 14 | R005:act 0/14 ne 14 | R006:act 1/14 ne 0 | R007:act 0/14 ne 14 | R008:act 0/14 ne 0 | R009:act 0/14 ne 14 | R010:act 0/14 ne 8
+  [B1] pareado: n=3 dif.mediana(pos-med.ctrl) med=0.0 media=4.7; pos>ctrl 1, =, 2, < 0
+  [B1] emparejamiento: ratio importe ctrl/pos med=0.51 IQR=[0.41,1.27]; |Δaño| {0: 9, 1: 5}; proc distinto 0/14; órgano distinto 0/14
+  [B2] controles 15 (únicos 15), positivos sin controles 0, niveles {0: 3}
+  B2: n=15 calc=15 med=0.0 media=12.7 IQR=[0.0,24.5] max=83.5 >0=5/15 (33%) fam_eval med=3 (dist {2: 7, 3: 8}) no_eval/10 media=5.4
+   ofertas med=3.5 IQR=[1.0,5.0] n=14 unica=5 eliminados_feed=7/15
+  B2: R001:act 5/15 ne 1 | R002:act 0/15 ne 6 | R003:act 1/15 ne 5 | R004:act 0/15 ne 15 | R005:act 0/15 ne 15 | R006:act 0/15 ne 2 | R007:act 0/15 ne 15 | R008:act 0/15 ne 0 | R009:act 0/15 ne 15 | R010:act 1/15 ne 7
+  [B2] pareado: n=3 dif.mediana(pos-med.ctrl) med=0.0 media=4.7; pos>ctrl 1, =, 2, < 0
+  [B2] emparejamiento: ratio importe ctrl/pos med=0.60 IQR=[0.43,0.72]; |Δaño| {0: 15}; proc distinto 0/15; órgano distinto 15/15
+
+$ python3 cat.py
+cat | casos | nPos | IRC>0 pos | C1 | C2 | R001 act/eval pos | C1 | C2 | R008 pos|C1|C2 | R006 pos|C1|C2
+concurrencia | {'TCu1331': 12, 'TCu1337': 28, 'CCYL_DIP': 10, 'CCYL_AGI': 6} | 56 | 4/54 | 26/133 | 33/122 | 2/39 | 24/85 | 23/83 | 0/54 0/131 8/122 | 2/55 2/132 5/121
+publicidad | {'TCu1331': 6, 'CCYL_DIP': 37, 'CCYL_AGI': 11} | 54 | 12/54 | 45/145 | 33/157 | 9/47 | 42/109 | 24/123 | 1/54 1/150 4/164 | 2/52 2/138 5/155
+criterios_adjudicacion | {'TCu1331': 17, 'TCu1337': 24, 'CCYL_DIP': 29, 'CCYL_AGI': 31} | 101 | 16/99 | 61/264 | 63/254 | 12/95 | 57/209 | 50/207 | 0/100 0/273 7/263 | 4/99 4/258 7/252
+ejecucion | {'TCu1331': 4, 'TCu1337': 8, 'CCYL_DIP': 17, 'CCYL_AGI': 39} | 68 | 14/67 | 45/189 | 47/190 | 10/63 | 35/153 | 36/155 | 1/67 1/195 7/193 | 4/65 9/181 6/185
+justificacion_procedimiento | {'TCu1331': 50, 'TCu1337': 20, 'CCYL_DIP': 30, 'CCYL_AGI': 14} | 114 | 18/112 | 67/281 | 67/276 | 15/88 | 58/175 | 48/206 | 1/111 2/289 8/285 | 3/112 7/274 12/276
+modificaciones | {'CCYL_DIP': 6, 'CCYL_AGI': 4} | 10 | 2/10 | 7/19 | 9/43 | 2/10 | 7/13 | 8/41 | 0/10 0/19 0/44 | 0/10 0/19 1/43
+control_interno | {'TCu1331': 12, 'CCYL_DIP': 30, 'CCYL_AGI': 21} | 63 | 14/61 | 40/178 | 40/178 | 10/57 | 34/134 | 32/144 | 0/62 0/186 3/189 | 4/60 6/172 6/176
+pagos/otros | {'TCu1331': 1, 'TCu1337': 7, 'CCYL_DIP': 23, 'CCYL_AGI': 36} | 67 | 14/67 | 51/195 | 55/215 | 12/62 | 44/148 | 42/174 | 1/67 4/198 9/226 | 2/66 3/194 4/208
+GENERAL CCYL_AGI 0000000C0102021 publicidad 32.0 [] [33.0, 33.1, 33.0, 0.0, 33.1]
+TCu1331 R001 10/41 30/118 18/88 R008 1/60 2/198 5/133 R006 4/61 5/181 8/127
+TCu1337 R001 6/36 8/32 13/49 R008 0/44 0/47 4/62 R006 0/44 0/47 0/63
+CCYL_AGI R001 6/55 19/135 30/116 R008 2/60 4/172 12/154 R006 2/57 6/161 4/144
+CCYL_DIP R001 10/48 38/91 18/91 R008 0/52 0/120 0/124 R006 2/52 3/116 2/113

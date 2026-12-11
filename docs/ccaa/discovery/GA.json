@@ -1,0 +1,78 @@
+{
+  "code": "GA",
+  "name": "Galicia",
+  "sources": [
+    {
+      "name": "Próximas mesas de contratación da PCP de Galicia",
+      "landing_url": "https://abertos.xunta.gal/catalogo/administracion-publica/-/dataset/0287/proximas-mesas-contratacion-plataforma-contratos",
+      "publisher": "Xunta de Galicia (Consellería de Facenda e Administración Pública)",
+      "covers": [
+        "mesas de contratación en curso"
+      ],
+      "years": "solo actualidad",
+      "format": "RSS",
+      "access_url": "https://abertos.xunta.gal/catalogo/administracion-publica/-/dataset/0287/proximas-mesas-contratacion-plataforma-contratos/101/acceso-aos-datos.rss",
+      "api": false,
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.gl",
+      "licence_class": "otra licencia abierta explícita (CC BY-SA 4.0)",
+      "update_frequency": "diaria",
+      "fields": [
+        "estado",
+        "tipo de contrato",
+        "organo",
+        "lugar",
+        "hora de apertura"
+      ],
+      "personal_data_risk": "nulo",
+      "verified": true
+    },
+    {
+      "name": "Últimos días de presentación de ofertas da PCP de Galicia",
+      "landing_url": "https://abertos.xunta.gal/catalogo/administracion-publica/-/dataset/0288/ultimos-dias-presentacion-ofertas-plataforma",
+      "publisher": "Xunta de Galicia",
+      "covers": [
+        "licitaciones proximas a cierre"
+      ],
+      "years": "solo actualidad",
+      "format": "RSS",
+      "access_url": "https://abertos.xunta.gal/catalogo/administracion-publica/-/dataset/0288/ultimos-dias-presentacion-ofertas-plataforma/101/acceso-aos-datos.rss",
+      "api": false,
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.gl",
+      "licence_class": "otra licencia abierta explícita (CC BY-SA 4.0)",
+      "update_frequency": "diaria",
+      "fields": [],
+      "personal_data_risk": "nulo",
+      "verified": true
+    },
+    {
+      "name": "Actualidade da Plataforma de Contratos Públicos de Galicia",
+      "landing_url": "https://abertos.xunta.gal/catalogo/administracion-publica/-/dataset/0252/actualidade-plataforma-contratos-publicos",
+      "publisher": "Xunta de Galicia",
+      "covers": [
+        "licitaciones publicadas ultimos 15 dias"
+      ],
+      "years": "solo actualidad",
+      "format": "RSS",
+      "access_url": "https://abertos.xunta.gal/catalogo/administracion-publica/-/dataset/0252/actualidade-plataforma-contratos-publicos/101/acceso-aos-datos.rss",
+      "api": false,
+      "licence": "CC BY-SA 4.0 (segun datos.gob.es)",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.gl",
+      "licence_class": "otra licencia abierta explícita (CC BY-SA 4.0)",
+      "update_frequency": "diaria",
+      "fields": [],
+      "personal_data_risk": "nulo",
+      "verified": false
+    }
+  ],
+  "own_platform": "Plataforma de Contratos Públicos de Galicia (contratosdegalicia.gal)",
+  "aggregated_in_placsp": "si",
+  "recommended_source": "ninguna util; usar PLACSP o solicitar volcado del Registro de Contratos",
+  "blockers": [
+    "Solo feeds RSS de licitaciones en vigor, sin historico ni adjudicaciones",
+    "CC BY-SA 4.0 copyleft",
+    "Acceso RSS por curl devolvio 403",
+    "Agregacion PLACSP no verificada en documento"
+  ]
+}

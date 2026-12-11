@@ -1,0 +1,56 @@
+{
+  "code": "MD",
+  "name": "Comunidad de Madrid",
+  "sources": [
+    {
+      "name": "Contratos administrativos de la Comunidad Autónoma por tipo de contrato / formas / procedimientos (estadística)",
+      "landing_url": "https://datos.comunidad.madrid/api/3/action/package_search?q=contratos",
+      "publisher": "Instituto de Estadística de la Comunidad de Madrid",
+      "covers": [
+        "estadistica agregada de contratos administrativos"
+      ],
+      "years": "no verificado",
+      "format": "CSV (CKAN)",
+      "access_url": "https://datos.comunidad.madrid/api/3/action/package_show?id=1914620",
+      "api": true,
+      "licence": "CC BY (CKAN cc-by)",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "licence_class": "CC BY (version no verificada)",
+      "update_frequency": "no verificado",
+      "fields": [
+        "agregados por tipo/forma/procedimiento"
+      ],
+      "personal_data_risk": "nulo",
+      "verified": true
+    },
+    {
+      "name": "Portal de la Contratación Pública de la Comunidad de Madrid",
+      "landing_url": "https://contratos-publicos.comunidad.madrid/",
+      "publisher": "Comunidad de Madrid",
+      "covers": [
+        "perfiles de contratante",
+        "licitaciones",
+        "contratos (consulta web)"
+      ],
+      "years": "no verificado",
+      "format": "HTML (sin descarga masiva visible)",
+      "access_url": "https://contratos-publicos.comunidad.madrid/contratos",
+      "api": false,
+      "licence": "Aviso legal con reserva de derechos; sin licencia de reutilización",
+      "licence_url": "https://contratos-publicos.comunidad.madrid/aviso-legal-0",
+      "licence_class": "unclear (restrictiva)",
+      "update_frequency": "continua",
+      "fields": [],
+      "personal_data_risk": "no evaluado",
+      "verified": true
+    }
+  ],
+  "own_platform": "Portal de la Contratación Pública de la Comunidad de Madrid",
+  "aggregated_in_placsp": "si",
+  "recommended_source": "ninguna regional con licencia explicita; usar PLACSP o pedir licencia",
+  "blockers": [
+    "Sin datos abiertos a nivel de contrato",
+    "Aviso legal del portal reserva derechos",
+    "Datasets Actividad contractual son del Ayuntamiento, no de la Comunidad"
+  ]
+}

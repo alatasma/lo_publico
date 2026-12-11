@@ -1,0 +1,1 @@
+\copy (select body_key, mode() within group (order by province_ine) prov, count(*) n from lp_rel.procurement_process where source_id='placsp_menores' group by 1) to '/private/tmp/claude-501/-Users-andres-Documents-atomic/2ccc477d-4697-4f70-be77-4686d5d3c3ef/scratchpad/f5/body_prov.tsv' with (format csv, header, delimiter E'\t')

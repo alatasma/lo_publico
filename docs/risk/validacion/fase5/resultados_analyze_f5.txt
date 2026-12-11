@@ -1,0 +1,68 @@
+F positivos: n=39 calc=30 IRC>0 10/30 (33%) med=0.0 media=10.0 IQR=[0.0,29.7] max=33.3 | R009 act 2/19 eval (ne 20) | R004 act 10/39 eval (ne 0) | no_eval media=6.7 | fam_eval {'1': 9, '2': 15, '3': 15}
+M1: n=74 calc=69 IRC>0 5/69 (7%) med=0.0 media=1.8 IQR=[0.0,0.0] max=33.3 | R009 act 1/60 eval (ne 14) | R004 act 4/73 eval (ne 1) | no_eval media=5.6 | fam_eval {'1': 5, '2': 25, '3': 44}
+M1-muestra: n=10 calc=10 IRC>0 2/10 (20%) med=0.0 media=6.3 IQR=[0.0,0.0] max=33.3 | R009 act 1/10 eval (ne 0) | R004 act 1/10 eval (ne 0) | no_eval media=5.3 | fam_eval {'3': 10}
+M2: n=39 calc=34 IRC>0 4/34 (12%) med=0.0 media=4.1 IQR=[0.0,0.0] max=50.0 | R009 act 0/30 eval (ne 9) | R004 act 1/38 eval (ne 1) | no_eval media=5.9 | fam_eval {'1': 5, '2': 14, '3': 20}
+Base órganos (todos menores 2023 no F): n=1610 calc=1321 IRC>0 102/1321 (8%) med=0.0 media=3.1 IQR=[0.0,0.0] max=50.0 | R009 act 2/1134 eval (ne 476) | R004 act 41/1598 eval (ne 12) | no_eval media=6.1 | fam_eval {'1': 289, '2': 857, '3': 464}
+Anexo1 exactos no F: n=175 calc=172 IRC>0 35/172 (20%) med=0.0 media=6.2 IQR=[0.0,0.0] max=49.7 | R009 act 2/140 eval (ne 35) | R004 act 33/168 eval (ne 7) | no_eval media=5.6 | fam_eval {'1': 3, '2': 46, '3': 126}
+
+# por ayuntamiento (F | M1 | base)
+## Aranda de Duero
+  F: n=2 calc=2 IRC>0 0/2 (0%) med=0.0 media=0.0 IQR=[0.0,0.0] max=0.0 | R009 act 0/2 eval (ne 0) | R004 act 0/2 eval (ne 0) | no_eval media=4.0 | fam_eval {'3': 2}
+  M1: n=7 calc=6 IRC>0 1/6 (17%) med=0.0 media=3.3 IQR=[0.0,0.0] max=20.0 | R009 act 0/6 eval (ne 1) | R004 act 1/6 eval (ne 1) | no_eval media=5.1 | fam_eval {'1': 1, '3': 6}
+  M2: n=9 calc=7 IRC>0 1/7 (14%) med=0.0 media=7.1 IQR=[0.0,0.0] max=50.0 | R009 act 0/6 eval (ne 3) | R004 act 0/8 eval (ne 1) | no_eval media=6.4 | fam_eval {'1': 2, '2': 3, '3': 4}
+  base: n=62 calc=59 IRC>0 8/59 (14%) med=0.0 media=4.3 IQR=[0.0,0.0] max=49.7 | R009 act 0/50 eval (ne 12) | R004 act 8/59 eval (ne 3) | no_eval media=5.3 | fam_eval {'1': 3, '2': 9, '3': 50}
+## Béjar
+  F: n=15 calc=15 IRC>0 4/15 (27%) med=0.0 media=6.9 IQR=[0.0,6.7] max=31.2 | R009 act 0/6 eval (ne 9) | R004 act 4/15 eval (ne 0) | no_eval media=6.7 | fam_eval {'2': 9, '3': 6}
+  M1: n=24 calc=24 IRC>0 1/24 (4%) med=0.0 media=0.2 IQR=[0.0,0.0] max=5.7 | R009 act 0/16 eval (ne 8) | R004 act 1/24 eval (ne 0) | no_eval media=5.7 | fam_eval {'2': 8, '3': 16}
+  M2: n=25 calc=21 IRC>0 2/21 (10%) med=0.0 media=3.5 IQR=[0.0,0.0] max=50.0 | R009 act 0/19 eval (ne 6) | R004 act 1/24 eval (ne 1) | no_eval media=5.8 | fam_eval {'1': 4, '2': 10, '3': 11}
+  base: n=427 calc=426 IRC>0 12/426 (3%) med=0.0 media=0.8 IQR=[0.0,0.0] max=49.3 | R009 act 0/278 eval (ne 149) | R004 act 12/424 eval (ne 3) | no_eval media=5.7 | fam_eval {'1': 1, '2': 148, '3': 278}
+## La Bañeza
+  F: n=3 calc=3 IRC>0 3/3 (100%) med=33.3 media=33.3 IQR=[33.2,33.3] max=33.3 | R009 act 2/3 eval (ne 0) | R004 act 3/3 eval (ne 0) | no_eval media=5.0 | fam_eval {'3': 3}
+  M1: n=4 calc=4 IRC>0 1/4 (25%) med=0.0 media=8.3 IQR=[0.0,8.3] max=33.3 | R009 act 1/4 eval (ne 0) | R004 act 0/4 eval (ne 0) | no_eval media=5.5 | fam_eval {'3': 4}
+  M2: n=5 calc=5 IRC>0 1/5 (20%) med=0.0 media=3.2 IQR=[0.0,0.0] max=16.2 | R009 act 0/5 eval (ne 0) | R004 act 0/5 eval (ne 0) | no_eval media=5.0 | fam_eval {'3': 5}
+  base: n=27 calc=27 IRC>0 3/27 (11%) med=0.0 media=3.7 IQR=[0.0,0.0] max=33.3 | R009 act 2/20 eval (ne 7) | R004 act 2/27 eval (ne 0) | no_eval media=6.3 | fam_eval {'2': 7, '3': 20}
+## Laguna de Duero
+  F: n=2 calc=2 IRC>0 2/2 (100%) med=31.2 media=31.2 IQR=[30.8,31.7] max=32.2 | R009 act 0/2 eval (ne 0) | R004 act 2/2 eval (ne 0) | no_eval media=4.0 | fam_eval {'3': 2}
+  M1: n=5 calc=5 IRC>0 1/5 (20%) med=0.0 media=6.5 IQR=[0.0,0.0] max=32.7 | R009 act 0/5 eval (ne 0) | R004 act 1/5 eval (ne 0) | no_eval media=4.6 | fam_eval {'3': 5}
+  M2: n=5 calc=5 IRC>0 1/5 (20%) med=0.0 media=4.9 IQR=[0.0,0.0] max=24.4 | R009 act 0/5 eval (ne 0) | R004 act 1/5 eval (ne 0) | no_eval media=4.6 | fam_eval {'2': 2, '3': 3}
+  base: n=63 calc=63 IRC>0 9/63 (14%) med=0.0 media=3.5 IQR=[0.0,0.0] max=33.3 | R009 act 0/56 eval (ne 7) | R004 act 9/62 eval (ne 1) | no_eval media=5.0 | fam_eval {'2': 7, '3': 56}
+## Miranda de Ebro
+  F: n=4 calc=4 IRC>0 1/4 (25%) med=0.0 media=8.2 IQR=[0.0,8.2] max=33.0 | R009 act 0/2 eval (ne 2) | R004 act 1/4 eval (ne 0) | no_eval media=6.5 | fam_eval {'2': 2, '3': 2}
+  M1: n=14 calc=14 IRC>0 1/14 (7%) med=0.0 media=2.1 IQR=[0.0,0.0] max=29.8 | R009 act 0/13 eval (ne 1) | R004 act 1/14 eval (ne 0) | no_eval media=5.4 | fam_eval {'2': 1, '3': 13}
+  M2: n=16 calc=14 IRC>0 2/14 (14%) med=0.0 media=5.3 IQR=[0.0,0.0] max=50.0 | R009 act 0/13 eval (ne 3) | R004 act 1/16 eval (ne 0) | no_eval media=5.8 | fam_eval {'1': 2, '2': 4, '3': 10}
+  base: n=76 calc=76 IRC>0 8/76 (11%) med=0.0 media=2.2 IQR=[0.0,0.0] max=29.8 | R009 act 0/60 eval (ne 16) | R004 act 8/71 eval (ne 5) | no_eval media=5.8 | fam_eval {'2': 16, '3': 60}
+## Santa Marta de Tormes
+  F: n=13 calc=4 IRC>0 0/4 (0%) med=0.0 media=0.0 IQR=[0.0,0.0] max=0.0 | R009 act 0/4 eval (ne 9) | R004 act 0/13 eval (ne 0) | no_eval media=8.1 | fam_eval {'1': 9, '2': 4}
+  M1: n=20 calc=16 IRC>0 0/16 (0%) med=0.0 media=0.0 IQR=[0.0,0.0] max=0.0 | R009 act 0/16 eval (ne 4) | R004 act 0/20 eval (ne 0) | no_eval media=6.0 | fam_eval {'1': 4, '2': 16}
+  M2: n=16 calc=13 IRC>0 2/13 (15%) med=0.0 media=7.7 IQR=[0.0,0.0] max=50.0 | R009 act 0/12 eval (ne 4) | R004 act 0/15 eval (ne 1) | no_eval media=6.1 | fam_eval {'1': 3, '2': 7, '3': 6}
+  base: n=955 calc=670 IRC>0 62/670 (9%) med=0.0 media=4.6 IQR=[0.0,0.0] max=50.0 | R009 act 0/670 eval (ne 285) | R004 act 2/955 eval (ne 0) | no_eval media=6.4 | fam_eval {'1': 285, '2': 670}
+
+# por cadena
+ARA-1 2 IRC [0.0, 0.0] R009 Counter({'no_act': 2}) R004 Counter({'no_act': 2}) M1 R009 (0, 6, 1)
+BEJ-1 2 IRC [30.0, 13.4] R009 Counter({'no_eva': 2}) R004 Counter({'activa': 2}) M1 R009 (0, 3, 2)
+BEJ-2 7 IRC [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] R009 Counter({'no_eva': 7}) R004 Counter({'no_act': 7}) M1 R009 (0, 7, 6)
+BEJ-3 2 IRC [0.0, 0.0] R009 Counter({'no_act': 2}) R004 Counter({'no_act': 2}) M1 R009 (0, 2, 3)
+BEJ-4 2 IRC [0.0, 0.0] R009 Counter({'no_act': 2}) R004 Counter({'no_act': 2}) M1 R009 (0, 4, 1)
+BEJ-5 2 IRC [31.2, 28.9] R009 Counter({'no_act': 2}) R004 Counter({'activa': 2}) M1 R009 (0, 5, 0)
+BAN-1 3 IRC [33.2, 33.3, 33.3] R009 Counter({'activa': 2, 'no_act': 1}) R004 Counter({'activa': 3}) M1 R009 (1, 4, 0)
+LAG-1 2 IRC [30.3, 32.2] R009 Counter({'no_act': 2}) R004 Counter({'activa': 2}) M1 R009 (0, 5, 0)
+MIR-1 2 IRC [0.0, 33.0] R009 Counter({'no_act': 2}) R004 Counter({'no_act': 1, 'activa': 1}) M1 R009 (0, 8, 1)
+MIR-2 2 IRC [0.0, 0.0] R009 Counter({'no_eva': 2}) R004 Counter({'no_act': 2}) M1 R009 (0, 5, 0)
+SMT-1 9 IRC [None, None, None, None, None, None, None, None, None] R009 Counter({'no_eva': 9}) R004 Counter({'no_act': 9}) M1 R009 (0, 8, 2)
+SMT-2 4 IRC [0.0, 0.0, 0.0, 0.0] R009 Counter({'no_act': 4}) R004 Counter({'no_act': 4}) M1 R009 (0, 14, 3)
+
+# pareado
+M1 pos>ctrl 10 = 20 < 0
+M2 pos>ctrl 10 = 20 < 0
+
+# indicadores no evaluables (F, M1, M2, base)
+R001 [(0, 0, 39), (0, 0, 74), (0, 0, 39), (0, 0, 1610)]
+R002 [(0, 14, 25), (0, 48, 26), (0, 25, 14), (0, 1068, 542)]
+R003 [(0, 19, 20), (0, 60, 14), (0, 30, 9), (0, 1142, 468)]
+R004 [(10, 39, 0), (4, 73, 1), (1, 38, 1), (41, 1598, 12)]
+R005 [(0, 0, 39), (0, 0, 74), (0, 0, 39), (0, 0, 1610)]
+R006 [(0, 26, 13), (0, 54, 20), (1, 24, 15), (0, 655, 955)]
+R007 [(0, 0, 39), (0, 0, 74), (0, 0, 39), (0, 0, 1610)]
+R008 [(0, 0, 39), (0, 0, 74), (0, 0, 39), (0, 0, 1610)]
+R009 [(2, 19, 20), (1, 60, 14), (0, 30, 9), (2, 1134, 476)]
+R010 [(0, 11, 28), (0, 32, 42), (2, 13, 26), (60, 688, 922)]

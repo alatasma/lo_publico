@@ -1,0 +1,55 @@
+documento	clase_automatica	expediente	process_id	veredicto_revision	evidencia_y_posibles_errores
+BOE-A-2022-1247 / TCu Inform	exacta_expediente_organo ev=OIFT	15/270 OB	placsp_licitaciones:ee905f5de2147550	confirmada	expediente, órgano, objeto e importe de adjudicación idénticos; formalización posterior a la adjudicación
+BOE-A-2022-1247 / TCu Inform	exacta_expediente_organo ev=OIFT	1004216000600	placsp_licitaciones:276036c2e3a45cb0	confirmada	expediente, órgano, objeto, importe idénticos
+BOE-A-2022-1247 / TCu Inform	exacta_expediente_organo ev=OIF	2032715039700	placsp_licitaciones:c2001da3145d5481	rebajada a muy_probable	el importe del TCu es el presupuesto con IVA; la adjudicación en BD (550.510,85) no coincide; objeto descrito de forma distinta
+BOE-A-2022-1247 / TCu Inform	exacta_expediente_organo ev=OIFT	G/0146/S/15/2	placsp_licitaciones:81375b5415d5ea47	confirmada	expediente, órgano, objeto e importe idénticos
+BOE-A-2022-1247 / TCu Inform	muy_probable_sin_expediente ev=OIFT	2381/16	placsp_licitaciones:fd47de3be87f1a7c	muy_probable (se mantiene)	numeración distinta en BD (3504016053900); objeto literal, órgano, importe y fecha coinciden
+BOE-A-2022-1247 / TCu Inform	muy_probable_sin_expediente ev=OIFT	40230/16/0243/00 (20167403)	placsp_licitaciones:90a4eeb866112a24	confirmada	el número interno 20167403 que cita el TCu aparece en el título en BD; importe con IVA idéntico
+BOE-A-2022-1247 / TCu Inform	muy_probable_sin_expediente ev=OIFT	40230/16/0189/0020162202	placsp_licitaciones:da9d0238f67ff0ad	confirmada	el número interno 20162202 aparece en el título en BD; importe con IVA idéntico
+BOE-A-2022-1247 / TCu Inform	muy_probable_sin_expediente ev=OIFT	2 0921 2016 0623 00	placsp_licitaciones:5e6b829e29a11579	confirmada	mismo número sin espacios (2092116062300); objeto, importe y fecha
+BOE-A-2022-1248 / TCu Inform	exacta_expediente_organo ev=OIFT	170112	placsp_licitaciones:722b33c41de8a8d7	confirmada	expediente, órgano, objeto e importe
+BOE-A-2022-1248 / TCu Inform	exacta_expediente_organo ev=OIFT	160106	placsp_licitaciones:38373bf647ffe15c	confirmada	expediente, órgano, objeto e importe
+BOE-A-2022-1248 / TCu Inform	exacta_expediente_organo ev=OIFT	170185	placsp_menores:0f717f6358509efb	confirmada	contrato menor; expediente, objeto, importe con IVA
+BOE-A-2022-1248 / TCu Inform	exacta_expediente_organo ev=OIFT	170123	placsp_licitaciones:89f2f642ebdf1257	confirmada	expediente, órgano, objeto e importe
+BOE-A-2022-1248 / TCu Inform	muy_probable ev=OT!I	1400084	placsp_licitaciones:841dc73c8f463ef2	muy_probable (se mantiene)	importe del TCu 92.019,83 frente a 84.800 / 102.608 en BD; fecha de contrato 2015 frente a anuncio 2014
+BOE-A-2022-1248 / TCu Inform	muy_probable ev=OT!I	1500140	placsp_licitaciones:1eccf1437971550c	muy_probable (se mantiene)	importe del TCu 4.549.046,25 frente a 4.754.467,80 en BD (posible modificación o revisión)
+BOE-A-2022-1248 / TCu Inform	muy_probable ev=OT!I	160130	placsp_licitaciones:65e116372547a29d	muy_probable (se mantiene)	fecha del contrato 2017 frente a adjudicación 2016 en BD; sin importe adjudicado en BD
+BOE-A-2022-1249 / TCu Inform	exacta_expediente_organo ev=OIT	PIC2017_21028	placsp_licitaciones:22019fe5c8fa878f	confirmada (con anomalía de BD)	expediente, objeto, presupuesto; importe adjudicado en BD 0,42 y fecha 2019: dato defectuoso de la fuente
+BOE-A-2022-1249 / TCu Inform	exacta_expediente_organo ev=OIT	PIC2017_21373	placsp_licitaciones:70d89ed9096c5d58	confirmada (con anomalía de BD)	expediente, objeto, presupuesto; importe adjudicado en BD 0,01
+BOE-A-2022-1249 / TCu Inform	exacta_expediente_organo ev=OIT	PIC2017_20353	placsp_licitaciones:acf1c94898e046da	confirmada (con anomalía de BD)	expediente, objeto, presupuesto; importe adjudicado en BD 0,00
+BOE-A-2022-1249 / TCu Inform	exacta_expediente_organo ev=OIT	PIC2017_20360	placsp_licitaciones:1491948f84ae4e9a	confirmada (con anomalía de BD)	expediente, objeto, presupuesto; importe adjudicado en BD 0,00
+BOE-A-2022-1249 / TCu Inform	muy_probable ev=OI	PIC2017_20694	placsp_licitaciones:48d897aba58c2b5b	muy_probable (se mantiene)	expediente y presupuesto; objeto descrito de forma distinta
+BOE-A-2022-1249 / TCu Inform	muy_probable ev=OT!I	PIC2017_20474	placsp_licitaciones:7b7c9e120e8fe50b	muy_probable (se mantiene)	expediente y objeto; 27.048 frente a presupuesto 27.600
+BOE-A-2022-1249 / TCu Inform	muy_probable ev=OT!I	PIC2017_20528	placsp_licitaciones:2d33c0f36edafff3	muy_probable (se mantiene)	expediente y objeto; 22.822,58 frente a presupuesto 25.000
+BOE-A-2022-1249 / TCu Inform	muy_probable ev=OT!I	PIC2017_21946	placsp_licitaciones:ea2c2c0fda79e965	muy_probable (se mantiene)	expediente y objeto; 28.350 frente a presupuesto 31.815
+CNMC S/0001/23 (Res. 10/12/2	exacta_expediente_organo ev=OIFT	AM 06/2020 (contratos basados)	placsp_licitaciones:7ae93d2289447af4	contexto	se localiza el acuerdo marco; los contratos basados afectados no están identificados individualmente
+CNMC S/0001/23 (Res. 10/12/2	exacta_expediente_organo ev=OIFT	21/04609	placsp_licitaciones:ea9bada834bf22c8	confirmada	expediente, órgano, objeto, valor estimado; licitación desierta
+CNMC S/0016/21 (Res. 10/07/2	exacta_expediente_organo ev=OFT	2014032701590	placsp_licitaciones:4cd3e52960ad4b38	confirmada	expediente, órgano y objeto (acuerdo marco); fecha CNMC 21/04/2015 posterior al anuncio
+CNMC S/0016/21 (Res. 10/07/2	exacta_expediente_organo ev=OFT	SPCA-LECHE-TA-02/2021	placsp_licitaciones:472119c0d87bac7f	confirmada	expediente, órgano, objeto y fecha de anuncio idénticos
+CNMC S/0016/21 (Res. 10/07/2	exacta_expediente_organo ev=OFT	20222701002	placsp_menores:dd7c0aad5ad5c723	confirmada	contrato menor; expediente y objeto
+CNMC S/0016/21 (Res. 10/07/2	exacta_expediente_organo ev=OFT	2032718040800	placsp_licitaciones:6057a24ed0098dec	confirmada	expediente, órgano y objeto
+CNMC S/0016/21 (Res. 10/07/2	muy_probable ev=FT	2022501003	placsp_menores:64dc97b0abec6538	confirmada	contrato menor; expediente y objeto; órgano TPFE = Gerencia de la Entidad Estatal
+CNMC S/0016/21 (Res. 10/07/2	muy_probable ev=FT	2022501002	placsp_menores:11c837e4ea172119	confirmada	ídem
+CNMC S/0016/21 (Res. 10/07/2	muy_probable ev=FT	20221401007	placsp_menores:d67454e7beac5454	confirmada	ídem
+CNMC S/DC/0627/18 (Res. 11/0	exacta_expediente_organo ev=OIT	05/2016	placsp_agregacion:774dd017630b4d08	confirmada	expediente, órgano y objeto (evaluación ex post PDR Canarias)
+CNMC S/DC/0627/18 (Res. 11/0	muy_probable ev=IT	A-009/DEPS2016	placsp_agregacion:908ee398e9923f22	confirmada	expediente y objeto; órgano BD = Dirección de Servicios del mismo departamento
+CNMC S/DC/0627/18 (Res. 11/0	muy_probable_sin_expediente ev=OIAT	A-010/DEAS2012	placsp_licitaciones:42bf29e240996434	rechazada	candidato de otro órgano y otro objeto (coincidencia solo de importe)
+CNMC S/DC/0627/18 (Res. 11/0	muy_probable ev=OT	01001757001N	placsp_licitaciones:e0c051b18a4d8d02	confirmada	expediente, órgano y objeto
+CNMC S/DC/0627/18 (Res. 11/0	muy_probable ev=IT	SE/09/18	placsp_agregacion:648d6fd2f7924827	confirmada	expediente, objeto, presupuesto 40.000 y adjudicación 39.200 como en la resolución
+CCA_CONTR_JA_2016_2017	muy_probable_sin_expediente ev=OIAT	21322 [clave Registro de Contratos JA]	junta_licitaciones:14d9d2e093fc58fd	rechazada	objeto distinto (limpieza frente a suministro de alimentos); coincidencia accidental de importe
+CCYL_DIP_2021	exacta_expediente_organo ev=OIFT	21CTRAS003	placsp_licitaciones:3bc5ecfc90ab2e72	confirmada	expediente, objeto, fecha e importe
+CCYL_DIP_2021	exacta_expediente_organo ev=OIFT	562515X	placsp_licitaciones:f8d44b53339097e4	confirmada	expediente, objeto, fecha e importe
+CCYL_DIP_2021	exacta_expediente_organo ev=OIFT	744029Z	placsp_licitaciones:ecc0ca68730351cc	confirmada	expediente, objeto, fecha e importe
+CCYL_DIP_2021	exacta_expediente_organo ev=OIFT	17E_21	placsp_licitaciones:10b9297344775a68	confirmada	expediente, objeto, fecha e importe
+CCYL_DIP_2021	muy_probable_sin_expediente ev=OIFT	29/SER/2020	placsp_licitaciones:927758a88f395575	muy_probable (se mantiene)	numeración distinta en BD (2020/42C SER); objeto, fecha e importe idénticos
+CCYL_DIP_2021	muy_probable_sin_expediente ev=OIFT	7470/2018	placsp_licitaciones:09a5582d577858fa	confirmada	BD 7470/2019 (año del expediente); objeto, fecha e importe idénticos
+CCYL_DIP_2021	muy_probable ev=OT!I	28E_19	placsp_licitaciones:3e2ec27f4e51ee40	muy_probable (se mantiene)	el informe da el importe de un lote (1.255.335,25); BD da el total
+CCYL_DIP_2021	muy_probable_sin_expediente ev=OIFT	13/SER/2021	placsp_licitaciones:e3965f83d746b1cf	muy_probable (se mantiene)	numeración distinta en BD (2021/03C SER); objeto, fecha e importe idénticos
+CCYL_AGI_2021	exacta_expediente_organo ev=OIFT	A2019/000414	placsp_licitaciones:291254d6493aa333	confirmada	expediente, objeto, fecha; importe del informe = BD con IVA
+CCYL_AGI_2021	exacta_expediente_organo ev=OIFT	A2021/003001	placsp_licitaciones:56556dc4baeae5c0	confirmada	expediente, objeto, fecha e importe con IVA
+CCYL_AGI_2021	exacta_expediente_organo ev=OIFT	A2021/006743	placsp_licitaciones:64e4d1cadc95bfc0	confirmada	expediente, objeto, fecha e importe con IVA
+CCYL_AGI_2021	exacta_expediente_organo ev=OIFT	A2021/008114	placsp_licitaciones:9a14119d3ab90abd	confirmada	expediente, objeto, fecha; importe del informe = presupuesto con IVA
+CCYL_AGI_2021	muy_probable_sin_expediente ev=OIFT	0000-006-1-2019-07655	placsp_licitaciones:daaafdaee10aa7e5	confirmada (procedimiento original)	el hallazgo es sobre una modificación; se localiza el contrato original; la modificación no está en BD
+CCYL_AGI_2021	muy_probable ev=OT!I	A2016/003076	placsp_agregacion:46676bcd57e66ba6	muy_probable (se mantiene)	expediente y objeto literal; importe 1.785.719,56 frente a 1.475.801,29 adjudicado
+CCYL_AGI_2021	muy_probable_sin_expediente ev=OIFT	0000000H0102020	placsp_licitaciones:ac09d6e1730b0f10	confirmada	objeto, fecha e importe con IVA idénticos; el expediente del informe es un código interno
+CCYL_AGI_2021	muy_probable_sin_expediente ev=OIFT	0000000C0102020	placsp_licitaciones:704f8af6564c7a28	confirmada	objeto, fecha; importe del informe = presupuesto con IVA del 10 %

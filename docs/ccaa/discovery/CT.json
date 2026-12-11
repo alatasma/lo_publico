@@ -1,0 +1,137 @@
+{
+  "code": "CT",
+  "name": "Cataluña",
+  "sources": [
+    {
+      "name": "Contractació pública a Catalunya: publicacions a la Plataforma de serveis de contractació pública",
+      "landing_url": "https://analisi.transparenciacatalunya.cat/d/ybgg-dgi6",
+      "publisher": "Departament d'Economia i Finances (Generalitat de Catalunya)",
+      "covers": [
+        "anuncios previos",
+        "licitaciones",
+        "adjudicaciones",
+        "formalizaciones",
+        "contratos menores agregados",
+        "encargos",
+        "anulaciones"
+      ],
+      "years": "2011-02 a 2026-12 (2.088.418 filas)",
+      "format": "CSV/JSON/XML (Socrata)",
+      "access_url": "https://analisi.transparenciacatalunya.cat/resource/ybgg-dgi6.json",
+      "api": true,
+      "licence": "Llicència oberta d'ús d'informació - Catalunya (Socrata: See Terms of Use)",
+      "licence_url": "https://web.gencat.cat/ca/generalitat/dades-indicadors/dades-obertes/llicencies",
+      "licence_class": "otra licencia abierta explícita (atribución, no sublicenciar)",
+      "update_frequency": "diaria (observado)",
+      "fields": [
+        "codi_expedient",
+        "denominacio",
+        "objecte_contracte",
+        "nom_organ",
+        "codi_dir3",
+        "tipus_contracte",
+        "procediment",
+        "valor_estimat_contracte",
+        "pressupost_licitacio",
+        "import_adjudicacio_sense/amb_iva",
+        "identificacio_adjudicatari",
+        "denominacio_adjudicatari",
+        "codi_cpv",
+        "codi_nuts",
+        "lloc_execucio",
+        "fechas por fase",
+        "enllac_publicacio"
+      ],
+      "personal_data_risk": "medio (NIF personas fisicas posible; no verificado)",
+      "verified": true
+    },
+    {
+      "name": "Publicacions de la fase d'execució a la PSCP",
+      "landing_url": "https://analisi.transparenciacatalunya.cat/d/8idu-wkjv",
+      "publisher": "Departament d'Economia i Finances",
+      "covers": [
+        "modificaciones",
+        "prorrogas",
+        "cesiones",
+        "penalidades",
+        "extinciones"
+      ],
+      "years": "no verificado (75.462 filas)",
+      "format": "CSV/JSON/XML (Socrata)",
+      "access_url": "https://analisi.transparenciacatalunya.cat/resource/8idu-wkjv.json",
+      "api": true,
+      "licence": "Llicència oberta d'ús d'informació - Catalunya",
+      "licence_url": "https://web.gencat.cat/ca/generalitat/dades-indicadors/dades-obertes/llicencies",
+      "licence_class": "otra licencia abierta explícita",
+      "update_frequency": "diaria (observado)",
+      "fields": [
+        "codi_expedient",
+        "tipus_actuacio_execucio",
+        "data",
+        "import_sense_iva",
+        "identificacio",
+        "denominacio"
+      ],
+      "personal_data_risk": "bajo-medio",
+      "verified": true
+    },
+    {
+      "name": "Contractació de la Generalitat: adjudicacions dels darrers 5 anys",
+      "landing_url": "https://analisi.transparenciacatalunya.cat/d/nn7v-4yxe",
+      "publisher": "Departament d'Economia i Finances",
+      "covers": [
+        "adjudicaciones Generalitat y sector publico"
+      ],
+      "years": "ultimos 5 anos (76.664 filas)",
+      "format": "CSV/JSON/XML (Socrata)",
+      "access_url": "https://analisi.transparenciacatalunya.cat/resource/nn7v-4yxe.json",
+      "api": true,
+      "licence": "Llicència oberta d'ús d'informació - Catalunya",
+      "licence_url": "https://web.gencat.cat/ca/generalitat/dades-indicadors/dades-obertes/llicencies",
+      "licence_class": "otra licencia abierta explícita",
+      "update_frequency": "no verificado",
+      "fields": [
+        "codi_d_expedient",
+        "import_licitat",
+        "import_adjudicat_sense_iva",
+        "empresa_adjudicat_ria",
+        "codi_cpv",
+        "clausulas sociales/ambientales"
+      ],
+      "personal_data_risk": "bajo",
+      "verified": true
+    },
+    {
+      "name": "Contractació de la Generalitat: menors",
+      "landing_url": "https://analisi.transparenciacatalunya.cat/d/qjue-2pk9",
+      "publisher": "Departament d'Economia i Finances",
+      "covers": [
+        "contratos menores Generalitat"
+      ],
+      "years": "ultimos 5 anos (891.621 filas)",
+      "format": "CSV/JSON/XML (Socrata)",
+      "access_url": "https://analisi.transparenciacatalunya.cat/resource/qjue-2pk9.json",
+      "api": true,
+      "licence": "Llicència oberta d'ús d'informació - Catalunya",
+      "licence_url": "https://web.gencat.cat/ca/generalitat/dades-indicadors/dades-obertes/llicencies",
+      "licence_class": "otra licencia abierta explícita",
+      "update_frequency": "anual (cierre a 1 abril)",
+      "fields": [
+        "codi_d_expedient",
+        "objecte_del_contracte",
+        "import_adjudicat_sense_iva",
+        "empresa_adjudicat_ria"
+      ],
+      "personal_data_risk": "medio",
+      "verified": true
+    }
+  ],
+  "own_platform": "Plataforma de Serveis de Contractació Pública (contractaciopublica.cat)",
+  "aggregated_in_placsp": "si",
+  "recommended_source": "ybgg-dgi6 (+8idu-wkjv) en analisi.transparenciacatalunya.cat",
+  "blockers": [
+    "Licencia propia (atribucion, no sublicenciar), no CC BY 4.0: revision juridica",
+    "Agregacion en PLACSP no verificada a nivel de documento OIReScon",
+    "Enmascaramiento de NIF no verificado"
+  ]
+}

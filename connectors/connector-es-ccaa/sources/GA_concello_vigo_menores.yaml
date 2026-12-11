@@ -1,0 +1,36 @@
+source_id: ga_concello_vigo_menores
+region: GA
+name: "Concello de Vigo (municipal, no Xunta de Galicia) — Contratos menores 2019-2026"
+publisher: "Concello de Vigo (datos.vigo.org)"
+landing_url: "https://datos.vigo.org/data/sector-publico/contratos-menores-25/"
+licence: "NO CONFIRMADA PARA ESTE DATASET. Condiciones de uso del portal (https://datos.vigo.org/condiciones-de-uso-de-los-datos/): 'A maioría de conxuntos de datos publícanse baixo os termos da licenza Creative Commons – Attribution (CC-BY 4.0)' pero 'no caso de tipo de datos nos que hai participación de terceiros, a reutilización se ofrece a través da licenza ... CC BY-NC-ND 4.0'. La ficha del dataset en datos.gob.es (https://datos.gob.es/es/catalogo/l01360577-contratos-menores-del-2025-del-ayuntamiento-de-vigo) declara 'Condiciones de uso: http://publications.europa.eu/resource/authority/licence/ODC_BY'; la página del dataset en datos.vigo.org no muestra licencia."
+licence_class: no_clara
+attribution: "Concello de Vigo — Portal Open Data (datos.vigo.org). Contratos menores."
+publication_candidate: PENDIENTE
+notes: "PENDIENTE: licencia por dataset ambigua (portal: CC BY 4.0 para la mayoría, CC BY-NC-ND 4.0 si hay terceros; metadatos DCAT: ODC-BY; contratos menores incluyen adjudicatarios terceros). Pedir confirmación al Concello. MUNICIPAL (Concello de Vigo), no la Xunta de Galicia. JSON por año 2019-2026 (también XLS/CSV); 2019 no trae nº de expediente. Sin NIF del adjudicatario (solo nombre; puede ser persona física). Importe sin indicación de IVA. 'data' = fecha del contrato/adjudicación; 'fin_contrato' = fin de ejecución (no mapeado)."
+download:
+  kind: urls
+  items:
+    - {url: "https://datos.vigo.org/data/sector-publico/contratos-menores-19.json", period: "2019", filename: "ga_concello_vigo_menores_2019.json"}
+    - {url: "https://datos.vigo.org/data/sector-publico/contratos-menores-20.json", period: "2020", filename: "ga_concello_vigo_menores_2020.json"}
+    - {url: "https://datos.vigo.org/data/sector-publico/contratos-menores-21.json", period: "2021", filename: "ga_concello_vigo_menores_2021.json"}
+    - {url: "https://datos.vigo.org/data/sector-publico/contratos-menores-22.json", period: "2022", filename: "ga_concello_vigo_menores_2022.json"}
+    - {url: "https://datos.vigo.org/data/sector-publico/contratos-menores-23.json", period: "2023", filename: "ga_concello_vigo_menores_2023.json"}
+    - {url: "https://datos.vigo.org/data/sector-publico/contratos-menores-24.json", period: "2024", filename: "ga_concello_vigo_menores_2024.json"}
+    - {url: "https://datos.vigo.org/data/sector-publico/contratos-menores-25.json", period: "2025", filename: "ga_concello_vigo_menores_2025.json"}
+    - {url: "https://datos.vigo.org/data/sector-publico/contratos-menores-26.json", period: "2026", filename: "ga_concello_vigo_menores_2026.json"}
+parse:
+  format: json
+amount_semantics: desconocido
+budget_semantics: desconocido
+mapping:
+  file_number: "expediente"
+  title: "asunto"
+  body_name: "unidade"
+  contract_type: "tipo"
+  n_tenders: "num_licitadores"
+  award_date: {col: "data", formats: ["%Y-%m-%d"]}
+  award_amount_tax_incl: "importe"
+  supplier_name: "adxudicatario"
+  is_minor: {const: true}
+process_key: [file_number, title, award_date, body_name]

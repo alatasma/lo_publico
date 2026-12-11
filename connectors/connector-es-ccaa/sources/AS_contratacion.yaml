@@ -1,0 +1,45 @@
+source_id: as_contratacion
+region: AS
+name: "Principado de Asturias — Contratación pública (registro de contratos mayores y menores, 2019-2024)"
+publisher: "Administración del Principado de Asturias"
+landing_url: "https://datos.gob.es/es/catalogo/a03002951-contratacion-publica-asturias"
+licence: "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/deed.es_ES. Aviso legal oficial https://ideas.asturias.es/licencias-terminos-uso: 'los contenidos y los conjuntos de datos que ofrece la Administración del Principado de Asturias, si no se indica lo contrario, se publican bajo los términos de la licencia Creative Commons-Reconocimiento (CC-by 4.0)'; además cada distribución del dataset (ficha datos.gob.es, publicador Principado) declara https://creativecommons.org/licenses/by/4.0/deed.es_ES como condiciones de uso."
+licence_class: CC-BY-4.0
+attribution: "Origen de los datos: Administración del Principado de Asturias. Contratación pública. CC BY 4.0."
+publication_candidate: AUTORIZADO
+notes: >
+  CSV con separador '§' y codificación cp1252, una fila por lote (Nº INSCRIPCION con sufijo -N). Incluye mayores y menores (CLASIFICACION GENERAL).
+  Esquema cambia entre años: 2019-2021 traen el adjudicatario en una sola columna 'CONTRATISTAS' ("NIF - RAZON SOCIAL"), que se divide con split_regex (framework 0.2.0+). 'ID. PLACE' viene corrompido (notación científica de Excel) -> no se mapea.
+  'IMP. ADJ. (CON IVA)' es el total del contrato repetido en cada lote; el importe por lote es 'IMP. ADJ. LOTE'. No hay fichero 2025 (404 a 2026-12-08).
+  'CODIGO CPV' contiene en realidad una descripción textual (p. ej. 'MENORES', 'SERVICIOS DE VIAJES'), no un código CPV -> no se mapea.
+  CALIDAD: en 2019-2023 los registros 'MENORES 5000' (cargas agregadas, ~90% de las filas) llevan F. ADJ./F. FORMALIZACION = 01/06/<año> como valor ficticio; ver docs.
+  Fuera de alcance: contratos menores 2016-2020 (fichero aparte) y emergencia COVID.
+download:
+  kind: template
+  url: "https://descargas.asturias.es/asturias/opendata/SectorPublico/contratacion/dataset-contratacion-centralizada-{year}.csv"
+  years: [2019, 2024]
+  filename: "dataset-contratacion-centralizada-{year}.csv"
+parse:
+  format: csv
+  null_if:      # los "MENORES 5000" de 2019-2023 llevan 01/06/<año> como fecha ficticia de adjudicación y formalización
+    - {fields: [award_date, formalization_date], regex: "^\\d{4}-06-01$", periods: ["2019", "2020", "2021", "2022", "2023"]}
+  csv: {delimiter: "§", encoding: cp1252}
+amount_semantics: con_iva        # IMP. ADJ. LOTE: coherente con 'IMP. ADJ. IMPUESTO' y la etiqueta oficial '(CON IVA)' de la columna total
+budget_semantics: desconocido    # PRESUPUESTO: sin diccionario de datos; los importes redondos sugieren con IVA pero no consta
+mapping:
+  record_id: "Nº INSCRIPCION"
+  file_number: "Nº EXPEDIENTE ORGANO"
+  title: "OBJETO"
+  body_name: "ENTE CONTRATANTE"
+  contract_type: "CARACTERISTICAS CONTRATO"
+  procedure: "PROC. ADJUDICACION"
+  status: "ESTADO CONTRATO"
+  is_minor: {col: "CLASIFICACION GENERAL", true_contains: ["menor"]}
+  budget_tax_exclusive: "PRESUPUESTO"
+  award_amount_tax_incl: "IMP. ADJ. LOTE"
+  award_date: "F. ADJ."
+  formalization_date: "F. FORMALIZACION"
+  # 2019-2021: una sola columna CONTRATISTAS = "NIF - RAZON SOCIAL" (se divide con split_regex); 2022-2024: columnas separadas (keep_if_no_match)
+  supplier_tax_id: {col: ["NIF/CIF CONTRATISTA", "NIF/CIF CONTRATISTA RAZON SOCIAL CONTRATISTA ANUALIDADES", "CONTRATISTAS"], coalesce: true, keep_if_no_match: true, split_regex: '^\s*((?:[A-Za-z]{1,2}\s?)?(?=[^\s]*\d)[A-Za-z0-9*\-]{5,14})\s+-\s+\S', group: 1}
+  supplier_name: {col: ["RAZON SOCIAL CONTRATISTA", "RAZON, SOCIAL CONTRATISTA", "CONTRATISTAS"], coalesce: true, keep_if_no_match: true, split_regex: '^\s*(?:[A-Za-z]{1,2}\s?)?(?=[^\s]*\d)[A-Za-z0-9*\-]{5,14}\s+-\s+(.*)$', group: 1}
+process_key: [file_number, body_name]

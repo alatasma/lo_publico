@@ -1,0 +1,41 @@
+source_id: ib_contratos_caib
+region: IB
+name: "Illes Balears — Contractes Públics Govern Illes Balears (CAIB y sector público instrumental)"
+publisher: "Govern de les Illes Balears — DG de Coordinación y Transparencia"
+landing_url: "https://intranet.caib.es/opendatacataleg/dataset/contractes-publics-govern-illes-balears"
+licence: "Creative Commons Attribution (cc-by), versión NO especificada. Leído en la ficha oficial del catálogo (licencia 'Creative Commons Attribution') y en la API CKAN package_show (license_id=cc-by, license_title='Creative Commons Attribution', license_url=http://www.opendefinition.org/licenses/cc-by). No se ha encontrado aviso legal del portal que fije la versión."
+licence_class: no_clara
+attribution: "Govern de les Illes Balears — Catálogo de datos abiertos. Contractes Públics Govern Illes Balears. Creative Commons Attribution."
+publication_candidate: PENDIENTE
+notes: >
+  PENDIENTE: CC BY sin versión (la Open Definition no la fija); confirmar con el publicador si es 4.0. CSV ES acumulado desde 24/07/2017, una fila por lote/adjudicatario; se re-descarga completo (periodo 'all').
+  No incluye CPV. Los menores < 5.000 EUR no se publican en esta tabla (según la ficha). Las filas incluyen desiertos/renuncias (sin adjudicatario ni importe).
+download:
+  kind: urls
+  items:
+    - {url: "https://intranet.caib.es/opendatacataleg/files/dataset/transparencia/TRA__contractes_publics_es.csv", period: all, filename: TRA__contractes_publics_es.csv}
+parse:
+  format: csv
+  csv: {delimiter: ";", encoding: utf-8-sig}
+amount_semantics: ambos          # columnas separadas: IMPORTE ADJUDICACIÓN (con IVA) e IMPORTE ADJUDICACIÓN SIN IVA
+budget_semantics: sin_iva        # PRESUPUESTO EXPEDIENTE SIN IMPUESTOS
+mapping:
+  file_number: "EXPEDIENTE"
+  title: "TÍTULO"
+  body_name: "ÓRGANO CONTRATACIÓN"
+  contract_type: "TIPO CONTRATO"
+  procedure: "PROCEDIMIENTO CONTRATACIÓN"
+  status: "RESULTADO ADJUDICACIÓN"
+  is_minor: {col: "PROCEDIMIENTO CONTRATACIÓN", true_contains: ["menor"]}
+  lot_id: "LOTE"
+  url: "ENLACE"
+  budget_tax_exclusive: "PRESUPUESTO EXPEDIENTE SIN IMPUESTOS"
+  award_amount_tax_incl: "IMPORTE ADJUDICACIÓN"
+  award_amount_tax_excl: "IMPORTE ADJUDICACIÓN SIN IVA"
+  award_date: "FECHA ACUERDO ADJUDICACIÓN"
+  formalization_date: "FECHA FORMALIZACIÓN"
+  publication_date: "FECHA ÚLTIMO ANUNCIO PLATAFORMA"
+  n_tenders: "OFERTAS RECIBIDAS"
+  supplier_tax_id: "CIF ADJUDICATARIO"
+  supplier_name: "NOMBRE ADJUDICATARIO"
+process_key: [file_number, body_name]

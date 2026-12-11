@@ -1,0 +1,4 @@
+consulta puntuaciones 2026-12-09T22:55:41Z
+extraccion sensibilidad q_sens.sql 2026-12-09T23:55:42Z
+plan sensibilidad 2026-12-09T23:56:20Z
+sensibilidad ejecutada 2026-12-09T23:57:50Z

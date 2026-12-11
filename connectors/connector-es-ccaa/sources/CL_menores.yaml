@@ -1,0 +1,32 @@
+source_id: cl_menores
+region: CL
+name: "Castilla y León — Contratos menores (Junta de Castilla y León)"
+publisher: "Junta de Castilla y León"
+landing_url: "https://analisis.datosabiertos.jcyl.es/explore/dataset/contratos-menores/"
+licence: "CC BY 4.0 ES — https://creativecommons.org/licenses/by/4.0/deed.es_ES — leída en los metadatos oficiales del dataset en el portal Opendatasoft de la Junta (API catalog/datasets/contratos-menores: license='CC BY 4.0 ES', license_url='https://creativecommons.org/licenses/by/4.0/deed.es_ES')"
+licence_class: CC-BY-4.0
+attribution: "Junta de Castilla y León — Portal de Datos Abiertos (analisis.datosabiertos.jcyl.es). Contratos menores. CC BY 4.0."
+publication_candidate: AUTORIZADO
+notes: "Export CSV completo de Opendatasoft (un único fichero, periodo 'all'). Sin CPV, lugar ni NIF del órgano. NIF de autónomos NO enmascarado en origen (el stage lo seudonimiza). Importes IVA incluido; el presupuesto de licitación también es IVA incluido y no se mapea (no hay campo estándar budget con IVA). Fecha = aprobación del gasto (usada como fecha de adjudicación); no_peticion_de_ofertas es nº de ofertas solicitadas, no recibidas: no se mapea. Fichero grande (~47 MB)."
+download:
+  kind: urls
+  items:
+    - {url: "https://analisis.datosabiertos.jcyl.es/api/explore/v2.1/catalog/datasets/contratos-menores/exports/csv?delimiter=%3B", period: "all", filename: "cl_menores.csv"}
+parse:
+  format: csv
+  csv: {delimiter: ";", encoding: "utf-8-sig"}
+amount_semantics: con_iva
+budget_semantics: con_iva
+mapping:
+  file_number: "codigo_expediente"
+  title: "titulo"
+  body_name: "organo"
+  contract_type: "tipo_de_contrato"
+  procedure: "procedimiento_de_adjudicacion"
+  url: "enlace_de_publicacion"
+  award_amount_tax_incl: "presupuesto_de_adjudicacion_iva_incluido"
+  award_date: {col: "fecha_aprobacion_de_gasto", formats: ["%Y-%m-%d"]}
+  supplier_name: "identidad_del_adjudicatario"
+  supplier_tax_id: "nif_adjudicatario"
+  is_minor: {const: true}
+process_key: [file_number, body_name]

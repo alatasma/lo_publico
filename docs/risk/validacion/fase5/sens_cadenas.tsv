@@ -1,0 +1,1153 @@
+variante	cadena	n	activados	evaluables	concordante
+n≥3|45d|prov:mismo|sim≥0.3|rec:no	ARA-1	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.3|rec:no	BEJ-1	2	0	0	
+n≥3|45d|prov:mismo|sim≥0.3|rec:no	BEJ-2	7	0	0	
+n≥3|45d|prov:mismo|sim≥0.3|rec:no	BEJ-3	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.3|rec:no	BEJ-4	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.3|rec:no	BEJ-5	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.3|rec:no	BAN-1	3	2	3	sí
+n≥3|45d|prov:mismo|sim≥0.3|rec:no	LAG-1	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.3|rec:no	MIR-1	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.3|rec:no	MIR-2	2	0	0	
+n≥3|45d|prov:mismo|sim≥0.3|rec:no	SMT-1	9	0	0	
+n≥3|45d|prov:mismo|sim≥0.3|rec:no	SMT-2	4	0	4	
+n≥3|45d|prov:mismo|sim≥0.3|rec:desc	ARA-1	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.3|rec:desc	BEJ-1	2	0	0	
+n≥3|45d|prov:mismo|sim≥0.3|rec:desc	BEJ-2	7	0	0	
+n≥3|45d|prov:mismo|sim≥0.3|rec:desc	BEJ-3	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.3|rec:desc	BEJ-4	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.3|rec:desc	BEJ-5	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.3|rec:desc	BAN-1	3	2	3	sí
+n≥3|45d|prov:mismo|sim≥0.3|rec:desc	LAG-1	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.3|rec:desc	MIR-1	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.3|rec:desc	MIR-2	2	0	0	
+n≥3|45d|prov:mismo|sim≥0.3|rec:desc	SMT-1	9	0	0	
+n≥3|45d|prov:mismo|sim≥0.3|rec:desc	SMT-2	4	0	4	
+n≥3|45d|prov:mismo|sim≥0.4|rec:no	ARA-1	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.4|rec:no	BEJ-1	2	0	0	
+n≥3|45d|prov:mismo|sim≥0.4|rec:no	BEJ-2	7	0	0	
+n≥3|45d|prov:mismo|sim≥0.4|rec:no	BEJ-3	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.4|rec:no	BEJ-4	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.4|rec:no	BEJ-5	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.4|rec:no	BAN-1	3	2	3	sí
+n≥3|45d|prov:mismo|sim≥0.4|rec:no	LAG-1	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.4|rec:no	MIR-1	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.4|rec:no	MIR-2	2	0	0	
+n≥3|45d|prov:mismo|sim≥0.4|rec:no	SMT-1	9	0	0	
+n≥3|45d|prov:mismo|sim≥0.4|rec:no	SMT-2	4	0	4	
+n≥3|45d|prov:mismo|sim≥0.4|rec:desc	ARA-1	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.4|rec:desc	BEJ-1	2	0	0	
+n≥3|45d|prov:mismo|sim≥0.4|rec:desc	BEJ-2	7	0	0	
+n≥3|45d|prov:mismo|sim≥0.4|rec:desc	BEJ-3	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.4|rec:desc	BEJ-4	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.4|rec:desc	BEJ-5	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.4|rec:desc	BAN-1	3	2	3	sí
+n≥3|45d|prov:mismo|sim≥0.4|rec:desc	LAG-1	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.4|rec:desc	MIR-1	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.4|rec:desc	MIR-2	2	0	0	
+n≥3|45d|prov:mismo|sim≥0.4|rec:desc	SMT-1	9	0	0	
+n≥3|45d|prov:mismo|sim≥0.4|rec:desc	SMT-2	4	0	4	
+n≥3|45d|prov:mismo|sim≥0.5|rec:no	ARA-1	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.5|rec:no	BEJ-1	2	0	0	
+n≥3|45d|prov:mismo|sim≥0.5|rec:no	BEJ-2	7	0	0	
+n≥3|45d|prov:mismo|sim≥0.5|rec:no	BEJ-3	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.5|rec:no	BEJ-4	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.5|rec:no	BEJ-5	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.5|rec:no	BAN-1	3	2	3	sí
+n≥3|45d|prov:mismo|sim≥0.5|rec:no	LAG-1	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.5|rec:no	MIR-1	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.5|rec:no	MIR-2	2	0	0	
+n≥3|45d|prov:mismo|sim≥0.5|rec:no	SMT-1	9	0	0	
+n≥3|45d|prov:mismo|sim≥0.5|rec:no	SMT-2	4	0	4	
+n≥3|45d|prov:mismo|sim≥0.5|rec:desc	ARA-1	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.5|rec:desc	BEJ-1	2	0	0	
+n≥3|45d|prov:mismo|sim≥0.5|rec:desc	BEJ-2	7	0	0	
+n≥3|45d|prov:mismo|sim≥0.5|rec:desc	BEJ-3	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.5|rec:desc	BEJ-4	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.5|rec:desc	BEJ-5	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.5|rec:desc	BAN-1	3	2	3	sí
+n≥3|45d|prov:mismo|sim≥0.5|rec:desc	LAG-1	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.5|rec:desc	MIR-1	2	0	2	
+n≥3|45d|prov:mismo|sim≥0.5|rec:desc	MIR-2	2	0	0	
+n≥3|45d|prov:mismo|sim≥0.5|rec:desc	SMT-1	9	0	0	
+n≥3|45d|prov:mismo|sim≥0.5|rec:desc	SMT-2	4	0	4	
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:no	ARA-1	2	2	2	sí
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:no	BEJ-1	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:no	BEJ-2	7	2	7	sí
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:no	BEJ-3	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:no	BEJ-4	2	2	2	sí
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:no	BEJ-5	2	2	2	sí
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:no	BAN-1	3	3	3	sí
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:no	LAG-1	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:no	MIR-1	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:no	MIR-2	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:no	SMT-1	9	0	9	
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:no	SMT-2	4	0	4	
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:desc	ARA-1	2	2	2	sí
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-1	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-2	7	0	7	
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-3	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-4	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-5	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:desc	BAN-1	3	0	3	
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:desc	LAG-1	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:desc	MIR-1	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:desc	MIR-2	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:desc	SMT-1	9	0	9	
+n≥3|45d|prov:cualquiera|sim≥0.3|rec:desc	SMT-2	4	0	4	
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:no	ARA-1	2	2	2	sí
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:no	BEJ-1	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:no	BEJ-2	7	0	7	
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:no	BEJ-3	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:no	BEJ-4	2	2	2	sí
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:no	BEJ-5	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:no	BAN-1	3	2	3	sí
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:no	LAG-1	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:no	MIR-1	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:no	MIR-2	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:no	SMT-1	9	0	9	
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:no	SMT-2	4	0	4	
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:desc	ARA-1	2	2	2	sí
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-1	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-2	7	0	7	
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-3	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-4	2	2	2	sí
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-5	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:desc	BAN-1	3	2	3	sí
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:desc	LAG-1	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:desc	MIR-1	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:desc	MIR-2	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:desc	SMT-1	9	0	9	
+n≥3|45d|prov:cualquiera|sim≥0.4|rec:desc	SMT-2	4	0	4	
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:no	ARA-1	2	1	2	
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:no	BEJ-1	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:no	BEJ-2	7	0	7	
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:no	BEJ-3	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:no	BEJ-4	2	1	2	sí
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:no	BEJ-5	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:no	BAN-1	3	2	3	sí
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:no	LAG-1	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:no	MIR-1	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:no	MIR-2	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:no	SMT-1	9	0	9	
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:no	SMT-2	4	0	4	
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:desc	ARA-1	2	1	2	
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-1	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-2	7	0	7	
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-3	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-4	2	1	2	sí
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-5	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:desc	BAN-1	3	2	3	sí
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:desc	LAG-1	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:desc	MIR-1	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:desc	MIR-2	2	0	2	
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:desc	SMT-1	9	0	9	
+n≥3|45d|prov:cualquiera|sim≥0.5|rec:desc	SMT-2	4	0	4	
+n≥3|90d|prov:mismo|sim≥0.3|rec:no	ARA-1	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.3|rec:no	BEJ-1	2	0	0	
+n≥3|90d|prov:mismo|sim≥0.3|rec:no	BEJ-2	7	0	0	
+n≥3|90d|prov:mismo|sim≥0.3|rec:no	BEJ-3	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.3|rec:no	BEJ-4	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.3|rec:no	BEJ-5	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.3|rec:no	BAN-1	3	3	3	sí
+n≥3|90d|prov:mismo|sim≥0.3|rec:no	LAG-1	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.3|rec:no	MIR-1	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.3|rec:no	MIR-2	2	0	0	
+n≥3|90d|prov:mismo|sim≥0.3|rec:no	SMT-1	9	0	0	
+n≥3|90d|prov:mismo|sim≥0.3|rec:no	SMT-2	4	0	4	
+n≥3|90d|prov:mismo|sim≥0.3|rec:desc	ARA-1	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.3|rec:desc	BEJ-1	2	0	0	
+n≥3|90d|prov:mismo|sim≥0.3|rec:desc	BEJ-2	7	0	0	
+n≥3|90d|prov:mismo|sim≥0.3|rec:desc	BEJ-3	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.3|rec:desc	BEJ-4	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.3|rec:desc	BEJ-5	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.3|rec:desc	BAN-1	3	3	3	sí
+n≥3|90d|prov:mismo|sim≥0.3|rec:desc	LAG-1	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.3|rec:desc	MIR-1	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.3|rec:desc	MIR-2	2	0	0	
+n≥3|90d|prov:mismo|sim≥0.3|rec:desc	SMT-1	9	0	0	
+n≥3|90d|prov:mismo|sim≥0.3|rec:desc	SMT-2	4	0	4	
+n≥3|90d|prov:mismo|sim≥0.4|rec:no	ARA-1	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.4|rec:no	BEJ-1	2	0	0	
+n≥3|90d|prov:mismo|sim≥0.4|rec:no	BEJ-2	7	0	0	
+n≥3|90d|prov:mismo|sim≥0.4|rec:no	BEJ-3	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.4|rec:no	BEJ-4	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.4|rec:no	BEJ-5	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.4|rec:no	BAN-1	3	3	3	sí
+n≥3|90d|prov:mismo|sim≥0.4|rec:no	LAG-1	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.4|rec:no	MIR-1	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.4|rec:no	MIR-2	2	0	0	
+n≥3|90d|prov:mismo|sim≥0.4|rec:no	SMT-1	9	0	0	
+n≥3|90d|prov:mismo|sim≥0.4|rec:no	SMT-2	4	0	4	
+n≥3|90d|prov:mismo|sim≥0.4|rec:desc	ARA-1	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.4|rec:desc	BEJ-1	2	0	0	
+n≥3|90d|prov:mismo|sim≥0.4|rec:desc	BEJ-2	7	0	0	
+n≥3|90d|prov:mismo|sim≥0.4|rec:desc	BEJ-3	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.4|rec:desc	BEJ-4	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.4|rec:desc	BEJ-5	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.4|rec:desc	BAN-1	3	3	3	sí
+n≥3|90d|prov:mismo|sim≥0.4|rec:desc	LAG-1	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.4|rec:desc	MIR-1	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.4|rec:desc	MIR-2	2	0	0	
+n≥3|90d|prov:mismo|sim≥0.4|rec:desc	SMT-1	9	0	0	
+n≥3|90d|prov:mismo|sim≥0.4|rec:desc	SMT-2	4	0	4	
+n≥3|90d|prov:mismo|sim≥0.5|rec:no	ARA-1	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.5|rec:no	BEJ-1	2	0	0	
+n≥3|90d|prov:mismo|sim≥0.5|rec:no	BEJ-2	7	0	0	
+n≥3|90d|prov:mismo|sim≥0.5|rec:no	BEJ-3	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.5|rec:no	BEJ-4	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.5|rec:no	BEJ-5	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.5|rec:no	BAN-1	3	3	3	sí
+n≥3|90d|prov:mismo|sim≥0.5|rec:no	LAG-1	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.5|rec:no	MIR-1	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.5|rec:no	MIR-2	2	0	0	
+n≥3|90d|prov:mismo|sim≥0.5|rec:no	SMT-1	9	0	0	
+n≥3|90d|prov:mismo|sim≥0.5|rec:no	SMT-2	4	0	4	
+n≥3|90d|prov:mismo|sim≥0.5|rec:desc	ARA-1	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.5|rec:desc	BEJ-1	2	0	0	
+n≥3|90d|prov:mismo|sim≥0.5|rec:desc	BEJ-2	7	0	0	
+n≥3|90d|prov:mismo|sim≥0.5|rec:desc	BEJ-3	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.5|rec:desc	BEJ-4	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.5|rec:desc	BEJ-5	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.5|rec:desc	BAN-1	3	3	3	sí
+n≥3|90d|prov:mismo|sim≥0.5|rec:desc	LAG-1	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.5|rec:desc	MIR-1	2	0	2	
+n≥3|90d|prov:mismo|sim≥0.5|rec:desc	MIR-2	2	0	0	
+n≥3|90d|prov:mismo|sim≥0.5|rec:desc	SMT-1	9	0	0	
+n≥3|90d|prov:mismo|sim≥0.5|rec:desc	SMT-2	4	0	4	
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:no	ARA-1	2	2	2	sí
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:no	BEJ-1	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:no	BEJ-2	7	6	7	sí
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:no	BEJ-3	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:no	BEJ-4	2	2	2	sí
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:no	BEJ-5	2	2	2	sí
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:no	BAN-1	3	3	3	sí
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:no	LAG-1	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:no	MIR-1	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:no	MIR-2	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:no	SMT-1	9	0	9	
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:no	SMT-2	4	0	4	
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:desc	ARA-1	2	2	2	sí
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-1	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-2	7	0	7	
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-3	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-4	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-5	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:desc	BAN-1	3	0	3	
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:desc	LAG-1	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:desc	MIR-1	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:desc	MIR-2	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:desc	SMT-1	9	0	9	
+n≥3|90d|prov:cualquiera|sim≥0.3|rec:desc	SMT-2	4	0	4	
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:no	ARA-1	2	2	2	sí
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:no	BEJ-1	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:no	BEJ-2	7	4	7	sí
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:no	BEJ-3	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:no	BEJ-4	2	2	2	sí
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:no	BEJ-5	2	2	2	sí
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:no	BAN-1	3	3	3	sí
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:no	LAG-1	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:no	MIR-1	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:no	MIR-2	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:no	SMT-1	9	0	9	
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:no	SMT-2	4	0	4	
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:desc	ARA-1	2	2	2	sí
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-1	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-2	7	2	7	sí
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-3	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-4	2	2	2	sí
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-5	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:desc	BAN-1	3	3	3	sí
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:desc	LAG-1	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:desc	MIR-1	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:desc	MIR-2	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:desc	SMT-1	9	0	9	
+n≥3|90d|prov:cualquiera|sim≥0.4|rec:desc	SMT-2	4	0	4	
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:no	ARA-1	2	1	2	
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:no	BEJ-1	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:no	BEJ-2	7	4	7	sí
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:no	BEJ-3	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:no	BEJ-4	2	1	2	sí
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:no	BEJ-5	2	2	2	sí
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:no	BAN-1	3	3	3	sí
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:no	LAG-1	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:no	MIR-1	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:no	MIR-2	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:no	SMT-1	9	0	9	
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:no	SMT-2	4	0	4	
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:desc	ARA-1	2	1	2	
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-1	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-2	7	4	7	sí
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-3	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-4	2	1	2	sí
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-5	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:desc	BAN-1	3	3	3	sí
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:desc	LAG-1	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:desc	MIR-1	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:desc	MIR-2	2	0	2	
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:desc	SMT-1	9	0	9	
+n≥3|90d|prov:cualquiera|sim≥0.5|rec:desc	SMT-2	4	0	4	
+n≥3|365d|prov:mismo|sim≥0.3|rec:no	ARA-1	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.3|rec:no	BEJ-1	2	0	0	
+n≥3|365d|prov:mismo|sim≥0.3|rec:no	BEJ-2	7	0	0	
+n≥3|365d|prov:mismo|sim≥0.3|rec:no	BEJ-3	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.3|rec:no	BEJ-4	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.3|rec:no	BEJ-5	2	2	2	sí
+n≥3|365d|prov:mismo|sim≥0.3|rec:no	BAN-1	3	3	3	sí
+n≥3|365d|prov:mismo|sim≥0.3|rec:no	LAG-1	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.3|rec:no	MIR-1	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.3|rec:no	MIR-2	2	0	0	
+n≥3|365d|prov:mismo|sim≥0.3|rec:no	SMT-1	9	0	0	
+n≥3|365d|prov:mismo|sim≥0.3|rec:no	SMT-2	4	0	4	
+n≥3|365d|prov:mismo|sim≥0.3|rec:desc	ARA-1	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.3|rec:desc	BEJ-1	2	0	0	
+n≥3|365d|prov:mismo|sim≥0.3|rec:desc	BEJ-2	7	0	0	
+n≥3|365d|prov:mismo|sim≥0.3|rec:desc	BEJ-3	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.3|rec:desc	BEJ-4	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.3|rec:desc	BEJ-5	2	2	2	sí
+n≥3|365d|prov:mismo|sim≥0.3|rec:desc	BAN-1	3	3	3	sí
+n≥3|365d|prov:mismo|sim≥0.3|rec:desc	LAG-1	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.3|rec:desc	MIR-1	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.3|rec:desc	MIR-2	2	0	0	
+n≥3|365d|prov:mismo|sim≥0.3|rec:desc	SMT-1	9	0	0	
+n≥3|365d|prov:mismo|sim≥0.3|rec:desc	SMT-2	4	0	4	
+n≥3|365d|prov:mismo|sim≥0.4|rec:no	ARA-1	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.4|rec:no	BEJ-1	2	0	0	
+n≥3|365d|prov:mismo|sim≥0.4|rec:no	BEJ-2	7	0	0	
+n≥3|365d|prov:mismo|sim≥0.4|rec:no	BEJ-3	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.4|rec:no	BEJ-4	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.4|rec:no	BEJ-5	2	2	2	sí
+n≥3|365d|prov:mismo|sim≥0.4|rec:no	BAN-1	3	3	3	sí
+n≥3|365d|prov:mismo|sim≥0.4|rec:no	LAG-1	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.4|rec:no	MIR-1	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.4|rec:no	MIR-2	2	0	0	
+n≥3|365d|prov:mismo|sim≥0.4|rec:no	SMT-1	9	0	0	
+n≥3|365d|prov:mismo|sim≥0.4|rec:no	SMT-2	4	0	4	
+n≥3|365d|prov:mismo|sim≥0.4|rec:desc	ARA-1	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.4|rec:desc	BEJ-1	2	0	0	
+n≥3|365d|prov:mismo|sim≥0.4|rec:desc	BEJ-2	7	0	0	
+n≥3|365d|prov:mismo|sim≥0.4|rec:desc	BEJ-3	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.4|rec:desc	BEJ-4	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.4|rec:desc	BEJ-5	2	2	2	sí
+n≥3|365d|prov:mismo|sim≥0.4|rec:desc	BAN-1	3	3	3	sí
+n≥3|365d|prov:mismo|sim≥0.4|rec:desc	LAG-1	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.4|rec:desc	MIR-1	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.4|rec:desc	MIR-2	2	0	0	
+n≥3|365d|prov:mismo|sim≥0.4|rec:desc	SMT-1	9	0	0	
+n≥3|365d|prov:mismo|sim≥0.4|rec:desc	SMT-2	4	0	4	
+n≥3|365d|prov:mismo|sim≥0.5|rec:no	ARA-1	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.5|rec:no	BEJ-1	2	0	0	
+n≥3|365d|prov:mismo|sim≥0.5|rec:no	BEJ-2	7	0	0	
+n≥3|365d|prov:mismo|sim≥0.5|rec:no	BEJ-3	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.5|rec:no	BEJ-4	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.5|rec:no	BEJ-5	2	2	2	sí
+n≥3|365d|prov:mismo|sim≥0.5|rec:no	BAN-1	3	3	3	sí
+n≥3|365d|prov:mismo|sim≥0.5|rec:no	LAG-1	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.5|rec:no	MIR-1	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.5|rec:no	MIR-2	2	0	0	
+n≥3|365d|prov:mismo|sim≥0.5|rec:no	SMT-1	9	0	0	
+n≥3|365d|prov:mismo|sim≥0.5|rec:no	SMT-2	4	0	4	
+n≥3|365d|prov:mismo|sim≥0.5|rec:desc	ARA-1	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.5|rec:desc	BEJ-1	2	0	0	
+n≥3|365d|prov:mismo|sim≥0.5|rec:desc	BEJ-2	7	0	0	
+n≥3|365d|prov:mismo|sim≥0.5|rec:desc	BEJ-3	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.5|rec:desc	BEJ-4	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.5|rec:desc	BEJ-5	2	2	2	sí
+n≥3|365d|prov:mismo|sim≥0.5|rec:desc	BAN-1	3	3	3	sí
+n≥3|365d|prov:mismo|sim≥0.5|rec:desc	LAG-1	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.5|rec:desc	MIR-1	2	0	2	
+n≥3|365d|prov:mismo|sim≥0.5|rec:desc	MIR-2	2	0	0	
+n≥3|365d|prov:mismo|sim≥0.5|rec:desc	SMT-1	9	0	0	
+n≥3|365d|prov:mismo|sim≥0.5|rec:desc	SMT-2	4	0	4	
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:no	ARA-1	2	2	2	sí
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:no	BEJ-1	2	1	2	
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:no	BEJ-2	7	7	7	sí
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:no	BEJ-3	2	2	2	sí
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:no	BEJ-4	2	2	2	sí
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:no	BEJ-5	2	2	2	sí
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:no	BAN-1	3	3	3	sí
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:no	LAG-1	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:no	MIR-1	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:no	MIR-2	2	1	2	sí
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:no	SMT-1	9	5	9	sí
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:no	SMT-2	4	0	4	
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:desc	ARA-1	2	2	2	sí
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-1	2	1	2	
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-2	7	0	7	
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-3	2	2	2	sí
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-4	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-5	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:desc	BAN-1	3	0	3	
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:desc	LAG-1	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:desc	MIR-1	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:desc	MIR-2	2	1	2	sí
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:desc	SMT-1	9	2	9	sí
+n≥3|365d|prov:cualquiera|sim≥0.3|rec:desc	SMT-2	4	0	4	
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:no	ARA-1	2	2	2	sí
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:no	BEJ-1	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:no	BEJ-2	7	7	7	sí
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:no	BEJ-3	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:no	BEJ-4	2	2	2	sí
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:no	BEJ-5	2	2	2	sí
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:no	BAN-1	3	3	3	sí
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:no	LAG-1	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:no	MIR-1	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:no	MIR-2	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:no	SMT-1	9	2	9	sí
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:no	SMT-2	4	0	4	
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:desc	ARA-1	2	2	2	sí
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-1	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-2	7	4	7	sí
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-3	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-4	2	2	2	sí
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-5	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:desc	BAN-1	3	3	3	sí
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:desc	LAG-1	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:desc	MIR-1	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:desc	MIR-2	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:desc	SMT-1	9	2	9	sí
+n≥3|365d|prov:cualquiera|sim≥0.4|rec:desc	SMT-2	4	0	4	
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:no	ARA-1	2	1	2	
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:no	BEJ-1	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:no	BEJ-2	7	7	7	sí
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:no	BEJ-3	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:no	BEJ-4	2	1	2	sí
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:no	BEJ-5	2	2	2	sí
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:no	BAN-1	3	3	3	sí
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:no	LAG-1	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:no	MIR-1	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:no	MIR-2	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:no	SMT-1	9	1	9	sí
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:no	SMT-2	4	0	4	
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:desc	ARA-1	2	1	2	
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-1	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-2	7	7	7	sí
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-3	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-4	2	1	2	sí
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-5	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:desc	BAN-1	3	3	3	sí
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:desc	LAG-1	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:desc	MIR-1	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:desc	MIR-2	2	0	2	
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:desc	SMT-1	9	1	9	sí
+n≥3|365d|prov:cualquiera|sim≥0.5|rec:desc	SMT-2	4	0	4	
+n≥3|año|prov:mismo|sim≥0.3|rec:no	ARA-1	2	0	2	
+n≥3|año|prov:mismo|sim≥0.3|rec:no	BEJ-1	2	0	0	
+n≥3|año|prov:mismo|sim≥0.3|rec:no	BEJ-2	7	0	0	
+n≥3|año|prov:mismo|sim≥0.3|rec:no	BEJ-3	2	0	2	
+n≥3|año|prov:mismo|sim≥0.3|rec:no	BEJ-4	2	0	2	
+n≥3|año|prov:mismo|sim≥0.3|rec:no	BEJ-5	2	2	2	sí
+n≥3|año|prov:mismo|sim≥0.3|rec:no	BAN-1	3	3	3	sí
+n≥3|año|prov:mismo|sim≥0.3|rec:no	LAG-1	2	0	2	
+n≥3|año|prov:mismo|sim≥0.3|rec:no	MIR-1	2	0	2	
+n≥3|año|prov:mismo|sim≥0.3|rec:no	MIR-2	2	0	0	
+n≥3|año|prov:mismo|sim≥0.3|rec:no	SMT-1	9	0	0	
+n≥3|año|prov:mismo|sim≥0.3|rec:no	SMT-2	4	0	4	
+n≥3|año|prov:mismo|sim≥0.3|rec:desc	ARA-1	2	0	2	
+n≥3|año|prov:mismo|sim≥0.3|rec:desc	BEJ-1	2	0	0	
+n≥3|año|prov:mismo|sim≥0.3|rec:desc	BEJ-2	7	0	0	
+n≥3|año|prov:mismo|sim≥0.3|rec:desc	BEJ-3	2	0	2	
+n≥3|año|prov:mismo|sim≥0.3|rec:desc	BEJ-4	2	0	2	
+n≥3|año|prov:mismo|sim≥0.3|rec:desc	BEJ-5	2	2	2	sí
+n≥3|año|prov:mismo|sim≥0.3|rec:desc	BAN-1	3	3	3	sí
+n≥3|año|prov:mismo|sim≥0.3|rec:desc	LAG-1	2	0	2	
+n≥3|año|prov:mismo|sim≥0.3|rec:desc	MIR-1	2	0	2	
+n≥3|año|prov:mismo|sim≥0.3|rec:desc	MIR-2	2	0	0	
+n≥3|año|prov:mismo|sim≥0.3|rec:desc	SMT-1	9	0	0	
+n≥3|año|prov:mismo|sim≥0.3|rec:desc	SMT-2	4	0	4	
+n≥3|año|prov:mismo|sim≥0.4|rec:no	ARA-1	2	0	2	
+n≥3|año|prov:mismo|sim≥0.4|rec:no	BEJ-1	2	0	0	
+n≥3|año|prov:mismo|sim≥0.4|rec:no	BEJ-2	7	0	0	
+n≥3|año|prov:mismo|sim≥0.4|rec:no	BEJ-3	2	0	2	
+n≥3|año|prov:mismo|sim≥0.4|rec:no	BEJ-4	2	0	2	
+n≥3|año|prov:mismo|sim≥0.4|rec:no	BEJ-5	2	0	2	
+n≥3|año|prov:mismo|sim≥0.4|rec:no	BAN-1	3	3	3	sí
+n≥3|año|prov:mismo|sim≥0.4|rec:no	LAG-1	2	0	2	
+n≥3|año|prov:mismo|sim≥0.4|rec:no	MIR-1	2	0	2	
+n≥3|año|prov:mismo|sim≥0.4|rec:no	MIR-2	2	0	0	
+n≥3|año|prov:mismo|sim≥0.4|rec:no	SMT-1	9	0	0	
+n≥3|año|prov:mismo|sim≥0.4|rec:no	SMT-2	4	0	4	
+n≥3|año|prov:mismo|sim≥0.4|rec:desc	ARA-1	2	0	2	
+n≥3|año|prov:mismo|sim≥0.4|rec:desc	BEJ-1	2	0	0	
+n≥3|año|prov:mismo|sim≥0.4|rec:desc	BEJ-2	7	0	0	
+n≥3|año|prov:mismo|sim≥0.4|rec:desc	BEJ-3	2	0	2	
+n≥3|año|prov:mismo|sim≥0.4|rec:desc	BEJ-4	2	0	2	
+n≥3|año|prov:mismo|sim≥0.4|rec:desc	BEJ-5	2	0	2	
+n≥3|año|prov:mismo|sim≥0.4|rec:desc	BAN-1	3	3	3	sí
+n≥3|año|prov:mismo|sim≥0.4|rec:desc	LAG-1	2	0	2	
+n≥3|año|prov:mismo|sim≥0.4|rec:desc	MIR-1	2	0	2	
+n≥3|año|prov:mismo|sim≥0.4|rec:desc	MIR-2	2	0	0	
+n≥3|año|prov:mismo|sim≥0.4|rec:desc	SMT-1	9	0	0	
+n≥3|año|prov:mismo|sim≥0.4|rec:desc	SMT-2	4	0	4	
+n≥3|año|prov:mismo|sim≥0.5|rec:no	ARA-1	2	0	2	
+n≥3|año|prov:mismo|sim≥0.5|rec:no	BEJ-1	2	0	0	
+n≥3|año|prov:mismo|sim≥0.5|rec:no	BEJ-2	7	0	0	
+n≥3|año|prov:mismo|sim≥0.5|rec:no	BEJ-3	2	0	2	
+n≥3|año|prov:mismo|sim≥0.5|rec:no	BEJ-4	2	0	2	
+n≥3|año|prov:mismo|sim≥0.5|rec:no	BEJ-5	2	0	2	
+n≥3|año|prov:mismo|sim≥0.5|rec:no	BAN-1	3	3	3	sí
+n≥3|año|prov:mismo|sim≥0.5|rec:no	LAG-1	2	0	2	
+n≥3|año|prov:mismo|sim≥0.5|rec:no	MIR-1	2	0	2	
+n≥3|año|prov:mismo|sim≥0.5|rec:no	MIR-2	2	0	0	
+n≥3|año|prov:mismo|sim≥0.5|rec:no	SMT-1	9	0	0	
+n≥3|año|prov:mismo|sim≥0.5|rec:no	SMT-2	4	0	4	
+n≥3|año|prov:mismo|sim≥0.5|rec:desc	ARA-1	2	0	2	
+n≥3|año|prov:mismo|sim≥0.5|rec:desc	BEJ-1	2	0	0	
+n≥3|año|prov:mismo|sim≥0.5|rec:desc	BEJ-2	7	0	0	
+n≥3|año|prov:mismo|sim≥0.5|rec:desc	BEJ-3	2	0	2	
+n≥3|año|prov:mismo|sim≥0.5|rec:desc	BEJ-4	2	0	2	
+n≥3|año|prov:mismo|sim≥0.5|rec:desc	BEJ-5	2	0	2	
+n≥3|año|prov:mismo|sim≥0.5|rec:desc	BAN-1	3	3	3	sí
+n≥3|año|prov:mismo|sim≥0.5|rec:desc	LAG-1	2	0	2	
+n≥3|año|prov:mismo|sim≥0.5|rec:desc	MIR-1	2	0	2	
+n≥3|año|prov:mismo|sim≥0.5|rec:desc	MIR-2	2	0	0	
+n≥3|año|prov:mismo|sim≥0.5|rec:desc	SMT-1	9	0	0	
+n≥3|año|prov:mismo|sim≥0.5|rec:desc	SMT-2	4	0	4	
+n≥3|año|prov:cualquiera|sim≥0.3|rec:no	ARA-1	2	2	2	sí
+n≥3|año|prov:cualquiera|sim≥0.3|rec:no	BEJ-1	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.3|rec:no	BEJ-2	7	7	7	sí
+n≥3|año|prov:cualquiera|sim≥0.3|rec:no	BEJ-3	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.3|rec:no	BEJ-4	2	2	2	sí
+n≥3|año|prov:cualquiera|sim≥0.3|rec:no	BEJ-5	2	2	2	sí
+n≥3|año|prov:cualquiera|sim≥0.3|rec:no	BAN-1	3	3	3	sí
+n≥3|año|prov:cualquiera|sim≥0.3|rec:no	LAG-1	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.3|rec:no	MIR-1	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.3|rec:no	MIR-2	2	1	2	sí
+n≥3|año|prov:cualquiera|sim≥0.3|rec:no	SMT-1	9	0	9	
+n≥3|año|prov:cualquiera|sim≥0.3|rec:no	SMT-2	4	0	4	
+n≥3|año|prov:cualquiera|sim≥0.3|rec:desc	ARA-1	2	2	2	sí
+n≥3|año|prov:cualquiera|sim≥0.3|rec:desc	BEJ-1	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.3|rec:desc	BEJ-2	7	0	7	
+n≥3|año|prov:cualquiera|sim≥0.3|rec:desc	BEJ-3	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.3|rec:desc	BEJ-4	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.3|rec:desc	BEJ-5	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.3|rec:desc	BAN-1	3	0	3	
+n≥3|año|prov:cualquiera|sim≥0.3|rec:desc	LAG-1	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.3|rec:desc	MIR-1	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.3|rec:desc	MIR-2	2	1	2	sí
+n≥3|año|prov:cualquiera|sim≥0.3|rec:desc	SMT-1	9	0	9	
+n≥3|año|prov:cualquiera|sim≥0.3|rec:desc	SMT-2	4	0	4	
+n≥3|año|prov:cualquiera|sim≥0.4|rec:no	ARA-1	2	2	2	sí
+n≥3|año|prov:cualquiera|sim≥0.4|rec:no	BEJ-1	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.4|rec:no	BEJ-2	7	7	7	sí
+n≥3|año|prov:cualquiera|sim≥0.4|rec:no	BEJ-3	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.4|rec:no	BEJ-4	2	2	2	sí
+n≥3|año|prov:cualquiera|sim≥0.4|rec:no	BEJ-5	2	2	2	sí
+n≥3|año|prov:cualquiera|sim≥0.4|rec:no	BAN-1	3	3	3	sí
+n≥3|año|prov:cualquiera|sim≥0.4|rec:no	LAG-1	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.4|rec:no	MIR-1	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.4|rec:no	MIR-2	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.4|rec:no	SMT-1	9	0	9	
+n≥3|año|prov:cualquiera|sim≥0.4|rec:no	SMT-2	4	0	4	
+n≥3|año|prov:cualquiera|sim≥0.4|rec:desc	ARA-1	2	2	2	sí
+n≥3|año|prov:cualquiera|sim≥0.4|rec:desc	BEJ-1	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.4|rec:desc	BEJ-2	7	4	7	sí
+n≥3|año|prov:cualquiera|sim≥0.4|rec:desc	BEJ-3	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.4|rec:desc	BEJ-4	2	2	2	sí
+n≥3|año|prov:cualquiera|sim≥0.4|rec:desc	BEJ-5	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.4|rec:desc	BAN-1	3	3	3	sí
+n≥3|año|prov:cualquiera|sim≥0.4|rec:desc	LAG-1	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.4|rec:desc	MIR-1	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.4|rec:desc	MIR-2	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.4|rec:desc	SMT-1	9	0	9	
+n≥3|año|prov:cualquiera|sim≥0.4|rec:desc	SMT-2	4	0	4	
+n≥3|año|prov:cualquiera|sim≥0.5|rec:no	ARA-1	2	1	2	
+n≥3|año|prov:cualquiera|sim≥0.5|rec:no	BEJ-1	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.5|rec:no	BEJ-2	7	7	7	sí
+n≥3|año|prov:cualquiera|sim≥0.5|rec:no	BEJ-3	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.5|rec:no	BEJ-4	2	1	2	sí
+n≥3|año|prov:cualquiera|sim≥0.5|rec:no	BEJ-5	2	2	2	sí
+n≥3|año|prov:cualquiera|sim≥0.5|rec:no	BAN-1	3	3	3	sí
+n≥3|año|prov:cualquiera|sim≥0.5|rec:no	LAG-1	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.5|rec:no	MIR-1	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.5|rec:no	MIR-2	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.5|rec:no	SMT-1	9	0	9	
+n≥3|año|prov:cualquiera|sim≥0.5|rec:no	SMT-2	4	0	4	
+n≥3|año|prov:cualquiera|sim≥0.5|rec:desc	ARA-1	2	1	2	
+n≥3|año|prov:cualquiera|sim≥0.5|rec:desc	BEJ-1	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.5|rec:desc	BEJ-2	7	7	7	sí
+n≥3|año|prov:cualquiera|sim≥0.5|rec:desc	BEJ-3	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.5|rec:desc	BEJ-4	2	1	2	sí
+n≥3|año|prov:cualquiera|sim≥0.5|rec:desc	BEJ-5	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.5|rec:desc	BAN-1	3	3	3	sí
+n≥3|año|prov:cualquiera|sim≥0.5|rec:desc	LAG-1	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.5|rec:desc	MIR-1	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.5|rec:desc	MIR-2	2	0	2	
+n≥3|año|prov:cualquiera|sim≥0.5|rec:desc	SMT-1	9	0	9	
+n≥3|año|prov:cualquiera|sim≥0.5|rec:desc	SMT-2	4	0	4	
+n≥2|45d|prov:mismo|sim≥0.3|rec:no	ARA-1	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.3|rec:no	BEJ-1	2	0	0	
+n≥2|45d|prov:mismo|sim≥0.3|rec:no	BEJ-2	7	0	0	
+n≥2|45d|prov:mismo|sim≥0.3|rec:no	BEJ-3	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.3|rec:no	BEJ-4	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.3|rec:no	BEJ-5	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.3|rec:no	BAN-1	3	2	3	sí
+n≥2|45d|prov:mismo|sim≥0.3|rec:no	LAG-1	2	0	2	
+n≥2|45d|prov:mismo|sim≥0.3|rec:no	MIR-1	2	0	2	
+n≥2|45d|prov:mismo|sim≥0.3|rec:no	MIR-2	2	0	0	
+n≥2|45d|prov:mismo|sim≥0.3|rec:no	SMT-1	9	0	0	
+n≥2|45d|prov:mismo|sim≥0.3|rec:no	SMT-2	4	0	4	
+n≥2|45d|prov:mismo|sim≥0.3|rec:desc	ARA-1	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.3|rec:desc	BEJ-1	2	0	0	
+n≥2|45d|prov:mismo|sim≥0.3|rec:desc	BEJ-2	7	0	0	
+n≥2|45d|prov:mismo|sim≥0.3|rec:desc	BEJ-3	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.3|rec:desc	BEJ-4	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.3|rec:desc	BEJ-5	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.3|rec:desc	BAN-1	3	2	3	sí
+n≥2|45d|prov:mismo|sim≥0.3|rec:desc	LAG-1	2	0	2	
+n≥2|45d|prov:mismo|sim≥0.3|rec:desc	MIR-1	2	0	2	
+n≥2|45d|prov:mismo|sim≥0.3|rec:desc	MIR-2	2	0	0	
+n≥2|45d|prov:mismo|sim≥0.3|rec:desc	SMT-1	9	0	0	
+n≥2|45d|prov:mismo|sim≥0.3|rec:desc	SMT-2	4	0	4	
+n≥2|45d|prov:mismo|sim≥0.4|rec:no	ARA-1	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.4|rec:no	BEJ-1	2	0	0	
+n≥2|45d|prov:mismo|sim≥0.4|rec:no	BEJ-2	7	0	0	
+n≥2|45d|prov:mismo|sim≥0.4|rec:no	BEJ-3	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.4|rec:no	BEJ-4	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.4|rec:no	BEJ-5	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.4|rec:no	BAN-1	3	2	3	sí
+n≥2|45d|prov:mismo|sim≥0.4|rec:no	LAG-1	2	0	2	
+n≥2|45d|prov:mismo|sim≥0.4|rec:no	MIR-1	2	0	2	
+n≥2|45d|prov:mismo|sim≥0.4|rec:no	MIR-2	2	0	0	
+n≥2|45d|prov:mismo|sim≥0.4|rec:no	SMT-1	9	0	0	
+n≥2|45d|prov:mismo|sim≥0.4|rec:no	SMT-2	4	0	4	
+n≥2|45d|prov:mismo|sim≥0.4|rec:desc	ARA-1	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.4|rec:desc	BEJ-1	2	0	0	
+n≥2|45d|prov:mismo|sim≥0.4|rec:desc	BEJ-2	7	0	0	
+n≥2|45d|prov:mismo|sim≥0.4|rec:desc	BEJ-3	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.4|rec:desc	BEJ-4	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.4|rec:desc	BEJ-5	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.4|rec:desc	BAN-1	3	2	3	sí
+n≥2|45d|prov:mismo|sim≥0.4|rec:desc	LAG-1	2	0	2	
+n≥2|45d|prov:mismo|sim≥0.4|rec:desc	MIR-1	2	0	2	
+n≥2|45d|prov:mismo|sim≥0.4|rec:desc	MIR-2	2	0	0	
+n≥2|45d|prov:mismo|sim≥0.4|rec:desc	SMT-1	9	0	0	
+n≥2|45d|prov:mismo|sim≥0.4|rec:desc	SMT-2	4	0	4	
+n≥2|45d|prov:mismo|sim≥0.5|rec:no	ARA-1	2	0	2	
+n≥2|45d|prov:mismo|sim≥0.5|rec:no	BEJ-1	2	0	0	
+n≥2|45d|prov:mismo|sim≥0.5|rec:no	BEJ-2	7	0	0	
+n≥2|45d|prov:mismo|sim≥0.5|rec:no	BEJ-3	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.5|rec:no	BEJ-4	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.5|rec:no	BEJ-5	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.5|rec:no	BAN-1	3	2	3	sí
+n≥2|45d|prov:mismo|sim≥0.5|rec:no	LAG-1	2	0	2	
+n≥2|45d|prov:mismo|sim≥0.5|rec:no	MIR-1	2	0	2	
+n≥2|45d|prov:mismo|sim≥0.5|rec:no	MIR-2	2	0	0	
+n≥2|45d|prov:mismo|sim≥0.5|rec:no	SMT-1	9	0	0	
+n≥2|45d|prov:mismo|sim≥0.5|rec:no	SMT-2	4	0	4	
+n≥2|45d|prov:mismo|sim≥0.5|rec:desc	ARA-1	2	0	2	
+n≥2|45d|prov:mismo|sim≥0.5|rec:desc	BEJ-1	2	0	0	
+n≥2|45d|prov:mismo|sim≥0.5|rec:desc	BEJ-2	7	0	0	
+n≥2|45d|prov:mismo|sim≥0.5|rec:desc	BEJ-3	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.5|rec:desc	BEJ-4	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.5|rec:desc	BEJ-5	2	2	2	sí
+n≥2|45d|prov:mismo|sim≥0.5|rec:desc	BAN-1	3	2	3	sí
+n≥2|45d|prov:mismo|sim≥0.5|rec:desc	LAG-1	2	0	2	
+n≥2|45d|prov:mismo|sim≥0.5|rec:desc	MIR-1	2	0	2	
+n≥2|45d|prov:mismo|sim≥0.5|rec:desc	MIR-2	2	0	0	
+n≥2|45d|prov:mismo|sim≥0.5|rec:desc	SMT-1	9	0	0	
+n≥2|45d|prov:mismo|sim≥0.5|rec:desc	SMT-2	4	0	4	
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:no	ARA-1	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:no	BEJ-1	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:no	BEJ-2	7	2	7	sí
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:no	BEJ-3	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:no	BEJ-4	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:no	BEJ-5	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:no	BAN-1	3	3	3	sí
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:no	LAG-1	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:no	MIR-1	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:no	MIR-2	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:no	SMT-1	9	0	9	
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:no	SMT-2	4	0	4	
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:desc	ARA-1	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-1	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-2	7	0	7	
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-3	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-4	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-5	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:desc	BAN-1	3	0	3	
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:desc	LAG-1	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:desc	MIR-1	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:desc	MIR-2	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:desc	SMT-1	9	0	9	
+n≥2|45d|prov:cualquiera|sim≥0.3|rec:desc	SMT-2	4	0	4	
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:no	ARA-1	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:no	BEJ-1	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:no	BEJ-2	7	0	7	
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:no	BEJ-3	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:no	BEJ-4	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:no	BEJ-5	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:no	BAN-1	3	2	3	sí
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:no	LAG-1	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:no	MIR-1	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:no	MIR-2	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:no	SMT-1	9	0	9	
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:no	SMT-2	4	0	4	
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:desc	ARA-1	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-1	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-2	7	0	7	
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-3	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-4	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-5	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:desc	BAN-1	3	2	3	sí
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:desc	LAG-1	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:desc	MIR-1	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:desc	MIR-2	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:desc	SMT-1	9	0	9	
+n≥2|45d|prov:cualquiera|sim≥0.4|rec:desc	SMT-2	4	0	4	
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:no	ARA-1	2	2	2	
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:no	BEJ-1	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:no	BEJ-2	7	0	7	
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:no	BEJ-3	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:no	BEJ-4	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:no	BEJ-5	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:no	BAN-1	3	2	3	sí
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:no	LAG-1	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:no	MIR-1	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:no	MIR-2	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:no	SMT-1	9	0	9	
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:no	SMT-2	4	0	4	
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:desc	ARA-1	2	2	2	
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-1	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-2	7	0	7	
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-3	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-4	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-5	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:desc	BAN-1	3	2	3	sí
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:desc	LAG-1	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:desc	MIR-1	2	0	2	
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:desc	MIR-2	2	2	2	sí
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:desc	SMT-1	9	0	9	
+n≥2|45d|prov:cualquiera|sim≥0.5|rec:desc	SMT-2	4	0	4	
+n≥2|90d|prov:mismo|sim≥0.3|rec:no	ARA-1	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.3|rec:no	BEJ-1	2	0	0	
+n≥2|90d|prov:mismo|sim≥0.3|rec:no	BEJ-2	7	0	0	
+n≥2|90d|prov:mismo|sim≥0.3|rec:no	BEJ-3	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.3|rec:no	BEJ-4	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.3|rec:no	BEJ-5	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.3|rec:no	BAN-1	3	3	3	sí
+n≥2|90d|prov:mismo|sim≥0.3|rec:no	LAG-1	2	0	2	
+n≥2|90d|prov:mismo|sim≥0.3|rec:no	MIR-1	2	0	2	
+n≥2|90d|prov:mismo|sim≥0.3|rec:no	MIR-2	2	0	0	
+n≥2|90d|prov:mismo|sim≥0.3|rec:no	SMT-1	9	0	0	
+n≥2|90d|prov:mismo|sim≥0.3|rec:no	SMT-2	4	0	4	
+n≥2|90d|prov:mismo|sim≥0.3|rec:desc	ARA-1	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.3|rec:desc	BEJ-1	2	0	0	
+n≥2|90d|prov:mismo|sim≥0.3|rec:desc	BEJ-2	7	0	0	
+n≥2|90d|prov:mismo|sim≥0.3|rec:desc	BEJ-3	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.3|rec:desc	BEJ-4	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.3|rec:desc	BEJ-5	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.3|rec:desc	BAN-1	3	3	3	sí
+n≥2|90d|prov:mismo|sim≥0.3|rec:desc	LAG-1	2	0	2	
+n≥2|90d|prov:mismo|sim≥0.3|rec:desc	MIR-1	2	0	2	
+n≥2|90d|prov:mismo|sim≥0.3|rec:desc	MIR-2	2	0	0	
+n≥2|90d|prov:mismo|sim≥0.3|rec:desc	SMT-1	9	0	0	
+n≥2|90d|prov:mismo|sim≥0.3|rec:desc	SMT-2	4	0	4	
+n≥2|90d|prov:mismo|sim≥0.4|rec:no	ARA-1	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.4|rec:no	BEJ-1	2	0	0	
+n≥2|90d|prov:mismo|sim≥0.4|rec:no	BEJ-2	7	0	0	
+n≥2|90d|prov:mismo|sim≥0.4|rec:no	BEJ-3	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.4|rec:no	BEJ-4	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.4|rec:no	BEJ-5	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.4|rec:no	BAN-1	3	3	3	sí
+n≥2|90d|prov:mismo|sim≥0.4|rec:no	LAG-1	2	0	2	
+n≥2|90d|prov:mismo|sim≥0.4|rec:no	MIR-1	2	0	2	
+n≥2|90d|prov:mismo|sim≥0.4|rec:no	MIR-2	2	0	0	
+n≥2|90d|prov:mismo|sim≥0.4|rec:no	SMT-1	9	0	0	
+n≥2|90d|prov:mismo|sim≥0.4|rec:no	SMT-2	4	0	4	
+n≥2|90d|prov:mismo|sim≥0.4|rec:desc	ARA-1	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.4|rec:desc	BEJ-1	2	0	0	
+n≥2|90d|prov:mismo|sim≥0.4|rec:desc	BEJ-2	7	0	0	
+n≥2|90d|prov:mismo|sim≥0.4|rec:desc	BEJ-3	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.4|rec:desc	BEJ-4	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.4|rec:desc	BEJ-5	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.4|rec:desc	BAN-1	3	3	3	sí
+n≥2|90d|prov:mismo|sim≥0.4|rec:desc	LAG-1	2	0	2	
+n≥2|90d|prov:mismo|sim≥0.4|rec:desc	MIR-1	2	0	2	
+n≥2|90d|prov:mismo|sim≥0.4|rec:desc	MIR-2	2	0	0	
+n≥2|90d|prov:mismo|sim≥0.4|rec:desc	SMT-1	9	0	0	
+n≥2|90d|prov:mismo|sim≥0.4|rec:desc	SMT-2	4	0	4	
+n≥2|90d|prov:mismo|sim≥0.5|rec:no	ARA-1	2	0	2	
+n≥2|90d|prov:mismo|sim≥0.5|rec:no	BEJ-1	2	0	0	
+n≥2|90d|prov:mismo|sim≥0.5|rec:no	BEJ-2	7	0	0	
+n≥2|90d|prov:mismo|sim≥0.5|rec:no	BEJ-3	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.5|rec:no	BEJ-4	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.5|rec:no	BEJ-5	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.5|rec:no	BAN-1	3	3	3	sí
+n≥2|90d|prov:mismo|sim≥0.5|rec:no	LAG-1	2	0	2	
+n≥2|90d|prov:mismo|sim≥0.5|rec:no	MIR-1	2	0	2	
+n≥2|90d|prov:mismo|sim≥0.5|rec:no	MIR-2	2	0	0	
+n≥2|90d|prov:mismo|sim≥0.5|rec:no	SMT-1	9	0	0	
+n≥2|90d|prov:mismo|sim≥0.5|rec:no	SMT-2	4	0	4	
+n≥2|90d|prov:mismo|sim≥0.5|rec:desc	ARA-1	2	0	2	
+n≥2|90d|prov:mismo|sim≥0.5|rec:desc	BEJ-1	2	0	0	
+n≥2|90d|prov:mismo|sim≥0.5|rec:desc	BEJ-2	7	0	0	
+n≥2|90d|prov:mismo|sim≥0.5|rec:desc	BEJ-3	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.5|rec:desc	BEJ-4	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.5|rec:desc	BEJ-5	2	2	2	sí
+n≥2|90d|prov:mismo|sim≥0.5|rec:desc	BAN-1	3	3	3	sí
+n≥2|90d|prov:mismo|sim≥0.5|rec:desc	LAG-1	2	0	2	
+n≥2|90d|prov:mismo|sim≥0.5|rec:desc	MIR-1	2	0	2	
+n≥2|90d|prov:mismo|sim≥0.5|rec:desc	MIR-2	2	0	0	
+n≥2|90d|prov:mismo|sim≥0.5|rec:desc	SMT-1	9	0	0	
+n≥2|90d|prov:mismo|sim≥0.5|rec:desc	SMT-2	4	0	4	
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:no	ARA-1	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:no	BEJ-1	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:no	BEJ-2	7	6	7	sí
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:no	BEJ-3	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:no	BEJ-4	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:no	BEJ-5	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:no	BAN-1	3	3	3	sí
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:no	LAG-1	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:no	MIR-1	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:no	MIR-2	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:no	SMT-1	9	0	9	
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:no	SMT-2	4	0	4	
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:desc	ARA-1	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-1	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-2	7	0	7	
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-3	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-4	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-5	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:desc	BAN-1	3	0	3	
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:desc	LAG-1	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:desc	MIR-1	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:desc	MIR-2	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:desc	SMT-1	9	0	9	
+n≥2|90d|prov:cualquiera|sim≥0.3|rec:desc	SMT-2	4	0	4	
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:no	ARA-1	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:no	BEJ-1	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:no	BEJ-2	7	4	7	sí
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:no	BEJ-3	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:no	BEJ-4	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:no	BEJ-5	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:no	BAN-1	3	3	3	sí
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:no	LAG-1	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:no	MIR-1	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:no	MIR-2	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:no	SMT-1	9	0	9	
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:no	SMT-2	4	0	4	
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:desc	ARA-1	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-1	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-2	7	2	7	sí
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-3	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-4	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-5	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:desc	BAN-1	3	3	3	sí
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:desc	LAG-1	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:desc	MIR-1	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:desc	MIR-2	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:desc	SMT-1	9	0	9	
+n≥2|90d|prov:cualquiera|sim≥0.4|rec:desc	SMT-2	4	0	4	
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:no	ARA-1	2	2	2	
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:no	BEJ-1	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:no	BEJ-2	7	4	7	sí
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:no	BEJ-3	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:no	BEJ-4	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:no	BEJ-5	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:no	BAN-1	3	3	3	sí
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:no	LAG-1	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:no	MIR-1	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:no	MIR-2	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:no	SMT-1	9	0	9	
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:no	SMT-2	4	0	4	
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:desc	ARA-1	2	2	2	
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-1	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-2	7	4	7	sí
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-3	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-4	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-5	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:desc	BAN-1	3	3	3	sí
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:desc	LAG-1	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:desc	MIR-1	2	0	2	
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:desc	MIR-2	2	2	2	sí
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:desc	SMT-1	9	0	9	
+n≥2|90d|prov:cualquiera|sim≥0.5|rec:desc	SMT-2	4	0	4	
+n≥2|365d|prov:mismo|sim≥0.3|rec:no	ARA-1	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.3|rec:no	BEJ-1	2	0	0	
+n≥2|365d|prov:mismo|sim≥0.3|rec:no	BEJ-2	7	0	0	
+n≥2|365d|prov:mismo|sim≥0.3|rec:no	BEJ-3	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.3|rec:no	BEJ-4	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.3|rec:no	BEJ-5	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.3|rec:no	BAN-1	3	3	3	sí
+n≥2|365d|prov:mismo|sim≥0.3|rec:no	LAG-1	2	0	2	
+n≥2|365d|prov:mismo|sim≥0.3|rec:no	MIR-1	2	0	2	
+n≥2|365d|prov:mismo|sim≥0.3|rec:no	MIR-2	2	0	0	
+n≥2|365d|prov:mismo|sim≥0.3|rec:no	SMT-1	9	0	0	
+n≥2|365d|prov:mismo|sim≥0.3|rec:no	SMT-2	4	0	4	
+n≥2|365d|prov:mismo|sim≥0.3|rec:desc	ARA-1	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.3|rec:desc	BEJ-1	2	0	0	
+n≥2|365d|prov:mismo|sim≥0.3|rec:desc	BEJ-2	7	0	0	
+n≥2|365d|prov:mismo|sim≥0.3|rec:desc	BEJ-3	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.3|rec:desc	BEJ-4	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.3|rec:desc	BEJ-5	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.3|rec:desc	BAN-1	3	3	3	sí
+n≥2|365d|prov:mismo|sim≥0.3|rec:desc	LAG-1	2	0	2	
+n≥2|365d|prov:mismo|sim≥0.3|rec:desc	MIR-1	2	0	2	
+n≥2|365d|prov:mismo|sim≥0.3|rec:desc	MIR-2	2	0	0	
+n≥2|365d|prov:mismo|sim≥0.3|rec:desc	SMT-1	9	0	0	
+n≥2|365d|prov:mismo|sim≥0.3|rec:desc	SMT-2	4	0	4	
+n≥2|365d|prov:mismo|sim≥0.4|rec:no	ARA-1	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.4|rec:no	BEJ-1	2	0	0	
+n≥2|365d|prov:mismo|sim≥0.4|rec:no	BEJ-2	7	0	0	
+n≥2|365d|prov:mismo|sim≥0.4|rec:no	BEJ-3	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.4|rec:no	BEJ-4	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.4|rec:no	BEJ-5	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.4|rec:no	BAN-1	3	3	3	sí
+n≥2|365d|prov:mismo|sim≥0.4|rec:no	LAG-1	2	0	2	
+n≥2|365d|prov:mismo|sim≥0.4|rec:no	MIR-1	2	0	2	
+n≥2|365d|prov:mismo|sim≥0.4|rec:no	MIR-2	2	0	0	
+n≥2|365d|prov:mismo|sim≥0.4|rec:no	SMT-1	9	0	0	
+n≥2|365d|prov:mismo|sim≥0.4|rec:no	SMT-2	4	0	4	
+n≥2|365d|prov:mismo|sim≥0.4|rec:desc	ARA-1	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.4|rec:desc	BEJ-1	2	0	0	
+n≥2|365d|prov:mismo|sim≥0.4|rec:desc	BEJ-2	7	0	0	
+n≥2|365d|prov:mismo|sim≥0.4|rec:desc	BEJ-3	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.4|rec:desc	BEJ-4	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.4|rec:desc	BEJ-5	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.4|rec:desc	BAN-1	3	3	3	sí
+n≥2|365d|prov:mismo|sim≥0.4|rec:desc	LAG-1	2	0	2	
+n≥2|365d|prov:mismo|sim≥0.4|rec:desc	MIR-1	2	0	2	
+n≥2|365d|prov:mismo|sim≥0.4|rec:desc	MIR-2	2	0	0	
+n≥2|365d|prov:mismo|sim≥0.4|rec:desc	SMT-1	9	0	0	
+n≥2|365d|prov:mismo|sim≥0.4|rec:desc	SMT-2	4	0	4	
+n≥2|365d|prov:mismo|sim≥0.5|rec:no	ARA-1	2	0	2	
+n≥2|365d|prov:mismo|sim≥0.5|rec:no	BEJ-1	2	0	0	
+n≥2|365d|prov:mismo|sim≥0.5|rec:no	BEJ-2	7	0	0	
+n≥2|365d|prov:mismo|sim≥0.5|rec:no	BEJ-3	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.5|rec:no	BEJ-4	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.5|rec:no	BEJ-5	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.5|rec:no	BAN-1	3	3	3	sí
+n≥2|365d|prov:mismo|sim≥0.5|rec:no	LAG-1	2	0	2	
+n≥2|365d|prov:mismo|sim≥0.5|rec:no	MIR-1	2	0	2	
+n≥2|365d|prov:mismo|sim≥0.5|rec:no	MIR-2	2	0	0	
+n≥2|365d|prov:mismo|sim≥0.5|rec:no	SMT-1	9	0	0	
+n≥2|365d|prov:mismo|sim≥0.5|rec:no	SMT-2	4	0	4	
+n≥2|365d|prov:mismo|sim≥0.5|rec:desc	ARA-1	2	0	2	
+n≥2|365d|prov:mismo|sim≥0.5|rec:desc	BEJ-1	2	0	0	
+n≥2|365d|prov:mismo|sim≥0.5|rec:desc	BEJ-2	7	0	0	
+n≥2|365d|prov:mismo|sim≥0.5|rec:desc	BEJ-3	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.5|rec:desc	BEJ-4	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.5|rec:desc	BEJ-5	2	2	2	sí
+n≥2|365d|prov:mismo|sim≥0.5|rec:desc	BAN-1	3	3	3	sí
+n≥2|365d|prov:mismo|sim≥0.5|rec:desc	LAG-1	2	0	2	
+n≥2|365d|prov:mismo|sim≥0.5|rec:desc	MIR-1	2	0	2	
+n≥2|365d|prov:mismo|sim≥0.5|rec:desc	MIR-2	2	0	0	
+n≥2|365d|prov:mismo|sim≥0.5|rec:desc	SMT-1	9	0	0	
+n≥2|365d|prov:mismo|sim≥0.5|rec:desc	SMT-2	4	0	4	
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:no	ARA-1	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:no	BEJ-1	2	2	2	
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:no	BEJ-2	7	7	7	sí
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:no	BEJ-3	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:no	BEJ-4	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:no	BEJ-5	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:no	BAN-1	3	3	3	sí
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:no	LAG-1	2	0	2	
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:no	MIR-1	2	0	2	
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:no	MIR-2	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:no	SMT-1	9	5	9	sí
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:no	SMT-2	4	0	4	
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:desc	ARA-1	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-1	2	2	2	
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-2	7	0	7	
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-3	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-4	2	0	2	
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:desc	BEJ-5	2	0	2	
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:desc	BAN-1	3	0	3	
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:desc	LAG-1	2	0	2	
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:desc	MIR-1	2	0	2	
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:desc	MIR-2	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:desc	SMT-1	9	2	9	sí
+n≥2|365d|prov:cualquiera|sim≥0.3|rec:desc	SMT-2	4	0	4	
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:no	ARA-1	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:no	BEJ-1	2	1	2	
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:no	BEJ-2	7	7	7	sí
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:no	BEJ-3	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:no	BEJ-4	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:no	BEJ-5	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:no	BAN-1	3	3	3	sí
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:no	LAG-1	2	0	2	
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:no	MIR-1	2	0	2	
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:no	MIR-2	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:no	SMT-1	9	2	9	sí
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:no	SMT-2	4	0	4	
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:desc	ARA-1	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-1	2	1	2	
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-2	7	4	7	sí
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-3	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-4	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:desc	BEJ-5	2	0	2	
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:desc	BAN-1	3	3	3	sí
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:desc	LAG-1	2	0	2	
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:desc	MIR-1	2	0	2	
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:desc	MIR-2	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:desc	SMT-1	9	2	9	sí
+n≥2|365d|prov:cualquiera|sim≥0.4|rec:desc	SMT-2	4	0	4	
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:no	ARA-1	2	2	2	
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:no	BEJ-1	2	0	2	
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:no	BEJ-2	7	7	7	sí
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:no	BEJ-3	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:no	BEJ-4	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:no	BEJ-5	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:no	BAN-1	3	3	3	sí
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:no	LAG-1	2	0	2	
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:no	MIR-1	2	0	2	
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:no	MIR-2	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:no	SMT-1	9	1	9	sí
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:no	SMT-2	4	0	4	
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:desc	ARA-1	2	2	2	
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-1	2	0	2	
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-2	7	7	7	sí
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-3	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-4	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:desc	BEJ-5	2	0	2	
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:desc	BAN-1	3	3	3	sí
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:desc	LAG-1	2	0	2	
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:desc	MIR-1	2	0	2	
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:desc	MIR-2	2	2	2	sí
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:desc	SMT-1	9	1	9	sí
+n≥2|365d|prov:cualquiera|sim≥0.5|rec:desc	SMT-2	4	0	4	
+n≥2|año|prov:mismo|sim≥0.3|rec:no	ARA-1	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.3|rec:no	BEJ-1	2	0	0	
+n≥2|año|prov:mismo|sim≥0.3|rec:no	BEJ-2	7	0	0	
+n≥2|año|prov:mismo|sim≥0.3|rec:no	BEJ-3	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.3|rec:no	BEJ-4	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.3|rec:no	BEJ-5	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.3|rec:no	BAN-1	3	3	3	sí
+n≥2|año|prov:mismo|sim≥0.3|rec:no	LAG-1	2	0	2	
+n≥2|año|prov:mismo|sim≥0.3|rec:no	MIR-1	2	0	2	
+n≥2|año|prov:mismo|sim≥0.3|rec:no	MIR-2	2	0	0	
+n≥2|año|prov:mismo|sim≥0.3|rec:no	SMT-1	9	0	0	
+n≥2|año|prov:mismo|sim≥0.3|rec:no	SMT-2	4	0	4	
+n≥2|año|prov:mismo|sim≥0.3|rec:desc	ARA-1	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.3|rec:desc	BEJ-1	2	0	0	
+n≥2|año|prov:mismo|sim≥0.3|rec:desc	BEJ-2	7	0	0	
+n≥2|año|prov:mismo|sim≥0.3|rec:desc	BEJ-3	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.3|rec:desc	BEJ-4	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.3|rec:desc	BEJ-5	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.3|rec:desc	BAN-1	3	3	3	sí
+n≥2|año|prov:mismo|sim≥0.3|rec:desc	LAG-1	2	0	2	
+n≥2|año|prov:mismo|sim≥0.3|rec:desc	MIR-1	2	0	2	
+n≥2|año|prov:mismo|sim≥0.3|rec:desc	MIR-2	2	0	0	
+n≥2|año|prov:mismo|sim≥0.3|rec:desc	SMT-1	9	0	0	
+n≥2|año|prov:mismo|sim≥0.3|rec:desc	SMT-2	4	0	4	
+n≥2|año|prov:mismo|sim≥0.4|rec:no	ARA-1	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.4|rec:no	BEJ-1	2	0	0	
+n≥2|año|prov:mismo|sim≥0.4|rec:no	BEJ-2	7	0	0	
+n≥2|año|prov:mismo|sim≥0.4|rec:no	BEJ-3	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.4|rec:no	BEJ-4	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.4|rec:no	BEJ-5	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.4|rec:no	BAN-1	3	3	3	sí
+n≥2|año|prov:mismo|sim≥0.4|rec:no	LAG-1	2	0	2	
+n≥2|año|prov:mismo|sim≥0.4|rec:no	MIR-1	2	0	2	
+n≥2|año|prov:mismo|sim≥0.4|rec:no	MIR-2	2	0	0	
+n≥2|año|prov:mismo|sim≥0.4|rec:no	SMT-1	9	0	0	
+n≥2|año|prov:mismo|sim≥0.4|rec:no	SMT-2	4	0	4	
+n≥2|año|prov:mismo|sim≥0.4|rec:desc	ARA-1	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.4|rec:desc	BEJ-1	2	0	0	
+n≥2|año|prov:mismo|sim≥0.4|rec:desc	BEJ-2	7	0	0	
+n≥2|año|prov:mismo|sim≥0.4|rec:desc	BEJ-3	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.4|rec:desc	BEJ-4	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.4|rec:desc	BEJ-5	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.4|rec:desc	BAN-1	3	3	3	sí
+n≥2|año|prov:mismo|sim≥0.4|rec:desc	LAG-1	2	0	2	
+n≥2|año|prov:mismo|sim≥0.4|rec:desc	MIR-1	2	0	2	
+n≥2|año|prov:mismo|sim≥0.4|rec:desc	MIR-2	2	0	0	
+n≥2|año|prov:mismo|sim≥0.4|rec:desc	SMT-1	9	0	0	
+n≥2|año|prov:mismo|sim≥0.4|rec:desc	SMT-2	4	0	4	
+n≥2|año|prov:mismo|sim≥0.5|rec:no	ARA-1	2	0	2	
+n≥2|año|prov:mismo|sim≥0.5|rec:no	BEJ-1	2	0	0	
+n≥2|año|prov:mismo|sim≥0.5|rec:no	BEJ-2	7	0	0	
+n≥2|año|prov:mismo|sim≥0.5|rec:no	BEJ-3	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.5|rec:no	BEJ-4	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.5|rec:no	BEJ-5	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.5|rec:no	BAN-1	3	3	3	sí
+n≥2|año|prov:mismo|sim≥0.5|rec:no	LAG-1	2	0	2	
+n≥2|año|prov:mismo|sim≥0.5|rec:no	MIR-1	2	0	2	
+n≥2|año|prov:mismo|sim≥0.5|rec:no	MIR-2	2	0	0	
+n≥2|año|prov:mismo|sim≥0.5|rec:no	SMT-1	9	0	0	
+n≥2|año|prov:mismo|sim≥0.5|rec:no	SMT-2	4	0	4	
+n≥2|año|prov:mismo|sim≥0.5|rec:desc	ARA-1	2	0	2	
+n≥2|año|prov:mismo|sim≥0.5|rec:desc	BEJ-1	2	0	0	
+n≥2|año|prov:mismo|sim≥0.5|rec:desc	BEJ-2	7	0	0	
+n≥2|año|prov:mismo|sim≥0.5|rec:desc	BEJ-3	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.5|rec:desc	BEJ-4	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.5|rec:desc	BEJ-5	2	2	2	sí
+n≥2|año|prov:mismo|sim≥0.5|rec:desc	BAN-1	3	3	3	sí
+n≥2|año|prov:mismo|sim≥0.5|rec:desc	LAG-1	2	0	2	
+n≥2|año|prov:mismo|sim≥0.5|rec:desc	MIR-1	2	0	2	
+n≥2|año|prov:mismo|sim≥0.5|rec:desc	MIR-2	2	0	0	
+n≥2|año|prov:mismo|sim≥0.5|rec:desc	SMT-1	9	0	0	
+n≥2|año|prov:mismo|sim≥0.5|rec:desc	SMT-2	4	0	4	
+n≥2|año|prov:cualquiera|sim≥0.3|rec:no	ARA-1	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.3|rec:no	BEJ-1	2	2	2	
+n≥2|año|prov:cualquiera|sim≥0.3|rec:no	BEJ-2	7	7	7	sí
+n≥2|año|prov:cualquiera|sim≥0.3|rec:no	BEJ-3	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.3|rec:no	BEJ-4	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.3|rec:no	BEJ-5	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.3|rec:no	BAN-1	3	3	3	sí
+n≥2|año|prov:cualquiera|sim≥0.3|rec:no	LAG-1	2	0	2	
+n≥2|año|prov:cualquiera|sim≥0.3|rec:no	MIR-1	2	0	2	
+n≥2|año|prov:cualquiera|sim≥0.3|rec:no	MIR-2	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.3|rec:no	SMT-1	9	0	9	
+n≥2|año|prov:cualquiera|sim≥0.3|rec:no	SMT-2	4	0	4	
+n≥2|año|prov:cualquiera|sim≥0.3|rec:desc	ARA-1	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.3|rec:desc	BEJ-1	2	2	2	
+n≥2|año|prov:cualquiera|sim≥0.3|rec:desc	BEJ-2	7	0	7	
+n≥2|año|prov:cualquiera|sim≥0.3|rec:desc	BEJ-3	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.3|rec:desc	BEJ-4	2	0	2	
+n≥2|año|prov:cualquiera|sim≥0.3|rec:desc	BEJ-5	2	0	2	
+n≥2|año|prov:cualquiera|sim≥0.3|rec:desc	BAN-1	3	0	3	
+n≥2|año|prov:cualquiera|sim≥0.3|rec:desc	LAG-1	2	0	2	
+n≥2|año|prov:cualquiera|sim≥0.3|rec:desc	MIR-1	2	0	2	
+n≥2|año|prov:cualquiera|sim≥0.3|rec:desc	MIR-2	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.3|rec:desc	SMT-1	9	0	9	
+n≥2|año|prov:cualquiera|sim≥0.3|rec:desc	SMT-2	4	0	4	
+n≥2|año|prov:cualquiera|sim≥0.4|rec:no	ARA-1	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.4|rec:no	BEJ-1	2	1	2	
+n≥2|año|prov:cualquiera|sim≥0.4|rec:no	BEJ-2	7	7	7	sí
+n≥2|año|prov:cualquiera|sim≥0.4|rec:no	BEJ-3	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.4|rec:no	BEJ-4	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.4|rec:no	BEJ-5	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.4|rec:no	BAN-1	3	3	3	sí
+n≥2|año|prov:cualquiera|sim≥0.4|rec:no	LAG-1	2	0	2	
+n≥2|año|prov:cualquiera|sim≥0.4|rec:no	MIR-1	2	0	2	
+n≥2|año|prov:cualquiera|sim≥0.4|rec:no	MIR-2	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.4|rec:no	SMT-1	9	0	9	
+n≥2|año|prov:cualquiera|sim≥0.4|rec:no	SMT-2	4	0	4	
+n≥2|año|prov:cualquiera|sim≥0.4|rec:desc	ARA-1	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.4|rec:desc	BEJ-1	2	1	2	
+n≥2|año|prov:cualquiera|sim≥0.4|rec:desc	BEJ-2	7	4	7	sí
+n≥2|año|prov:cualquiera|sim≥0.4|rec:desc	BEJ-3	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.4|rec:desc	BEJ-4	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.4|rec:desc	BEJ-5	2	0	2	
+n≥2|año|prov:cualquiera|sim≥0.4|rec:desc	BAN-1	3	3	3	sí
+n≥2|año|prov:cualquiera|sim≥0.4|rec:desc	LAG-1	2	0	2	
+n≥2|año|prov:cualquiera|sim≥0.4|rec:desc	MIR-1	2	0	2	
+n≥2|año|prov:cualquiera|sim≥0.4|rec:desc	MIR-2	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.4|rec:desc	SMT-1	9	0	9	
+n≥2|año|prov:cualquiera|sim≥0.4|rec:desc	SMT-2	4	0	4	
+n≥2|año|prov:cualquiera|sim≥0.5|rec:no	ARA-1	2	2	2	
+n≥2|año|prov:cualquiera|sim≥0.5|rec:no	BEJ-1	2	0	2	
+n≥2|año|prov:cualquiera|sim≥0.5|rec:no	BEJ-2	7	7	7	sí
+n≥2|año|prov:cualquiera|sim≥0.5|rec:no	BEJ-3	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.5|rec:no	BEJ-4	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.5|rec:no	BEJ-5	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.5|rec:no	BAN-1	3	3	3	sí
+n≥2|año|prov:cualquiera|sim≥0.5|rec:no	LAG-1	2	0	2	
+n≥2|año|prov:cualquiera|sim≥0.5|rec:no	MIR-1	2	0	2	
+n≥2|año|prov:cualquiera|sim≥0.5|rec:no	MIR-2	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.5|rec:no	SMT-1	9	0	9	
+n≥2|año|prov:cualquiera|sim≥0.5|rec:no	SMT-2	4	0	4	
+n≥2|año|prov:cualquiera|sim≥0.5|rec:desc	ARA-1	2	2	2	
+n≥2|año|prov:cualquiera|sim≥0.5|rec:desc	BEJ-1	2	0	2	
+n≥2|año|prov:cualquiera|sim≥0.5|rec:desc	BEJ-2	7	7	7	sí
+n≥2|año|prov:cualquiera|sim≥0.5|rec:desc	BEJ-3	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.5|rec:desc	BEJ-4	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.5|rec:desc	BEJ-5	2	0	2	
+n≥2|año|prov:cualquiera|sim≥0.5|rec:desc	BAN-1	3	3	3	sí
+n≥2|año|prov:cualquiera|sim≥0.5|rec:desc	LAG-1	2	0	2	
+n≥2|año|prov:cualquiera|sim≥0.5|rec:desc	MIR-1	2	0	2	
+n≥2|año|prov:cualquiera|sim≥0.5|rec:desc	MIR-2	2	2	2	sí
+n≥2|año|prov:cualquiera|sim≥0.5|rec:desc	SMT-1	9	0	9	
+n≥2|año|prov:cualquiera|sim≥0.5|rec:desc	SMT-2	4	0	4	

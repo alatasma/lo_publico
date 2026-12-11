@@ -1,0 +1,79 @@
+{
+  "code": "EX",
+  "name": "Extremadura",
+  "sources": [
+    {
+      "name": "Contratos e incidencias inscritas en el Registro de Contratos (listados trimestrales)",
+      "landing_url": "https://www.juntaex.es/w/registro-contratos-1t-2026",
+      "publisher": "Junta de Extremadura (Consejería de Hacienda; Intervención General)",
+      "covers": [
+        "contratos mayores",
+        "contratos menores",
+        "incidencias (modificaciones, etc.)"
+      ],
+      "years": "trimestral; verificado 1T 2026 (publicado 2026-07-24); histórico no verificado",
+      "format": "XLSX (3 ficheros por trimestre)",
+      "access_url": "https://www.juntaex.es/documents/77055/621084/LISTADO+CONTRATOS+MAYORES+1%C2%BA+T+2026.xlsx/60eb4310-b7a2-7737-a34b-86913315ab45 (UUID distinto por fichero; no reproducible por patrón)",
+      "api": false,
+      "licence": "Ninguna explícita; pie de página '© Junta de Extremadura. Todos los derechos reservados'",
+      "licence_url": null,
+      "licence_class": "unclear",
+      "update_frequency": "trimestral",
+      "fields": [
+        "no verificado (XLSX no descargado)"
+      ],
+      "personal_data_risk": "Desconocido",
+      "verified": true
+    },
+    {
+      "name": "Catálogo de datos abiertos de la Junta de Extremadura (datos.gob.es, publisher A11002926)",
+      "landing_url": "https://datos.gob.es/es/catalogo?publisher_display_name=Junta+de+Extremadura",
+      "publisher": "Junta de Extremadura",
+      "covers": [
+        "ningún dataset de contratación (53 datasets, solo 'Proveedores de asistencia sanitaria sin internamiento' coincide con 'proveedor')"
+      ],
+      "years": "n/a",
+      "format": "CSV",
+      "access_url": "https://datos.gob.es/apidata/catalog/dataset/publisher/A11002926.json",
+      "api": true,
+      "licence": "CC BY 4.0 (iniciativa 'Catálogo de datos de la Junta de Extremadura')",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "licence_class": "CC BY 4.0",
+      "update_frequency": "variable",
+      "fields": [],
+      "personal_data_risk": "n/a",
+      "verified": true
+    },
+    {
+      "name": "Encomiendas de gestión / encargos (xlsx anuales)",
+      "landing_url": "https://www.juntaex.es/transparencia/contratacion-administrativa-y-concesiones",
+      "publisher": "Junta de Extremadura",
+      "covers": [
+        "encomiendas de gestión",
+        "encargos"
+      ],
+      "years": "2019-2025",
+      "format": "XLS/XLSX, PDF",
+      "access_url": "no verificado (enlaces en la página de transparencia)",
+      "api": false,
+      "licence": "sin licencia explícita",
+      "licence_url": null,
+      "licence_class": "unclear",
+      "update_frequency": "anual",
+      "fields": [
+        "no verificado"
+      ],
+      "personal_data_risk": "Bajo",
+      "verified": true
+    }
+  ],
+  "own_platform": "No: licitaciones y adjudicaciones en PLACSP; solo Registro de Contratos propio (Decreto 75/2021) con listados trimestrales.",
+  "aggregated_in_placsp": "si",
+  "recommended_source": "Ninguna publicable: no hay datos abiertos de contratación con licencia explícita. Los listados trimestrales XLSX carecen de licencia (reserva de derechos).",
+  "blockers": [
+    "datosabiertos.juntaex.es / opendata.juntaex.es no resuelven (DNS); el catálogo vive en juntaex.es + datos.gob.es",
+    "Listados trimestrales en XLSX sin licencia y con URLs no deterministas",
+    "Aviso legal de juntaex.es no leído en su sección de reutilización; solicitar licencia por escrito (p. ej. vía https://www.juntaex.es/tuatencion/participacion)",
+    "Esquema de columnas no verificado"
+  ]
+}

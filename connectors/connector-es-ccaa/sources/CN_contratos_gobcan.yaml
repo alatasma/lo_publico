@@ -1,0 +1,39 @@
+source_id: cn_contratos_gobcan
+region: CN
+name: "Canarias — Contratos adjudicados y formalizados del Gobierno de Canarias (desde 01/01/2020)"
+publisher: "Gobierno de Canarias — Consejería de Hacienda y Relaciones con la UE"
+landing_url: "https://datos.canarias.es/catalogos/general/dataset/contratos-adjudicados-y-formalizados-del-gobierno-de-canarias"
+licence: "CC BY 4.0 — Aviso legal y condiciones de uso https://datos.canarias.es/portal/aviso-legal-y-condiciones-de-uso (apartado 3): 'Todos los conjuntos de datos que ofrece el Gobierno de Canarias, si no se indica lo contrario, se publican bajo los términos de la licencia Creative Commons-Reconocimiento (CC-by 4.0)'. El campo CKAN license_id del dataset = gobcan-aviso-legal (enlaza a ese aviso). La ficha de la iniciativa en datos.gob.es indica CC0 1.0 (discrepancia no contradictoria: ambas licencias permiten reutilización comercial; se aplica la más restrictiva, CC BY 4.0)."
+licence_class: CC-BY-4.0
+attribution: "Gobierno de Canarias — Portal de Datos Abiertos. Contratos adjudicados y formalizados del Gobierno de Canarias. CC BY 4.0."
+publication_candidate: AUTORIZADO
+notes: >
+  Un único CSV acumulado desde 2020 (período 'all'; se re-descarga completo, actualización mensual). Sin nombre de adjudicatario (solo NIF).
+  Los valores '_U' (desconocido) y '_Z' (no aplicable) del diccionario se conservan como texto en campos de texto (lote, CPV...) porque el framework no tiene lista de nulos configurable.
+  'importe_ofertado' = 'Importe ofertado en los pliegos del contrato' (diccionario): ambiguo, sin IVA indicado -> desconocido.
+download:
+  kind: urls
+  items:
+    - {url: "https://datos.canarias.es/catalogos/general/dataset/c915a5c5-a0da-4e3d-8a97-039f46add0ac/resource/96154b4a-5212-46c7-8bd9-36599a8165b9/download/contratos_desde_01_01_2020.csv", period: all, filename: contratos_desde_01_01_2020.csv}
+parse:
+  format: csv
+  null_values: ["_U", "_Z"]     # marcadores de "sin dato" del diccionario de la fuente
+  csv: {delimiter: ";", encoding: utf-8-sig}
+amount_semantics: desconocido
+budget_semantics: desconocido
+mapping:
+  file_number: "expediente_numero"
+  title: "objeto_contrato"
+  body_name: "entidad_adjudicadora"
+  contract_type: "contrato_tipo"
+  procedure: "procedimiento_contratacion"
+  status: "licitacion_estado"
+  is_minor: {col: "procedimiento_contratacion", true_contains: ["menor"]}
+  cpv: "clasificacion_cpv"
+  lot_id: "lote"
+  url: "licitacion_enlace"
+  award_date: "adjudicacion_fecha"
+  publication_date: "publicacion_fecha"
+  award_amount_tax_excl: "importe_ofertado"
+  supplier_tax_id: "adjudicataria_nif"
+process_key: [file_number, body_name, lot_id]

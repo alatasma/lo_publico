@@ -1,0 +1,43 @@
+source_id: ri_contratacion_electronica
+region: RI
+name: "La Rioja — Contratación pública (contratacion_electronica): licitaciones, adjudicaciones y formalizaciones (Gobierno de La Rioja)"
+publisher: "Gobierno de La Rioja"
+landing_url: "https://datos.gob.es/catalogo/a17002943-contratacion-publica1"
+licence: "Creative Commons Attribution 4.0 (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ — leída en la ficha oficial del dataset en datos.gob.es (catálogo nacional que recoge los metadatos DCAT publicados por el Gobierno de La Rioja, publicador a17002943): campo Licencia = https://creativecommons.org/licenses/by/4.0/. La página de licencia/soporte del propio portal larioja.org no es accesible (403 Cloudflare) y el portal ias1.larioja.org/opendata es una SPA sin texto de licencia legible por HTTP"
+licence_class: CC-BY-4.0
+attribution: "Gobierno de La Rioja — Dato Abierto (ias1.larioja.org/opendata). Contratación Pública. CC BY 4.0."
+publication_candidate: AUTORIZADO
+notes: "Licencia verificada vía ficha datos.gob.es (ver licence), no en una página propia de larioja.org: revisar si se exige confirmación en origen. CSV latin-1, ';', campos con relleno de espacios y ceros a la izquierda (se normalizan al parsear). Una fila por adjudicación/lote. ~12.700 filas, 127 MB (padding). Unas ~146 filas del fichero están partidas en dos líneas por un salto de línea sin comillas dentro de un campo (ver doc)."
+download:
+  kind: urls
+  items:
+    - {url: "https://ias1.larioja.org/opendata/download?r=Y2Q9MTc5fGNmPTAz", period: "all", filename: "ri_contratacion_electronica.csv"}
+parse:
+  format: csv
+  csv: {delimiter: ";", encoding: "cp1252"}
+  require:            # ~146 registros partidos por saltos de línea sin comillas: se descartan los fragmentos (expediente no válido)
+    file_number: "\\d{2}-\\d-\\d\\.\\d{2}-\\d{4}/\\d{4}"
+amount_semantics: desconocido     # ADJUDICA_IMPORTE: ni el fichero ni la ficha indican si incluye IVA
+budget_semantics: desconocido
+mapping:
+  file_number: "CODIGO_EXPEDIENTE"
+  title: "OBJETO_CONTRATO"
+  body_name: "ORGANO_CONTRATACION"
+  contract_type: "TIPO_CONTRATO"
+  procedure: "FORMA_ADJUDICACION"
+  is_minor: {col: "FORMA_ADJUDICACION", true_contains: ["menor"]}
+  status: "ESTADO_LICITACION"
+  cpv: "CPVS"
+  execution_place: "LUGAR_EJECUCION"
+  url: "ENLACE_LICITACION"
+  lot_id: "ADJUDICA_NUMERO_LOTE"
+  budget_tax_exclusive: "PRESUPUESTO_LICITACION"
+  estimated_value: "VALOR_ESTIMADO"
+  award_amount_tax_excl: "ADJUDICA_IMPORTE"
+  award_date: {col: "ADJUDICA_FECHA_RESOLUCION", formats: ["%Y/%m/%d"]}
+  formalization_date: {col: "ADJUDICA_FECHA_CONTRATO", formats: ["%Y/%m/%d"]}
+  publication_date: {col: "FECHA_PUBLICA_LICITACION", formats: ["%Y/%m/%d"]}
+  n_tenders: "ADJUDICA_NUM_LICITADORES"
+  supplier_name: "ADJUDICA_NOMBRE"
+  supplier_tax_id: "ADJUDICA_IDENTIFICADOR"
+process_key: [file_number, body_name]

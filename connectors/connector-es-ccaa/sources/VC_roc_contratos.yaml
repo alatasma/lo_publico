@@ -1,0 +1,54 @@
+source_id: vc_roc_contratos
+region: VC
+name: "Comunitat Valenciana — Registro Oficial de Contratos de la Generalitat (REGCON/ROC)"
+publisher: "Generalitat Valenciana — Conselleria de Hacienda y Modelo Económico (portal dadesobertes.gva.es)"
+landing_url: "https://dadesobertes.gva.es/es/dataset/eco-gvo-contratos-2025"
+licence: "Creative Commons Attribution (cc-by, sin versión) — http://www.opendefinition.org/licenses/cc-by (campo license_id/license_url de la ficha CKAN de cada dataset eco-gvo-contratos-YYYY en dadesobertes.gva.es; no se ha localizado versión ni aviso legal en el portal: las URL de aviso legal devuelven 404)"
+licence_class: otra
+attribution: "Generalitat Valenciana — Portal de Datos Abiertos (dadesobertes.gva.es). Registro Oficial de Contratos de la Generalitat. Creative Commons Attribution."
+publication_candidate: PENDIENTE
+notes: "Licencia CKAN 'cc-by' genérica de opendefinition.org, sin versión 4.0 verificable en página oficial -> PENDIENTE. Un dataset CKAN por año con UUID propio (no hay patrón de URL): lista explícita en urls. Cada dataset anual se reescribe (recargar 2025 y 2026 en cada ciclo). Una fila por lote/adjudicatario/incidencia (ver docs/ccaa/sources/vc_roc_contratos.md)."
+download:
+  kind: urls
+  pause: 2.0
+  items:
+    - {url: "https://dadesobertes.gva.es/dataset/1239fd6f-871a-424e-b485-562b833b0efc/resource/48c361fd-fdfb-48ac-aec0-5d53ac1ee084/download/contratos-inscritos-en-el-registro-oficial-de-contratos-de-la-generalitat-valenciana_2013.csv", period: "2013"}
+    - {url: "https://dadesobertes.gva.es/dataset/0172f428-dfc5-43d7-b884-2ac48a139f07/resource/3ec3d8dc-11af-471a-b86f-1086bfb6e5a2/download/contratos-inscritos-en-el-registro-oficial-de-contratos-de-la-generalitat-valenciana_2014.csv", period: "2014"}
+    - {url: "https://dadesobertes.gva.es/dataset/2eade643-f8ff-4b77-a44d-3808fc569499/resource/f6fbb208-fef0-47be-abae-e7ead867b5c1/download/contratos-inscritos-en-el-registro-oficial-de-contratos-de-la-generalitat-valenciana_2015.csv", period: "2015"}
+    - {url: "https://dadesobertes.gva.es/dataset/e8beac26-f392-4ec4-bdc2-0ecb3af987b4/resource/1730580e-5fd9-4bd6-9acf-6804974d4025/download/contratos-inscritos-en-el-registro-oficial-de-contratos-de-la-generalitat-valenciana_2016.csv", period: "2016"}
+    - {url: "https://dadesobertes.gva.es/dataset/5f3b69e4-97ec-4e6b-b32f-516db9aa73a3/resource/9b0adff4-2eca-4369-8806-750f2dc19c38/download/contratos-inscritos-en-el-registro-oficial-de-contratos-de-la-generalitat-valenciana_2017.csv", period: "2017"}
+    - {url: "https://dadesobertes.gva.es/dataset/d3b0b615-5475-45a9-b24b-7c1dc050f100/resource/89414f44-374c-403f-82ef-53cd160317a7/download/contratos-inscritos-en-el-registro-oficial-de-contratos-de-la-generalitat-valenciana_2018.csv", period: "2018"}
+    - {url: "https://dadesobertes.gva.es/dataset/0c8b520e-68a0-4c8b-a8c9-15c0ad77236e/resource/08e05c03-5d5e-4c83-8629-e06156061482/download/contratos-inscritos-en-el-registro-oficial-de-contratos-de-la-generalitat-valenciana_2019.csv", period: "2019"}
+    - {url: "https://dadesobertes.gva.es/dataset/0bdf2fa9-7e15-4bca-b6b4-4e78ec14f03f/resource/1f4c0be1-623b-4b5a-967d-46e51ff54446/download/contratos-inscritos-en-el-registro-oficial-de-contratos-de-la-generalitat-valenciana_2020.csv", period: "2020"}
+    - {url: "https://dadesobertes.gva.es/dataset/350b102c-1373-423f-8c11-b903b3fa9f3c/resource/9001ba25-fc73-438f-8fbf-a14000733051/download/contratos-inscritos-en-el-registro-oficial-de-contratos-de-la-generalitat-valenciana_2021.csv", period: "2021"}
+    - {url: "https://dadesobertes.gva.es/dataset/53772a66-06f0-4da9-abce-78b42d904b8a/resource/299b6b0d-c6c9-463a-8689-39709eed6b10/download/contratos-inscritos-en-el-registro-oficial-de-contratos-de-la-generalitat-valenciana_2022.csv", period: "2022"}
+    - {url: "https://dadesobertes.gva.es/dataset/63e323a0-6ce6-4d3e-868c-173519b29e31/resource/a8b3aae7-ecb9-4508-80a6-c764805958a0/download/contratos-inscritos-en-el-registro-oficial-de-contratos-de-la-generalitat-valenciana_2023.csv", period: "2023"}
+    - {url: "https://dadesobertes.gva.es/dataset/43ff7f46-16c2-4630-99c2-76253715b65b/resource/69879ad2-ee19-426d-ad29-d1e5abe71c67/download/contratos-inscritos-en-el-registro-oficial-de-contratos-de-la-generalitat-valenciana_2024.csv", period: "2024"}
+    - {url: "https://dadesobertes.gva.es/dataset/3e266e68-c4b6-4f0e-bfef-5b12f0d1f121/resource/eb94c040-e7c0-4793-b921-144d2342d531/download/contratos-inscritos-en-el-registro-oficial-de-contratos-de-la-generalitat-valenciana_2025.csv", period: "2025"}
+    - {url: "https://dadesobertes.gva.es/dataset/e87d8d1d-1758-49f5-8f5b-ce8be672b352/resource/6b244ece-3ced-459f-a2a6-5cc4bfccd577/download/contratos-inscritos-en-el-registro-oficial-de-contratos-de-la-generalitat-valenciana_2026.csv", period: "2026"}
+parse:
+  format: csv
+  csv: {delimiter: ";", encoding: "utf-8-sig"}
+amount_semantics: ambos          # diccionario CKAN: IMP_ADJUD_SIN_IVA = 'sin el IVA'; IMP_TOTAL_ADJUD = 'importe total adjudicado' (con IVA)
+budget_semantics: sin_iva        # IMPORTE_LICIT_SIN_IVA / VALOR_ESTIMADO_SIN_IVA: 'sin el IVA' en el diccionario
+mapping:
+  record_id: "NUMERO_DE_REGISTRO"
+  file_number: "EXPEDIENTE"
+  title: "OBJETO"
+  body_name: "CONSELLERIA_ENT_ADJUD"
+  contract_type: "TIPO"
+  procedure: "PROCEDIMIENTO"
+  cpv: "CODIGO_CPV"
+  execution_place: "LUGAR_EJECUCION"
+  is_minor: {col: "CLASE_DE_CONTRATO", true_values: ["menor", "menor 5000"]}   # valores: 'No menor' | 'Menor' | 'Menor 5000'
+  budget_tax_exclusive: "IMPORTE_LICIT_SIN_IVA"
+  estimated_value: "VALOR_ESTIMADO_SIN_IVA"
+  award_amount_tax_excl: "IMP_ADJUD_SIN_IVA"
+  award_amount_tax_incl: "IMP_TOTAL_ADJUD"
+  award_date: {col: "FECHA_ADJUDICACION", formats: ["%Y/%m/%d"]}
+  formalization_date: {col: "FECHA_FORMALIZACION", formats: ["%Y/%m/%d"]}
+  publication_date: {col: "FECHA_PUBL_ADJ_FORM_PERFIL", formats: ["%Y/%m/%d"]}
+  n_tenders: "NUM_LICITADORES"
+  supplier_tax_id: "CIF_NIF_ENMASCARADO"
+  supplier_name: "NOMBRE_O_RAZON_SOCIAL"
+process_key: [file_number, body_name]

@@ -1,0 +1,48 @@
+source_id: ex_registro_contratos_mayores
+region: EX
+name: "Junta de Extremadura — Registro de Contratos: contratos mayores (trimestral)"
+publisher: "Junta de Extremadura"
+landing_url: "https://www.juntaex.es/w/registro-contratos-1t-2026"
+licence: "NO ES LICENCIA ABIERTA: aviso legal de la Junta de Extremadura (https://www.juntaex.es/aviso-legal, leído 2026-12-08): 'Su uso, reproducción, distribución, comunicación pública, transformación o cualquier otra actividad similar o análoga, queda totalmente prohibida salvo que medie autorización expresa de la JUNTA DE EXTREMADURA. La licencia de uso de cualquier contenido de este sitio Web, otorgada al Usuario, se limita a la descarga de dicho contenido y el uso privado del mismo. De conformidad con el artículo 8 de la Ley 37/2007 ... la reutilización de la información ... estará sometida, entre otras, a las siguientes condiciones generales: (a) Que el contenido de la información no sea alterado. (b) Que no se desnaturalice el sentido de la información (c) Que se cite la fuente y (d) Que se mencione la fecha de la última actualización.'"
+licence_class: otra
+attribution: "Junta de Extremadura — Registro de Contratos (juntaex.es), listado trimestral de contratos mayores. Fuente: Junta de Extremadura; indicar la fecha de última actualización del fichero."
+publication_candidate: PENDIENTE
+notes: "PENDIENTE: el aviso legal limita la licencia a descarga y uso privado y condiciona la reutilización a no alterar el contenido; no autoriza expresamente redistribución, y transformar al esquema común choca con la condición (a). Pedir autorización expresa a la Junta. Ficheros XLSX trimestrales con URL estable (sin parámetro ?t=), 2023 (2T+3T conjunto, 4T), 2024 (1T-4T), 2025 (1T-4T), 2026 (1T; 2T aún no publicado). Los trimestres anteriores a 2023 están en .xls y 1T/3T 2023 no existen como página; solo se usan los alcanzables. El esquema cambia entre trimestres (17-47 columnas) y los nombres alternativos se resuelven en el mapeo; 'Importe del impuesto' y 'Fecha de publicación' aparecen duplicadas en 2023-2T3T y no se mapean. Consejería/organismo en 2023-2T3T es una fórmula VLOOKUP sin valor cacheado: se usa la denominación del órgano de contratación como alternativa."
+download:
+  kind: urls
+  items:
+    - {url: "https://www.juntaex.es/documents/77055/621084/CONTRATOS+MAYORES+2+y+3T+2023.xlsx", period: "2023-2T3T", filename: "ex_mayores_2023-2T3T.xlsx"}
+    - {url: "https://www.juntaex.es/documents/77055/621084/LISTADO+CONTRATOS+MAYORES+4%C2%BA+T+2023.xlsx", period: "2023-4T", filename: "ex_mayores_2023-4T.xlsx"}
+    - {url: "https://www.juntaex.es/documents/77055/621084/Listado+contratos+Mayores+1T+2024.xlsx/e5f40557-d065-2b7d-cda5-57967b9259cb", period: "2024-1T", filename: "ex_mayores_2024-1T.xlsx"}
+    - {url: "https://www.juntaex.es/documents/77055/621084/LISTADO+CONTRATOS+MAYORES+2T+2024.xlsx", period: "2024-2T", filename: "ex_mayores_2024-2T.xlsx"}
+    - {url: "https://www.juntaex.es/documents/77055/621084/LISTADO+CONTRATOS+MAYORES+3%C2%BA+T+2024.xlsx", period: "2024-3T", filename: "ex_mayores_2024-3T.xlsx"}
+    - {url: "https://www.juntaex.es/documents/77055/621084/LISTADO+CONTRATOS+MAYORES+4%C2%BA+T+2024.xlsx", period: "2024-4T", filename: "ex_mayores_2024-4T.xlsx"}
+    - {url: "https://www.juntaex.es/documents/77055/621084/LISTADO+CONTRATOS+MAYORES+1T+2025.xlsx", period: "2025-1T", filename: "ex_mayores_2025-1T.xlsx"}
+    - {url: "https://www.juntaex.es/documents/77055/621084/LISTADO+DE+CONTRATOS+MAYORES+2%C2%BA+TRIMESTRE+2025.xlsx", period: "2025-2T", filename: "ex_mayores_2025-2T.xlsx"}
+    - {url: "https://www.juntaex.es/documents/77055/621084/CONTRATOS+MAYORES+3%C2%BAT+2025.xlsx", period: "2025-3T", filename: "ex_mayores_2025-3T.xlsx"}
+    - {url: "https://www.juntaex.es/documents/77055/621084/MAYORES+4%C2%BA+T+2025.xlsx", period: "2025-4T", filename: "ex_mayores_2025-4T.xlsx"}
+    - {url: "https://www.juntaex.es/documents/77055/621084/LISTADO+CONTRATOS+MAYORES+1%C2%BA+T+2026.xlsx", period: "2026-1T", filename: "ex_mayores_2026-1T.xlsx"}
+parse:
+  format: xlsx
+  xlsx: {sheet: 0, header_row: 1}
+amount_semantics: ambos
+budget_semantics: ambos
+mapping:
+  record_id: "Número de registro de contrato"
+  file_number: "Código del expediente"
+  title: ["Objeto del contrato", "Objeto"]
+  body_name: {col: ["Consejería/Organismo/Entidad", "Denominación órgano de contratación"], coalesce: true}
+  contract_type: "Tipo de contrato"
+  province: "Provincia de ejecución"
+  cpv: "Código CPV"
+  award_amount_tax_excl: ["Importe de adjudicación sin impuestos", "Imp. Adjudicación sin Impuesto"]
+  award_amount_tax_incl: ["Importe de adjudicación con impuestos", "Importe Adjudicación"]
+  award_date: "Fecha adjudicación"
+  formalization_date: "Fecha Formalización contrato"
+  supplier_tax_id: "NIF"
+  supplier_name: ["Denominación Adjudicatario", "Denominación contratista"]
+  procedure: ["Procedimiento de adjudicación"]
+  estimated_value: ["Valor estimado del contrato", "Valor estimado"]
+  budget_tax_exclusive: "Importe Licitación sin Impuesto"
+  n_tenders: "Nº de ofertas recibidas"
+process_key: [record_id]

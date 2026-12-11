@@ -1,0 +1,92 @@
+{
+  "code": "IB",
+  "name": "Illes Balears",
+  "sources": [
+    {
+      "name": "Contractes Publics Govern Illes Balears",
+      "landing_url": "https://intranet.caib.es/opendatacataleg/dataset/contractes-publics-govern-illes-balears",
+      "publisher": "Govern de les Illes Balears - DG de Coordinacio i Transparencia",
+      "covers": [
+        "adjudicaciones",
+        "formalizados",
+        "desiertos",
+        "renuncias/desistimientos",
+        "menores (>5.000 EUR)",
+        "modificaciones (importe/plazo, indicador)"
+      ],
+      "years": "24/07/2017 - actualidad (ultima actualizacion 2026-11-20)",
+      "format": "CSV (; UTF-8 BOM) ~19,5 MB, version ES y CA",
+      "access_url": "https://intranet.caib.es/opendatacataleg/files/dataset/transparencia/TRA__contractes_publics_es.csv",
+      "api": true,
+      "licence": "Creative Commons Attribution (cc-by)",
+      "licence_url": "http://www.opendefinition.org/licenses/cc-by",
+      "licence_class": "CC BY (version no especificada; Open Definition)",
+      "update_frequency": "Trimestral (manual)",
+      "fields": [
+        "ORGANO CONTRATACION",
+        "FECHA ULTIMO ANUNCIO PLATAFORMA",
+        "EXPEDIENTE",
+        "ENLACE",
+        "TITULO",
+        "TIPO CONTRATO",
+        "PROCEDIMIENTO CONTRATACION",
+        "PRESUPUESTO EXPEDIENTE",
+        "PRESUPUESTO EXPEDIENTE SIN IMPUESTOS",
+        "MODIFICACIONES IMPORTE",
+        "MODIFICACIONES PLAZO",
+        "PRORROGA DE OTRO EXPEDIENTE",
+        "LOTE",
+        "PRESUPUESTO LOTE",
+        "PRESUPUESTO LOTE SIN IMPUESTOS",
+        "RESULTADO ADJUDICACION",
+        "FECHA ACUERDO ADJUDICACION",
+        "FECHA FORMALIZACION",
+        "CIF ADJUDICATARIO",
+        "NOMBRE ADJUDICATARIO",
+        "ADJUDICATARIO ES PYME",
+        "IMPORTE ADJUDICACION",
+        "IMPORTE ADJUDICACION SIN IVA",
+        "OFERTAS RECIBIDAS",
+        "TIPO TRAMITACION",
+        "FINANCIACION UE",
+        "FONDO QUE LO FINANCIA"
+      ],
+      "personal_data_risk": "Medio: NOMBRE y CIF del adjudicatario; en menores pueden aparecer personas fisicas (nombre + NIF).",
+      "verified": true
+    },
+    {
+      "name": "Adjudicataris Contractes Publics Govern Illes Balears",
+      "landing_url": "https://intranet.caib.es/opendatacataleg/dataset/adjudicataris-contractes-publics-govern-illes-balears",
+      "publisher": "Govern de les Illes Balears",
+      "covers": [
+        "agregado por adjudicatario"
+      ],
+      "years": "desde 24/07/2017",
+      "format": "CSV",
+      "access_url": "https://intranet.caib.es/opendatacataleg/files/dataset/transparencia/TRA__adjudicataris_contractes_publics_es.csv",
+      "api": true,
+      "licence": "Creative Commons Attribution (cc-by)",
+      "licence_url": "http://www.opendefinition.org/licenses/cc-by",
+      "licence_class": "CC BY (version no especificada)",
+      "update_frequency": "Trimestral",
+      "fields": [
+        "CIF",
+        "NOMBRE",
+        "ES PYME",
+        "IMPORTE TOTAL",
+        "NUMERO ADJUDICACIONES"
+      ],
+      "personal_data_risk": "Medio (CIF/nombre adjudicatarios)",
+      "verified": true
+    }
+  ],
+  "own_platform": "No: Plataforma de Contractacio del Sector Public (PLACSP) desde 24/07/2017",
+  "aggregated_in_placsp": "si",
+  "recommended_source": "Catalogo de datos abiertos GOIB (CKAN) - Contractes Publics Govern Illes Balears",
+  "blockers": [
+    "Licencia 'cc-by' sin version explicita (enlace opendefinition.org); solicitar confirmacion de version (4.0) o citar la definicion.",
+    "Datos manuales trimestrales: retraso respecto a PLACSP.",
+    "No incluye gasto menor < 5.000 EUR ni contratos < umbral con procedimiento abierto (segun descripcion).",
+    "Dominio publico del catalogo es intranet.caib.es/opendatacataleg (catalegdades.caib.cat redirige alli)."
+  ]
+}

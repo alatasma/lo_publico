@@ -1,0 +1,33 @@
+source_id: md_ayto_madrid_menores_2023
+region: MD
+name: "Ayuntamiento de Madrid (municipal, no Comunidad de Madrid) — Contratos menores 2023"
+publisher: "Ayuntamiento de Madrid (datos.madrid.es)"
+landing_url: "https://datos.madrid.es/dataset/300253-0-contratos-actividad-menores"
+licence: "CC BY 4.0 (license_id 'cc-by', 'Creative Commons Attribution 4.0 International (CC BY 4.0)') — https://creativecommons.org/licenses/by/4.0/legalcode.es — leída en la API CKAN oficial del dataset (https://datos.madrid.es/api/3/action/package_show?id=300253-0-contratos-actividad-menores) y en la ficha https://datos.madrid.es/dataset/300253-0-contratos-actividad-menores"
+licence_class: CC-BY-4.0
+attribution: "Ayuntamiento de Madrid — Portal de datos abiertos (datos.madrid.es). Contratos menores 2023. CC BY 4.0."
+publication_candidate: AUTORIZADO
+notes: "Complemento de md_ayto_madrid_menores (mismo esquema) para el fichero 2023, que lleva 3 filas de título antes de la cabecera. Municipal (Ayuntamiento de Madrid), no Comunidad de Madrid."
+download:
+  kind: urls
+  items:
+    - {url: "https://datos.madrid.es/dataset/300253-0-contratos-actividad-menores/resource/300253-4-contratos-actividad-menores-csv/download/300253-4-contratos-actividad-menores-csv.csv", period: "2023", filename: "md_ayto_madrid_menores_2023_2023.csv"}
+parse:
+  format: csv
+  csv: {delimiter: ";", skip_rows: 3}
+amount_semantics: con_iva
+budget_semantics: con_iva
+mapping:
+  record_id: "N. DE REGISTRO DE CONTRATO"
+  file_number: "N. DE EXPEDIENTE"
+  title: "OBJETO DEL CONTRATO"
+  body_name: "CENTRO - SECCION"
+  contract_type: "TIPO DE CONTRATO"
+  n_tenders: "N. LICITADORES PARTICIPANTES"
+  award_amount_tax_incl: "IMPORTE ADJUDICACION IVA INC."
+  award_date: {col: "FECHA DE ADJUDICACION", formats: ["%d/%m/%y", "%d/%m/%Y"]}
+  publication_date: {col: "FECHA DE INSCRIPCION", formats: ["%d/%m/%y", "%d/%m/%Y"]}
+  supplier_tax_id: "NIF ADJUDICATARIO"
+  supplier_name: "RAZON SOCIAL ADJUDICATARIO"
+  is_minor: {const: true}
+process_key: [record_id]

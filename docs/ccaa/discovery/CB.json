@@ -1,0 +1,76 @@
+{
+  "code": "CB",
+  "name": "Cantabria",
+  "sources": [
+    {
+      "name": "Consulta de contratos del Gobierno de Cantabria / Portal de Transparencia (HTML)",
+      "landing_url": "https://transparencia.cantabria.es/contratacion-publica",
+      "publisher": "Gobierno de Cantabria",
+      "covers": [
+        "contratos menores (listados por seccion)",
+        "plan de contratacion",
+        "registro de contratos (remite al RCSP estatal)"
+      ],
+      "years": "variable (planes 2022-2025; menores listados por ano)",
+      "format": "Paginas HTML + algunos XLSX de seguimiento",
+      "access_url": "https://transparencia.cantabria.es/contratacion-publica",
+      "api": false,
+      "licence": "Creative Commons Atribucion 3.0 Espana (pie del portal)",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/es/",
+      "licence_class": "CC BY 3.0 ES (solo contenidos del portal; sin dataset descargable)",
+      "update_frequency": "continua (HTML)",
+      "fields": [],
+      "personal_data_risk": "Bajo-medio (HTML)",
+      "verified": true
+    },
+    {
+      "name": "contratosdecantabria.es - CSV completo (tercero, congelado)",
+      "landing_url": "https://contratosdecantabria.es",
+      "publisher": "Jaime Gomez-Obregon (tercero, NO oficial)",
+      "covers": [
+        "adjudicaciones Gobierno de Cantabria (scraping del portal de transparencia)"
+      ],
+      "years": "hasta ~2020 (el autor dice que ya no se actualiza)",
+      "format": "CSV.gz ~4,3 MB",
+      "access_url": "https://contratosdecantabria.es/downloads/contratos.csv.gz",
+      "api": false,
+      "licence": "CC BY 3.0 ES (ficha datos.gob.es de la aplicacion); texto: 'has de citar que los has obtenido de contratosdecantabria.es'",
+      "licence_url": "https://datos.gob.es/es/aplicaciones/contratosdecantabriaes",
+      "licence_class": "CC BY 3.0 ES (tercero; derivado)",
+      "update_frequency": "congelado",
+      "fields": [
+        "no verificado"
+      ],
+      "personal_data_risk": "Alto: el sitio cruza contratistas con historial electoral y nombres",
+      "verified": true
+    },
+    {
+      "name": "Contratos administrativos (Universidad de Cantabria)",
+      "landing_url": "https://datos.gob.es/es/catalogo/u01600001-contratos-administrativos",
+      "publisher": "Universidad de Cantabria",
+      "covers": [
+        "contratos de la UC adjudicados y prorrogados"
+      ],
+      "years": "2022-2023",
+      "format": "PDF, XLSX",
+      "access_url": "https://datos.unican.es/gobierno/38/contratos-administrativos.xlsx",
+      "api": false,
+      "licence": "No especificada (solo URL a pagina 'Sobre UC Open Data')",
+      "licence_url": "https://web.unican.es/opendata/Paginas/Sobre-UC-Open-Data.aspx",
+      "licence_class": "unclear",
+      "update_frequency": "Anual",
+      "fields": [],
+      "personal_data_risk": "Bajo",
+      "verified": true
+    }
+  ],
+  "own_platform": "No: PLACSP (el portal de transparencia enlaza a la PLACSP; el Registro de Contratos autonomico remite al RCSP estatal)",
+  "aggregated_in_placsp": "si",
+  "recommended_source": "Ninguna fuente regional oficial en datos abiertos; usar PLACSP (si se aclara licencia)",
+  "blockers": [
+    "No existe portal de datos abiertos del Gobierno de Cantabria con contratacion (datos.cantabria.es no resuelve; datos.gob.es no tiene publicador Gobierno de Cantabria con contratos).",
+    "Transparencia: solo HTML, el propio tercero afirma que 'el portal de transparencia del Gobierno no permite descargar toda la base de datos'.",
+    "Licencia del portal CC BY 3.0 ES aplica a contenidos, no declara reutilizacion de datos de contratos.",
+    "El CSV de contratosdecantabria.es es un derivado no oficial, congelado y con riesgo RGPD."
+  ]
+}

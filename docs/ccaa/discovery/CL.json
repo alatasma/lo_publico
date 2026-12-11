@@ -1,0 +1,266 @@
+{
+  "code": "CL",
+  "name": "Castilla y León",
+  "sources": [
+    {
+      "name": "Contratos ordinarios (formalizados)",
+      "landing_url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/contratos-ordinarios/",
+      "publisher": "Junta de Castilla y León",
+      "covers": [
+        "contratos formalizados"
+      ],
+      "years": "2019-presente",
+      "format": "CSV, JSON, JSONL, XLSX, GeoJSON (Opendatasoft exports)",
+      "access_url": "https://analisis.datosabiertos.jcyl.es/api/explore/v2.1/catalog/datasets/contratos-ordinarios/exports/csv",
+      "api": true,
+      "licence": "CC BY 4.0 ES (campo license del metadato)",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
+      "licence_class": "CC BY 4.0",
+      "update_frequency": "No indicada (modificado 2026-11-03)",
+      "fields": [
+        "codigo_contrato",
+        "fecha_formalizacion",
+        "titulo",
+        "organo",
+        "procedimiento_de_adjudicacion",
+        "tipo_de_contrato",
+        "presupuesto_de_licitacion_iva_incluido",
+        "no_ofertas_presentadas",
+        "presupuesto_de_adjudicacion_iva_incluido",
+        "identidad_del_adjudicatario",
+        "nif_adjudicatario",
+        "plazo_de_ejecucion_meses",
+        "plazo_de_ejecucion_dias",
+        "enlace_de_publicacion"
+      ],
+      "personal_data_risk": "Medio: adjudicatarios pueden ser personas físicas con DNI/NIF visible en nif_adjudicatario (sin enmascarar en la muestra verificada); n=9.972 filas",
+      "verified": true
+    },
+    {
+      "name": "Contratos menores",
+      "landing_url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/contratos-menores/",
+      "publisher": "Junta de Castilla y León",
+      "covers": [
+        "contratos menores"
+      ],
+      "years": "2019-presente",
+      "format": "CSV, JSON, JSONL, XLSX, GeoJSON (Opendatasoft exports)",
+      "access_url": "https://analisis.datosabiertos.jcyl.es/api/explore/v2.1/catalog/datasets/contratos-menores/exports/csv",
+      "api": true,
+      "licence": "CC BY 4.0 ES (campo license del metadato)",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
+      "licence_class": "CC BY 4.0",
+      "update_frequency": "No indicada (modificado 2026-11-03)",
+      "fields": [
+        "codigo_expediente",
+        "titulo",
+        "organo",
+        "procedimiento_de_adjudicacion",
+        "tipo_de_contrato",
+        "presupuesto_de_licitacion_iva_incluido",
+        "no_peticion_de_ofertas",
+        "presupuesto_de_adjudicacion_iva_incluido",
+        "fecha_aprobacion_de_gasto",
+        "identidad_del_adjudicatario",
+        "nif_adjudicatario",
+        "plazo_de_ejecucion_meses",
+        "plazo_de_ejecucion_dias",
+        "enlace_de_publicacion"
+      ],
+      "personal_data_risk": "Medio: adjudicatarios pueden ser personas físicas con DNI/NIF visible en nif_adjudicatario (sin enmascarar en la muestra verificada); n=131.256 filas",
+      "verified": true
+    },
+    {
+      "name": "Contratos basados en acuerdo marco",
+      "landing_url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/contratos-basados-en-acuerdo-marco/",
+      "publisher": "Junta de Castilla y León",
+      "covers": [
+        "adjudicaciones derivadas de acuerdo marco"
+      ],
+      "years": "2019-presente",
+      "format": "CSV, JSON, JSONL, XLSX, GeoJSON (Opendatasoft exports)",
+      "access_url": "https://analisis.datosabiertos.jcyl.es/api/explore/v2.1/catalog/datasets/contratos-basados-en-acuerdo-marco/exports/csv",
+      "api": true,
+      "licence": "CC BY 4.0 ES (campo license del metadato)",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
+      "licence_class": "CC BY 4.0",
+      "update_frequency": "No indicada (modificado 2026-11-03)",
+      "fields": [
+        "codigo_contrato",
+        "titulo",
+        "organo",
+        "procedimiento_de_adjudicacion",
+        "tipo_de_contrato",
+        "presupuesto_de_licitacion_iva_incluido",
+        "no_de_invitaciones_cursadas",
+        "presupuesto_de_adjudicacion_iva_incluido",
+        "fecha_de_adjudicacion",
+        "identidad_del_adjudicatario",
+        "nif_adjudicatario",
+        "plazo_de_ejecucion_meses",
+        "plazo_de_ejecucion_dias",
+        "enlace_de_publicacion"
+      ],
+      "personal_data_risk": "Medio: adjudicatarios pueden ser personas físicas con DNI/NIF visible en nif_adjudicatario (sin enmascarar en la muestra verificada); n=2.308 filas",
+      "verified": true
+    },
+    {
+      "name": "Contratos modificados",
+      "landing_url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/contratos-modificados/",
+      "publisher": "Junta de Castilla y León",
+      "covers": [
+        "modificaciones"
+      ],
+      "years": "2019-presente",
+      "format": "CSV, JSON, JSONL, XLSX, GeoJSON (Opendatasoft exports)",
+      "access_url": "https://analisis.datosabiertos.jcyl.es/api/explore/v2.1/catalog/datasets/contratos-modificados/exports/csv",
+      "api": true,
+      "licence": "CC BY 4.0 ES (campo license del metadato)",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
+      "licence_class": "CC BY 4.0",
+      "update_frequency": "No indicada (modificado 2026-11-03)",
+      "fields": [
+        "codigo_de_contrato",
+        "titulo",
+        "organo",
+        "importe_de_adjudicacion_iva_incluido",
+        "identidad_del_adjudicatario",
+        "nif_adjudicatario",
+        "fecha_formalizacion",
+        "codigo_de_incidencia",
+        "modificacion_de_importe_iva_incluido",
+        "modificacion_de_plazo_meses",
+        "modificacion_de_plazo_dias",
+        "fecha_de_resolucion_modificacion",
+        "enlace_de_publicacion"
+      ],
+      "personal_data_risk": "Medio: adjudicatarios pueden ser personas físicas con DNI/NIF visible en nif_adjudicatario (sin enmascarar en la muestra verificada); n=443 filas",
+      "verified": true
+    },
+    {
+      "name": "Contratos: desistimiento, renuncia, desierto",
+      "landing_url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/contratos-desistimiento-renuncia-desierto/",
+      "publisher": "Junta de Castilla y León",
+      "covers": [
+        "licitaciones sin adjudicación"
+      ],
+      "years": "2019-presente",
+      "format": "CSV, JSON, JSONL, XLSX, GeoJSON (Opendatasoft exports)",
+      "access_url": "https://analisis.datosabiertos.jcyl.es/api/explore/v2.1/catalog/datasets/contratos-desistimiento-renuncia-desierto/exports/csv",
+      "api": true,
+      "licence": "CC BY 4.0 ES (campo license del metadato)",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
+      "licence_class": "CC BY 4.0",
+      "update_frequency": "No indicada (modificado 2026-11-03)",
+      "fields": [
+        "codigo_expediente",
+        "titulo",
+        "organo",
+        "procedimiento_de_adjudicacion",
+        "tipo_de_contrato",
+        "presupuesto_de_licitacion_iva_incluido",
+        "fecha_de_resolucion",
+        "enlace_de_publicacion"
+      ],
+      "personal_data_risk": "Medio: adjudicatarios pueden ser personas físicas con DNI/NIF visible en nif_adjudicatario (sin enmascarar en la muestra verificada); n=4.522 filas",
+      "verified": true
+    },
+    {
+      "name": "Contratos de emergencia",
+      "landing_url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/contratos-de-emergencia/",
+      "publisher": "Junta de Castilla y León",
+      "covers": [
+        "emergencia"
+      ],
+      "years": "2020-2022 (congelado, modificado 2022-10-28)",
+      "format": "CSV, JSON, JSONL, XLSX, GeoJSON (Opendatasoft exports)",
+      "access_url": "https://analisis.datosabiertos.jcyl.es/api/explore/v2.1/catalog/datasets/contratos-de-emergencia/exports/csv",
+      "api": true,
+      "licence": "CC BY 4.0 ES (campo license del metadato)",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
+      "licence_class": "CC BY 4.0",
+      "update_frequency": "No indicada (modificado 2026-11-03)",
+      "fields": [
+        "objeto_del_contrato",
+        "organo_de_contratacion",
+        "procedimiento_de_adjudicacion",
+        "tipo_de_contrato",
+        "presupuesto_de_adjudicacion_iva_incluido",
+        "fecha_de_formalizacion",
+        "identidad_del_adjudicatario",
+        "nif_del_adjudicatario",
+        "plazo_de_ejecucion"
+      ],
+      "personal_data_risk": "Medio: adjudicatarios pueden ser personas físicas con DNI/NIF visible en nif_adjudicatario (sin enmascarar en la muestra verificada); n=2.594 filas",
+      "verified": true
+    },
+    {
+      "name": "Datasets SACYL (ordinarios, menores, modificados, acuerdo marco)",
+      "landing_url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/contratos-basados-en-acuerdo-marco-de-sacyl/",
+      "publisher": "Junta de Castilla y León (SACYL)",
+      "covers": [
+        "contratos formalizados",
+        "menores",
+        "modificaciones",
+        "acuerdo marco"
+      ],
+      "years": "hasta 2021 en menores/ordinarios/modificados SACYL (modificado 2021-06-21); acuerdo marco SACYL actualizado 2026-12-04",
+      "format": "CSV/JSON/XLSX",
+      "access_url": "https://analisis.datosabiertos.jcyl.es/api/explore/v2.1/catalog/datasets/contratos-menores-sacyl/exports/csv",
+      "api": true,
+      "licence": "CC BY 4.0 ES",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
+      "licence_class": "CC BY 4.0",
+      "update_frequency": "mixta; la mayoría congelada desde 2021",
+      "fields": [
+        "codigo_expediente/codigo_contrato",
+        "titulo",
+        "organo",
+        "nif_adjudicatario",
+        "identidad_del_adjudicatario",
+        "presupuesto_de_licitacion_iva_incluido",
+        "presupuesto_de_adjudicacion_iva_incluido",
+        "fecha_*",
+        "enlace_de_publicacion"
+      ],
+      "personal_data_risk": "Medio (NIF personas físicas)",
+      "verified": true
+    },
+    {
+      "name": "Contratos Hacienda Agregado",
+      "landing_url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/contratos-agregado/",
+      "publisher": "Junta de Castilla y León",
+      "covers": [
+        "agregados estadísticos"
+      ],
+      "years": "hasta 2023-09",
+      "format": "CSV/JSON",
+      "access_url": "https://analisis.datosabiertos.jcyl.es/api/explore/v2.1/catalog/datasets/contratos-agregado/exports/csv",
+      "api": true,
+      "licence": "sin licencia en el metadato (license=null)",
+      "licence_url": null,
+      "licence_class": "unclear",
+      "update_frequency": "congelado",
+      "fields": [
+        "fecha",
+        "organo",
+        "tipo_de_contrato",
+        "contratos",
+        "tipo",
+        "importe_total"
+      ],
+      "personal_data_risk": "Bajo (agregado)",
+      "verified": true
+    }
+  ],
+  "own_platform": "No identificado como plataforma propia; el campo enlace_de_publicacion apunta a contrataciondelestado.es (PLACSP). Los datasets son un registro propio de la Junta (Hacienda) que enlaza a PLACSP.",
+  "aggregated_in_placsp": "si",
+  "recommended_source": "Opendatasoft analisis.datosabiertos.jcyl.es: contratos-ordinarios + contratos-menores + contratos-basados-en-acuerdo-marco + contratos-modificados (CC BY 4.0 ES)",
+  "blockers": [
+    "Sin CPV, sin lugar de ejecución, sin NIF del órgano de contratación, sin fecha de licitación/anuncio: solo fase de adjudicación/formalización",
+    "URL de licencia no verificada en el metadato (solo texto 'CC BY 4.0 ES'); confirmar en aviso legal del portal",
+    "NIF de personas físicas sin enmascarar: aplicar minimización/pseudonimización antes de publicar",
+    "No hay dataset de licitaciones abiertas (solo 'Licitación de obras públicas', 1 fila estadística)",
+    "Nota del publicador: algunos enlaces de publicación aún no incorporados"
+  ]
+}

@@ -1,0 +1,74 @@
+@import "@fontsource/source-serif-4/400.css";
+@import "@fontsource/source-serif-4/600.css";
+@import "@fontsource/source-serif-4/700.css";
+@import "@fontsource/source-serif-4/400-italic.css";
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/500.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #16130f;
+  --ink-soft: #4a443b;
+  --paper: #faf8f3;
+  --paper-deep: #f0ece2;
+  --rule: #d6cfbf;
+  --accent: #0b5d4b;
+  --accent-soft: #dcebe6;
+  --muted: #7a5c26;
+  --warn: #8a3b12;
+  --warn-soft: #f6e6d8;
+  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+
+@layer base {
+  html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+  body { font-family: var(--font-sans); font-size: 1rem; line-height: 1.6; overflow-x: hidden; }
+  h1, h2, h3 { font-family: var(--font-serif); font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; }
+  h1 { font-size: clamp(1.9rem, 4.5vw, 3rem); }
+  h2 { font-size: clamp(1.4rem, 2.6vw, 1.85rem); }
+  h3 { font-size: 1.2rem; font-weight: 600; }
+  a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-thickness: 2px; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  ::selection { background: var(--accent-soft); }
+  input, select { font: inherit; }
+  summary { cursor: pointer; }
+}
+
+@layer components {
+  .page { @apply mx-auto w-full max-w-page px-4 sm:px-6; }
+  .eyebrow { @apply font-sans text-xs font-semibold uppercase tracking-[0.12em] text-ink-soft; }
+  .lede { @apply font-serif text-lg leading-relaxed text-ink-soft sm:text-xl; }
+  .rule-top { @apply border-t border-ink; }
+  .num { font-variant-numeric: tabular-nums; }
+  .field { @apply w-full rounded-sm border border-ink-soft bg-white px-3 py-2 text-sm text-ink; }
+  .label { @apply mb-1 block text-xs font-semibold text-ink-soft; }
+  .btn { @apply inline-flex items-center justify-center rounded-sm border border-accent bg-accent px-4 py-2 text-sm font-semibold text-white hover:bg-ink hover:border-ink; }
+  .btn-ghost { @apply inline-flex items-center justify-center rounded-sm border border-ink-soft bg-transparent px-4 py-2 text-sm font-semibold text-ink hover:bg-paper-deep; }
+  .tbl { @apply w-full border-collapse text-left text-sm; }
+  .tbl th { @apply border-b-2 border-ink bg-paper px-2 py-2 text-xs font-semibold uppercase tracking-wide text-ink-soft align-bottom; }
+  .tbl td { @apply border-b border-rule px-2 py-2 align-top; }
+  .tbl tbody tr:hover { background: var(--paper-deep); }
+  .callout { @apply border-l-4 border-muted bg-warn-soft px-4 py-3 text-sm text-ink; }
+  .callout-info { @apply border-l-4 border-accent bg-accent-soft px-4 py-3 text-sm text-ink; }
+}
+
+.skip-link { position: absolute; left: -9999px; top: 0; background: var(--ink); color: #fff; padding: .5rem 1rem; z-index: 100; }
+.skip-link:focus { left: 0; }
+
+/* MapLibre: ajustes de contraste */
+.maplibregl-popup-content { font-family: var(--font-sans); font-size: 0.85rem; border-radius: 2px; }
+.maplibregl-ctrl-attrib { font-size: 11px; }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* Contenedores de tablas con desplazamiento horizontal: sin esto, los textos .sr-only (position:absolute) de las tablas
+   escapan del contenedor y provocan scroll horizontal de toda la página en móvil (docs/stabilization/05-interface-review.md). */
+.overflow-x-auto { position: relative; }

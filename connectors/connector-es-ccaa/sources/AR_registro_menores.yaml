@@ -1,0 +1,41 @@
+source_id: ar_registro_menores
+region: AR
+name: "Aragón — Registro de Contratos desde 2023: contratos menores (Gobierno de Aragón)"
+publisher: "Dirección General de Contratación, Patrimonio y Organización (Gobierno de Aragón)"
+landing_url: "https://opendata.aragon.es/datos/catalogo/dataset/registro-de-contratos-de-la-comunidad-autonoma-de-aragon-desde-2023"
+licence: "Creative Commons Attribution 4.0 (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ — leída en la ficha oficial del dataset en opendata.aragon.es (campo Licencia: 'Creative Commons Attribution 4.0'; pie del portal: 'Todo el contenido bajo licencia CC BY 4.0') y en package_show (license_id CC-BY-4.0)"
+licence_class: CC-BY-4.0
+attribution: "Gobierno de Aragón — Aragón Open Data. Registro de Contratos de la Comunidad Autónoma de Aragón desde 2023. CC BY 4.0."
+publication_candidate: AUTORIZADO
+notes: "Un único CSV acumulado (resource_id 3133, sin particionar por año). Columnas IVA explícitas en cabecera (SIN_IVA / CON_IVA). NIF de personas físicas viene enmascarado (***4119**). Todas las filas son contratos menores."
+download:
+  kind: urls
+  items:
+    - {url: "https://opendata.aragon.es/GA_OD_Core/download?resource_id=3133&formato=csv", period: "all", filename: "ar_registro_menores.csv"}
+parse:
+  format: csv
+  csv: {delimiter: ",", encoding: "utf-8"}
+amount_semantics: ambos
+budget_semantics: sin_iva
+mapping:
+  file_number: "numero_de_expediente"
+  title: "objeto_del_contrato"
+  body_name: ["organo_contratacion", "organo_de_contratacion"]
+  body_tax_id: ["nif_organo_contratacion", "nif_organo_de_contratacion"]
+  contract_type: "tipo_de_contrato"
+  procedure: ["procedim_adjudicacion", "procedim_de_adjudicacion"]
+  status: "estado_del_expediente"
+  cpv: "cpv"
+  estimated_value: "VALOR_ESTIMADO_(SIN_IVA)"
+  budget_tax_exclusive: "PRESUP_BASE_LICIT_(SIN_IVA)"
+  award_amount_tax_excl: "IMPORTE_ADJUDIC_(SIN_IVA)"
+  award_amount_tax_incl: "IMPORTE_ADJUDIC_(CON_IVA)"
+  award_date: {col: "fecha_de_adjudicacion", formats: ["%d/%m/%Y"]}
+  formalization_date: {col: "fecha_de_formalizacion", formats: ["%d/%m/%Y"]}
+  publication_date: {col: "fecha_de_licitacion", formats: ["%d/%m/%Y"]}
+  n_tenders: ["num_ofertas_recibidas", "numero_de_ofertas_recibidas"]
+  supplier_name: "razon_social_adjudicatario"
+  supplier_tax_id: "nif_adjudicatario"
+  is_minor: {const: true}
+
+process_key: [file_number, body_name]

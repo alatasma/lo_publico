@@ -1,0 +1,44 @@
+source_id: pv_contratos_api
+region: PV
+name: "País Vasco — API de Contrataciones (recurso contracts), contratos NO menores adjudicados 2023-2025"
+publisher: "Gobierno Vasco — Open Data Euskadi / KontratazioA (Contratación pública en Euskadi)"
+landing_url: "https://opendata.euskadi.eus/api-procurements?api=procurements"
+licence: "Sin licencia explícita en la API ni en su descriptor OpenAPI (info sin campo license). Aviso legal de Open Data Euskadi (https://www.euskadi.eus/gobierno-vasco/-/informacion-legal-opendata/): 'estará sujeta a la licencia Creative Commons que aparece en su página principal. Según el tipo de datos ... la licencia claramente establecida para cada conjunto de datos. Esta licencia podrá ser de dos tipos: Licencia de reconocimiento de autoría (establecida en una licencia Creative Commons Reconocimiento 4.0) o licencia libre y gratuita de reutilización de la información pública.' Condiciones: no alterar el contenido, no desnaturalizar el sentido, citar la fuente."
+licence_class: no_clara
+attribution: "Gobierno Vasco — Open Data Euskadi, API de Contrataciones (KontratazioA). Origen de los datos: Gobierno Vasco. Datos descargados el día de la última actualización indicada en downloads.jsonl."
+publication_candidate: PENDIENTE
+notes: >-
+  PENDIENTE: la licencia es explícita solo de forma genérica (CC BY 4.0 'o' licencia libre de reutilización, según conjunto) y la API no declara cuál aplica;
+  el registro en datos.gob.es (CC BY 4.0) no se ha podido verificar en página oficial. Solo recurso contracts (NUNCA companies, que expone NIF completos).
+  Alcance limitado: la API devuelve máx. 50 filas por página y hay ~95.000 contratos/año (84.000 menores) -> >1.800 peticiones/año.
+  Se descargan solo los contratos NO menores (minor-contract=false) con award-date 2023-01-01..2025-12-31 (~27.700 filas, 554 páginas). Los menores quedan fuera.
+  El recurso no incluye nº de expediente ni nombre del órgano (solo enlaces); id = código de expediente + sufijo de lote/adjudicatario.
+download:
+  kind: paged_json
+  url: "https://api.euskadi.eus/procurements/contracts?award-date.gt=2023-01-01&award-date.lt=2026-01-01&minor-contract=false&orderBy=awardDate&orderType=ASC&itemsOfPage=50&currentPage={page}"
+  page_size: 50
+  max_pages: 554
+  empty_below_bytes: 200
+  pause: 1.0
+parse:
+  format: json
+  json: {records_path: "items"}
+amount_semantics: ambos          # awardAmount = con IVA; awardAmountWithoutVAT = sin IVA (nombres del descriptor OpenAPI)
+budget_semantics: desconocido    # la API contracts no publica presupuesto
+mapping:
+  record_id: "id"
+  file_number: "id"
+  title: "object"
+  contract_type: "contractType.name"
+  procedure: "contractProcedureType.name"
+  status: "contractProcedureStatus.name"
+  cpv: "CPV"
+  url: "mainEntityOfPage"
+  is_minor: {col: "minorContract", true_values: ["true"]}
+  award_date: {col: "awardDate", formats: ["%Y-%m-%d"]}
+  formalization_date: {col: "companySignatureDate", formats: ["%Y-%m-%d"]}
+  award_amount_tax_excl: "awardAmountWithoutVAT"
+  award_amount_tax_incl: "awardAmount"
+  supplier_tax_id: "CIF"
+  supplier_name: "socialReason"
+process_key: [file_number]

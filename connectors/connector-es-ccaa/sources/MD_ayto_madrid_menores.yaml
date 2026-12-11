@@ -1,0 +1,37 @@
+source_id: md_ayto_madrid_menores
+region: MD
+name: "Ayuntamiento de Madrid (municipal, no Comunidad de Madrid) — Contratos menores"
+publisher: "Ayuntamiento de Madrid (datos.madrid.es)"
+landing_url: "https://datos.madrid.es/dataset/300253-0-contratos-actividad-menores"
+licence: "CC BY 4.0 (license_id 'cc-by', 'Creative Commons Attribution 4.0 International (CC BY 4.0)') — https://creativecommons.org/licenses/by/4.0/legalcode.es — leída en la API CKAN oficial del dataset (https://datos.madrid.es/api/3/action/package_show?id=300253-0-contratos-actividad-menores) y en la ficha https://datos.madrid.es/dataset/300253-0-contratos-actividad-menores"
+licence_class: CC-BY-4.0
+attribution: "Ayuntamiento de Madrid — Portal de datos abiertos (datos.madrid.es). Contratos menores. CC BY 4.0."
+publication_candidate: AUTORIZADO
+notes: "MUNICIPAL: Ayuntamiento de Madrid (y organismos/empresas municipales), NO el Gobierno de la Comunidad de Madrid. Contratos menores 2021 (desde marzo)-2026 (2023 en md_ayto_madrid_menores_2023 por 3 filas de título antes de la cabecera). El tramo 'hasta febrero 2021' y 2015-2020 usan esquema antiguo y no se incorporan. Importes IVA incluido. Empresarios individuales con NIF de persona física: el stage los seudonimiza. En menores 2023 algún expediente viene corrupto por Excel (p. ej. '1,91E+11')."
+download:
+  kind: urls
+  items:
+    - {url: "https://datos.madrid.es/dataset/300253-0-contratos-actividad-menores/resource/300253-8-contratos-actividad-menores-csv/download/300253-8-contratos-actividad-menores-csv.csv", period: "2021", filename: "md_ayto_madrid_menores_2021.csv"}
+    - {url: "https://datos.madrid.es/dataset/300253-0-contratos-actividad-menores/resource/300253-23-contratos-actividad-menores-csv/download/300253-23-contratos-actividad-menores-csv.csv", period: "2022", filename: "md_ayto_madrid_menores_2022.csv"}
+    - {url: "https://datos.madrid.es/dataset/300253-0-contratos-actividad-menores/resource/300253-2-contratos-actividad-menores-csv/download/300253-2-contratos-actividad-menores-csv.csv", period: "2024", filename: "md_ayto_madrid_menores_2024.csv"}
+    - {url: "https://datos.madrid.es/dataset/300253-0-contratos-actividad-menores/resource/300253-27-contratos-actividad-menores-csv/download/300253-27-contratos-actividad-menores-csv.csv", period: "2025", filename: "md_ayto_madrid_menores_2025.csv"}
+    - {url: "https://datos.madrid.es/dataset/300253-0-contratos-actividad-menores/resource/300253-26-contratos-actividad-menores-csv/download/contratos_menores_2026.csv", period: "2026", filename: "md_ayto_madrid_menores_2026.csv"}
+parse:
+  format: csv
+  csv: {delimiter: ";"}
+amount_semantics: con_iva
+budget_semantics: con_iva
+mapping:
+  record_id: "N. DE REGISTRO DE CONTRATO"
+  file_number: "N. DE EXPEDIENTE"
+  title: "OBJETO DEL CONTRATO"
+  body_name: "CENTRO - SECCION"
+  contract_type: "TIPO DE CONTRATO"
+  n_tenders: "N. LICITADORES PARTICIPANTES"
+  award_amount_tax_incl: "IMPORTE ADJUDICACION IVA INC."
+  award_date: {col: "FECHA DE ADJUDICACION", formats: ["%d/%m/%y", "%d/%m/%Y"]}
+  publication_date: {col: "FECHA DE INSCRIPCION", formats: ["%d/%m/%y", "%d/%m/%Y"]}
+  supplier_tax_id: "NIF ADJUDICATARIO"
+  supplier_name: "RAZON SOCIAL ADJUDICATARIO"
+  is_minor: {const: true}
+process_key: [record_id]

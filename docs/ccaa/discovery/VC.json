@@ -1,0 +1,73 @@
+{
+  "code": "VC",
+  "name": "Comunitat Valenciana",
+  "sources": [
+    {
+      "name": "Contratos inscritos en el Registro Oficial de Contratos de la Generalitat Valenciana (eco-gvo-contratos-YYYY)",
+      "landing_url": "https://dadesobertes.gva.es/es/dataset/eco-gvo-contratos-2025",
+      "publisher": "Conselleria de Hacienda y Modelo Económico (Generalitat Valenciana)",
+      "covers": [
+        "contratos adjudicados",
+        "contratos menores",
+        "modificaciones de plazo/importe (incidencias)",
+        "conclusion"
+      ],
+      "years": "2013-2026",
+      "format": "CSV (datastore API)",
+      "access_url": "https://dadesobertes.gva.es/api/3/action/datastore_search?resource_id=eb94c040-e7c0-4793-b921-144d2342d531",
+      "api": true,
+      "licence": "Creative Commons Attribution (cc-by, version no especificada)",
+      "licence_url": "http://www.opendefinition.org/licenses/cc-by",
+      "licence_class": "CC BY (version sin especificar)",
+      "update_frequency": "diaria",
+      "fields": [
+        "EXPEDIENTE",
+        "OBJETO",
+        "CONSELLERIA_ENT_ADJUD",
+        "TIPO",
+        "PROCEDIMIENTO",
+        "IMP_ADJUD_SIN_IVA",
+        "IMP_TOTAL_ADJUD",
+        "CIF_NIF_ENMASCARADO",
+        "NOMBRE_O_RAZON_SOCIAL",
+        "FECHA_ADJUDICACION",
+        "FECHA_FORMALIZACION",
+        "CODIGO_CPV",
+        "LUGAR_EJECUCION",
+        "NUM_LICITADORES",
+        "URL_LICITACION"
+      ],
+      "personal_data_risk": "medio",
+      "verified": true
+    },
+    {
+      "name": "Contratos ROC relacionados con la DANA",
+      "landing_url": "https://dadesobertes.gva.es/es/dataset/eco-contratos-dana",
+      "publisher": "Generalitat Valenciana",
+      "covers": [
+        "contratos DANA desde 2024-10-29"
+      ],
+      "years": "2024-10 a 2026-12",
+      "format": "CSV/JSON/XML",
+      "access_url": "https://dadesobertes.gva.es/dataset/f4bfcb2f-57d7-43e5-9a98-8b6958945aee/resource/d8c52486-49ff-47f9-ba44-f03af929b3aa/download/contratos-inscritos-en-el-registro-oficial-de-contratos-de-la-generalitat-valenciana-dana.json",
+      "api": false,
+      "licence": "cc-by",
+      "licence_url": "http://www.opendefinition.org/licenses/cc-by",
+      "licence_class": "CC BY (version sin especificar)",
+      "update_frequency": "diaria",
+      "fields": [
+        "mismo esquema ROC"
+      ],
+      "personal_data_risk": "medio",
+      "verified": true
+    }
+  ],
+  "own_platform": "Plataforma de Contratación de la Generalitat (historica) / perfiles alojados en PLACSP; Ge-compras central de compras",
+  "aggregated_in_placsp": "no",
+  "recommended_source": "dadesobertes.gva.es eco-gvo-contratos-YYYY",
+  "blockers": [
+    "Version CC BY y aviso legal del portal no verificados",
+    "Solo adjudicaciones/registro, no licitaciones",
+    "Solo Generalitat, sin entes locales"
+  ]
+}

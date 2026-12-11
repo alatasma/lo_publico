@@ -1,0 +1,144 @@
+{
+  "code": "MC",
+  "name": "Región de Murcia",
+  "sources": [
+    {
+      "name": "Contratos CARM {año} (excluidos contratos menores) - Registro Público de Contratos",
+      "landing_url": "https://datos.gob.es/catalogo/a14002961-contratos-carm-2023-excluidos-contratos-menores",
+      "publisher": "Comunidad Autónoma de la Región de Murcia (portal datosabiertos.regiondemurcia.es / datosabiertos.carm.es)",
+      "covers": [
+        "contratos inscritos en el Registro Público de Contratos (mayores)"
+      ],
+      "years": "2014-2024 (contratosOD2024 existe; 2025/2026 devuelven 404)",
+      "format": "CSV, JSON, XML, XLSX, TXT",
+      "access_url": "https://datosabiertos.carm.es/odata/transparencia/contratosOD{AAAA}.csv (también .json/.xml/.xlsx)",
+      "api": false,
+      "licence": "Aviso legal del portal: reutilización comercial y no comercial autorizada, con cita de fuente, sin desnaturalizar, mención de fecha de actualización",
+      "licence_url": "https://datosabiertos.regiondemurcia.es/avisolegal",
+      "licence_class": "other",
+      "update_frequency": "anual (2023 modificado 2025-02-20)",
+      "fields": [
+        "ejercicio",
+        "codinscripcion",
+        "tipocontrato",
+        "procedimiento",
+        "objeto",
+        "importlicitacion",
+        "importadjudicacion",
+        "adjudicatariodescripcion",
+        "adjudicatariocodigo",
+        "fechaformalizacion",
+        "duracion",
+        "organo",
+        "cpvcodigo",
+        "cpvdescripcion",
+        "nummodificaciones",
+        "codigoOrgano",
+        "fechaInicio"
+      ],
+      "personal_data_risk": "Medio-bajo: adjudicatariocodigo es CIF/NIF; en el CSV de menores aparece enmascarado (***0124**)",
+      "verified": true
+    },
+    {
+      "name": "Contratos menores CARM {año}",
+      "landing_url": "https://datos.gob.es/catalogo/a14002961-contratos-menores-carm-2025",
+      "publisher": "CARM (Hacienda)",
+      "covers": [
+        "contratos menores (por pago contabilizado)"
+      ],
+      "years": "2014-2025",
+      "format": "CSV, JSON, XLSX",
+      "access_url": "https://datosabiertos.carm.es/odata/Hacienda/CONTRA_ContratosMenores_{AAAA}.csv",
+      "api": false,
+      "licence": "Aviso legal del portal (ver arriba)",
+      "licence_url": "https://datosabiertos.regiondemurcia.es/avisolegal",
+      "licence_class": "other",
+      "update_frequency": "trimestral (campo TRIMESTRE); 2025 modificado 2026-02-23",
+      "fields": [
+        "CODEXPEDIENTE",
+        "OBJETO_CONTRATO_MENOR",
+        "UNIDADCODIGO",
+        "UNIDADDESCRIPCION",
+        "CENTROCODIGO",
+        "CENTRODESCRIPCION",
+        "TIPOCONTRATO",
+        "CPVCODIGO",
+        "CPVDESCRIPCION",
+        "ADJUDICATARIOCODIGO",
+        "ADJUDICATARIODESCRIPCION",
+        "FECHACONTABPAGO",
+        "VALORCONTABPAGO",
+        "TRIMESTRE",
+        "EJERCICIONUM",
+        "TRIMESTRENUM"
+      ],
+      "personal_data_risk": "Medio: ADJUDICATARIODESCRIPCION incluye nombre completo de personas físicas (NIF enmascarado, nombre no)",
+      "verified": true
+    },
+    {
+      "name": "Modificaciones y prórrogas de contratos",
+      "landing_url": "https://datos.gob.es/catalogo/a14002961-modificaciones-y-prorrogas-de-contratos",
+      "publisher": "CARM",
+      "covers": [
+        "modificaciones y prórrogas"
+      ],
+      "years": "desde 2014",
+      "format": "CSV, JSON, XML, TXT",
+      "access_url": "https://datosabiertos.carm.es/rest-services/services/restFile/ModificadosOD.json",
+      "api": false,
+      "licence": "Aviso legal del portal",
+      "licence_url": "https://datosabiertos.regiondemurcia.es/avisolegal",
+      "licence_class": "other",
+      "update_frequency": "no indicada",
+      "fields": [
+        "número contrato",
+        "fecha",
+        "importe",
+        "órgano",
+        "fecha inicial",
+        "tipo contrato",
+        "procedimiento",
+        "objeto",
+        "CPV",
+        "NIF adjudicatario",
+        "nombre",
+        "año",
+        "tipo incidencia",
+        "motivo"
+      ],
+      "personal_data_risk": "Bajo",
+      "verified": true
+    },
+    {
+      "name": "Contratos de emergencia del SMS (COVID-19)",
+      "landing_url": "https://datos.gob.es/catalogo/a14002961-contratos-de-emergencia-del-sms-durante-el-periodo-de-alarma-por-covid-19",
+      "publisher": "CARM / Servicio Murciano de Salud",
+      "covers": [
+        "emergencia"
+      ],
+      "years": "2020",
+      "format": "CSV, JSON, XLSX",
+      "access_url": "https://datosabiertos.carm.es/odata/transparencia/Coronavirus/ContratosEmergenciaSMS.csv",
+      "api": false,
+      "licence": "Aviso legal del portal",
+      "licence_url": "https://datosabiertos.regiondemurcia.es/avisolegal",
+      "licence_class": "other",
+      "update_frequency": "congelado",
+      "fields": [
+        "no verificado"
+      ],
+      "personal_data_risk": "Bajo",
+      "verified": false
+    }
+  ],
+  "own_platform": "No: todos los perfiles de contratante de la CARM están alojados en PLACSP (convenio 2026-02-23 publicado en BOE; place-agregacion.carm.es). Registro Público de Contratos propio.",
+  "aggregated_in_placsp": "si",
+  "recommended_source": "datosabiertos.carm.es/odata: contratosOD{AAAA} (2014-2024) + CONTRA_ContratosMenores_{AAAA} (2014-2025) + ModificadosOD",
+  "blockers": [
+    "Licencia no es CC estándar: condiciones propias del aviso legal (autoriza uso comercial; exige cita 'Origen de los datos: ...', no desnaturalizar, citar fecha de actualización, no sugerir patrocinio). Compatible con publicación con atribución pero conviene validación legal",
+    "Titular del aviso legal es Fundación Integra (alojamiento del portal); propiedad de los datos = CARM",
+    "Servidor SharePoint/IIS: sin Range, cookies, descargas completas únicamente; contratosOD2024 devolvió 206 pero 2025+ no existen",
+    "Menores: tabla de pagos contabilizados, no incluye procedimiento/fecha de adjudicación; nombres de personas físicas visibles",
+    "Aviso de que 2024 mayores puede estar incompleto (no verificado)"
+  ]
+}
