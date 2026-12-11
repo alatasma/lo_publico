@@ -41,35 +41,34 @@ Las tablas completas (con textos literales y empresas) y los PDF oficiales se qu
 
 ## Manifiesto candidato reproducible (2026-12)
 
-Se ha generado `manifesto_candidatos_irc_2026-12.tsv` mediante `risk/backtest/build_candidates.py`, a partir de las cinco tablas de extracción enumeradas arriba. El informe de procedencia y exclusiones es `informe_build_candidatos_irc_2026-12.json`.
+Se ha generado `manifesto_candidatos_irc_2026-12.tsv` mediante `risk/backtest/build_candidates.py`. Integra cinco tablas de extracción B/C, dos muestras de revisión manual y las tablas de positivos/controles prerregistrados de las fases 4 y 5. El informe de procedencia y exclusiones es `informe_build_candidatos_irc_2026-12.json`.
 
-- **627 filas candidatas**: B = 138; C ordinaria = 299; C COVID 2020 = 190. Las cohortes permanecen separadas.
-- Etiquetas de origen: 136 `competition_decision`, 473 `administrative_finding` y 18 `unknown`. Las dos primeras describen el tipo de fuente/hallazgo; no son etiquetas de corrupción penal.
-- 610 filas tienen IRC calculable; las restantes conservan IRC vacío y `calculable=false`.
-- Se excluyeron 6 grupos de proceso duplicados (13 filas) para reconciliación manual, además de filas sin `process_id` y correspondencias con clase `no_localizada` o `fuera_de_cobertura`, incluso cuando la extracción conservaba un `process_id` provisional. Las decisiones de la muestra manual se incorporan como referencias y rebajas de confianza; las coincidencias rechazadas no se tratan como positivas.
-- La confianza de correspondencia se conserva en cada fila. Las correspondencias no se consideran todas verificadas: las muestras manuales existentes no equivalen a revisión exhaustiva.
-- **No se han creado controles**. `unknown` no significa control limpio; una ausencia en la resolución o informe tampoco acredita ausencia de irregularidad.
-- No hay tabla canónica de cohorte A entre estas fuentes. No se fabrican positivos penales ni estados procesales.
+- **2.740 filas de comparación** en 41 estratos: B = 138; C ordinaria = 299; C COVID 2020 = 190; fase 4 = 1.852; fase 5 = 261.
+- Etiquetas: 344 `competition_decision`, 941 `administrative_finding`, 78 `oversight_indication`, 1.357 `control_not_reported` y 20 `unknown`. Las etiquetas describen la fuente y el rol en la comparación; no equivalen a corrupción penal ni a irregularidad acreditada.
+- 2.618 filas tienen IRC calculable; las restantes conservan IRC vacío y `calculable=false`.
+- En fase 4, los controles repetidos dentro del mismo estrato se consolidan en una fila con todas sus referencias (456 grupos de repetición). Se excluyen 6 grupos de proceso duplicados no resueltos en las tablas B/C (13 filas).
+- En fase 5, los positivos se replican en estratos M1 y M2 para comparar cada grupo por separado. Los controles pueden compartirse entre cadenas; el agrupamiento de folds conecta los casos que comparten `process_id` para evitar fugas.
+- Las clases `no_localizada` y `fuera_de_cobertura` se excluyen incluso si la extracción conservaba un ID provisional. Se incorporan las revisiones manuales como referencias y rebajas de confianza.
+- Los controles de fases 4 y 5 son procedimientos que la fuente no señala; **no son contratos limpios ni negativos conocidos**. Las tablas de extracción B/C no tienen controles emparejados.
+- No hay tabla canónica de cohorte A entre estas fuentes.
 
 Para regenerar desde la raíz del repositorio:
 
 ```bash
 python risk/backtest/build_candidates.py
+python risk/backtest/cli.py docs/risk/validacion/manifesto_candidatos_irc_2026-12.tsv --output /tmp/irc-benchmark.json
 ```
 
-El manifiesto es un conjunto de candidatos trazables para revisión y análisis descriptivo, no un gold standard ni una validación del IRC.
+El manifiesto es un conjunto de comparaciones trazables y descriptivas, no un gold standard ni una validación general del IRC.
 
-### Lectura descriptiva inicial del manifiesto
+### Lectura descriptiva inicial
 
-El resumen reproducible está en `resumen_descriptivo_candidatos_irc_2026-12.json` y se regenera con el CLI del harness. En las filas calculables:
+El resumen reproducible está en `resumen_descriptivo_candidatos_irc_2026-12.json`. Algunas comparaciones ilustran por qué hay que mantener los estratos separados:
 
-- B, decisiones de competencia: 27/128 con IRC > 0 (21,1 %), repartidas en 3 de 5 resoluciones con al menos una alerta.
-- C COVID 2020, hallazgos administrativos específicos: 63/169 (37,3 %), en 4 de 5 informes.
-- C ordinaria, hallazgos administrativos específicos: 67/295 (22,7 %), en los 6 informes.
+- Fase 4, TCu 1.333 (H1): 11/16 positivos con IRC > 0 frente a 4/14 controles C1 y 4/14 C2; R009 se activa en 9/16 positivos y 0/14 controles de cada grupo. Es una sola entidad y un año, no evidencia general de sensibilidad.
+- Fase 4, CNMC S/0016/21 (H1b): 4/4 positivos frente a 8/9 controles B1 del mismo comprador tienen IRC > 0; el índice no separa el reparto investigado de la pauta habitual de compra del órgano.
+- Fase 4, CNMC S/0013/19 (H3): 18/97 positivos calculables frente a 5/34 controles B1 tienen IRC > 0. La lectura del informe atribuye las activaciones principalmente a R006 y a adjudicaciones por tandas, no a la colusión.
+- Fase 5, cadena BAN-1: 3/3 positivos tienen IRC > 0, frente a 1/4 controles M1 y 1/5 M2. La cadena no es una unidad independiente de todo el conjunto y la señal R009 depende de contratos adicionales; véase el informe de fase 5.
+- Fase 5, SMT-1: ninguno de los 9 positivos tiene IRC calculable, por ausencia de adjudicatario en la base. No se convierte esa falta de datos en score cero.
 
-Estas tasas **no son sensibilidad, precisión ni capacidad de detectar corrupción**: los positivos se seleccionaron precisamente desde resoluciones/informes que describen conductas o irregularidades, no hay controles incorporados y las observaciones están agrupadas por resolución/informe. Las medianas IRC de los tres grupos específicos son 0, lo que también desaconseja resumir el comportamiento con una tasa binaria aislada.
-
-Hay 18 filas `unknown`; 11 tienen IRC > 0. No deben convertirse en controles negativos: incluyen procedimientos contextuales o hallazgos generales no atribuidos específicamente al contrato. En C COVID, por ejemplo, 10/15 filas `unknown` tienen IRC > 0, principalmente por R008. Esto ilustra por qué la etiqueta de fuente y la aplicabilidad del mecanismo deben permanecer separadas.
-
-No se calculan AUC, umbrales óptimos, pesos, precisión ni recall. La siguiente tarea metodológica es completar controles emparejados según el prerregistro, resolver duplicados y ampliar la revisión manual antes de comparar cohortes.
-
+Estas tasas no son sensibilidad, precisión, AUC ni evidencia causal. Los controles pueden contener irregularidades no señaladas; los positivos proceden de informes/resoluciones seleccionados; hay controles compartidos y cobertura desigual. No se optimizan pesos ni umbrales a partir de estos resultados. La prioridad siguiente es revisar duplicados pendientes, auditar las correspondencias por estrato y comprobar la integridad del universo de controles con los datos de ejecución, sin recalcular el IRC.
