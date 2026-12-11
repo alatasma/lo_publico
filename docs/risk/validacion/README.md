@@ -39,6 +39,27 @@ Las tablas completas (con textos literales y empresas) y los PDF oficiales se qu
 - Una puntuación elevada no prueba una irregularidad, y una puntuación 0 no prueba la ausencia de riesgo.
 - Las licitaciones de una misma resolución o de un mismo informe **no son observaciones independientes.**
 
+### Enlace de la cohorte A a los identificadores internos
+
+El registro manual usa referencias externas de expediente y no inventa `process_id`. Para resolverlos en una copia local de la base, ejecutar la consulta estrictamente de solo lectura:
+
+```bash
+psql -X -v ON_ERROR_STOP=1 -d lopublico_v3 -f docs/risk/validacion/cohorte_a_lookup.sql
+```
+
+La consulta devuelve todos los candidatos por `folder_id` o número de contrato. Si un expediente devuelve más de un proceso, hay que resolver la correspondencia documentalmente; no seleccionar el primero. El resultado debe conservar `case_id`, `process_id`, `source_id`, fechas, CPV y `urgency_code`. Con ese mapeo se podrá ejecutar R011 sobre VA-03/VA-04 y comparar controles de emergencia del mismo periodo/CPV.
+
+## Registro manual de cohorte A (casos conocidos)
+
+`cohorte_a_registro_manual.tsv` conserva los cuatro positivos verificables de la fase 1, con su estado judicial, referencia externa, confianza de correspondencia y puntuación histórica 0.3.0:
+
+- VA-01 y VA-02: Púnica, pieza 6; condena no firme.
+- VA-03 y VA-04: Koldo, Puertos del Estado y ADIF; condena firme según la investigación documentada.
+- Los cuatro tienen IRC 0,0 en `irc-0.3.0-experimental`.
+- VA-03 y VA-04 son los objetivos principales de R011 por la dimensión de emergencia y proveedor sin trayectoria.
+
+Este registro **no se mezcla todavía con el manifiesto automático**: contiene referencias externas de expediente, no los identificadores internos `process_id` de la release. No se inventan esos identificadores ni se convierte el estado judicial en una etiqueta de corrupción genérica. `r011_status=no_evaluado` significa que R011 aún no se ha ejecutado sobre los historiales reales de esos proveedores.
+
 ## Manifiesto candidato reproducible (2026-12)
 
 Se ha generado `manifesto_candidatos_irc_2026-12.tsv` mediante `risk/backtest/build_candidates.py`. Integra cinco tablas de extracción B/C, dos muestras de revisión manual y las tablas de positivos/controles prerregistrados de las fases 4 y 5. El informe de procedencia y exclusiones es `informe_build_candidatos_irc_2026-12.json`.
