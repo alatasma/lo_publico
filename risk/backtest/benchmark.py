@@ -5,7 +5,7 @@ import csv
 import hashlib
 import json
 from collections import defaultdict
-from dataclasses import asdict, dataclass
+from dataclasses import dataclass
 from pathlib import Path
 from typing import Iterable
 
@@ -59,9 +59,13 @@ def load_manifest(path: str | Path) -> list[Record]:
         if missing:
             raise ValueError("manifest missing required columns: " + ", ".join(sorted(missing)))
         for line, row in enumerate(reader, start=2):
+            case_id = row["case_id"].strip()
             key = (row["cohort"].strip(), row["process_id"].strip())
-            if not key[0] or not key[1]:
-                raise ValueError(f"line {line}: cohort and process_id are required")
+            if not case_id or not key[0] or not key[1]:
+                raise ValueError(f"line {line}: case_id, cohort and process_id are required")
+            evidence_reference = row["evidence_reference"].strip()
+            if not evidence_reference:
+                raise ValueError(f"line {line}: evidence_reference is required")
             if key in seen:
                 raise ValueError(f"line {line}: duplicate cohort/process_id {key!r}")
             seen.add(key)
@@ -78,15 +82,13 @@ def load_manifest(path: str | Path) -> list[Record]:
                 raise ValueError(f"line {line}: IRC must be between 0 and 100")
             if calculable != (score is not None):
                 raise ValueError(f"line {line}: calculable must agree with presence of IRC")
-            if label in {"control_not_reported", "unknown", "investigation_only"} and not row["evidence_reference"].strip():
-                raise ValueError(f"line {line}: evidence_reference is required even for non-positive labels")
             active = tuple(x.strip() for x in row["indicators_activated"].split(",") if x.strip())
             records.append(Record(
-                case_id=row["case_id"].strip(), process_id=key[1], cohort=key[0],
+                case_id=case_id, process_id=key[1], cohort=key[0],
                 label=label, mechanism=row["mechanism"].strip(),
                 match_confidence=confidence, irc=score, calculable=calculable,
                 indicators_activated=active,
-                evidence_reference=row["evidence_reference"].strip(),
+                evidence_reference=evidence_reference,
             ))
     if not records:
         raise ValueError("manifest contains no records")
