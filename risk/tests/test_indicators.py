@@ -15,7 +15,7 @@ S = "lp_risk_synth"
 
 @pytest.fixture(scope="module")
 def db():
-    subprocess.run([str(ROOT / ".venv/bin/python"), "-I", str(ROOT / "risk/run.py"), "synthetic"], check=True, capture_output=True)
+    subprocess.run([sys.executable, "-I", str(ROOT / "risk/run.py"), "synthetic"], check=True, capture_output=True)
     synthetic.build()
     with connect() as c:
         yield c
