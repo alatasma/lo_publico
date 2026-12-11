@@ -17,7 +17,7 @@ REQUIRED = {
 LABELS = {
     "positive_confirmed", "positive_nonfinal", "administrative_finding",
     "competition_decision", "control_not_reported", "investigation_only",
-    "unknown",
+    "oversight_indication", "unknown",
 }
 CONFIDENCE = {"exacta", "muy_probable", "posible", "ambigua", "no_localizada", "fuera_de_cobertura"}
 
@@ -134,7 +134,7 @@ def grouped_folds(records: Iterable[Record], *, seed: str, folds: int = 3) -> di
     )
     if len(component_keys) < folds:
         raise ValueError(
-            f"need at least {folds} independent connected case groups; found {len(component_keys)}"
+            f"need at least {folds} independent case groups after linking shared process IDs; found {len(component_keys)}"
         )
     component_fold = {root: index % folds for index, root in enumerate(component_keys)}
     return {case: component_fold[find(case)] for case in cases}
