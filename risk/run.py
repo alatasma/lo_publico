@@ -45,7 +45,7 @@ def render(name: str, schema: str, p: dict) -> str:
 
 def code_sha() -> str:
     h = hashlib.sha256()
-    for f in sorted([*SQL.glob("*.sql"), Path(__file__)]):
+    for f in sorted([*SQL.glob("*.sql"), Path(__file__).resolve()]):
         h.update(f.name.encode()); h.update(f.read_bytes())
     return h.hexdigest()
 
