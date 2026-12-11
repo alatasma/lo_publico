@@ -59,3 +59,17 @@ python risk/backtest/build_candidates.py
 
 El manifiesto es un conjunto de candidatos trazables para revisión y análisis descriptivo, no un gold standard ni una validación del IRC.
 
+### Lectura descriptiva inicial del manifiesto
+
+El resumen reproducible está en `resumen_descriptivo_candidatos_irc_2026-12.json` y se regenera con el CLI del harness. En las filas calculables:
+
+- B, decisiones de competencia: 27/129 con IRC > 0 (20,9 %), repartidas en 3 de 5 resoluciones con al menos una alerta.
+- C COVID 2020, hallazgos administrativos específicos: 63/169 (37,3 %), en 4 de 5 informes.
+- C ordinaria, hallazgos administrativos específicos: 67/295 (22,7 %), en los 6 informes.
+
+Estas tasas **no son sensibilidad, precisión ni capacidad de detectar corrupción**: los positivos se seleccionaron precisamente desde resoluciones/informes que describen conductas o irregularidades, no hay controles incorporados y las observaciones están agrupadas por resolución/informe. Las medianas IRC de los tres grupos específicos son 0, lo que también desaconseja resumir el comportamiento con una tasa binaria aislada.
+
+Hay 18 filas `unknown`; 11 tienen IRC > 0. No deben convertirse en controles negativos: incluyen procedimientos contextuales o hallazgos generales no atribuidos específicamente al contrato. En C COVID, por ejemplo, 10/15 filas `unknown` tienen IRC > 0, principalmente por R008. Esto ilustra por qué la etiqueta de fuente y la aplicabilidad del mecanismo deben permanecer separadas.
+
+No se calculan AUC, umbrales óptimos, pesos, precisión ni recall. La siguiente tarea metodológica es completar controles emparejados según el prerregistro, resolver duplicados y ampliar la revisión manual antes de comparar cohortes.
+
