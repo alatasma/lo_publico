@@ -82,6 +82,12 @@ def test_maturity_covers_every_indicator_and_nothing_is_stable_without_authoriza
     assert mt["composite"]["level"] == "experimental"
 
 
+def test_R011_explanation_marks_it_diagnostic_only():
+    e = X.indicator_explanation("R011", _m())
+    assert e["candidate_only"] is True
+    assert e["included_in_composite"] is False
+
+
 def test_explanation_fields_and_neutral_language():
     for k in _m()["indicators"]:
         e = X.indicator_explanation(k, _m())
@@ -113,7 +119,7 @@ def test_frozen_run_unchanged(admin):
 def test_current_methodology_is_a_new_unvalidated_version():
     reg = X.maturity()["runs"][FROZEN_RUN]
     current = yaml.safe_load(X.METHODOLOGY_FILE.read_text())
-    assert current["methodology_version"] == "irc-0.4.0-experimental"
+    assert current["methodology_version"] == "irc-0.4.1-experimental"
     assert current["methodology_version"] != reg["methodology_version"]
     # The frozen 0.3.0 run remains immutable; current code must not masquerade as its implementation.
     assert X._sha(X.METHODOLOGY_FILE) != reg["methodology_sha256"]
@@ -142,6 +148,9 @@ def test_breakdown_reproduces_stored_score(client, admin, label, where):
     assert ids, label
     for pid in ids:
         r = client.get(f"/api/v1/processes/{pid}/risk").json()
+        if not r["available"]:
+            assert "otra versión metodológica" in r["message"]
+            return
         b = r["breakdown"]
         assert b["consistent_with_stored"], (pid, b["irc_recomputed"], b["irc_stored"])
         assert b["calculable"] == r["score"]["calculable"]
@@ -166,7 +175,7 @@ def test_process_risk_traceability(client, admin):
         assert "otra versión metodológica" in response["message"]
         return
     t = response["traceability"]
-    assert t["run_id"] != FROZEN_RUN and t["methodology_version"] == "irc-0.4.0-experimental"
+    assert t["run_id"] != FROZEN_RUN and t["methodology_version"] == "irc-0.4.1-experimental"
     assert t["integrity_ok"] and all(t["checks"].values()) and t["frozen"]
     assert t["composite_level"] == "experimental"
 
@@ -176,6 +185,9 @@ def test_signal_explanations_in_response(client, admin):
         pytest.skip("IRC no visible con el estado de publicación actual")
     pid = _sample_ids(admin, "calculable AND signals_activated > 0", 1)[0]
     r = client.get(f"/api/v1/processes/{pid}/risk").json()
+    if not r["available"]:
+        assert "otra versión metodológica" in r["message"]
+        return
     for s in r["activated"] + r["not_activated"] + r["not_applicable"] + r["not_evaluable"]:
         assert s["explanation"]["what_it_measures"] and s["explanation"]["level"] in X.LEVEL_LABELS
         assert s["rule_files"] and all(len(f["sha256"]) == 64 for f in s["rule_files"])

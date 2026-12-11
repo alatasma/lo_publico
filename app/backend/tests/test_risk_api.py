@@ -12,11 +12,13 @@ def test_methodology_is_public_and_versioned(client):
     m = client.get("/api/v1/risk/methodology").json()
     assert m["methodology_version"].startswith("irc-") and "No determina ilegalidad" in m["disclaimer"]
     ids = {i["id"] for i in m["indicators"]}
-    assert ids == {f"R{n:03d}" for n in range(1, 11)}
+    assert ids == {f"R{n:03d}" for n in range(1, 12)}
     for i in m["indicators"]:
         for k in ("name", "definition", "hypothesis", "formula", "variables", "reference_period", "comparison_group",
                   "activation_threshold", "justification", "limitations", "data_requirements", "status"):
             assert i.get(k), (i["id"], k)
+    candidate = next(i for i in m["indicators"] if i["id"] == "R011")
+    assert candidate["candidate_only"] is True and candidate["family"] == "emergencia"
 
 
 def test_pending_status_returns_no_results(client):

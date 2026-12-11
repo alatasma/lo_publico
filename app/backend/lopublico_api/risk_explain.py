@@ -67,6 +67,8 @@ def indicator_explanation(ind_id: str, methodology: dict) -> dict:
         "what_it_does_not_mean": WHAT_IT_DOES_NOT_MEAN,
         "level": level,
         "level_label": LEVEL_LABELS.get(level, level),
+        "included_in_composite": any(ind_id in inds for inds in methodology["composite"]["families"].values()),
+        "candidate_only": bool(d.get("candidate_only", False)),
         "validation_note": mt.get("validation_note"),
     }
 

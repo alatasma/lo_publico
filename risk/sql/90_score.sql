@@ -15,7 +15,7 @@ ind AS (SELECT process_id, count(*) FILTER (WHERE status = 'activada') n_act, co
                count(*) FILTER (WHERE status = 'no_evaluable') n_noeval,
                count(*) FILTER (WHERE status = 'no_aplica') n_noapply, count(*) n_ind,
                count(*) FILTER (WHERE status = 'no_evaluable' AND reason LIKE 'Información insuficiente%') n_insuf
-        FROM {S}.signal GROUP BY 1)
+        FROM {S}.signal g JOIN fam f USING (indicator) GROUP BY g.process_id)
 SELECT a.process_id,
        (a.fam_eval >= {MINFAM}) AS calculable,
        CASE WHEN a.fam_eval >= {MINFAM} THEN round((100 * a.fam_sum / a.fam_eval)::numeric, 1) END AS irc,

@@ -58,7 +58,9 @@ def process_risk(pid: str) -> dict:
     if not sc:
         return {**base, "available": False, "message": "No hay análisis para este proceso en la ejecución vigente."}
     ind = m["indicators"]
+    composite_indicators = {i for inds in m["composite"]["families"].values() for i in inds}
     fam_of = {i: f for f, inds in m["composite"]["families"].items() for i in inds}
+    fam_of.update({k: v.get("family") for k, v in ind.items() if k not in fam_of})
     signals = []
     for s in sig:
         ev = s["evidence"] or {}
@@ -69,6 +71,8 @@ def process_risk(pid: str) -> dict:
                                              "family": fam_of.get(s["indicator"])})
         # campos derivados de la metodología pública (no de la base): explicación, nivel de madurez y ficheros de la regla
         row["explanation"] = X.indicator_explanation(s["indicator"], m)
+        row["included_in_composite"] = s["indicator"] in composite_indicators
+        row["candidate_only"] = bool(ind[s["indicator"]].get("candidate_only", False))
         row["rule_files"] = X.rule_files(s["indicator"])
         if row["status"] == "no_evaluable":
             k = X.classify_not_evaluable(row.get("reason"))
@@ -82,10 +86,11 @@ def process_risk(pid: str) -> dict:
                                                           if x.get("not_evaluable_kind") == k]} for k, lbl in X.NOT_EVALUABLE_KINDS.items()]
     ne_groups = [g for g in ne_groups if g["indicators"]]
     score = policy.project("risk_score", sc)
-    score["signals_not_applicable"] = len(groups["not_applicable"])
+    composite_signals = [s for s in signals if s["indicator"] in composite_indicators]
+    score["signals_not_applicable"] = sum(s["status"] == "no_aplica" for s in composite_signals)
     score["applicability"] = round(
-        (len(groups["activated"]) + len(groups["not_activated"]) + len(groups["not_evaluable"])) / len(signals), 3
-    ) if signals else None
+        sum(s["status"] != "no_aplica" for s in composite_signals) / len(composite_indicators), 3
+    ) if composite_indicators else None
     if not score["calculable"]:
         score["irc"] = None
         score["message"] = "Índice no calculable: información insuficiente."

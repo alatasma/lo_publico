@@ -26,6 +26,11 @@ out += [f"| {t['from']} | {t['to'] or '—'} | {t['legal_basis']} | {t['obras']:
 with connect() as pg:
     run = pg.execute("SELECT run_id, schema_name, methodology_version, finished_at, validation FROM lp_risk.run WHERE mode='real' AND finished_at IS NOT NULL ORDER BY finished_at DESC LIMIT 1").fetchone()
     rid, S, mv, fin, val = run
+    if mv != m["methodology_version"]:
+        raise SystemExit(
+            f"la última ejecución es {mv}, pero la metodología vigente es {m['methodology_version']}; "
+            "no generar documentación con resultados obsoletos"
+        )
     av = pg.execute(f"""SELECT p.source_id, s.indicator, count(*) n, count(*) FILTER (WHERE s.status='activada') act,
                                count(*) FILTER (WHERE s.status='no_activada') noact, count(*) FILTER (WHERE s.status='no_evaluable') ne,
                                count(*) FILTER (WHERE s.reason LIKE 'No aplica%') na, count(*) FILTER (WHERE s.reason LIKE 'Información insuficiente%') insuf
@@ -41,7 +46,7 @@ with connect() as pg:
                            GROUP BY 1, 2, 3, 4 ORDER BY 2, 3, 4""").fetchall()
     sample = pg.execute(f"""SELECT s.indicator, s.process_id, left(p.title, 90), s.intensity, s.evidence, s.comparison
                             FROM {S}.signal s JOIN {S}.proc p USING (process_id)
-                            WHERE s.status='activada' AND p.source_id LIKE 'junta%%' AND s.indicator IN ('R001','R002','R003','R004','R006','R008','R009','R010')
+                            WHERE s.status='activada' AND p.source_id LIKE 'junta%%' AND s.indicator IN ('R001','R002','R003','R004','R006','R008','R009','R010','R011')
                               AND hashtext(s.process_id || s.indicator) % 997 = 0
                             ORDER BY s.indicator, s.process_id""").fetchall()
 

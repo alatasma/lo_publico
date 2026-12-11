@@ -42,7 +42,7 @@ def test_expected_status(db, key):
 def test_every_process_has_every_indicator(db):
     n_proc = db.execute(f"SELECT count(*) FROM {S}.proc").fetchone()[0]
     rows = db.execute(f"SELECT indicator, count(*) FROM {S}.signal GROUP BY 1").fetchall()
-    assert len(rows) == 10 and all(n == n_proc for _, n in rows)
+    assert len(rows) == 11 and all(n == n_proc for _, n in rows)
 
 
 def test_not_implemented_never_evaluable(db):
@@ -55,6 +55,32 @@ def test_emergency_and_cpv_fields_survive_input_preparation(db):
         f"SELECT urgency_code, cpv_main FROM {S}.proc WHERE process_id='SYN:INPUT:emergency'"
     ).fetchone()
     assert row == ("3", "33100000")
+
+
+def test_R011_uses_only_prior_supplier_history_and_reports_peer_context(db):
+    st, intensity, reason, evidence = status(db, "SYN:R011:new", "R011")
+    assert st == "activada" and intensity == 1.0
+    assert evidence["proveedores_sin_historial_observado_3a"] == 1
+    assert evidence["ventana_anios"] == 3
+    assert evidence["urgency_code"] == "3"
+    assert "3 años anteriores" in reason
+    # El mismo proveedor recibe otro contrato en 2025: no debe borrar la novedad observada en 2024.
+    assert status(db, "SYN:R011:future", "R011")[0] == "no_aplica"
+
+
+
+def test_R011_is_diagnostic_only_and_does_not_change_composite(db):
+    signal = status(db, "SYN:R011:new", "R011")
+    assert signal[0] == "activada"
+    row = db.execute(
+        f"SELECT irc, families, signals_activated FROM {S}.score WHERE process_id='SYN:R011:new'"
+    ).fetchone()
+    assert "emergencia" not in row[1]
+    # The candidate diagnostic is stored for review but is not part of the score's indicator counts.
+    composite_count = db.execute(
+        f"SELECT count(*) FROM {S}.signal WHERE process_id='SYN:R011:new' AND indicator <> 'R011'"
+    ).fetchone()[0]
+    assert composite_count == 10
 
 def test_threshold_depends_on_date(db):
     # 39.000 € en obras: bajo TRLCSP (umbral 50.000) el 08/03/2018 no está en la banda; con LCSP (40.000) el 09/03/2018 sí
