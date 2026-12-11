@@ -48,7 +48,7 @@ psql -X -q -A -F $'\t' -v ON_ERROR_STOP=1 -d lopublico_v3 -f docs/risk/validacio
 .venv/bin/python -I risk/backtest/evaluate_known_cases.py --mapping /tmp/cohorte_a_mapping.tsv --output /tmp/cohorte_a_irc_04_1.json
 ```
 
-La consulta devuelve todos los candidatos por `folder_id` o número de contrato. Si un expediente devuelve más de un proceso, hay que resolver la correspondencia documentalmente; no seleccionar el primero. El resultado debe conservar `case_id`, `process_id`, `source_id`, fechas, CPV y `urgency_code`. El evaluador solo acepta una correspondencia única y una ejecución real `irc-0.4.1-experimental`; rechaza expresamente resultados antiguos. Devuelve score, desglose de reglas y estado R011. Todavía no calcula métricas de rendimiento frente a controles.
+La consulta devuelve todos los candidatos por `folder_id` o número de contrato. Si un expediente devuelve más de un proceso, hay que resolver la correspondencia documentalmente; no seleccionar el primero. El resultado debe conservar `case_id`, `process_id`, `source_id`, fechas, CPV y `urgency_code`. El evaluador solo acepta una correspondencia única de los cuatro casos y una ejecución real `irc-0.4.1-experimental`; rechaza expresamente resultados antiguos. Devuelve score, desglose de reglas y estado R011. Para VA-03/VA-04 selecciona además hasta 20 controles por positivo según el protocolo prerregistrado `protocolo_controles_R011_v1.md`, sin consultar scores ni señales para seleccionarlos. Informa estados y solapamientos, pero no calcula precisión/sensibilidad como si los controles fueran negativos verdaderos.
 
 ## Registro manual de cohorte A (casos conocidos)
 
