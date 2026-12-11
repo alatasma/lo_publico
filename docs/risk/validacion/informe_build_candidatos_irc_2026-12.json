@@ -87,11 +87,11 @@
     "F5_SMT-2_M2": 19
   },
   "candidate_rows_by_label": {
-    "unknown": 20,
-    "competition_decision": 344,
     "administrative_finding": 941,
+    "competition_decision": 344,
     "control_not_reported": 1357,
-    "oversight_indication": 78
+    "oversight_indication": 78,
+    "unknown": 20
   },
   "calculable_rows": 2618,
   "merged_repeated_control_groups": 456,
