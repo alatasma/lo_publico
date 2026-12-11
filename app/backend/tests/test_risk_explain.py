@@ -113,7 +113,7 @@ def test_frozen_run_unchanged(admin):
 def test_current_methodology_is_a_new_unvalidated_version():
     reg = X.maturity()["runs"][FROZEN_RUN]
     current = yaml.safe_load(X.METHODOLOGY_FILE.read_text())
-    assert current["methodology_version"] == "irc-0.4.0-experimental"
+    assert current["methodology_version"] == "irc-0.4.1-experimental"
     assert current["methodology_version"] != reg["methodology_version"]
     # The frozen 0.3.0 run remains immutable; current code must not masquerade as its implementation.
     assert X._sha(X.METHODOLOGY_FILE) != reg["methodology_sha256"]
@@ -166,7 +166,7 @@ def test_process_risk_traceability(client, admin):
         assert "otra versión metodológica" in response["message"]
         return
     t = response["traceability"]
-    assert t["run_id"] != FROZEN_RUN and t["methodology_version"] == "irc-0.4.0-experimental"
+    assert t["run_id"] != FROZEN_RUN and t["methodology_version"] == "irc-0.4.1-experimental"
     assert t["integrity_ok"] and all(t["checks"].values()) and t["frozen"]
     assert t["composite_level"] == "experimental"
 
