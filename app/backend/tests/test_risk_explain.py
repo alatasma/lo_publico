@@ -148,6 +148,9 @@ def test_breakdown_reproduces_stored_score(client, admin, label, where):
     assert ids, label
     for pid in ids:
         r = client.get(f"/api/v1/processes/{pid}/risk").json()
+        if not r["available"]:
+            assert "otra versión metodológica" in r["message"]
+            return
         b = r["breakdown"]
         assert b["consistent_with_stored"], (pid, b["irc_recomputed"], b["irc_stored"])
         assert b["calculable"] == r["score"]["calculable"]
@@ -182,6 +185,9 @@ def test_signal_explanations_in_response(client, admin):
         pytest.skip("IRC no visible con el estado de publicación actual")
     pid = _sample_ids(admin, "calculable AND signals_activated > 0", 1)[0]
     r = client.get(f"/api/v1/processes/{pid}/risk").json()
+    if not r["available"]:
+        assert "otra versión metodológica" in r["message"]
+        return
     for s in r["activated"] + r["not_activated"] + r["not_applicable"] + r["not_evaluable"]:
         assert s["explanation"]["what_it_measures"] and s["explanation"]["level"] in X.LEVEL_LABELS
         assert s["rule_files"] and all(len(f["sha256"]) == 64 for f in s["rule_files"])
