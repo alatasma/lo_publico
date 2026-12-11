@@ -44,10 +44,65 @@ Las tablas completas (con textos literales y empresas) y los PDF oficiales se qu
 El registro manual usa referencias externas de expediente y no inventa `process_id`. Para resolverlos en una copia local de la base, ejecutar la consulta estrictamente de solo lectura:
 
 ```bash
-psql -X -v ON_ERROR_STOP=1 -d lopublico_v3 -f docs/risk/validacion/cohorte_a_lookup.sql
+psql -X -q -A -F $'\t' -v ON_ERROR_STOP=1 -d lopublico_v3 -f docs/risk/validacion/cohorte_a_lookup.sql > /tmp/cohorte_a_mapping.tsv
+.venv/bin/python -I risk/backtest/evaluate_known_cases.py --mapping /tmp/cohorte_a_mapping.tsv --output /tmp/cohorte_a_irc_04_1.json
 ```
 
-La consulta devuelve todos los candidatos por `folder_id` o número de contrato. Si un expediente devuelve más de un proceso, hay que resolver la correspondencia documentalmente; no seleccionar el primero. El resultado debe conservar `case_id`, `process_id`, `source_id`, fechas, CPV y `urgency_code`. Con ese mapeo se podrá ejecutar R011 sobre VA-03/VA-04 y comparar controles de emergencia del mismo periodo/CPV.
+La consulta devuelve todos los candidatos por `folder_id` o número de contrato. Si un expediente devuelve más de un proceso, hay que resolver la correspondencia documentalmente; no seleccionar el primero. El resultado debe conservar `case_id`, `process_id`, `source_id`, fechas, CPV y `urgency_code`. El evaluador solo acepta una correspondencia única y una ejecución real `irc-0.4.1-experimental`; rechaza expresamente resultados antiguos. Devuelve score, desglose de reglas y estado R011. Todavía no calcula métricas de rendimiento frente a controles.
+
+## Registro manual de cohorte A (casos conocidos)
+
+`cohorte_a_registro_manual.tsv` conserva los cuatro positivos verificables de la fase 1, con su estado judicial, referencia externa, confianza de correspondencia y puntuación histórica 0.3.0:
+
+- VA-01 y VA-02: Púnica, pieza 6; condena no firme.
+- VA-03 y VA-04: Koldo, Puertos del Estado y ADIF; condena firme según la investigación documentada.
+- Los cuatro tienen IRC 0,0 en `irc-0.3.0-experimental`.
+- VA-03 y VA-04 son los objetivos principales de R011 por la dimensión de emergencia y proveedor sin trayectoria.
+
+Este registro **no se mezcla todavía con el manifiesto automático**: contiene referencias externas de expediente, no los identificadores internos `process_id` de la release. No se inventan esos identificadores ni se convierte el estado judicial en una etiqueta de corrupción genérica. `r011_status=no_evaluado` significa que R011 aún no se ha ejecutado sobre los historiales reales de esos proveedores.
+
+## Manifiesto candidato reproducible (2026-12)
+
+Se ha generado `manifesto_candidatos_irc_2026-12.tsv` mediante `risk/backtest/build_candidates.py`. Integra cinco tablas de extracción B/C, dos muestras de revisión manual y las tablas de positivos/controles prerregistrados de las fases 4 y 5. El informe de procedencia y exclusiones es `informe_build_candidatos_irc_2026-12.json`.
+
+- **2.740 filas de comparación** en 41 estratos (no son 2.740 procedimientos únicos: positivos y controles pueden repetirse entre estratos): B = 138; C ordinaria = 299; C COVID 2020 = 190; fase 4 = 1.852; fase 5 = 261.
+- Etiquetas: 344 `competition_decision`, 941 `administrative_finding`, 78 `oversight_indication`, 1.357 `control_not_reported` y 20 `unknown`. Las etiquetas describen la fuente y el rol en la comparación; no equivalen a corrupción penal ni a irregularidad acreditada.
+- 2.618 filas tienen IRC calculable; las restantes conservan IRC vacío y `calculable=false`.
+- En fase 4, los controles repetidos dentro del mismo estrato se consolidan en una fila con todas sus referencias (456 grupos de repetición). Se excluyen 6 grupos de proceso duplicados no resueltos en las tablas B/C (13 filas).
+- En fase 5, los positivos se replican en estratos M1 y M2 para comparar cada grupo por separado. Los controles pueden compartirse entre cadenas; el agrupamiento de folds conecta los casos que comparten `process_id` para evitar fugas.
+- Las clases `no_localizada` y `fuera_de_cobertura` se excluyen incluso si la extracción conservaba un ID provisional. Se incorporan las revisiones manuales como referencias y rebajas de confianza.
+- Los controles de fases 4 y 5 son procedimientos que la fuente no señala; **no son contratos limpios ni negativos conocidos**. Las tablas de extracción B/C no tienen controles emparejados.
+- No hay tabla canónica de cohorte A entre estas fuentes.
+
+Para regenerar desde la raíz del repositorio:
+
+```bash
+python risk/backtest/build_candidates.py
+python risk/backtest/cli.py docs/risk/validacion/manifesto_candidatos_irc_2026-12.tsv --output /tmp/irc-benchmark.json
+```
+
+El manifiesto es un conjunto de comparaciones trazables y descriptivas, no un gold standard ni una validación general del IRC.
+
+### Lectura descriptiva inicial
+
+El resumen reproducible está en `resumen_descriptivo_candidatos_irc_2026-12.json`. Algunas comparaciones ilustran por qué hay que mantener los estratos separados:
+
+- Fase 4, TCu 1.333 (H1): 11/16 positivos con IRC > 0 frente a 4/14 controles C1 y 4/14 C2; R009 se activa en 9/16 positivos y 0/14 controles de cada grupo. Es una sola entidad y un año, no evidencia general de sensibilidad.
+- Fase 4, CNMC S/0016/21 (H1b): 4/4 positivos frente a 8/9 controles B1 del mismo comprador tienen IRC > 0; el índice no separa el reparto investigado de la pauta habitual de compra del órgano.
+- Fase 4, CNMC S/0013/19 (H3): se conservan por separado B1/B2 y la confianza exacta/muy probable. La lectura del informe atribuye las activaciones principalmente a R006 y a adjudicaciones por tandas, no a la colusión; no se interpreta el agregado de filas como una medida de detección del cártel.
+- Fase 5, cadena BAN-1: 3/3 positivos tienen IRC > 0, frente a 1/4 controles M1 y 1/5 M2; R009 se activa en 2/3 positivos, 1/4 M1 y 0/5 M2. La señal depende de contratos adicionales y la cadena no es independiente del resto de comparaciones; véase el informe de fase 5.
+- Fase 5, SMT-1: ninguno de los 9 positivos tiene IRC calculable, por ausencia de adjudicatario en la base. No se convierte esa falta de datos en score cero.
+
+Estas tasas no son sensibilidad, precisión, AUC ni evidencia causal. Los controles pueden contener irregularidades no señaladas; los positivos proceden de informes/resoluciones seleccionados; hay controles compartidos y cobertura desigual. No se optimizan pesos ni umbrales a partir de estos resultados. La prioridad siguiente es revisar duplicados pendientes, auditar las correspondencias por estrato y comprobar la integridad del universo de controles con los datos de ejecución, sin recalcular el IRC.
+\\t' -v ON_ERROR_STOP=1 -d lopublico_v3 \\
+  -f docs/risk/validacion/cohorte_a_lookup.sql > /tmp/cohorte_a_mapping.tsv
+
+.venv/bin/python -I risk/backtest/evaluate_known_cases.py \\
+  --mapping /tmp/cohorte_a_mapping.tsv \\
+  --output /tmp/cohorte_a_irc_04_1.json
+```
+
+La consulta devuelve todos los candidatos por `folder_id` o número de contrato. Si un expediente devuelve más de un proceso, hay que resolver la correspondencia documentalmente; no seleccionar el primero. El resultado debe conservar `case_id`, `process_id`, `source_id`, fechas, CPV y `urgency_code`. El evaluador solo acepta una correspondencia única y una ejecución real `irc-0.4.1-experimental`; rechaza expresamente resultados antiguos. Devuelve score, desglose de reglas y estado R011. Todavía no calcula métricas de rendimiento frente a controles.
 
 ## Registro manual de cohorte A (casos conocidos)
 

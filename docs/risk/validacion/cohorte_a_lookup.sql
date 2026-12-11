@@ -30,7 +30,8 @@ matches AS (
 SELECT m.case_id, m.external_ref, m.process_id, m.source_id, m.folder_id,
        m.title, m.urgency_code, m.cpv_main, m.first_call_notice_date,
        m.first_notice_any_date,
-       r.award_date, r.contract_issue_date, r.contract_number,
+       min(r.award_date) AS award_date, min(r.contract_issue_date) AS contract_issue_date,
+       array_agg(DISTINCT r.contract_number) FILTER (WHERE r.contract_number IS NOT NULL) AS contract_numbers,
        m.link
 FROM matches m
 LEFT JOIN lp_rel.tender_result r
@@ -40,6 +41,9 @@ LEFT JOIN lp_rel.tender_result r
    = regexp_replace(upper(m.external_ref), '[^A-Z0-9]', '', 'g')
    OR r.contract_number IS NULL
  )
-ORDER BY m.case_id, m.source_id, m.process_id, r.award_date;
+GROUP BY m.case_id, m.external_ref, m.process_id, m.source_id, m.folder_id,
+         m.title, m.urgency_code, m.cpv_main, m.first_call_notice_date,
+         m.first_notice_any_date, m.link
+ORDER BY m.case_id, m.source_id, m.process_id;
 
 COMMIT;
