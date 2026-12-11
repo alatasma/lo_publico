@@ -1,6 +1,6 @@
 {
   "schema_version": "irc-benchmark-report-1",
-  "manifest_sha256": "b26a30f9795d6e8bbd6fc1be170deeff86b4688e25cdb51d2ee56e6e15277b61",
+  "manifest_sha256": "ee2b23e8655f2c886a03cd2e6e531c5c9f216774dd7b8ff8f8bf7f23ac431ef2",
   "warning": "Descriptive benchmark only. Unreported controls are not known-clean; cohorts are not pooled.",
   "summary": {
     "records": 2740,
@@ -15,7 +15,7 @@
             "not_calculable": 8,
             "irc_positive": 27,
             "alert_rate": 0.2109375,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 5,
             "case_level_any_alert_rate": 0.6,
             "case_results": [
@@ -88,10 +88,10 @@
             "calculable": 2,
             "not_calculable": 0,
             "irc_positive": 0,
-            "alert_rate": 0,
-            "median_irc": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
             "case_count": 2,
-            "case_level_any_alert_rate": 0,
+            "case_level_any_alert_rate": 0.0,
             "case_results": [
               {
                 "case_id": "CNMC S/0001/23 (Res. 10/12/2025)",
@@ -113,7 +113,7 @@
                 "n": 2,
                 "calculable": 2,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {}
@@ -130,7 +130,7 @@
             "not_calculable": 6,
             "irc_positive": 63,
             "alert_rate": 0.3727810650887574,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 5,
             "case_level_any_alert_rate": 0.8,
             "case_results": [
@@ -187,7 +187,7 @@
                 "n": 1,
                 "calculable": 1,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {
@@ -240,7 +240,7 @@
                 "n": 4,
                 "calculable": 4,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {
@@ -259,9 +259,9 @@
             "not_calculable": 3,
             "irc_positive": 67,
             "alert_rate": 0.2271186440677966,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 6,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "BOE-A-2022-1247 / TCu Informe nº 1.331",
@@ -340,10 +340,10 @@
             "calculable": 1,
             "not_calculable": 0,
             "irc_positive": 1,
-            "alert_rate": 1,
-            "median_irc": 32,
+            "alert_rate": 1.0,
+            "median_irc": 32.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "CCYL_AGI_2021",
@@ -358,7 +358,7 @@
                 "n": 1,
                 "calculable": 1,
                 "irc_positive": 1,
-                "alert_rate": 1
+                "alert_rate": 1.0
               }
             },
             "indicator_activation_counts": {
@@ -379,7 +379,7 @@
             "alert_rate": 0.6875,
             "median_irc": 33.3,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H1:TCu1333",
@@ -409,9 +409,9 @@
             "not_calculable": 0,
             "irc_positive": 4,
             "alert_rate": 0.2857142857142857,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H1:TCu1333",
@@ -447,7 +447,7 @@
             "alert_rate": 0.6875,
             "median_irc": 33.3,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H1:TCu1333",
@@ -477,9 +477,9 @@
             "not_calculable": 0,
             "irc_positive": 4,
             "alert_rate": 0.2857142857142857,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H1:TCu1333",
@@ -513,10 +513,10 @@
             "calculable": 4,
             "not_calculable": 0,
             "irc_positive": 4,
-            "alert_rate": 1,
+            "alert_rate": 1.0,
             "median_irc": 33.3,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H1b:S0016_21",
@@ -531,13 +531,13 @@
                 "n": 1,
                 "calculable": 1,
                 "irc_positive": 1,
-                "alert_rate": 1
+                "alert_rate": 1.0
               },
               "muy_probable": {
                 "n": 3,
                 "calculable": 3,
                 "irc_positive": 3,
-                "alert_rate": 1
+                "alert_rate": 1.0
               }
             },
             "indicator_activation_counts": {
@@ -553,7 +553,7 @@
             "alert_rate": 0.8888888888888888,
             "median_irc": 33.3,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H1b:S0016_21",
@@ -588,10 +588,10 @@
             "calculable": 4,
             "not_calculable": 0,
             "irc_positive": 4,
-            "alert_rate": 1,
+            "alert_rate": 1.0,
             "median_irc": 33.3,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H1b:S0016_21",
@@ -606,13 +606,13 @@
                 "n": 1,
                 "calculable": 1,
                 "irc_positive": 1,
-                "alert_rate": 1
+                "alert_rate": 1.0
               },
               "muy_probable": {
                 "n": 3,
                 "calculable": 3,
                 "irc_positive": 3,
-                "alert_rate": 1
+                "alert_rate": 1.0
               }
             },
             "indicator_activation_counts": {
@@ -626,9 +626,9 @@
             "not_calculable": 0,
             "irc_positive": 2,
             "alert_rate": 0.2857142857142857,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H1b:S0016_21",
@@ -663,9 +663,9 @@
             "not_calculable": 0,
             "irc_positive": 8,
             "alert_rate": 0.13559322033898305,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H2:CCYL_AGI",
@@ -701,9 +701,9 @@
             "not_calculable": 3,
             "irc_positive": 29,
             "alert_rate": 0.17159763313609466,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H2:CCYL_AGI",
@@ -732,10 +732,10 @@
             "calculable": 1,
             "not_calculable": 0,
             "irc_positive": 1,
-            "alert_rate": 1,
-            "median_irc": 32,
+            "alert_rate": 1.0,
+            "median_irc": 32.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H2:CCYL_AGI",
@@ -750,7 +750,7 @@
                 "n": 1,
                 "calculable": 1,
                 "irc_positive": 1,
-                "alert_rate": 1
+                "alert_rate": 1.0
               }
             },
             "indicator_activation_counts": {
@@ -769,9 +769,9 @@
             "not_calculable": 0,
             "irc_positive": 8,
             "alert_rate": 0.13559322033898305,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H2:CCYL_AGI",
@@ -807,9 +807,9 @@
             "not_calculable": 7,
             "irc_positive": 45,
             "alert_rate": 0.2980132450331126,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H2:CCYL_AGI",
@@ -839,10 +839,10 @@
             "calculable": 1,
             "not_calculable": 0,
             "irc_positive": 1,
-            "alert_rate": 1,
-            "median_irc": 32,
+            "alert_rate": 1.0,
+            "median_irc": 32.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H2:CCYL_AGI",
@@ -857,7 +857,7 @@
                 "n": 1,
                 "calculable": 1,
                 "irc_positive": 1,
-                "alert_rate": 1
+                "alert_rate": 1.0
               }
             },
             "indicator_activation_counts": {
@@ -876,9 +876,9 @@
             "not_calculable": 0,
             "irc_positive": 12,
             "alert_rate": 0.23076923076923078,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H2:CCYL_DIP",
@@ -913,9 +913,9 @@
             "not_calculable": 4,
             "irc_positive": 41,
             "alert_rate": 0.35344827586206895,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H2:CCYL_DIP",
@@ -950,9 +950,9 @@
             "not_calculable": 0,
             "irc_positive": 12,
             "alert_rate": 0.23076923076923078,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H2:CCYL_DIP",
@@ -987,9 +987,9 @@
             "not_calculable": 11,
             "irc_positive": 21,
             "alert_rate": 0.18584070796460178,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H2:CCYL_DIP",
@@ -1025,9 +1025,9 @@
             "not_calculable": 2,
             "irc_positive": 15,
             "alert_rate": 0.2459016393442623,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H2:TCu1331",
@@ -1063,9 +1063,9 @@
             "not_calculable": 14,
             "irc_positive": 37,
             "alert_rate": 0.19680851063829788,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H2:TCu1331",
@@ -1101,9 +1101,9 @@
             "not_calculable": 2,
             "irc_positive": 15,
             "alert_rate": 0.2459016393442623,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H2:TCu1331",
@@ -1139,9 +1139,9 @@
             "not_calculable": 6,
             "irc_positive": 28,
             "alert_rate": 0.21875,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H2:TCu1331",
@@ -1178,9 +1178,9 @@
             "not_calculable": 0,
             "irc_positive": 6,
             "alert_rate": 0.13636363636363635,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H2:TCu1337",
@@ -1214,9 +1214,9 @@
             "not_calculable": 0,
             "irc_positive": 8,
             "alert_rate": 0.1702127659574468,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H2:TCu1337",
@@ -1250,9 +1250,9 @@
             "not_calculable": 0,
             "irc_positive": 6,
             "alert_rate": 0.13636363636363635,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H2:TCu1337",
@@ -1286,9 +1286,9 @@
             "not_calculable": 2,
             "irc_positive": 17,
             "alert_rate": 0.2698412698412698,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H2:TCu1337",
@@ -1323,9 +1323,9 @@
             "not_calculable": 3,
             "irc_positive": 18,
             "alert_rate": 0.18556701030927836,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H3:S0013_19",
@@ -1359,9 +1359,9 @@
             "not_calculable": 10,
             "irc_positive": 5,
             "alert_rate": 0.14705882352941177,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H3:S0013_19",
@@ -1396,9 +1396,9 @@
             "not_calculable": 3,
             "irc_positive": 18,
             "alert_rate": 0.18556701030927836,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H3:S0013_19",
@@ -1432,9 +1432,9 @@
             "not_calculable": 1,
             "irc_positive": 19,
             "alert_rate": 0.30158730158730157,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F4:H3:S0013_19",
@@ -1471,9 +1471,9 @@
             "not_calculable": 1,
             "irc_positive": 1,
             "alert_rate": 0.16666666666666666,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:ARA-1",
@@ -1500,10 +1500,10 @@
             "calculable": 2,
             "not_calculable": 0,
             "irc_positive": 0,
-            "alert_rate": 0,
-            "median_irc": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 0,
+            "case_level_any_alert_rate": 0.0,
             "case_results": [
               {
                 "case_id": "F5:ARA-1",
@@ -1518,7 +1518,7 @@
                 "n": 2,
                 "calculable": 2,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {}
@@ -1535,9 +1535,9 @@
             "not_calculable": 2,
             "irc_positive": 1,
             "alert_rate": 0.14285714285714285,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:ARA-1",
@@ -1564,10 +1564,10 @@
             "calculable": 2,
             "not_calculable": 0,
             "irc_positive": 0,
-            "alert_rate": 0,
-            "median_irc": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 0,
+            "case_level_any_alert_rate": 0.0,
             "case_results": [
               {
                 "case_id": "F5:ARA-1",
@@ -1582,7 +1582,7 @@
                 "n": 2,
                 "calculable": 2,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {}
@@ -1599,9 +1599,9 @@
             "not_calculable": 0,
             "irc_positive": 1,
             "alert_rate": 0.25,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:BAN-1",
@@ -1628,10 +1628,10 @@
             "calculable": 3,
             "not_calculable": 0,
             "irc_positive": 3,
-            "alert_rate": 1,
+            "alert_rate": 1.0,
             "median_irc": 33.3,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:BAN-1",
@@ -1646,7 +1646,7 @@
                 "n": 3,
                 "calculable": 3,
                 "irc_positive": 3,
-                "alert_rate": 1
+                "alert_rate": 1.0
               }
             },
             "indicator_activation_counts": {
@@ -1666,9 +1666,9 @@
             "not_calculable": 0,
             "irc_positive": 1,
             "alert_rate": 0.2,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:BAN-1",
@@ -1695,10 +1695,10 @@
             "calculable": 3,
             "not_calculable": 0,
             "irc_positive": 3,
-            "alert_rate": 1,
+            "alert_rate": 1.0,
             "median_irc": 33.3,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:BAN-1",
@@ -1713,7 +1713,7 @@
                 "n": 3,
                 "calculable": 3,
                 "irc_positive": 3,
-                "alert_rate": 1
+                "alert_rate": 1.0
               }
             },
             "indicator_activation_counts": {
@@ -1733,9 +1733,9 @@
             "not_calculable": 0,
             "irc_positive": 1,
             "alert_rate": 0.2,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:BEJ-1",
@@ -1762,10 +1762,10 @@
             "calculable": 2,
             "not_calculable": 0,
             "irc_positive": 2,
-            "alert_rate": 1,
+            "alert_rate": 1.0,
             "median_irc": 21.7,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:BEJ-1",
@@ -1780,7 +1780,7 @@
                 "n": 2,
                 "calculable": 2,
                 "irc_positive": 2,
-                "alert_rate": 1
+                "alert_rate": 1.0
               }
             },
             "indicator_activation_counts": {
@@ -1799,9 +1799,9 @@
             "not_calculable": 0,
             "irc_positive": 1,
             "alert_rate": 0.2,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:BEJ-1",
@@ -1828,10 +1828,10 @@
             "calculable": 2,
             "not_calculable": 0,
             "irc_positive": 2,
-            "alert_rate": 1,
+            "alert_rate": 1.0,
             "median_irc": 21.7,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:BEJ-1",
@@ -1846,7 +1846,7 @@
                 "n": 2,
                 "calculable": 2,
                 "irc_positive": 2,
-                "alert_rate": 1
+                "alert_rate": 1.0
               }
             },
             "indicator_activation_counts": {
@@ -1865,9 +1865,9 @@
             "not_calculable": 0,
             "irc_positive": 1,
             "alert_rate": 0.07692307692307693,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:BEJ-2",
@@ -1894,10 +1894,10 @@
             "calculable": 7,
             "not_calculable": 0,
             "irc_positive": 0,
-            "alert_rate": 0,
-            "median_irc": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 0,
+            "case_level_any_alert_rate": 0.0,
             "case_results": [
               {
                 "case_id": "F5:BEJ-2",
@@ -1912,7 +1912,7 @@
                 "n": 7,
                 "calculable": 7,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {}
@@ -1929,9 +1929,9 @@
             "not_calculable": 2,
             "irc_positive": 2,
             "alert_rate": 0.13333333333333333,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:BEJ-2",
@@ -1959,10 +1959,10 @@
             "calculable": 7,
             "not_calculable": 0,
             "irc_positive": 0,
-            "alert_rate": 0,
-            "median_irc": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 0,
+            "case_level_any_alert_rate": 0.0,
             "case_results": [
               {
                 "case_id": "F5:BEJ-2",
@@ -1977,7 +1977,7 @@
                 "n": 7,
                 "calculable": 7,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {}
@@ -1993,10 +1993,10 @@
             "calculable": 5,
             "not_calculable": 0,
             "irc_positive": 0,
-            "alert_rate": 0,
-            "median_irc": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 0,
+            "case_level_any_alert_rate": 0.0,
             "case_results": [
               {
                 "case_id": "F5:BEJ-3",
@@ -2011,7 +2011,7 @@
                 "n": 5,
                 "calculable": 5,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {}
@@ -2021,10 +2021,10 @@
             "calculable": 2,
             "not_calculable": 0,
             "irc_positive": 0,
-            "alert_rate": 0,
-            "median_irc": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 0,
+            "case_level_any_alert_rate": 0.0,
             "case_results": [
               {
                 "case_id": "F5:BEJ-3",
@@ -2039,7 +2039,7 @@
                 "n": 2,
                 "calculable": 2,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {}
@@ -2056,9 +2056,9 @@
             "not_calculable": 1,
             "irc_positive": 1,
             "alert_rate": 0.25,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:BEJ-3",
@@ -2085,10 +2085,10 @@
             "calculable": 2,
             "not_calculable": 0,
             "irc_positive": 0,
-            "alert_rate": 0,
-            "median_irc": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 0,
+            "case_level_any_alert_rate": 0.0,
             "case_results": [
               {
                 "case_id": "F5:BEJ-3",
@@ -2103,7 +2103,7 @@
                 "n": 2,
                 "calculable": 2,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {}
@@ -2119,10 +2119,10 @@
             "calculable": 5,
             "not_calculable": 0,
             "irc_positive": 0,
-            "alert_rate": 0,
-            "median_irc": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 0,
+            "case_level_any_alert_rate": 0.0,
             "case_results": [
               {
                 "case_id": "F5:BEJ-4",
@@ -2137,7 +2137,7 @@
                 "n": 5,
                 "calculable": 5,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {}
@@ -2147,10 +2147,10 @@
             "calculable": 2,
             "not_calculable": 0,
             "irc_positive": 0,
-            "alert_rate": 0,
-            "median_irc": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 0,
+            "case_level_any_alert_rate": 0.0,
             "case_results": [
               {
                 "case_id": "F5:BEJ-4",
@@ -2165,7 +2165,7 @@
                 "n": 2,
                 "calculable": 2,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {}
@@ -2181,10 +2181,10 @@
             "calculable": 3,
             "not_calculable": 2,
             "irc_positive": 0,
-            "alert_rate": 0,
-            "median_irc": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 0,
+            "case_level_any_alert_rate": 0.0,
             "case_results": [
               {
                 "case_id": "F5:BEJ-4",
@@ -2199,7 +2199,7 @@
                 "n": 5,
                 "calculable": 3,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {}
@@ -2209,10 +2209,10 @@
             "calculable": 2,
             "not_calculable": 0,
             "irc_positive": 0,
-            "alert_rate": 0,
-            "median_irc": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 0,
+            "case_level_any_alert_rate": 0.0,
             "case_results": [
               {
                 "case_id": "F5:BEJ-4",
@@ -2227,7 +2227,7 @@
                 "n": 2,
                 "calculable": 2,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {}
@@ -2243,10 +2243,10 @@
             "calculable": 5,
             "not_calculable": 0,
             "irc_positive": 0,
-            "alert_rate": 0,
-            "median_irc": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 0,
+            "case_level_any_alert_rate": 0.0,
             "case_results": [
               {
                 "case_id": "F5:BEJ-5",
@@ -2261,7 +2261,7 @@
                 "n": 5,
                 "calculable": 5,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {}
@@ -2271,10 +2271,10 @@
             "calculable": 2,
             "not_calculable": 0,
             "irc_positive": 2,
-            "alert_rate": 1,
+            "alert_rate": 1.0,
             "median_irc": 30.049999999999997,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:BEJ-5",
@@ -2289,7 +2289,7 @@
                 "n": 2,
                 "calculable": 2,
                 "irc_positive": 2,
-                "alert_rate": 1
+                "alert_rate": 1.0
               }
             },
             "indicator_activation_counts": {
@@ -2307,10 +2307,10 @@
             "calculable": 4,
             "not_calculable": 1,
             "irc_positive": 0,
-            "alert_rate": 0,
-            "median_irc": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 0,
+            "case_level_any_alert_rate": 0.0,
             "case_results": [
               {
                 "case_id": "F5:BEJ-5",
@@ -2325,7 +2325,7 @@
                 "n": 5,
                 "calculable": 4,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {}
@@ -2335,10 +2335,10 @@
             "calculable": 2,
             "not_calculable": 0,
             "irc_positive": 2,
-            "alert_rate": 1,
+            "alert_rate": 1.0,
             "median_irc": 30.049999999999997,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:BEJ-5",
@@ -2353,7 +2353,7 @@
                 "n": 2,
                 "calculable": 2,
                 "irc_positive": 2,
-                "alert_rate": 1
+                "alert_rate": 1.0
               }
             },
             "indicator_activation_counts": {
@@ -2372,9 +2372,9 @@
             "not_calculable": 0,
             "irc_positive": 1,
             "alert_rate": 0.2,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:LAG-1",
@@ -2401,10 +2401,10 @@
             "calculable": 2,
             "not_calculable": 0,
             "irc_positive": 2,
-            "alert_rate": 1,
+            "alert_rate": 1.0,
             "median_irc": 31.25,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:LAG-1",
@@ -2419,7 +2419,7 @@
                 "n": 2,
                 "calculable": 2,
                 "irc_positive": 2,
-                "alert_rate": 1
+                "alert_rate": 1.0
               }
             },
             "indicator_activation_counts": {
@@ -2438,9 +2438,9 @@
             "not_calculable": 0,
             "irc_positive": 1,
             "alert_rate": 0.2,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:LAG-1",
@@ -2467,10 +2467,10 @@
             "calculable": 2,
             "not_calculable": 0,
             "irc_positive": 2,
-            "alert_rate": 1,
+            "alert_rate": 1.0,
             "median_irc": 31.25,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:LAG-1",
@@ -2485,7 +2485,7 @@
                 "n": 2,
                 "calculable": 2,
                 "irc_positive": 2,
-                "alert_rate": 1
+                "alert_rate": 1.0
               }
             },
             "indicator_activation_counts": {
@@ -2504,9 +2504,9 @@
             "not_calculable": 0,
             "irc_positive": 1,
             "alert_rate": 0.1111111111111111,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:MIR-1",
@@ -2536,7 +2536,7 @@
             "alert_rate": 0.5,
             "median_irc": 16.5,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:MIR-1",
@@ -2570,9 +2570,9 @@
             "not_calculable": 1,
             "irc_positive": 1,
             "alert_rate": 0.1111111111111111,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:MIR-1",
@@ -2602,7 +2602,7 @@
             "alert_rate": 0.5,
             "median_irc": 16.5,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:MIR-1",
@@ -2635,10 +2635,10 @@
             "calculable": 5,
             "not_calculable": 0,
             "irc_positive": 0,
-            "alert_rate": 0,
-            "median_irc": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 0,
+            "case_level_any_alert_rate": 0.0,
             "case_results": [
               {
                 "case_id": "F5:MIR-2",
@@ -2653,7 +2653,7 @@
                 "n": 5,
                 "calculable": 5,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {}
@@ -2663,10 +2663,10 @@
             "calculable": 2,
             "not_calculable": 0,
             "irc_positive": 0,
-            "alert_rate": 0,
-            "median_irc": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 0,
+            "case_level_any_alert_rate": 0.0,
             "case_results": [
               {
                 "case_id": "F5:MIR-2",
@@ -2681,7 +2681,7 @@
                 "n": 2,
                 "calculable": 2,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {}
@@ -2698,9 +2698,9 @@
             "not_calculable": 1,
             "irc_positive": 1,
             "alert_rate": 0.2,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:MIR-2",
@@ -2727,10 +2727,10 @@
             "calculable": 2,
             "not_calculable": 0,
             "irc_positive": 0,
-            "alert_rate": 0,
-            "median_irc": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 0,
+            "case_level_any_alert_rate": 0.0,
             "case_results": [
               {
                 "case_id": "F5:MIR-2",
@@ -2745,7 +2745,7 @@
                 "n": 2,
                 "calculable": 2,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {}
@@ -2761,10 +2761,10 @@
             "calculable": 8,
             "not_calculable": 2,
             "irc_positive": 0,
-            "alert_rate": 0,
-            "median_irc": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 0,
+            "case_level_any_alert_rate": 0.0,
             "case_results": [
               {
                 "case_id": "F5:SMT-1",
@@ -2779,7 +2779,7 @@
                 "n": 10,
                 "calculable": 8,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {}
@@ -2824,9 +2824,9 @@
             "not_calculable": 0,
             "irc_positive": 1,
             "alert_rate": 0.16666666666666666,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:SMT-1",
@@ -2887,10 +2887,10 @@
             "calculable": 14,
             "not_calculable": 3,
             "irc_positive": 0,
-            "alert_rate": 0,
-            "median_irc": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 0,
+            "case_level_any_alert_rate": 0.0,
             "case_results": [
               {
                 "case_id": "F5:SMT-2",
@@ -2905,7 +2905,7 @@
                 "n": 17,
                 "calculable": 14,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {}
@@ -2915,10 +2915,10 @@
             "calculable": 4,
             "not_calculable": 0,
             "irc_positive": 0,
-            "alert_rate": 0,
-            "median_irc": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 0,
+            "case_level_any_alert_rate": 0.0,
             "case_results": [
               {
                 "case_id": "F5:SMT-2",
@@ -2933,7 +2933,7 @@
                 "n": 4,
                 "calculable": 4,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {}
@@ -2950,9 +2950,9 @@
             "not_calculable": 3,
             "irc_positive": 2,
             "alert_rate": 0.16666666666666666,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 1,
+            "case_level_any_alert_rate": 1.0,
             "case_results": [
               {
                 "case_id": "F5:SMT-2",
@@ -2979,10 +2979,10 @@
             "calculable": 4,
             "not_calculable": 0,
             "irc_positive": 0,
-            "alert_rate": 0,
-            "median_irc": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
             "case_count": 1,
-            "case_level_any_alert_rate": 0,
+            "case_level_any_alert_rate": 0.0,
             "case_results": [
               {
                 "case_id": "F5:SMT-2",
@@ -2997,7 +2997,7 @@
                 "n": 4,
                 "calculable": 4,
                 "irc_positive": 0,
-                "alert_rate": 0
+                "alert_rate": 0.0
               }
             },
             "indicator_activation_counts": {}
