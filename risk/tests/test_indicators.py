@@ -63,7 +63,7 @@ def test_R011_uses_only_prior_supplier_history_and_reports_peer_context(db):
     assert evidence["proveedores_sin_historial_observado_3a"] == 1
     assert evidence["ventana_anios"] == 3
     assert evidence["urgency_code"] == "3"
-    assert "tres años anteriores" in reason
+    assert "3 años anteriores" in reason
     # El mismo proveedor recibe otro contrato en 2025: no debe borrar la novedad observada en 2024.
     assert status(db, "SYN:R011:future", "R011")[0] == "no_aplica"
 
