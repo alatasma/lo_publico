@@ -6,13 +6,14 @@ r AS (SELECT b.*, percent_rank() OVER (PARTITION BY b.source_id, b.year ORDER BY
       FROM b JOIN q USING (source_id, year) WHERE b.n >= 10)
 INSERT INTO {S}.signal
 SELECT p.process_id, 'R008',
-  CASE WHEN p.procedure_code IS NULL OR NOT p.date_ok OR p.body_key IS NULL THEN 'no_evaluable'
-       WHEN p.is_minor OR NOT p.is_nsp THEN 'no_aplica'
+  CASE WHEN p.is_minor THEN 'no_aplica'
+       WHEN p.procedure_code IS NULL OR NOT p.date_ok OR p.body_key IS NULL THEN 'no_evaluable'
+       WHEN NOT p.is_nsp THEN 'no_aplica'
        WHEN r.body_key IS NULL OR r.peers < 10 THEN 'no_evaluable'
        WHEN r.share >= greatest(r.p90, 0.25) THEN 'activada' ELSE 'no_activada' END,
   CASE WHEN p.is_nsp AND r.peers >= 10 AND r.share >= greatest(r.p90, 0.25) THEN round(r.prank::numeric, 4)::float8 END,
-  CASE WHEN p.procedure_code IS NULL OR NOT p.date_ok OR p.body_key IS NULL THEN 'Información insuficiente: sin fecha, órgano o procedimiento'
-       WHEN p.is_minor OR NOT p.is_nsp THEN 'No aplica: la regla solo evalúa procedimientos negociados sin publicidad no menores'
+  CASE WHEN p.is_minor OR (p.procedure_code IS NOT NULL AND NOT p.is_nsp) THEN 'No aplica: la regla solo evalúa procedimientos negociados sin publicidad no menores'
+       WHEN p.procedure_code IS NULL OR NOT p.date_ok OR p.body_key IS NULL THEN 'Información insuficiente: sin fecha, órgano o procedimiento'
        WHEN r.body_key IS NULL OR r.peers < 10 THEN 'Información insuficiente: el órgano tiene menos de 10 procesos no menores o hay pocos órganos comparables'
        WHEN r.share >= greatest(r.p90, 0.25) THEN 'Patrón que merece revisión: uso del negociado sin publicidad en el 10 % superior de órganos comparables'
        ELSE 'Sin señal' END,
