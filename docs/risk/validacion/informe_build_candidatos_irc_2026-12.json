@@ -3,27 +3,27 @@
   "status": "candidate_manifest_not_gold_standard",
   "inputs": {
     "docs/risk/validacion/cohorte_b_cnmc_s0013_19.tsv": {
-      "sha256": "",
+      "sha256": "c7fe0537438255778f3a47136ca39333bd0434466057f8de13c43fb19b610596",
       "rows": 130
     },
     "docs/risk/validacion/cohorte_b_cnmc_s_dc_0598_16.tsv": {
-      "sha256": "",
+      "sha256": "291e5e3f5b6f60b5df93005ff6c3f42e9aa44e6e1d1835b26832bf5cb5bf0dca",
       "rows": 12
     },
     "docs/risk/validacion/cohorte_b_cnmc_fase3.tsv": {
-      "sha256": "",
+      "sha256": "62ecae57f564926ea1d9f3918c7150d4491d579b1232c95a267ddb44f1bebe2f",
       "rows": 196
     },
     "docs/risk/validacion/cohorte_c_ordinarias_fase3.tsv": {
-      "sha256": "",
+      "sha256": "6ef36394c513cc87524e262af465f4350dfc5503737fe5486af836ccfe2d04b2",
       "rows": 1755
     },
     "docs/risk/validacion/cohorte_c_control_covid2020.tsv": {
-      "sha256": "",
+      "sha256": "e91f11f46037f17db47e8250fc197cc83a29dc1fd0e583d89bfd44af4e803255",
       "rows": 1103
     }
   },
-  "manifest_sha256": "generated-by-reproducible-builder",
+  "manifest_sha256": "cef04190f397f7ea62cf06999c6ababb2e2f99192b43ebcd77f0309f80d0b9c4",
   "candidate_rows": 628,
   "candidate_rows_by_cohort": {
     "B": 139,
