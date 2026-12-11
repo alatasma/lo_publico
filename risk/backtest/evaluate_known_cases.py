@@ -105,7 +105,7 @@ def select_matched_controls(pg, schema_name: str, known_ids: list[str],
                  c.cpv_main,
                  row_number() OVER (
                    PARTITION BY p.case_id
-                   ORDER BY md5(concat_ws('|', c.process_id, %s, p.case_id))
+                   ORDER BY md5(concat_ws('|', c.process_id, %s::text, p.case_id))
                  ) AS rn
           FROM positive_attrs p
           JOIN process_stats c
@@ -128,7 +128,7 @@ def select_matched_controls(pg, schema_name: str, known_ids: list[str],
         )
         SELECT case_id, process_id, source_id, ref_date, amount, cpv_main
         FROM ranked_controls
-        WHERE rn <= %s
+        WHERE rn <= %s::int
         ORDER BY case_id, rn
         """
     ).format(
