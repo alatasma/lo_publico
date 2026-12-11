@@ -33,3 +33,4 @@ jobs:
       - name: Validate candidate manifest and produce descriptive report
         run: |
           python risk/backtest/cli.py docs/risk/validacion/manifesto_candidatos_irc_2026-12.tsv --output /tmp/irc-benchmark.json
+          cmp docs/risk/validacion/resumen_descriptivo_candidatos_irc_2026-12.json /tmp/irc-benchmark.json
