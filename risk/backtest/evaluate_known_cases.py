@@ -18,6 +18,8 @@ ROOT = Path(__file__).resolve().parents[2]
 
 REGISTRY = ROOT / "docs/risk/validacion/cohorte_a_registro_manual.tsv"
 REQUIRED_METHODOLOGY = "irc-0.4.1-experimental"
+CONTROL_SEED = "irc-r011-emergency-control-v1"
+MAX_CONTROLS_PER_POSITIVE = 20
 
 
 def read_tsv(path: Path) -> list[dict[str, str]]:
@@ -56,6 +58,90 @@ def current_code_sha() -> str:
         digest.update(path.name.encode())
         digest.update(path.read_bytes())
     return digest.hexdigest()
+
+
+
+def select_matched_controls(pg, schema_name: str, known_ids: list[str],
+                            positive_targets: list[tuple[str, str]],
+                            seed: str = CONTROL_SEED,
+                            max_per_positive: int = MAX_CONTROLS_PER_POSITIVE) -> list[tuple]:
+    """Select matched controls using input fields only; never reads scores or signals."""
+    from psycopg import sql
+
+    if not known_ids or not positive_targets:
+        return []
+    known_values = sql.SQL(",").join(sql.SQL("(%s::text)") for _ in known_ids)
+    target_values = sql.SQL(",").join(sql.SQL("(%s::text,%s::text)") for _ in positive_targets)
+    query = sql.SQL(
+        """
+        WITH known_positive(process_id) AS (VALUES {known_values}),
+        positive_targets(case_id, process_id) AS (VALUES {target_values}),
+        process_stats AS (
+          SELECT p.process_id, p.source_id, p.body_key, p.contract_type,
+                 p.procedure_code, p.urgency_code, p.cpv_main, p.ref_date,
+                 p.ref_date_basis, p.year,
+                 sum(a.amount) FILTER (WHERE a.amount_ok) AS amount,
+                 coalesce(bool_and(coalesce(a.amount_ok, false)) FILTER (WHERE a.result_id IS NOT NULL), false) AS amount_complete,
+                 count(DISTINCT a.supplier_key) FILTER (WHERE a.supplier_identified) AS supplier_rows,
+                 array_agg(DISTINCT a.supplier_key) FILTER (WHERE a.supplier_identified) AS suppliers
+          FROM {schema}.proc p
+          LEFT JOIN {schema}.aw a USING (process_id)
+          WHERE p.urgency_code = '3'
+            AND p.date_ok AND p.ref_date >= DATE '2015-01-01'
+            AND p.ref_date_basis IN ('adjudicacion','formalizacion')
+            AND p.cpv_main IS NOT NULL
+          GROUP BY p.process_id, p.source_id, p.body_key, p.contract_type,
+                   p.procedure_code, p.urgency_code, p.cpv_main, p.ref_date,
+                   p.ref_date_basis, p.year
+        ),
+        positive_attrs AS (
+          SELECT t.case_id, ps.*
+          FROM positive_targets t
+          JOIN process_stats ps USING (process_id)
+          WHERE ps.amount_complete AND ps.amount > 0 AND ps.supplier_rows > 0
+        ),
+        ranked_controls AS (
+          SELECT p.case_id, c.process_id, c.source_id, c.ref_date, c.amount,
+                 c.cpv_main,
+                 row_number() OVER (
+                   PARTITION BY p.case_id
+                   ORDER BY md5(concat_ws('|', c.process_id, %s, p.case_id))
+                 ) AS rn
+          FROM positive_attrs p
+          JOIN process_stats c
+            ON c.process_id <> p.process_id
+           AND c.source_id = p.source_id
+           AND c.year = p.year
+           AND c.contract_type IS NOT DISTINCT FROM p.contract_type
+           AND c.procedure_code IS NOT DISTINCT FROM p.procedure_code
+           AND left(c.cpv_main, 2) = left(p.cpv_main, 2)
+           AND c.body_key IS NOT NULL AND p.body_key IS NOT NULL
+           AND c.body_key <> p.body_key
+           AND c.amount_complete AND c.supplier_rows > 0
+           AND c.amount BETWEEN p.amount / 3 AND p.amount * 3
+           AND NOT EXISTS (SELECT 1 FROM known_positive k WHERE k.process_id = c.process_id)
+           AND NOT EXISTS (
+             SELECT 1
+             FROM unnest(c.suppliers) AS cs(supplier_key)
+             JOIN unnest(p.suppliers) AS ps(supplier_key) USING (supplier_key)
+           )
+        )
+        SELECT case_id, process_id, source_id, ref_date, amount, cpv_main
+        FROM ranked_controls
+        WHERE rn <= %s
+        ORDER BY case_id, rn
+        """
+    ).format(
+        schema=sql.Identifier(schema_name),
+        known_values=known_values,
+        target_values=target_values,
+    )
+    params = (
+        known_ids
+        + [value for pair in positive_targets for value in pair]
+        + [seed, max_per_positive]
+    )
+    return pg.execute(query, params).fetchall()
 
 
 def evaluate(mapping_path: Path) -> dict:
@@ -173,74 +259,9 @@ def evaluate(mapping_path: Path) -> dict:
         )
         if all_known_cases_mapped and known_ids and positive_targets:
             control_selection_status = "completed"
-            known_values = sql.SQL(",").join(sql.SQL("(%s::text)") for _ in known_ids)
-            target_values = sql.SQL(",").join(sql.SQL("(%s::text,%s::text)") for _ in positive_targets)
-            control_query = sql.SQL(
-                """
-                WITH known_positive(process_id) AS (VALUES {known_values}),
-                positive_targets(case_id, process_id) AS (VALUES {target_values}),
-                process_stats AS (
-                  SELECT p.process_id, p.source_id, p.body_key, p.contract_type,
-                         p.procedure_code, p.urgency_code, p.cpv_main, p.ref_date,
-                         p.ref_date_basis, p.year,
-                         sum(a.amount) FILTER (WHERE a.amount_ok) AS amount,
-                         coalesce(bool_and(coalesce(a.amount_ok, false)) FILTER (WHERE a.result_id IS NOT NULL), false) AS amount_complete,
-                         count(DISTINCT a.supplier_key) FILTER (WHERE a.supplier_identified) AS supplier_rows,
-                         array_agg(DISTINCT a.supplier_key) FILTER (WHERE a.supplier_identified) AS suppliers
-                  FROM {schema}.proc p
-                  LEFT JOIN {schema}.aw a USING (process_id)
-                  WHERE p.urgency_code = '3'
-                    AND p.date_ok AND p.ref_date >= DATE '2015-01-01'
-                    AND p.ref_date_basis IN ('adjudicacion','formalizacion')
-                    AND p.cpv_main IS NOT NULL
-                  GROUP BY p.process_id, p.source_id, p.body_key, p.contract_type,
-                           p.procedure_code, p.urgency_code, p.cpv_main, p.ref_date,
-                           p.ref_date_basis, p.year
-                ),
-                positive_attrs AS (
-                  SELECT t.case_id, ps.*
-                  FROM positive_targets t
-                  JOIN process_stats ps USING (process_id)
-                  WHERE ps.amount_complete AND ps.amount > 0 AND ps.supplier_rows > 0
-                ),
-                ranked_controls AS (
-                  SELECT p.case_id, c.process_id, c.source_id, c.ref_date, c.amount,
-                         c.cpv_main,
-                         row_number() OVER (
-                           PARTITION BY p.case_id
-                           ORDER BY md5(concat_ws('|', c.process_id, %s, p.case_id))
-                         ) AS rn
-                  FROM positive_attrs p
-                  JOIN process_stats c
-                    ON c.process_id <> p.process_id
-                   AND c.source_id = p.source_id
-                   AND c.year = p.year
-                   AND c.contract_type IS NOT DISTINCT FROM p.contract_type
-                   AND c.procedure_code IS NOT DISTINCT FROM p.procedure_code
-                   AND left(c.cpv_main, 2) = left(p.cpv_main, 2)
-                   AND c.body_key IS NOT NULL AND p.body_key IS NOT NULL
-                   AND c.body_key <> p.body_key
-                   AND c.amount_complete AND c.supplier_rows > 0
-                   AND c.amount BETWEEN p.amount / 3 AND p.amount * 3
-                   AND NOT EXISTS (SELECT 1 FROM known_positive k WHERE k.process_id = c.process_id)
-                   AND NOT EXISTS (
-                     SELECT 1
-                     FROM unnest(c.suppliers) AS cs(supplier_key)
-                     JOIN unnest(p.suppliers) AS ps(supplier_key) USING (supplier_key)
-                   )
-                )
-                SELECT case_id, process_id, source_id, ref_date, amount, cpv_main
-                FROM ranked_controls
-                WHERE rn <= 20
-                ORDER BY case_id, rn
-                """
-            ).format(
-                schema=sql.Identifier(schema_name),
-                known_values=known_values,
-                target_values=target_values,
+            selected_controls = select_matched_controls(
+                pg, schema_name, known_ids, positive_targets, seed=control_seed
             )
-            params = known_ids + [value for pair in positive_targets for value in pair] + [control_seed]
-            selected_controls = pg.execute(control_query, params).fetchall()
             for case_id, process_id, source_id, ref_date, amount, cpv_main in selected_controls:
                 item = {
                     "matched_to_case": case_id,
@@ -289,7 +310,7 @@ def evaluate(mapping_path: Path) -> dict:
         "r011_control_selection_status": control_selection_status,
         "r011_control_protocol": {
             "seed": control_seed,
-            "max_per_positive": 20,
+            "max_per_positive": MAX_CONTROLS_PER_POSITIVE,
             "matching": [
                 "urgency_code=3",
                 "same source_id, year, contract_type, procedure_code (NULL-safe), CPV division",
