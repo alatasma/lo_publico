@@ -15,7 +15,7 @@ S = "lp_risk_synth"
 
 @pytest.fixture(scope="module")
 def db():
-    subprocess.run([str(ROOT / ".venv/bin/python"), "-I", str(ROOT / "risk/run.py"), "synthetic"], check=True, capture_output=True)
+    subprocess.run([sys.executable, "-I", str(ROOT / "risk/run.py"), "synthetic"], check=True, capture_output=True)
     synthetic.build()
     with connect() as c:
         yield c
@@ -34,7 +34,7 @@ def test_expected_status(db, key):
     assert st == synthetic.EXPECTED[key], f"{pid} {ind}: {st} ({reason})"
     if st == "activada":
         assert inten is not None and 0 <= inten <= 1
-    if st == "no_activada":
+    if st in {"no_activada", "no_aplica", "no_evaluable"}:
         assert inten is None
     assert reason  # toda decisión tiene explicación
 
@@ -48,6 +48,13 @@ def test_every_process_has_every_indicator(db):
 def test_not_implemented_never_evaluable(db):
     assert db.execute(f"SELECT count(*) FROM {S}.signal WHERE indicator IN ('R005','R007') AND status <> 'no_evaluable'").fetchone()[0] == 0
 
+
+
+def test_emergency_and_cpv_fields_survive_input_preparation(db):
+    row = db.execute(
+        f"SELECT urgency_code, cpv_main FROM {S}.proc WHERE process_id='SYN:INPUT:emergency'"
+    ).fetchone()
+    assert row == ("3", "33100000")
 
 def test_threshold_depends_on_date(db):
     # 39.000 € en obras: bajo TRLCSP (umbral 50.000) el 08/03/2018 no está en la banda; con LCSP (40.000) el 09/03/2018 sí
@@ -77,8 +84,29 @@ def test_family_max_avoids_double_counting(db):
 
 def test_quality_and_coverage_are_separate_dimensions(db):
     cols = {r[0] for r in db.execute(f"SELECT column_name FROM information_schema.columns WHERE table_schema='{S}' AND table_name='score'").fetchall()}
-    assert {"irc", "coverage", "data_quality"} <= cols
+    assert {"irc", "coverage", "applicability", "data_quality", "signals_not_applicable"} <= cols
 
+
+
+def test_not_applicable_does_not_create_zero_family_evidence(db):
+    # En un procedimiento abierto, R008 no debe convertir la familia competencia
+    # en una observación negativa cuando R001 tampoco puede evaluarse.
+    assert status(db, "SYN:R001:nobids", "R001")[0] == "no_evaluable"
+    assert status(db, "SYN:R001:nobids", "R008")[0] == "no_aplica"
+    family = db.execute(
+        f"SELECT families->>'competencia' FROM {S}.score WHERE process_id='SYN:R001:nobids'"
+    ).fetchone()[0]
+    assert family is None
+
+
+def test_applicability_and_coverage_are_distinct(db):
+    row = db.execute(
+        f"SELECT coverage, applicability, signals_not_applicable FROM {S}.score WHERE process_id='SYN:R004:open'"
+    ).fetchone()
+    assert row[0] is not None and row[1] is not None
+    assert row[2] >= 1
+    assert row[1] < 1  # al menos una regla no corresponde al procedimiento
+    assert row[0] <= 1
 
 def test_neutral_language(db):
     banned = ["corrup", "fraud", "ilegal", "delito", "culpable", "sospechos"]

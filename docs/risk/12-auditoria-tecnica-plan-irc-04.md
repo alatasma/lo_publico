@@ -88,9 +88,10 @@ El motor debe distinguir al menos:
 - `activada`: regla aplicable y condición observada.
 - `no_activada`: regla aplicable, datos suficientes y condición no observada.
 - `no_aplica`: el mecanismo no corresponde al procedimiento (por ejemplo, regla de negociado en un procedimiento abierto).
+- `no_aplica`: el mecanismo no corresponde al procedimiento; no entra en el denominador de familias ni cuenta como cero.
 - `no_evaluable`: el mecanismo podría aplicar, pero faltan datos o cobertura.
 
-No convertir `no_aplica` en cero ni permitir que una regla no pertinente haga evaluable una familia. La puntuación debe mostrar también cobertura por regla y familia.
+No convertir `no_aplica` en cero ni permitir que una regla no pertinente haga evaluable una familia. La puntuación debe mostrar también cobertura por regla y familia, y la aplicabilidad por separado.
 
 ### 5.2 Eliminar fuga temporal
 
@@ -197,3 +198,19 @@ Esta auditoría queda como diagnóstico estático inicial. Para cerrar la audito
 - verificar que las consultas de backtesting no introducen información posterior ni duplican procedimientos.
 
 Hasta entonces, no se declara que una regla nueva mejore el IRC ni que 0.4.0 esté validado.
+
+
+## 10. Primer cambio aplicado para IRC 0.4.0 (pendiente de validación real)
+
+En la rama `irc-04-applicability` se implementa una corrección de semántica, no un aumento artificial de puntuaciones:
+
+- Nuevo estado `no_aplica`: una regla fuera de su universo no se interpreta como una evaluación negativa.
+- R001, R004 y R009 declaran explícitamente los supuestos fuera de ámbito como `no_aplica`.
+- R008 solo evalúa procedimientos negociados sin publicidad no menores; los procedimientos abiertos y otros procedimientos conocidos pasan a `no_aplica`, no a `no_activada`.
+- Una familia solo es evaluable si al menos una regla está en `activada` o `no_activada`. Una familia formada solo por reglas `no_aplica`/`no_evaluable` no aporta cero.
+- `coverage` mide la proporción de reglas evaluables entre las aplicables; `applicability` informa de qué proporción del catálogo resulta aplicable. Se conserva `data_quality` como dimensión distinta.
+- La API separa `not_applicable` de `not_evaluable`; el desglose no suma las reglas no aplicables.
+
+La ejecución congelada `irc-0.3.0` permanece intacta. La versión `irc-0.4.0-experimental` no tiene todavía ejecución real ni se publica. Se añade una suite PostgreSQL sintética a CI para probar el SQL real, además de las pruebas unitarias del benchmark.
+
+**Límite importante:** esta corrección evita ceros estructurales y mejora la interpretación de cobertura; no demuestra que los cuatro positivos históricos pasen a detectarse. Para eso hacen falta las variables del expediente (ofertas, pliegos, urgencia/emergencia, trayectoria del proveedor, modificaciones y ejecución) y una ejecución sobre la release histórica.

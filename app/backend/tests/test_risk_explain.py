@@ -40,7 +40,7 @@ def test_classify_not_evaluable(reason, kind):
 def test_breakdown_max_per_family_and_missing_not_zero():
     sig = [_sig("R001", "activada", 0.6), _sig("R008", "activada", 0.2),        # competencia -> 0,6 (R001)
            _sig("R002", "no_activada"), _sig("R003", "no_evaluable"), _sig("R010", "no_evaluable"),  # concentración -> 0
-           _sig("R004", "no_evaluable"), _sig("R009", "no_evaluable"),         # importe_umbral -> no evaluable (no cuenta como 0)
+           _sig("R004", "no_evaluable"), _sig("R009", "no_aplica"),            # importe_umbral -> ninguna regla aplicable (no cuenta como 0)
            _sig("R006", "no_activada"), _sig("R005", "no_evaluable"), _sig("R007", "no_evaluable")]
     b = X.score_breakdown(sig, _m(), {"calculable": True, "irc": 20.0})
     f = {x["family"]: x for x in b["families"]}
@@ -110,11 +110,14 @@ def test_frozen_run_unchanged(admin):
     assert fin.isoformat().startswith("2026-12-09T")
 
 
-def test_current_methodology_and_code_are_the_frozen_runs():
+def test_current_methodology_is_a_new_unvalidated_version():
     reg = X.maturity()["runs"][FROZEN_RUN]
-    assert X._sha(X.METHODOLOGY_FILE) == reg["methodology_sha256"]
-    assert X.code_sha256() == reg["code_sha256"]
-    assert yaml.safe_load(X.METHODOLOGY_FILE.read_text())["methodology_version"] == reg["methodology_version"]
+    current = yaml.safe_load(X.METHODOLOGY_FILE.read_text())
+    assert current["methodology_version"] == "irc-0.4.0-experimental"
+    assert current["methodology_version"] != reg["methodology_version"]
+    # The frozen 0.3.0 run remains immutable; current code must not masquerade as its implementation.
+    assert X._sha(X.METHODOLOGY_FILE) != reg["methodology_sha256"]
+    assert X.code_sha256() != reg["code_sha256"]
 
 
 def _preview_on():
@@ -143,7 +146,7 @@ def test_breakdown_reproduces_stored_score(client, admin, label, where):
         assert b["consistent_with_stored"], (pid, b["irc_recomputed"], b["irc_stored"])
         assert b["calculable"] == r["score"]["calculable"]
         # todos los indicadores de la metodología están presentes y clasificados
-        n = len(r["activated"]) + len(r["not_activated"]) + len(r["not_evaluable"])
+        n = len(r["activated"]) + len(r["not_activated"]) + len(r["not_applicable"]) + len(r["not_evaluable"])
         assert n == len(risk.methodology()["indicators"]), pid
         assert all(s.get("not_evaluable_kind") for s in r["not_evaluable"])
         assert sum(len(g["indicators"]) for g in r["not_evaluable_groups"]) == len(r["not_evaluable"])
@@ -156,8 +159,14 @@ def test_process_risk_traceability(client, admin):
     if not _preview_on():
         pytest.skip("IRC no visible con el estado de publicación actual")
     pid = _sample_ids(admin, "calculable AND irc > 0", 1)[0]
-    t = client.get(f"/api/v1/processes/{pid}/risk").json()["traceability"]
-    assert t["run_id"] == FROZEN_RUN and t["methodology_version"] == "irc-0.3.0-experimental"
+    response = client.get(f"/api/v1/processes/{pid}/risk").json()
+    # Until a 0.4.0 execution exists, the API must not serve frozen 0.3.0 scores
+    # as if they had been calculated with the current methodology.
+    if not response["available"]:
+        assert "otra versión metodológica" in response["message"]
+        return
+    t = response["traceability"]
+    assert t["run_id"] != FROZEN_RUN and t["methodology_version"] == "irc-0.4.0-experimental"
     assert t["integrity_ok"] and all(t["checks"].values()) and t["frozen"]
     assert t["composite_level"] == "experimental"
 
@@ -167,7 +176,7 @@ def test_signal_explanations_in_response(client, admin):
         pytest.skip("IRC no visible con el estado de publicación actual")
     pid = _sample_ids(admin, "calculable AND signals_activated > 0", 1)[0]
     r = client.get(f"/api/v1/processes/{pid}/risk").json()
-    for s in r["activated"] + r["not_activated"] + r["not_evaluable"]:
+    for s in r["activated"] + r["not_activated"] + r["not_applicable"] + r["not_evaluable"]:
         assert s["explanation"]["what_it_measures"] and s["explanation"]["level"] in X.LEVEL_LABELS
         assert s["rule_files"] and all(len(f["sha256"]) == 64 for f in s["rule_files"])
     assert r["activated"] and all(s["intensity"] is not None for s in r["activated"])

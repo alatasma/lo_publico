@@ -3,7 +3,7 @@
 Funciones puras sobre las filas ya calculadas por la ejecución vigente: NO recalculan ni modifican el IRC. El desglose reconstruye la
 puntuación a partir de las señales almacenadas solo para mostrarla y para comprobar que coincide con la puntuación guardada.
 Reglas de agregación (config/risk-methodology.yaml, composite): por familia cuenta la señal más intensa (activada = intensidad,
-no activada = 0, no evaluable = no cuenta); IRC = 100 × Σ familias evaluables / nº de familias evaluables; con menos de
+no activada = 0; no aplica y no evaluable no cuentan); IRC = 100 × Σ familias evaluables / nº de familias evaluables; con menos de
 `min_evaluable_families` familias evaluables el índice no es calculable.
 """
 from __future__ import annotations

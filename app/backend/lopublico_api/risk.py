@@ -50,6 +50,9 @@ def process_risk(pid: str) -> dict:
     if st == "VISTA_PREVIA_INTERNA" and config.EXTERNAL_PUBLICATION:
         raise PermissionError("vista previa interna no disponible con publicación externa")
     run = fetch_one("SELECT run_id, methodology_version, finished_at FROM mv_risk_run")
+    if run and run["methodology_version"] != m["methodology_version"]:
+        return {**base, "available": False,
+                "message": "La ejecución almacenada corresponde a otra versión metodológica; no se muestran resultados hasta recalcularla con la metodología vigente."}
     sc = fetch_one("SELECT * FROM mv_risk_score WHERE process_id = %(id)s", {"id": pid})
     sig = fetch_all("SELECT * FROM mv_risk_signal WHERE process_id = %(id)s ORDER BY indicator", {"id": pid})
     if not sc:
@@ -72,12 +75,17 @@ def process_risk(pid: str) -> dict:
             row["not_evaluable_kind"], row["not_evaluable_kind_label"] = k, X.NOT_EVALUABLE_KINDS[k]
         signals.append(row)
     groups = {k: [x for x in signals if x["status"] == v] for k, v in
-              (("activated", "activada"), ("not_activated", "no_activada"), ("not_evaluable", "no_evaluable"))}
+              (("activated", "activada"), ("not_activated", "no_activada"),
+               ("not_applicable", "no_aplica"), ("not_evaluable", "no_evaluable"))}
     breakdown = X.score_breakdown(signals, m, sc)
     ne_groups = [{"kind": k, "label": lbl, "indicators": [x["indicator"] for x in signals
                                                           if x.get("not_evaluable_kind") == k]} for k, lbl in X.NOT_EVALUABLE_KINDS.items()]
     ne_groups = [g for g in ne_groups if g["indicators"]]
     score = policy.project("risk_score", sc)
+    score["signals_not_applicable"] = len(groups["not_applicable"])
+    score["applicability"] = round(
+        (len(groups["activated"]) + len(groups["not_activated"]) + len(groups["not_evaluable"])) / len(signals), 3
+    ) if signals else None
     if not score["calculable"]:
         score["irc"] = None
         score["message"] = "Índice no calculable: información insuficiente."

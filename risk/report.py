@@ -32,7 +32,7 @@ with connect() as pg:
                         FROM {S}.signal s JOIN {S}.proc p USING (process_id) GROUP BY 1, 2 ORDER BY 2, 1""").fetchall()
     reasons = pg.execute(f"""SELECT indicator, reason, count(*) FROM {S}.signal WHERE status='no_evaluable' GROUP BY 1, 2 ORDER BY 1, 3 DESC""").fetchall()
     sc = pg.execute(f"""SELECT p.source_id, count(*), count(*) FILTER (WHERE calculable), round(avg(irc), 1),
-                               percentile_cont(ARRAY[0.5, 0.9, 0.99]) WITHIN GROUP (ORDER BY irc), round(avg(coverage), 3), round(avg(data_quality), 3)
+                               percentile_cont(ARRAY[0.5, 0.9, 0.99]) WITHIN GROUP (ORDER BY irc), round(avg(coverage), 3), round(avg(applicability), 3), round(avg(data_quality), 3)
                         FROM {S}.score s JOIN {S}.proc p USING (process_id) GROUP BY 1 ORDER BY 1""").fetchall()
     hist = pg.execute(f"""SELECT width_bucket(irc, 0, 100, 10) b, count(*) FROM {S}.score WHERE calculable GROUP BY 1 ORDER BY 1""").fetchall()
     bunch = pg.execute(f"""SELECT comparison->>'grupo', p.source_id, p.contract_type, p.year, max((comparison->>'contratos')::int),
@@ -46,7 +46,7 @@ with connect() as pg:
                             ORDER BY s.indicator, s.process_id""").fetchall()
 
 out = [f"# IRC — disponibilidad y calidad de los datos por indicador", "", f"Ejecución `{rid}` ({mv}), terminada {fin:%Y-%m-%d %H:%M} UTC. Uso interno: incluye fuentes no publicables.", "",
-       "| Indicador | Fuente | Procesos | Activada | No activada | No evaluable (no aplica) | No evaluable (información insuficiente) |", "|---|---|---|---|---|---|---|"]
+       "| Indicador | Fuente | Procesos | Activada | No activada | No aplica | No evaluable (información insuficiente) |", "|---|---|---|---|---|---|---|"]
 for src, ind, n, a, na_, ne, napp, ins in av:
     out.append(f"| {ind} | {src} | {n:,} | {a:,} ({100*a/n:.1f} %) | {na_:,} | {napp:,} | {ins:,} |".replace(",", "."))
 out += ["", "## Motivos de 'no evaluable'", "", "| Indicador | Motivo | Procesos |", "|---|---|---|"]
@@ -62,10 +62,10 @@ out = [f"# IRC — validación ({mv})", "", "## 1. Conjunto sintético", "",
        "Hallazgo de las pruebas: R008 se activaba con un único uso del negociado sin publicidad cuando casi ningún par lo usaba (p90 ≈ 0). "
        "Se añadió un mínimo absoluto (0,25) y se documentó en la metodología.", "",
        "## 2. Distribución del índice en datos reales (interna)", "",
-       "| Fuente | Procesos | Calculable | IRC medio | p50 / p90 / p99 | Cobertura media | Calidad media |", "|---|---|---|---|---|---|---|"]
-for src, n, c, avg, pct, cov, q in sc:
+       "| Fuente | Procesos | Calculable | IRC medio | p50 / p90 / p99 | Cobertura media (aplicables) | Aplicabilidad media | Calidad media |", "|---|---|---|---|---|---|---|"]
+for src, n, c, avg, pct, cov, app, q in sc:
     pct = [round(x, 1) for x in pct] if pct else []
-    out.append(f"| {src} | {n:,} | {c:,} ({100*c/n:.0f} %) | {avg} | {' / '.join(map(str, pct))} | {cov} | {q} |".replace(",", "."))
+    out.append(f"| {src} | {n:,} | {c:,} ({100*c/n:.0f} %) | {avg} | {' / '.join(map(str, pct))} | {cov} | {app} | {q} |".replace(",", "."))
 out += ["", "Histograma del IRC (procesos calculables, tramos de 10): " + ", ".join(f"{(b-1)*10}–{b*10}: {n:,}".replace(",", ".") for b, n in hist), "",
         "## 3. Independencia de los indicadores (phi entre activaciones)", "",
         "Se calcula sobre los procesos donde ambos indicadores son evaluables. Si |phi| > 0,7 entre indicadores de familias distintas, el índice no debe publicarse sin revisar la redundancia.", "",

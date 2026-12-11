@@ -1,7 +1,7 @@
 # Índice de Riesgo en la Contratación (IRC) — metodología versionada.
 # El IRC mide CONCENTRACIÓN DE SEÑALES ESTADÍSTICAS observables en un procedimiento. NO es una probabilidad de corrupción,
 # fraude ni ilegalidad, y no sustituye una investigación, una auditoría ni una resolución judicial.
-methodology_version: "irc-0.3.0-experimental"
+methodology_version: "irc-0.4.0-experimental"
 status: EXPERIMENTAL            # no publicable hasta superar la validación metodológica y jurídica (ver docs/risk)
 unit: procedimiento             # nunca empresas, organismos, administraciones ni personas
 competitive_procedure_codes: ["1", "2", "4", "5", "8", "9", "10", "13"]   # CODICE SyndicationTenderingProcessCode
@@ -16,6 +16,7 @@ placeholder_date: {min_processes: 200, daily_mean_multiple: 50}   # fecha de rel
 batch_dating: {min_same_day: 10, min_share: 0.5}                 # órgano-año con fechas por lotes -> R006 no evaluable
 min_bodies_per_source_r010: 5                                    # fuente con órgano agregado -> R010 no evaluable
 changelog:
+  - {version: "irc-0.4.0-experimental", date: "2026-12-11", changes: "Corrección semántica de aplicabilidad: nuevo estado no_aplica para reglas fuera de su universo (R001, R004, R008, R009); no_aplica no cuenta como cero ni hace evaluable una familia. R008 deja de marcar como no_activados los procedimientos que no son negociados sin publicidad. La cobertura se calcula solo entre reglas aplicables y se informa la aplicabilidad por separado. Sin cambios en pesos ni umbrales; requiere nueva ejecución y backtest antes de cualquier publicación."}
   - {version: "irc-0.3.0-experimental", date: "2026-12-08", changes: "Ámbito ampliado a todas las comunidades (vistas vigentes lp_rel: Andalucía, fuentes autonómicas y PLACSP nacional). Las comparaciones siguen dentro de la misma fuente. Normalización de los literales de procedimiento autonómicos (castellano y catalán) a CODICE; literales ambiguos (p. ej. «negociado» sin más, «otros», «emergencia») quedan sin código y los indicadores que dependen del procedimiento no se evalúan. Contrato menor: literal explícito o, si no lo hay, la marca del conjunto de menores de la fuente; un literal no menor prevalece sobre esa marca. Validación con datos reales de todas las comunidades y correcciones: (1) R001 evaluaba procesos sin procedimiento (comparación con NULL): ahora no evaluable; (2) fechas de relleno (≥ 200 procesos y > 50 veces la media diaria de la fuente; p. ej. 06/01/2024 en Asturias, 30/12 en los menores de La Rioja) se tratan como no plausibles; (3) R006 no evaluable en órgano-año con fechas por lotes (≥ 50 % de procesos en días con ≥ 10); (4) R010 no evaluable en fuentes con menos de 5 órganos (p. ej. Melilla publica la ciudad como un único órgano)."}
   - {version: "irc-0.2.0-experimental", date: "2026-12-08", changes: "Validación con datos reales (v0.1): R009 se activaba en el 64 % y R010 en el 49 % de los contratos menores de la Junta, y R006 en el 14 % de las licitaciones de la Junta. Causas: un órgano agregado (SAS) en la fuente, fechas de anuncio usadas como eventos y dependencia medida en una sola fuente. Cambios: regla de órgano agregado; R006 solo con fechas de adjudicación o formalización; R010 con el total del proveedor en todas las fuentes."}
   - {version: "irc-0.1.0-experimental", date: "2026-12-08", changes: "Primera definición. Corrección de R008 (mínimo absoluto 0,25) tras las pruebas sintéticas."}
@@ -166,6 +167,13 @@ indicators:
     justification: "Mide la dependencia desde el lado del proveedor (complementa R002, que la mide desde el órgano). Solo con proveedores identificados por NIF válido."
     limitations: "Las empresas locales o especializadas dependen legítimamente de un comprador. La cobertura parcial de fuentes (solo una fuente) sobrestima la dependencia."
     data_requirements: "proveedor con NIF válido y órgano."
+
+# Estados de señal
+signal_status:
+  activada: "Regla aplicable, datos suficientes y condición observada."
+  no_activada: "Regla aplicable, datos suficientes y condición no observada; contribuye cero."
+  no_aplica: "El procedimiento está fuera del universo de la regla; no contribuye cero ni al denominador de familias."
+  no_evaluable: "La regla podría aplicar, pero faltan datos o cobertura; no contribuye al score."
 
 # Índice compuesto experimental
 composite:

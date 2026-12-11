@@ -12,12 +12,12 @@ grp AS (SELECT source_id, contract_type, year,
         FROM u WHERE is_minor AND umbral IS NOT NULL AND n_aw = 1 AND all_ok AND amount > 0 GROUP BY 1,2,3)
 INSERT INTO {S}.signal
 SELECT u.process_id, 'R004',
-  CASE WHEN NOT u.is_minor THEN 'no_evaluable'
+  CASE WHEN NOT u.is_minor THEN 'no_aplica'
        WHEN u.umbral IS NULL OR NOT u.date_ok OR u.n_aw <> 1 OR NOT u.all_ok OR u.amount IS NULL OR u.amount <= 0 THEN 'no_evaluable'
        WHEN u.amount >= 0.95 * u.umbral AND u.amount < u.umbral THEN 'activada' ELSE 'no_activada' END,
   CASE WHEN u.is_minor AND u.n_aw = 1 AND u.all_ok AND u.amount >= 0.95 * u.umbral AND u.amount < u.umbral
        THEN round(((u.amount - 0.95 * u.umbral) / (0.05 * u.umbral))::numeric, 4)::float8 END,
-  CASE WHEN NOT u.is_minor THEN 'No aplica en v0.1: solo se evalúa el umbral del contrato menor'
+  CASE WHEN NOT u.is_minor THEN 'No aplica: la regla solo evalúa contratos menores'
        WHEN u.umbral IS NULL AND u.contract_type NOT IN ('Obras','Servicios','Suministros') THEN 'No aplica: tipo de contrato sin umbral de menor definido en la metodología'
        WHEN u.umbral IS NULL OR NOT u.date_ok THEN 'Información insuficiente: fecha no disponible o no plausible'
        WHEN u.n_aw <> 1 THEN 'Información insuficiente: no hay un único resultado adjudicado'

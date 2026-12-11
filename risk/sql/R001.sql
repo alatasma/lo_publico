@@ -9,7 +9,8 @@ grp AS (SELECT source_id, contract_type, procedure_code, year, count(*) n_grp,
         FROM base WHERE competitive AND NOT is_minor AND n > 0 AND n_known = n GROUP BY 1,2,3,4)
 INSERT INTO {S}.signal
 SELECT b.process_id, 'R001',
-  CASE WHEN b.is_minor OR NOT b.competitive OR b.n IS NULL OR b.n_known < b.n THEN 'no_evaluable'
+  CASE WHEN b.is_minor OR (b.procedure_code IS NOT NULL AND NOT b.competitive) THEN 'no_aplica'
+       WHEN b.procedure_code IS NULL OR b.n IS NULL OR b.n_known < b.n THEN 'no_evaluable'
        WHEN b.n_single > 0 THEN 'activada' ELSE 'no_activada' END,
   CASE WHEN NOT b.is_minor AND b.competitive AND b.n_known = b.n AND b.n_single > 0
        THEN round(((b.n_single::float8 / b.n) * (1 - g.rate_single))::numeric, 4)::float8 END,

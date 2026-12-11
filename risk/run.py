@@ -57,7 +57,7 @@ def validate(pg, schema: str) -> dict:
     # v0.3: una sola pasada (pivote por proceso) en vez de un auto-join de la tabla de señales por cada par de indicadores
     col = {a: f"x_{a.lower()}" for a in impl}
     pg.execute(f"""CREATE TEMP TABLE _piv ON COMMIT DROP AS SELECT process_id, {", ".join(
-        f"max(CASE WHEN indicator='{a}' AND status<>'no_evaluable' THEN (status='activada')::int END) {col[a]}" for a in impl)}
+        f"max(CASE WHEN indicator='{a}' AND status IN ('activada','no_activada') THEN (status='activada')::int END) {col[a]}" for a in impl)}
         FROM {schema}.signal WHERE indicator IN ({", ".join(f"'{a}'" for a in impl)}) GROUP BY 1""")
     pairs = [(a, b) for i, a in enumerate(impl) for b in impl[i + 1:]]
     aggs = []
