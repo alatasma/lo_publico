@@ -143,7 +143,7 @@ def test_breakdown_reproduces_stored_score(client, admin, label, where):
         assert b["consistent_with_stored"], (pid, b["irc_recomputed"], b["irc_stored"])
         assert b["calculable"] == r["score"]["calculable"]
         # todos los indicadores de la metodología están presentes y clasificados
-        n = len(r["activated"]) + len(r["not_activated"]) + len(r["not_evaluable"])
+        n = len(r["activated"]) + len(r["not_activated"]) + len(r["not_applicable"]) + len(r["not_evaluable"])
         assert n == len(risk.methodology()["indicators"]), pid
         assert all(s.get("not_evaluable_kind") for s in r["not_evaluable"])
         assert sum(len(g["indicators"]) for g in r["not_evaluable_groups"]) == len(r["not_evaluable"])
