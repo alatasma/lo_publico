@@ -96,13 +96,48 @@ def load_manifest(path: str | Path) -> list[Record]:
 
 
 def grouped_folds(records: Iterable[Record], *, seed: str, folds: int = 3) -> dict[str, int]:
-    """Assign whole cases to deterministic folds; never split a case across folds."""
+    """Assign connected case groups to folds; shared processes cannot leak across folds."""
+    rows = list(records)
     if folds < 2:
         raise ValueError("folds must be >= 2")
-    cases = sorted({r.case_id for r in records}, key=lambda c: hashlib.sha256(f"{seed}|{c}".encode()).hexdigest())
-    if len(cases) < folds:
-        raise ValueError(f"need at least {folds} independent case groups; found {len(cases)}")
-    return {case: index % folds for index, case in enumerate(cases)}
+    cases = sorted({r.case_id for r in rows})
+    parent = {case: case for case in cases}
+
+    def find(case: str) -> str:
+        while parent[case] != case:
+            parent[case] = parent[parent[case]]
+            case = parent[case]
+        return case
+
+    def union(left: str, right: str) -> None:
+        a, b = find(left), find(right)
+        if a != b:
+            first, second = sorted((a, b))
+            parent[second] = first
+
+    cases_by_process: dict[str, set[str]] = defaultdict(set)
+    for record in rows:
+        cases_by_process[record.process_id].add(record.case_id)
+    for linked_cases in cases_by_process.values():
+        ordered = sorted(linked_cases)
+        for other in ordered[1:]:
+            union(ordered[0], other)
+
+    components: dict[str, list[str]] = defaultdict(list)
+    for case in cases:
+        components[find(case)].append(case)
+    component_keys = sorted(
+        components,
+        key=lambda root: hashlib.sha256(
+            f"{seed}|{'|'.join(sorted(components[root]))}".encode()
+        ).hexdigest(),
+    )
+    if len(component_keys) < folds:
+        raise ValueError(
+            f"need at least {folds} independent connected case groups; found {len(component_keys)}"
+        )
+    component_fold = {root: index % folds for index, root in enumerate(component_keys)}
+    return {case: component_fold[find(case)] for case in cases}
 
 
 def summarize(records: Iterable[Record]) -> dict:
