@@ -4,11 +4,13 @@ on:
   pull_request:
     paths:
       - "risk/backtest/**"
+      - "docs/risk/validacion/**"
       - ".github/workflows/irc-backtest.yml"
   push:
     branches: [main]
     paths:
       - "risk/backtest/**"
+      - "docs/risk/validacion/**"
       - ".github/workflows/irc-backtest.yml"
 
 permissions:
@@ -24,3 +26,10 @@ jobs:
           python-version: "3.11"
       - name: Run read-only benchmark tests
         run: python -m unittest discover -s risk/backtest/tests -v
+      - name: Rebuild candidate manifest and verify reproducibility
+        run: |
+          python risk/backtest/build_candidates.py --manifest /tmp/irc-candidates.tsv --report /tmp/irc-candidates.json
+          cmp docs/risk/validacion/manifesto_candidatos_irc_2026-12.tsv /tmp/irc-candidates.tsv
+      - name: Validate candidate manifest and produce descriptive report
+        run: |
+          python risk/backtest/cli.py docs/risk/validacion/manifesto_candidatos_irc_2026-12.tsv --output /tmp/irc-benchmark.json
