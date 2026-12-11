@@ -53,7 +53,8 @@ INSERT INTO {S}.signal
 SELECT p.process_id, 'R011',
   CASE
     WHEN p.urgency_code IS NULL THEN 'no_evaluable'
-    WHEN p.urgency_code <> '3' THEN 'no_aplica'
+    WHEN p.urgency_code IN ('1','2') THEN 'no_aplica'
+    WHEN p.urgency_code <> '3' THEN 'no_evaluable'
     WHEN NOT p.date_ok OR p.ref_date < DATE '2015-01-01'
       OR p.ref_date_basis NOT IN ('adjudicacion','formalizacion')
       OR p.body_key IS NULL OR p.cpv_main IS NULL THEN 'no_evaluable'
@@ -66,7 +67,8 @@ SELECT p.process_id, 'R011',
        THEN round((s.new_suppliers::numeric / s.identified_suppliers), 4)::float8 END,
   CASE
     WHEN p.urgency_code IS NULL THEN 'Información insuficiente: no consta el tipo de tramitación'
-    WHEN p.urgency_code <> '3' THEN 'No aplica: la regla solo evalúa expedientes de emergencia'
+    WHEN p.urgency_code IN ('1','2') THEN 'No aplica: la regla solo evalúa expedientes de emergencia'
+    WHEN p.urgency_code <> '3' THEN 'Información insuficiente: código de tramitación no reconocido'
     WHEN NOT p.date_ok OR p.ref_date < DATE '2015-01-01'
       OR p.ref_date_basis NOT IN ('adjudicacion','formalizacion')
       OR p.body_key IS NULL OR p.cpv_main IS NULL THEN 'Información insuficiente: falta una ventana histórica completa, fecha de adjudicación/formalización, órgano o CPV'
