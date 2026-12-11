@@ -86,10 +86,11 @@ def process_risk(pid: str) -> dict:
                                                           if x.get("not_evaluable_kind") == k]} for k, lbl in X.NOT_EVALUABLE_KINDS.items()]
     ne_groups = [g for g in ne_groups if g["indicators"]]
     score = policy.project("risk_score", sc)
-    score["signals_not_applicable"] = len(groups["not_applicable"])
+    composite_signals = [s for s in signals if s["indicator"] in composite_indicators]
+    score["signals_not_applicable"] = sum(s["status"] == "no_aplica" for s in composite_signals)
     score["applicability"] = round(
-        (len(groups["activated"]) + len(groups["not_activated"]) + len(groups["not_evaluable"])) / len(signals), 3
-    ) if signals else None
+        sum(s["status"] != "no_aplica" for s in composite_signals) / len(composite_indicators), 3
+    ) if composite_indicators else None
     if not score["calculable"]:
         score["irc"] = None
         score["message"] = "Índice no calculable: información insuficiente."
