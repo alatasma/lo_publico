@@ -90,5 +90,7 @@ jobs:
               db.execute("CREATE SCHEMA lp_public")
               db.execute("CREATE EXTENSION pg_trgm WITH SCHEMA lp_public")
           PY
+      - name: Compile risk and API Python modules
+        run: python -m compileall -q risk app/backend/lopublico_api
       - name: Execute IRC synthetic PostgreSQL suite
         run: python -m pytest -q risk/tests/test_indicators.py
