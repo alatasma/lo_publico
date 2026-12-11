@@ -151,5 +151,5 @@ def load_synthetic(pg, schema: str) -> None:
     pg.execute(f"""CREATE TABLE {schema}.in_award (result_id text PRIMARY KEY, process_id text, supplier_key text, supplier_identified boolean,
                    amount float8, amount_ok boolean, received_tenders int, award_date date)""")
     with pg.cursor() as c:
-        c.executemany(f"INSERT INTO {schema}.in_proc VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s)", P)
+        c.executemany(f"INSERT INTO {schema}.in_proc VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)", P)
         c.executemany(f"INSERT INTO {schema}.in_award VALUES (%s,%s,%s,%s,%s,%s,%s,%s)", A)
