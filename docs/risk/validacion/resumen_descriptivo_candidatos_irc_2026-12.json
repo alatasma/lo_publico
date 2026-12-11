@@ -15,7 +15,7 @@
             "not_calculable": 8,
             "irc_positive": 27,
             "alert_rate": 0.20930232558139536,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 5,
             "case_level_any_alert_rate": 0.6,
             "case_results": [
@@ -95,7 +95,7 @@
             "not_calculable": 0,
             "irc_positive": 0,
             "alert_rate": 0,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 2,
             "case_level_any_alert_rate": 0,
             "case_results": [
@@ -136,7 +136,7 @@
             "not_calculable": 6,
             "irc_positive": 63,
             "alert_rate": 0.3727810650887574,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 5,
             "case_level_any_alert_rate": 0.8,
             "case_results": [
@@ -259,7 +259,7 @@
             "not_calculable": 3,
             "irc_positive": 67,
             "alert_rate": 0.2271186440677966,
-            "median_irc": 0,
+            "median_irc": 0.0,
             "case_count": 6,
             "case_level_any_alert_rate": 1,
             "case_results": [
@@ -341,7 +341,7 @@
             "not_calculable": 0,
             "irc_positive": 1,
             "alert_rate": 1,
-            "median_irc": 32,
+            "median_irc": 32.0,
             "case_count": 1,
             "case_level_any_alert_rate": 1,
             "case_results": [
