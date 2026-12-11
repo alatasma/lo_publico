@@ -42,7 +42,7 @@ def test_expected_status(db, key):
 def test_every_process_has_every_indicator(db):
     n_proc = db.execute(f"SELECT count(*) FROM {S}.proc").fetchone()[0]
     rows = db.execute(f"SELECT indicator, count(*) FROM {S}.signal GROUP BY 1").fetchall()
-    assert len(rows) == 10 and all(n == n_proc for _, n in rows)
+    assert len(rows) == 11 and all(n == n_proc for _, n in rows)
 
 
 def test_not_implemented_never_evaluable(db):
