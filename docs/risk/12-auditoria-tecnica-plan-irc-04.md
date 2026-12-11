@@ -218,7 +218,7 @@ La ejecución congelada `irc-0.3.0` permanece intacta. La versión `irc-0.4.0-ex
 
 ## 11. Candidato R011: proveedor nuevo en contratación de emergencia (0.4.1)
 
-La extracción del IRC conserva ahora `urgency_code` y `cpv_main`. La especificación técnica de PLACSP 2.4.1 identifica `UrgencyCode = 3` como tramitación de emergencia (pág. 70): [especificación oficial de PLACSP](https://contrataciondelestado.es/wps/wcm/connect/a7a7426d-dead-48b1-8be5-fb653c0176b6/DGPE_PLACSP_EspecificacionTecnicaMecanismoAgregacion_2.4.1.pdf?CACHEID=a7a7426d-dead-48b1-8be5-fb653c0176b6%5D&CONVERT_TO=url&MOD=AJPERES#page=70). La emergencia no es por sí misma una señal de irregularidad.
+La extracción del IRC conserva ahora `urgency_code` y `cpv_main`. La especificación técnica de PLACSP 2.4.1 identifica `UrgencyCode = 3` como tramitación de emergencia (pág. 69): [especificación oficial de PLACSP](https://contrataciondelestado.es/wps/wcm/connect/a7a7426d-dead-48b1-8be5-fb653c0176b6/DGPE_PLACSP_EspecificacionTecnicaMecanismoAgregacion_2.4.1.pdf?CACHEID=a7a7426d-dead-48b1-8be5-fb653c0176b6%5D&CONVERT_TO=url&MOD=AJPERES#page=70). La emergencia no es por sí misma una señal de irregularidad. Los códigos de tramitación no reconocidos se mantienen no evaluables, no se fuerzan a ordinarios.
 
 R011 se ejecuta como diagnóstico separado:
 - Solo expedientes con `urgency_code = 3`.
