@@ -1,7 +1,7 @@
 # Índice de Riesgo en la Contratación (IRC) — metodología versionada.
 # El IRC mide CONCENTRACIÓN DE SEÑALES ESTADÍSTICAS observables en un procedimiento. NO es una probabilidad de corrupción,
 # fraude ni ilegalidad, y no sustituye una investigación, una auditoría ni una resolución judicial.
-methodology_version: "irc-0.4.0-experimental"
+methodology_version: "irc-0.4.1-experimental"
 status: EXPERIMENTAL            # no publicable hasta superar la validación metodológica y jurídica (ver docs/risk)
 unit: procedimiento             # nunca empresas, organismos, administraciones ni personas
 competitive_procedure_codes: ["1", "2", "4", "5", "8", "9", "10", "13"]   # CODICE SyndicationTenderingProcessCode
@@ -16,6 +16,7 @@ placeholder_date: {min_processes: 200, daily_mean_multiple: 50}   # fecha de rel
 batch_dating: {min_same_day: 10, min_share: 0.5}                 # órgano-año con fechas por lotes -> R006 no evaluable
 min_bodies_per_source_r010: 5                                    # fuente con órgano agregado -> R010 no evaluable
 changelog:
+  - {version: "irc-0.4.1-experimental", date: "2026-12-11", changes: "Añade R011 como diagnóstico experimental candidato: expedientes de emergencia con proveedores sin adjudicaciones observadas al mismo órgano ni a la división CPV en los 3 años anteriores. Usa solo adjudicaciones/formalizaciones previas, exige ventana histórica completa y CPV observable. R011 se ejecuta y expone como diagnóstico, pero queda fuera del índice compuesto y no altera el IRC hasta validar controles y falsos positivos."}
   - {version: "irc-0.4.0-experimental", date: "2026-12-11", changes: "Corrección semántica de aplicabilidad: nuevo estado no_aplica para reglas fuera de su universo (R001, R004, R008, R009); no_aplica no cuenta como cero ni hace evaluable una familia. R008 deja de marcar como no_activados los procedimientos que no son negociados sin publicidad. La cobertura se calcula solo entre reglas aplicables y se informa la aplicabilidad por separado. Sin cambios en pesos ni umbrales; requiere nueva ejecución y backtest antes de cualquier publicación."}
   - {version: "irc-0.3.0-experimental", date: "2026-12-08", changes: "Ámbito ampliado a todas las comunidades (vistas vigentes lp_rel: Andalucía, fuentes autonómicas y PLACSP nacional). Las comparaciones siguen dentro de la misma fuente. Normalización de los literales de procedimiento autonómicos (castellano y catalán) a CODICE; literales ambiguos (p. ej. «negociado» sin más, «otros», «emergencia») quedan sin código y los indicadores que dependen del procedimiento no se evalúan. Contrato menor: literal explícito o, si no lo hay, la marca del conjunto de menores de la fuente; un literal no menor prevalece sobre esa marca. Validación con datos reales de todas las comunidades y correcciones: (1) R001 evaluaba procesos sin procedimiento (comparación con NULL): ahora no evaluable; (2) fechas de relleno (≥ 200 procesos y > 50 veces la media diaria de la fuente; p. ej. 06/01/2024 en Asturias, 30/12 en los menores de La Rioja) se tratan como no plausibles; (3) R006 no evaluable en órgano-año con fechas por lotes (≥ 50 % de procesos en días con ≥ 10); (4) R010 no evaluable en fuentes con menos de 5 órganos (p. ej. Melilla publica la ciudad como un único órgano)."}
   - {version: "irc-0.2.0-experimental", date: "2026-12-08", changes: "Validación con datos reales (v0.1): R009 se activaba en el 64 % y R010 en el 49 % de los contratos menores de la Junta, y R006 en el 14 % de las licitaciones de la Junta. Causas: un órgano agregado (SAS) en la fuente, fechas de anuncio usadas como eventos y dependencia medida en una sola fuente. Cambios: regla de órgano agregado; R006 solo con fechas de adjudicación o formalización; R010 con el total del proveedor en todas las fuentes."}
@@ -167,6 +168,23 @@ indicators:
     justification: "Mide la dependencia desde el lado del proveedor (complementa R002, que la mide desde el órgano). Solo con proveedores identificados por NIF válido."
     limitations: "Las empresas locales o especializadas dependen legítimamente de un comprador. La cobertura parcial de fuentes (solo una fuente) sobrestima la dependencia."
     data_requirements: "proveedor con NIF válido y órgano."
+
+  R011:
+    name: Novedad de proveedor en emergencia
+    status: candidato_experimental
+    family: emergencia
+    candidate_only: true
+    hypothesis: "En un expediente de emergencia, adjudicar a un proveedor sin trayectoria observada ni en el órgano ni en la división CPV puede justificar revisar la necesidad, la selección y la justificación del proveedor."
+    definition: "Expediente con urgency_code = 3 en el que al menos un proveedor identificado no registra adjudicaciones observadas al mismo órgano ni en la misma división CPV durante los tres años anteriores."
+    formula: "Activado si urgency_code = 3, la fecha es de adjudicación/formalización, existe ventana histórica de tres años y CPV, y al menos un proveedor tiene cero adjudicaciones previas observadas al órgano y a la división CPV. Intensidad = proveedores sin historial observado / proveedores identificados."
+    variables: [urgency_code, supplier (CIF válido), body_key, cpv_main, reference_date]
+    reference_period: "Tres años anteriores a la adjudicación/formalización; no utiliza información posterior."
+    comparison_group: "misma fuente × año × división CPV entre expedientes de emergencia; se informa la proporción del grupo con proveedor nuevo."
+    activation_threshold: "Al menos un proveedor sin adjudicaciones observadas al órgano ni a la división CPV en los tres años anteriores."
+    justification: "Los casos Koldo documentados en la auditoría describen adjudicaciones de emergencia a un proveedor sin trayectoria. La regla operacionaliza esa dimensión observable, sin inferir influencia ni irregularidad."
+    limitations: "La ausencia de historial observado puede deberse a cobertura incompleta, proveedor nuevo legítimo o CPV mal informado. No evalúa la justificación de emergencia, la dirección de la adjudicación ni la relación personal. Se exige CPV histórico completo cuando existen adjudicaciones previas. No se incluye en el IRC compuesto hasta validar con casos y controles."
+    data_requirements: "urgency_code CODICE, fecha de adjudicación/formalización, CPV principal, órgano, proveedor CIF válido y cobertura histórica de adjudicaciones en las fuentes disponibles."
+
 
 # Estados de señal
 signal_status:
