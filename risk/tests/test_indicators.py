@@ -68,6 +68,20 @@ def test_R011_uses_only_prior_supplier_history_and_reports_peer_context(db):
     assert status(db, "SYN:R011:future", "R011")[0] == "no_aplica"
 
 
+
+def test_R011_is_diagnostic_only_and_does_not_change_composite(db):
+    signal = status(db, "SYN:R011:new", "R011")
+    assert signal[0] == "activada"
+    row = db.execute(
+        f"SELECT irc, families, signals_activated FROM {S}.score WHERE process_id='SYN:R011:new'"
+    ).fetchone()
+    assert "emergencia" not in row[1]
+    # The candidate diagnostic is stored for review but is not part of the score's indicator counts.
+    composite_count = db.execute(
+        f"SELECT count(*) FROM {S}.signal WHERE process_id='SYN:R011:new' AND indicator <> 'R011'"
+    ).fetchone()[0]
+    assert composite_count == 10
+
 def test_threshold_depends_on_date(db):
     # 39.000 € en obras: bajo TRLCSP (umbral 50.000) el 08/03/2018 no está en la banda; con LCSP (40.000) el 09/03/2018 sí
     assert status(db, "SYN:R004:h", "R004")[3]["umbral"] == 50000
