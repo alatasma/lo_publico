@@ -26,6 +26,11 @@ out += [f"| {t['from']} | {t['to'] or '—'} | {t['legal_basis']} | {t['obras']:
 with connect() as pg:
     run = pg.execute("SELECT run_id, schema_name, methodology_version, finished_at, validation FROM lp_risk.run WHERE mode='real' AND finished_at IS NOT NULL ORDER BY finished_at DESC LIMIT 1").fetchone()
     rid, S, mv, fin, val = run
+    if mv != m["methodology_version"]:
+        raise SystemExit(
+            f"la última ejecución es {mv}, pero la metodología vigente es {m['methodology_version']}; "
+            "no generar documentación con resultados obsoletos"
+        )
     av = pg.execute(f"""SELECT p.source_id, s.indicator, count(*) n, count(*) FILTER (WHERE s.status='activada') act,
                                count(*) FILTER (WHERE s.status='no_activada') noact, count(*) FILTER (WHERE s.status='no_evaluable') ne,
                                count(*) FILTER (WHERE s.reason LIKE 'No aplica%') na, count(*) FILTER (WHERE s.reason LIKE 'Información insuficiente%') insuf
