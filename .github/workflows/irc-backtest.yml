@@ -34,4 +34,6 @@ jobs:
       - name: Validate candidate manifest and produce descriptive report
         run: |
           python risk/backtest/cli.py docs/risk/validacion/manifesto_candidatos_irc_2026-12.tsv --output /tmp/irc-benchmark.json
+          diff -u docs/risk/validacion/resumen_descriptivo_candidatos_irc_2026-12.json /tmp/irc-benchmark.json | head -40
+          python -c "import json; print('computed manifest SHA-256:', json.load(open('/tmp/irc-benchmark.json'))['manifest_sha256'])"
           cmp docs/risk/validacion/resumen_descriptivo_candidatos_irc_2026-12.json /tmp/irc-benchmark.json
