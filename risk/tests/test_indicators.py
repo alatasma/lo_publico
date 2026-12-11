@@ -56,6 +56,18 @@ def test_emergency_and_cpv_fields_survive_input_preparation(db):
     ).fetchone()
     assert row == ("3", "33100000")
 
+
+def test_R011_uses_only_prior_supplier_history_and_reports_peer_context(db):
+    st, intensity, reason, evidence = status(db, "SYN:R011:new", "R011")
+    assert st == "activada" and intensity == 1.0
+    assert evidence["proveedores_sin_historial_observado_3a"] == 1
+    assert evidence["ventana_anios"] == 3
+    assert evidence["urgency_code"] == "3"
+    assert "tres años anteriores" in reason
+    # El mismo proveedor recibe otro contrato en 2025: no debe borrar la novedad observada en 2024.
+    assert status(db, "SYN:R011:future", "R011")[0] == "no_aplica"
+
+
 def test_threshold_depends_on_date(db):
     # 39.000 € en obras: bajo TRLCSP (umbral 50.000) el 08/03/2018 no está en la banda; con LCSP (40.000) el 09/03/2018 sí
     assert status(db, "SYN:R004:h", "R004")[3]["umbral"] == 50000
