@@ -1,7 +1,7 @@
 """Build a conservative candidate manifest from versioned IRC validation tables.
 
 This does not create controls, infer criminal labels, or resolve ambiguous matches.
-Duplicate source rows for one cohort/process are excluded for manual reconciliation.
+Rows rejected by manual review and duplicate cohort/process groups are excluded.
 """
 from __future__ import annotations
 
@@ -19,6 +19,14 @@ SOURCES = (
     ("docs/risk/validacion/cohorte_c_ordinarias_fase3.tsv", "C_ordinaria", "fiscalizacion", ""),
     ("docs/risk/validacion/cohorte_c_control_covid2020.tsv", "C_COVID2020", "fiscalizacion", ""),
 )
+REVIEWS = (
+    "docs/risk/validacion/revision_manual_muestra.tsv",
+    "docs/risk/validacion/revision_manual_muestra_fase3.tsv",
+)
+EXCLUDED_CLASSES = (
+    "no_localizada", "sin_expediente", "colision_expediente",
+    "expediente_no_unico", "fuera_de_cobertura",
+)
 FIELDS = (
     "case_id", "process_id", "cohort", "label", "mechanism",
     "match_confidence", "irc", "calculable", "indicators_activated",
@@ -26,7 +34,7 @@ FIELDS = (
 )
 
 
-def confidence(value: str, has_process: bool) -> str:
+def confidence(value: str) -> str:
     value = (value or "").strip().lower()
     if value.startswith("exacta"):
         return "exacta"
@@ -34,14 +42,8 @@ def confidence(value: str, has_process: bool) -> str:
         return "muy_probable"
     if value.startswith("posible"):
         return "posible"
-    if value.startswith(("ambigua", "colision", "expediente_no_unico")):
+    if value.startswith("ambigua"):
         return "ambigua"
-    if value.startswith("no_localizada") or value.startswith("sin_expediente"):
-        return "no_localizada"
-    if value.startswith("fuera_de_cobertura"):
-        return "fuera_de_cobertura"
-    if value.startswith("contexto") and has_process:
-        return "exacta"
     return "ambigua"
 
 
@@ -57,22 +59,78 @@ def source_label(row: dict[str, str], kind: str) -> tuple[str, str]:
     return "unknown", "hallazgo general de entidad; no atribuido específicamente al procedimiento"
 
 
+def read_reviews(root: Path):
+    review_map = defaultdict(list)
+    review_meta = {}
+    for relative in REVIEWS:
+        path = root / relative
+        raw = path.read_bytes()
+        review_meta[relative] = {"sha256": hashlib.sha256(raw).hexdigest(), "rows": 0}
+        with path.open("r", encoding="utf-8-sig", newline="") as stream:
+            reader = csv.DictReader(stream, delimiter="\t")
+            for line, row in enumerate(reader, start=2):
+                review_meta[relative]["rows"] += 1
+                pid = (row.get("process_id") or "").strip()
+                if not pid:
+                    continue
+                verdict = (row.get("veredicto_revision") or "").strip()
+                normalized = verdict.lower()
+                action = "keep"
+                override_confidence = None
+                if "rechazada" in normalized:
+                    action = "reject"
+                elif "contexto" in normalized:
+                    action = "context"
+                elif "rebajada a muy_probable" in normalized or normalized.startswith("muy_probable"):
+                    override_confidence = "muy_probable"
+                elif "rebajada a posible" in normalized:
+                    override_confidence = "posible"
+                elif "puede subir a exacta" in normalized:
+                    override_confidence = "exacta"
+                review_map[pid].append({
+                    "action": action,
+                    "confidence": override_confidence,
+                    "reference": f"{relative}#L{line} ({verdict})",
+                })
+    return review_map, review_meta
+
+
 def read_sources(root: Path):
-    records, source_meta, missing = [], {}, []
+    review_map, review_meta = read_reviews(root)
+    records, source_meta, excluded = [], {}, []
     for relative, cohort, kind, case_override in SOURCES:
         path = root / relative
         raw = path.read_bytes()
-        source_meta[relative] = {
-            "sha256": hashlib.sha256(raw).hexdigest(),
-            "rows": 0,
-        }
+        source_meta[relative] = {"sha256": hashlib.sha256(raw).hexdigest(), "rows": 0}
         with path.open("r", encoding="utf-8-sig", newline="") as stream:
             reader = csv.DictReader(stream, delimiter="\t")
             for line, row in enumerate(reader, start=2):
                 source_meta[relative]["rows"] += 1
                 pid = (row.get("process_id") or "").strip()
                 if not pid:
-                    missing.append({"source": relative, "line": line, "reason": "no_process_id"})
+                    excluded.append({"source": relative, "line": line, "reason": "no_process_id"})
+                    continue
+                row_class = (row.get("clase") or row.get("clase_automatica") or "").strip().lower()
+                excluded_class = next((name for name in EXCLUDED_CLASSES if row_class.startswith(name)), None)
+                if excluded_class:
+                    excluded.append({
+                        "source": relative, "line": line, "reason": f"unmatched_or_out_of_scope_class:{excluded_class}",
+                        "cohort": cohort, "process_id": pid,
+                    })
+                    continue
+                reviews = review_map.get(pid, [])
+                actions = {item["action"] for item in reviews}
+                if "reject" in actions:
+                    excluded.append({
+                        "source": relative, "line": line, "reason": "rejected_by_manual_review",
+                        "cohort": cohort, "process_id": pid,
+                    })
+                    continue
+                if len(actions - {"keep"}) > 1:
+                    excluded.append({
+                        "source": relative, "line": line, "reason": "conflicting_manual_review",
+                        "cohort": cohort, "process_id": pid,
+                    })
                     continue
                 case_id = case_override or (row.get("documento") or "").strip()
                 if not case_id:
@@ -83,29 +141,40 @@ def read_sources(root: Path):
                 calculable = raw_calc in {"t", "true", "1", "yes", "sí", "si"}
                 score = raw_score if raw_score not in {"", "NA", "N/A", "null"} else ""
                 if calculable != bool(score):
-                    missing.append({"source": relative, "line": line, "reason": "inconsistent_score_calculable"})
+                    excluded.append({"source": relative, "line": line, "reason": "inconsistent_score_calculable"})
                     continue
+                row_confidence = confidence(row_class)
+                review_refs = []
+                for item in reviews:
+                    review_refs.append(item["reference"])
+                    if item["action"] == "context":
+                        label = "unknown"
+                        mechanism = "procedimiento contextual según revisión manual"
+                    if item["confidence"]:
+                        row_confidence = item["confidence"]
                 ref = row.get("referencia_documental") or row.get("ref_muestra") or ""
-                row_class = row.get("clase") or row.get("clase_automatica") or ""
+                evidence = f"{relative}#L{line} — {ref}"
+                if review_refs:
+                    evidence += "; revisión manual: " + " | ".join(review_refs)
                 records.append({
                     "case_id": case_id,
                     "process_id": pid,
                     "cohort": cohort,
                     "label": label,
                     "mechanism": mechanism,
-                    "match_confidence": confidence(row_class, True),
+                    "match_confidence": row_confidence,
                     "irc": score,
                     "calculable": "true" if calculable else "false",
                     "indicators_activated": (row.get("indicadores_activados") or "").replace(";", ","),
-                    "evidence_reference": f"{relative}#L{line} — {ref}",
+                    "evidence_reference": evidence,
                     "_source": relative,
                     "_line": line,
                 })
-    return records, source_meta, missing
+    return records, source_meta, review_meta, excluded
 
 
 def build(root: Path, manifest_path: Path, report_path: Path) -> dict:
-    records, source_meta, excluded = read_sources(root)
+    records, source_meta, review_meta, excluded = read_sources(root)
     groups = defaultdict(list)
     for record in records:
         groups[(record["cohort"], record["process_id"])].append(record)
@@ -130,6 +199,7 @@ def build(root: Path, manifest_path: Path, report_path: Path) -> dict:
         "schema_version": "irc-candidate-build-1",
         "status": "candidate_manifest_not_gold_standard",
         "inputs": source_meta,
+        "manual_reviews": review_meta,
         "manifest_sha256": hashlib.sha256(manifest_path.read_bytes()).hexdigest(),
         "candidate_rows": len(kept),
         "candidate_rows_by_cohort": dict(sorted(cohorts.items())),
@@ -143,7 +213,7 @@ def build(root: Path, manifest_path: Path, report_path: Path) -> dict:
             "No control rows are generated; unknown and unreported are not clean controls.",
             "CNMC decisions and administrative findings are not criminal-corruption labels.",
             "Ambiguous match classes remain in the manifest and must be stratified by match_confidence.",
-            "Every duplicated cohort/process group is excluded pending manual reconciliation.",
+            "Rows rejected by manual review, unmatched classes and duplicated cohort/process groups are excluded.",
             "The manifest is a candidate dataset, not a gold standard or a validated benchmark.",
         ],
     }
