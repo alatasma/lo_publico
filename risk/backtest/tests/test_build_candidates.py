@@ -189,7 +189,7 @@ class CandidateBuilderTests(unittest.TestCase):
                 {"F4_H1_TCuTest_C1", "F4_H1_TCuTest_C2"},
             )
             f4_control = next(r for r in rows if r["process_id"] == "p-c1")
-            self.assertEqual(f4_control["evidence_reference"].count("phase4_positivos_controles.tsv#L"), 2)
+            self.assertEqual(f4_control["evidence_reference"].count("fase4_positivos_controles.tsv#L"), 2)
             self.assertEqual(
                 {r["cohort"] for r in rows if r["label"] == "oversight_indication"},
                 {"F5_BAN-1_M1", "F5_BAN-1_M2"},
