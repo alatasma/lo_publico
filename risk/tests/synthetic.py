@@ -134,6 +134,45 @@ def build():
     for i in range(12):    # fuente con un único órgano (ciudad agregada): el proveedor "depende" de él por construcción
         pid = f"SYN:CITY:{i}"; proc(pid, "body:syn:city", "Servicios", "1", date(2022, 1, 3) + timedelta(days=20 * i), source="syn_city"); award(pid, "sup:nif:CITY", 100, True, 3)
     exp("SYN:CITY:0", "R010", "no_evaluable")
+    # ---------------- R011 (2024): novedad de proveedor en expedientes de emergencia
+    proc("SYN:R011:new", "body:syn:R011:new", "Suministros", "3", date(2024, 1, 15),
+         urgency_code="3", cpv_main="33100000")
+    award("SYN:R011:new", "sup:nif:R011NEW", 1000, True, 1)
+    exp("SYN:R011:new", "R011", "activada")
+    proc("SYN:R011:prior", "body:syn:R011:prior", "Suministros", "1", date(2022, 1, 15),
+         urgency_code="1", cpv_main="33100000")
+    award("SYN:R011:prior", "sup:nif:R011KNOWN", 1000, True, 2)
+    proc("SYN:R011:known", "body:syn:R011:known", "Suministros", "3", date(2024, 1, 15),
+         urgency_code="3", cpv_main="33100000")
+    award("SYN:R011:known", "sup:nif:R011KNOWN", 1000, True, 1)
+    exp("SYN:R011:known", "R011", "no_activada")
+    proc("SYN:R011:buyer_prior", "body:syn:R011:buyer", "Servicios", "1", date(2022, 1, 15),
+         urgency_code="1", cpv_main="45000000")
+    award("SYN:R011:buyer_prior", "sup:nif:R011BUYER", 1000, True, 2)
+    proc("SYN:R011:buyer", "body:syn:R011:buyer", "Suministros", "3", date(2024, 1, 15),
+         urgency_code="3", cpv_main="33100000")
+    award("SYN:R011:buyer", "sup:nif:R011BUYER", 1000, True, 1)
+    exp("SYN:R011:buyer", "R011", "no_activada")
+    proc("SYN:R011:prior_cpv_unknown", "body:syn:R011:prior_unknown", "Servicios", "1", date(2022, 1, 15),
+         urgency_code="1", cpv_main=None)
+    award("SYN:R011:prior_cpv_unknown", "sup:nif:R011UNKNOWN", 1000, True, 2)
+    proc("SYN:R011:incomplete", "body:syn:R011:incomplete", "Suministros", "3", date(2024, 1, 15),
+         urgency_code="3", cpv_main="33100000")
+    award("SYN:R011:incomplete", "sup:nif:R011UNKNOWN", 1000, True, 1)
+    exp("SYN:R011:incomplete", "R011", "no_evaluable")
+    proc("SYN:R011:urgent", "body:syn:R011:urgent", "Suministros", "1", date(2024, 1, 15),
+         urgency_code="2", cpv_main="33100000")
+    award("SYN:R011:urgent", "sup:nif:R011URGENT", 1000, True, 1)
+    exp("SYN:R011:urgent", "R011", "no_aplica")
+    proc("SYN:R011:unknown", "body:syn:R011:unknown", "Suministros", "1", date(2024, 1, 15),
+         urgency_code=None, cpv_main="33100000")
+    award("SYN:R011:unknown", "sup:nif:R011UNKW", 1000, True, 1)
+    exp("SYN:R011:unknown", "R011", "no_evaluable")
+    proc("SYN:R011:old", "body:syn:R011:old", "Suministros", "1", date(2014, 1, 15),
+         urgency_code="3", cpv_main="33100000")
+    award("SYN:R011:old", "sup:nif:R011OLD", 1000, True, 1)
+    exp("SYN:R011:old", "R011", "no_evaluable")
+
     # ---------------- campos de contexto conservados desde la fuente (emergencia y CPV)
     proc("SYN:INPUT:emergency", "body:syn:input", "Suministros", "3", date(2024, 1, 15),
          urgency_code="3", cpv_main="33100000")
