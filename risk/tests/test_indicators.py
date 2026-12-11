@@ -98,7 +98,8 @@ def test_applicability_and_coverage_are_distinct(db):
     ).fetchone()
     assert row[0] is not None and row[1] is not None
     assert row[2] >= 1
-    assert row[0] >= row[1]
+    assert row[1] < 1  # al menos una regla no corresponde al procedimiento
+    assert row[0] <= 1
 
 def test_neutral_language(db):
     banned = ["corrup", "fraud", "ilegal", "delito", "culpable", "sospechos"]
