@@ -26,15 +26,12 @@ jobs:
           python-version: "3.11"
       - name: Run read-only benchmark tests
         run: python -m unittest discover -s risk/backtest/tests -v
-      - name: Rebuild candidate manifest and verify reproducibility
+      - name: Rebuild candidate manifest and verify provenance
         run: |
           python risk/backtest/build_candidates.py --manifest /tmp/irc-candidates.tsv --report /tmp/irc-candidates.json
-          diff -u docs/risk/validacion/manifesto_candidatos_irc_2026-12.tsv /tmp/irc-candidates.tsv | head -80
           cmp docs/risk/validacion/manifesto_candidatos_irc_2026-12.tsv /tmp/irc-candidates.tsv
-          python -c "import json; d=json.load(open('/tmp/irc-candidates.json')); print(json.dumps({'manifest_sha256': d['manifest_sha256'], 'inputs': d['inputs'], 'manual_reviews': d['manual_reviews']}, indent=2))"
-      - name: Validate candidate manifest and produce descriptive report
+          cmp docs/risk/validacion/informe_build_candidatos_irc_2026-12.json /tmp/irc-candidates.json
+      - name: Validate candidate manifest and descriptive report
         run: |
           python risk/backtest/cli.py docs/risk/validacion/manifesto_candidatos_irc_2026-12.tsv --output /tmp/irc-benchmark.json
-          diff -u docs/risk/validacion/resumen_descriptivo_candidatos_irc_2026-12.json /tmp/irc-benchmark.json | head -40
-          python -c "import json; print('computed manifest SHA-256:', json.load(open('/tmp/irc-benchmark.json'))['manifest_sha256'])"
           cmp docs/risk/validacion/resumen_descriptivo_candidatos_irc_2026-12.json /tmp/irc-benchmark.json
