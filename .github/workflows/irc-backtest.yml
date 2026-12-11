@@ -22,6 +22,8 @@ on:
       - "risk/sql/**"
       - "risk/tests/**"
       - "risk/run.py"
+      - "risk/publish.py"
+      - "risk/report.py"
       - "pg/common.py"
       - "config/risk-methodology.yaml"
       - "app/backend/lopublico_api/risk*.py"
