@@ -23,21 +23,31 @@
       "rows": 1103
     }
   },
-  "manifest_sha256": "cef04190f397f7ea62cf06999c6ababb2e2f99192b43ebcd77f0309f80d0b9c4",
-  "candidate_rows": 628,
+  "manual_reviews": {
+    "docs/risk/validacion/revision_manual_muestra.tsv": {
+      "sha256": "e4e9fa840aa877dd4762d2c9b44bf979dc5027e30c4c59f82cd875545f0639fb",
+      "rows": 50
+    },
+    "docs/risk/validacion/revision_manual_muestra_fase3.tsv": {
+      "sha256": "6758a6d50771c5f7b121d766aa12feca1513b7e8853d049fd1077a51684b1d8e",
+      "rows": 54
+    }
+  },
+  "manifest_sha256": "52885dd2f776d830ad3088c0c9118e67c2971f5477d7ea11fa735f7b11dc928c",
+  "candidate_rows": 627,
   "candidate_rows_by_cohort": {
-    "B": 139,
+    "B": 138,
     "C_COVID2020": 190,
     "C_ordinaria": 299
   },
   "candidate_rows_by_label": {
     "unknown": 18,
-    "competition_decision": 137,
+    "competition_decision": 136,
     "administrative_finding": 473
   },
-  "calculable_rows": 611,
-  "duplicate_process_groups_excluded": 7,
-  "excluded_rows": 2568,
+  "calculable_rows": 610,
+  "duplicate_process_groups_excluded": 6,
+  "excluded_rows": 2569,
   "exclusions": [
     {
       "source": "docs/risk/validacion/cohorte_b_cnmc_s0013_19.tsv",
@@ -338,6 +348,13 @@
       "source": "docs/risk/validacion/cohorte_b_cnmc_fase3.tsv",
       "line": 50,
       "reason": "no_process_id"
+    },
+    {
+      "source": "docs/risk/validacion/cohorte_b_cnmc_fase3.tsv",
+      "line": 51,
+      "reason": "unmatched_or_out_of_scope_class:no_localizada",
+      "cohort": "B",
+      "process_id": "placsp_licitaciones:42bf29e240996434"
     },
     {
       "source": "docs/risk/validacion/cohorte_b_cnmc_fase3.tsv",
@@ -1801,6 +1818,13 @@
     },
     {
       "source": "docs/risk/validacion/cohorte_c_ordinarias_fase3.tsv",
+      "line": 345,
+      "reason": "unmatched_or_out_of_scope_class:fuera_de_cobertura",
+      "cohort": "C_ordinaria",
+      "process_id": "junta_licitaciones:14d9d2e093fc58fd"
+    },
+    {
+      "source": "docs/risk/validacion/cohorte_c_ordinarias_fase3.tsv",
       "line": 346,
       "reason": "no_process_id"
     },
@@ -1863,6 +1887,13 @@
       "source": "docs/risk/validacion/cohorte_c_ordinarias_fase3.tsv",
       "line": 358,
       "reason": "no_process_id"
+    },
+    {
+      "source": "docs/risk/validacion/cohorte_c_ordinarias_fase3.tsv",
+      "line": 359,
+      "reason": "unmatched_or_out_of_scope_class:fuera_de_cobertura",
+      "cohort": "C_ordinaria",
+      "process_id": "junta_licitaciones:14d9d2e093fc58fd"
     },
     {
       "source": "docs/risk/validacion/cohorte_c_ordinarias_fase3.tsv",
@@ -12868,20 +12899,6 @@
       "process_id": "placsp_licitaciones:eab4362a22b437bb"
     },
     {
-      "source": "docs/risk/validacion/cohorte_c_ordinarias_fase3.tsv",
-      "line": 345,
-      "reason": "duplicate_cohort_process_pending_reconciliation",
-      "cohort": "C_ordinaria",
-      "process_id": "junta_licitaciones:14d9d2e093fc58fd"
-    },
-    {
-      "source": "docs/risk/validacion/cohorte_c_ordinarias_fase3.tsv",
-      "line": 359,
-      "reason": "duplicate_cohort_process_pending_reconciliation",
-      "cohort": "C_ordinaria",
-      "process_id": "junta_licitaciones:14d9d2e093fc58fd"
-    },
-    {
       "source": "docs/risk/validacion/cohorte_c_control_covid2020.tsv",
       "line": 144,
       "reason": "duplicate_cohort_process_pending_reconciliation",
@@ -12915,7 +12932,7 @@
     "No control rows are generated; unknown and unreported are not clean controls.",
     "CNMC decisions and administrative findings are not criminal-corruption labels.",
     "Ambiguous match classes remain in the manifest and must be stratified by match_confidence.",
-    "Every duplicated cohort/process group is excluded pending manual reconciliation.",
+    "Rows rejected by manual review, unmatched classes and duplicated cohort/process groups are excluded.",
     "The manifest is a candidate dataset, not a gold standard or a validated benchmark."
   ]
 }
