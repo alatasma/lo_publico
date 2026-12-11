@@ -139,6 +139,9 @@ def build():
          urgency_code="3", cpv_main="33100000")
     award("SYN:R011:new", "sup:nif:R011NEW", 1000, True, 1)
     exp("SYN:R011:new", "R011", "activada")
+    proc("SYN:R011:future", "body:syn:R011:future", "Suministros", "1", date(2025, 1, 15),
+         urgency_code="1", cpv_main="33100000")
+    award("SYN:R011:future", "sup:nif:R011NEW", 1000, True, 2)
     proc("SYN:R011:prior", "body:syn:R011:prior", "Suministros", "1", date(2022, 1, 15),
          urgency_code="1", cpv_main="33100000")
     award("SYN:R011:prior", "sup:nif:R011KNOWN", 1000, True, 2)
