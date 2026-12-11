@@ -31,6 +31,7 @@ jobs:
           python risk/backtest/build_candidates.py --manifest /tmp/irc-candidates.tsv --report /tmp/irc-candidates.json
           diff -u docs/risk/validacion/manifesto_candidatos_irc_2026-12.tsv /tmp/irc-candidates.tsv | head -80
           cmp docs/risk/validacion/manifesto_candidatos_irc_2026-12.tsv /tmp/irc-candidates.tsv
+          python -c "import json; d=json.load(open('/tmp/irc-candidates.json')); print(json.dumps({'manifest_sha256': d['manifest_sha256'], 'inputs': d['inputs'], 'manual_reviews': d['manual_reviews']}, indent=2))"
       - name: Validate candidate manifest and produce descriptive report
         run: |
           python risk/backtest/cli.py docs/risk/validacion/manifesto_candidatos_irc_2026-12.tsv --output /tmp/irc-benchmark.json
