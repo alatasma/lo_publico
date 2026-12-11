@@ -44,7 +44,7 @@ peer AS (
   FROM {S}.proc p
   LEFT JOIN process_signal s USING (process_id)
   WHERE p.urgency_code = '3'
-    AND p.date_ok
+    AND p.date_ok AND p.ref_date >= DATE '2015-01-01'
     AND p.ref_date_basis IN ('adjudicacion','formalizacion')
     AND p.cpv_main IS NOT NULL
   GROUP BY p.source_id, p.year, left(p.cpv_main, 2)
