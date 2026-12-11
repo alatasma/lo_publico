@@ -38,3 +38,24 @@ Las tablas completas (con textos literales y empresas) y los PDF oficiales se qu
 - Las clases son el resultado de reglas automáticas de emparejamiento (expediente, órgano, fecha e importe). **No están todas verificadas a mano.** La revisión manual por muestreo se documenta en la fase siguiente.
 - Una puntuación elevada no prueba una irregularidad, y una puntuación 0 no prueba la ausencia de riesgo.
 - Las licitaciones de una misma resolución o de un mismo informe **no son observaciones independientes.**
+
+## Manifiesto candidato reproducible (2026-12)
+
+Se ha generado `manifesto_candidatos_irc_2026-12.tsv` mediante `risk/backtest/build_candidates.py`, a partir de las cinco tablas de extracción enumeradas arriba. El informe de procedencia y exclusiones es `informe_build_candidatos_irc_2026-12.json`.
+
+- **628 filas candidatas**: B = 139; C ordinaria = 299; C COVID 2020 = 190. Las cohortes permanecen separadas.
+- Etiquetas de origen: 137 `competition_decision`, 473 `administrative_finding` y 18 `unknown`. Las dos primeras describen el tipo de fuente/hallazgo; no son etiquetas de corrupción penal.
+- 611 filas tienen IRC calculable; las restantes conservan IRC vacío y `calculable=false`.
+- Se excluyeron 7 grupos de proceso duplicados (15 filas) para reconciliación manual, además de filas sin `process_id`. No se deduplican ni resuelven automáticamente colisiones.
+- La confianza de correspondencia se conserva en cada fila. Las correspondencias no se consideran todas verificadas: las muestras manuales existentes no equivalen a revisión exhaustiva.
+- **No se han creado controles**. `unknown` no significa control limpio; una ausencia en la resolución o informe tampoco acredita ausencia de irregularidad.
+- No hay tabla canónica de cohorte A entre estas fuentes. No se fabrican positivos penales ni estados procesales.
+
+Para regenerar desde la raíz del repositorio:
+
+```bash
+python risk/backtest/build_candidates.py
+```
+
+El manifiesto es un conjunto de candidatos trazables para revisión y análisis descriptivo, no un gold standard ni una validación del IRC.
+
