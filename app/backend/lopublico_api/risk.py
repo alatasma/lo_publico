@@ -72,7 +72,8 @@ def process_risk(pid: str) -> dict:
             row["not_evaluable_kind"], row["not_evaluable_kind_label"] = k, X.NOT_EVALUABLE_KINDS[k]
         signals.append(row)
     groups = {k: [x for x in signals if x["status"] == v] for k, v in
-              (("activated", "activada"), ("not_activated", "no_activada"), ("not_evaluable", "no_evaluable"))}
+              (("activated", "activada"), ("not_activated", "no_activada"),
+               ("not_applicable", "no_aplica"), ("not_evaluable", "no_evaluable"))}
     breakdown = X.score_breakdown(signals, m, sc)
     ne_groups = [{"kind": k, "label": lbl, "indicators": [x["indicator"] for x in signals
                                                           if x.get("not_evaluable_kind") == k]} for k, lbl in X.NOT_EVALUABLE_KINDS.items()]
