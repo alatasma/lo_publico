@@ -49,6 +49,13 @@ def test_not_implemented_never_evaluable(db):
     assert db.execute(f"SELECT count(*) FROM {S}.signal WHERE indicator IN ('R005','R007') AND status <> 'no_evaluable'").fetchone()[0] == 0
 
 
+
+def test_emergency_and_cpv_fields_survive_input_preparation(db):
+    row = db.execute(
+        f"SELECT urgency_code, cpv_main FROM {S}.proc WHERE process_id='SYN:INPUT:emergency'"
+    ).fetchone()
+    assert row == ("3", "33100000")
+
 def test_threshold_depends_on_date(db):
     # 39.000 € en obras: bajo TRLCSP (umbral 50.000) el 08/03/2018 no está en la banda; con LCSP (40.000) el 09/03/2018 sí
     assert status(db, "SYN:R004:h", "R004")[3]["umbral"] == 50000
