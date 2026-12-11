@@ -70,6 +70,7 @@ def evaluate(mapping_path: Path) -> dict:
     cases = []
     controls = []
     control_summary = {}
+    control_selection_status = "skipped_until_all_known_cases_are_uniquely_mapped"
     control_seed = "irc-r011-emergency-control-v1"
 
     with connect() as pg:
@@ -167,7 +168,11 @@ def evaluate(mapping_path: Path) -> dict:
             if row["r011_target"].lower() == "true"
             and resolved[row["case_id"]]["mapping_status"] == "mapped"
         ]
-        if known_ids and positive_targets:
+        all_known_cases_mapped = all(
+            resolved[row["case_id"]]["mapping_status"] == "mapped" for row in registry
+        )
+        if all_known_cases_mapped and known_ids and positive_targets:
+            control_selection_status = "completed"
             known_values = sql.SQL(",").join(sql.SQL("(%s::text)") for _ in known_ids)
             target_values = sql.SQL(",").join(sql.SQL("(%s::text,%s::text)") for _ in positive_targets)
             control_query = sql.SQL(
@@ -179,7 +184,7 @@ def evaluate(mapping_path: Path) -> dict:
                          p.procedure_code, p.urgency_code, p.cpv_main, p.ref_date,
                          p.ref_date_basis, p.year,
                          sum(a.amount) FILTER (WHERE a.amount_ok) AS amount,
-                         coalesce(bool_and(a.amount_ok) FILTER (WHERE a.result_id IS NOT NULL), false) AS amount_complete,
+                         coalesce(bool_and(coalesce(a.amount_ok, false)) FILTER (WHERE a.result_id IS NOT NULL), false) AS amount_complete,
                          count(DISTINCT a.supplier_key) FILTER (WHERE a.supplier_identified) AS supplier_rows,
                          array_agg(DISTINCT a.supplier_key) FILTER (WHERE a.supplier_identified) AS suppliers
                   FROM {schema}.proc p
@@ -281,6 +286,7 @@ def evaluate(mapping_path: Path) -> dict:
         "candidate_rule": "R011",
         "candidate_rule_in_composite": False,
         "cases": cases,
+        "r011_control_selection_status": control_selection_status,
         "r011_control_protocol": {
             "seed": control_seed,
             "max_per_positive": 20,
