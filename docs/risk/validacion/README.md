@@ -43,7 +43,7 @@ Las tablas completas (con textos literales y empresas) y los PDF oficiales se qu
 
 Se ha generado `manifesto_candidatos_irc_2026-12.tsv` mediante `risk/backtest/build_candidates.py`. Integra cinco tablas de extracción B/C, dos muestras de revisión manual y las tablas de positivos/controles prerregistrados de las fases 4 y 5. El informe de procedencia y exclusiones es `informe_build_candidatos_irc_2026-12.json`.
 
-- **2.740 filas de comparación** en 41 estratos: B = 138; C ordinaria = 299; C COVID 2020 = 190; fase 4 = 1.852; fase 5 = 261.
+- **2.740 filas de comparación** en 41 estratos (no son 2.740 procedimientos únicos: positivos y controles pueden repetirse entre estratos): B = 138; C ordinaria = 299; C COVID 2020 = 190; fase 4 = 1.852; fase 5 = 261.
 - Etiquetas: 344 `competition_decision`, 941 `administrative_finding`, 78 `oversight_indication`, 1.357 `control_not_reported` y 20 `unknown`. Las etiquetas describen la fuente y el rol en la comparación; no equivalen a corrupción penal ni a irregularidad acreditada.
 - 2.618 filas tienen IRC calculable; las restantes conservan IRC vacío y `calculable=false`.
 - En fase 4, los controles repetidos dentro del mismo estrato se consolidan en una fila con todas sus referencias (456 grupos de repetición). Se excluyen 6 grupos de proceso duplicados no resueltos en las tablas B/C (13 filas).
@@ -67,7 +67,7 @@ El resumen reproducible está en `resumen_descriptivo_candidatos_irc_2026-12.jso
 
 - Fase 4, TCu 1.333 (H1): 11/16 positivos con IRC > 0 frente a 4/14 controles C1 y 4/14 C2; R009 se activa en 9/16 positivos y 0/14 controles de cada grupo. Es una sola entidad y un año, no evidencia general de sensibilidad.
 - Fase 4, CNMC S/0016/21 (H1b): 4/4 positivos frente a 8/9 controles B1 del mismo comprador tienen IRC > 0; el índice no separa el reparto investigado de la pauta habitual de compra del órgano.
-- Fase 4, CNMC S/0013/19 (H3): 18/97 positivos calculables frente a 5/34 controles B1 tienen IRC > 0. La lectura del informe atribuye las activaciones principalmente a R006 y a adjudicaciones por tandas, no a la colusión.
+- Fase 4, CNMC S/0013/19 (H3): se conservan por separado B1/B2 y la confianza exacta/muy probable. La lectura del informe atribuye las activaciones principalmente a R006 y a adjudicaciones por tandas, no a la colusión; no se interpreta el agregado de filas como una medida de detección del cártel.
 - Fase 5, cadena BAN-1: 3/3 positivos tienen IRC > 0, frente a 1/4 controles M1 y 1/5 M2. La cadena no es una unidad independiente de todo el conjunto y la señal R009 depende de contratos adicionales; véase el informe de fase 5.
 - Fase 5, SMT-1: ninguno de los 9 positivos tiene IRC calculable, por ausencia de adjudicatario en la base. No se convierte esa falta de datos en score cero.
 
