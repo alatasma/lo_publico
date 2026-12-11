@@ -159,8 +159,14 @@ def test_process_risk_traceability(client, admin):
     if not _preview_on():
         pytest.skip("IRC no visible con el estado de publicación actual")
     pid = _sample_ids(admin, "calculable AND irc > 0", 1)[0]
-    t = client.get(f"/api/v1/processes/{pid}/risk").json()["traceability"]
-    assert t["run_id"] == FROZEN_RUN and t["methodology_version"] == "irc-0.3.0-experimental"
+    response = client.get(f"/api/v1/processes/{pid}/risk").json()
+    # Until a 0.4.0 execution exists, the API must not serve frozen 0.3.0 scores
+    # as if they had been calculated with the current methodology.
+    if not response["available"]:
+        assert "otra versión metodológica" in response["message"]
+        return
+    t = response["traceability"]
+    assert t["run_id"] != FROZEN_RUN and t["methodology_version"] == "irc-0.4.0-experimental"
     assert t["integrity_ok"] and all(t["checks"].values()) and t["frozen"]
     assert t["composite_level"] == "experimental"
 
