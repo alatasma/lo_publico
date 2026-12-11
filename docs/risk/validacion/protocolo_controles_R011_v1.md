@@ -4,7 +4,7 @@
 
 ## Positivos
 
-Solo VA-03 (Puertos del Estado) y VA-04 (ADIF), una vez enlazados a un único `process_id`. VA-01 y VA-02 no son expedientes de emergencia y no pertenecen a la evaluación R011.
+Solo VA-03 (Puertos del Estado) y VA-04 (ADIF), una vez enlazados a un único `process_id`. VA-01 y VA-02 no son expedientes de emergencia y no pertenecen a la evaluación R011. Los cuatro casos conocidos deben estar mapeados de forma única antes de seleccionar controles, para evitar que un positivo no resuelto entre por error como control.
 
 ## Selección de controles
 
