@@ -29,6 +29,8 @@ class BenchmarkTests(unittest.TestCase):
         result = summarize(records)["cohorts"]["A"]["labels"]
         self.assertEqual(result["positive_nonfinal"]["irc_positive"], 0)
         self.assertEqual(result["control_not_reported"]["alert_rate"], 1.0)
+        self.assertEqual(result["positive_nonfinal"]["case_level_any_alert_rate"], 0.0)
+        self.assertEqual(result["control_not_reported"]["indicator_activation_counts"], {"R006": 1})
         self.assertNotIn("positive_confirmed", result)
 
     def test_missing_score_must_not_be_zero(self):
