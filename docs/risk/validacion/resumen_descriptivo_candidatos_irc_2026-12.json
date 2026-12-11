@@ -1,0 +1,372 @@
+{
+  "schema_version": "irc-benchmark-report-1",
+  "manifest_sha256": "cef04190f397f7ea62cf06999c6ababb2e2f99192b43ebcd77f0309f80d0b9c4",
+  "warning": "Descriptive benchmark only. Unreported controls are not known-clean; cohorts are not pooled.",
+  "summary": {
+    "records": 628,
+    "cohorts": {
+      "B": {
+        "n": 139,
+        "case_count": 5,
+        "labels": {
+          "competition_decision": {
+            "n": 137,
+            "calculable": 129,
+            "not_calculable": 8,
+            "irc_positive": 27,
+            "alert_rate": 0.20930232558139536,
+            "median_irc": 0,
+            "case_count": 5,
+            "case_level_any_alert_rate": 0.6,
+            "case_results": [
+              {
+                "case_id": "CNMC S/0001/23 (Res. 10/12/2025)",
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 0,
+                "any_alert": false
+              },
+              {
+                "case_id": "CNMC S/0013/19",
+                "n": 108,
+                "calculable": 103,
+                "irc_positive": 18,
+                "any_alert": true
+              },
+              {
+                "case_id": "CNMC S/0016/21 (Res. 10/07/2024)",
+                "n": 9,
+                "calculable": 8,
+                "irc_positive": 7,
+                "any_alert": true
+              },
+              {
+                "case_id": "CNMC S/DC/0598/16",
+                "n": 11,
+                "calculable": 11,
+                "irc_positive": 0,
+                "any_alert": false
+              },
+              {
+                "case_id": "CNMC S/DC/0627/18 (Res. 11/05/2021)",
+                "n": 8,
+                "calculable": 6,
+                "irc_positive": 2,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 113,
+                "calculable": 109,
+                "irc_positive": 20,
+                "alert_rate": 0.1834862385321101
+              },
+              "muy_probable": {
+                "n": 19,
+                "calculable": 16,
+                "irc_positive": 5,
+                "alert_rate": 0.3125
+              },
+              "no_localizada": {
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 0,
+                "alert_rate": 0
+              },
+              "posible": {
+                "n": 4,
+                "calculable": 3,
+                "irc_positive": 2,
+                "alert_rate": 0.6666666666666666
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 3,
+              "R004": 3,
+              "R006": 18,
+              "R008": 2,
+              "R009": 5
+            }
+          },
+          "unknown": {
+            "n": 2,
+            "calculable": 2,
+            "not_calculable": 0,
+            "irc_positive": 0,
+            "alert_rate": 0,
+            "median_irc": 0,
+            "case_count": 2,
+            "case_level_any_alert_rate": 0,
+            "case_results": [
+              {
+                "case_id": "CNMC S/0001/23 (Res. 10/12/2025)",
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 0,
+                "any_alert": false
+              },
+              {
+                "case_id": "CNMC S/DC/0598/16",
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 0,
+                "alert_rate": 0
+              }
+            },
+            "indicator_activation_counts": {}
+          }
+        }
+      },
+      "C_COVID2020": {
+        "n": 190,
+        "case_count": 5,
+        "labels": {
+          "administrative_finding": {
+            "n": 175,
+            "calculable": 169,
+            "not_calculable": 6,
+            "irc_positive": 63,
+            "alert_rate": 0.3727810650887574,
+            "median_irc": 0,
+            "case_count": 5,
+            "case_level_any_alert_rate": 0.8,
+            "case_results": [
+              {
+                "case_id": "BOE-A-2024-16158",
+                "n": 12,
+                "calculable": 12,
+                "irc_positive": 8,
+                "any_alert": true
+              },
+              {
+                "case_id": "BOE-A-2024-16162",
+                "n": 71,
+                "calculable": 70,
+                "irc_positive": 21,
+                "any_alert": true
+              },
+              {
+                "case_id": "BOE-A-2024-16164",
+                "n": 18,
+                "calculable": 18,
+                "irc_positive": 3,
+                "any_alert": true
+              },
+              {
+                "case_id": "BOE-A-2024-16165",
+                "n": 73,
+                "calculable": 68,
+                "irc_positive": 31,
+                "any_alert": true
+              },
+              {
+                "case_id": "BOJA-2024-171-00306898",
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 141,
+                "calculable": 137,
+                "irc_positive": 56,
+                "alert_rate": 0.40875912408759124
+              },
+              "muy_probable": {
+                "n": 34,
+                "calculable": 32,
+                "irc_positive": 7,
+                "alert_rate": 0.21875
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 18,
+              "R004": 1,
+              "R006": 15,
+              "R008": 43
+            }
+          },
+          "unknown": {
+            "n": 15,
+            "calculable": 15,
+            "not_calculable": 0,
+            "irc_positive": 10,
+            "alert_rate": 0.6666666666666666,
+            "median_irc": 33.1,
+            "case_count": 3,
+            "case_level_any_alert_rate": 0.3333333333333333,
+            "case_results": [
+              {
+                "case_id": "BOE-A-2024-16158",
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 0,
+                "any_alert": false
+              },
+              {
+                "case_id": "BOE-A-2024-16162",
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 0,
+                "any_alert": false
+              },
+              {
+                "case_id": "BOE-A-2024-16165",
+                "n": 12,
+                "calculable": 12,
+                "irc_positive": 10,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 11,
+                "calculable": 11,
+                "irc_positive": 10,
+                "alert_rate": 0.9090909090909091
+              },
+              "muy_probable": {
+                "n": 4,
+                "calculable": 4,
+                "irc_positive": 0,
+                "alert_rate": 0
+              }
+            },
+            "indicator_activation_counts": {
+              "R008": 10
+            }
+          }
+        }
+      },
+      "C_ordinaria": {
+        "n": 299,
+        "case_count": 6,
+        "labels": {
+          "administrative_finding": {
+            "n": 298,
+            "calculable": 295,
+            "not_calculable": 3,
+            "irc_positive": 67,
+            "alert_rate": 0.2271186440677966,
+            "median_irc": 0,
+            "case_count": 6,
+            "case_level_any_alert_rate": 1,
+            "case_results": [
+              {
+                "case_id": "BOE-A-2022-1247 / TCu Informe nº 1.331",
+                "n": 66,
+                "calculable": 63,
+                "irc_positive": 15,
+                "any_alert": true
+              },
+              {
+                "case_id": "BOE-A-2022-1248 / TCu Informe nº 1.333",
+                "n": 71,
+                "calculable": 71,
+                "irc_positive": 24,
+                "any_alert": true
+              },
+              {
+                "case_id": "BOE-A-2022-1249 / TCu Informe nº 1.337",
+                "n": 44,
+                "calculable": 44,
+                "irc_positive": 6,
+                "any_alert": true
+              },
+              {
+                "case_id": "CCA_CONTR_JA_2016_2017",
+                "n": 3,
+                "calculable": 3,
+                "irc_positive": 1,
+                "any_alert": true
+              },
+              {
+                "case_id": "CCYL_AGI_2021",
+                "n": 62,
+                "calculable": 62,
+                "irc_positive": 9,
+                "any_alert": true
+              },
+              {
+                "case_id": "CCYL_DIP_2021",
+                "n": 52,
+                "calculable": 52,
+                "irc_positive": 12,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 239,
+                "calculable": 237,
+                "irc_positive": 56,
+                "alert_rate": 0.23628691983122363
+              },
+              "muy_probable": {
+                "n": 50,
+                "calculable": 50,
+                "irc_positive": 9,
+                "alert_rate": 0.18
+              },
+              "posible": {
+                "n": 9,
+                "calculable": 8,
+                "irc_positive": 2,
+                "alert_rate": 0.25
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 35,
+              "R003": 1,
+              "R004": 5,
+              "R006": 8,
+              "R008": 13,
+              "R009": 10
+            }
+          },
+          "unknown": {
+            "n": 1,
+            "calculable": 1,
+            "not_calculable": 0,
+            "irc_positive": 1,
+            "alert_rate": 1,
+            "median_irc": 32,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1,
+            "case_results": [
+              {
+                "case_id": "CCYL_AGI_2021",
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 1,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "muy_probable": {
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 1,
+                "alert_rate": 1
+              }
+            },
+            "indicator_activation_counts": {
+              "R008": 1
+            }
+          }
+        }
+      }
+    }
+  }
+}
