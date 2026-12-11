@@ -7,7 +7,8 @@ PostgreSQL, alter IRC calculations, infer labels, or call a control "clean".
 ## Run
 
 ```bash
-python risk/backtest/cli.py path/to/curated-benchmark.tsv --output /tmp/irc-benchmark.json
+python risk/backtest/build_candidates.py
+python risk/backtest/cli.py docs/risk/validacion/manifesto_candidatos_irc_2026-12.tsv --output /tmp/irc-benchmark.json
 python -m unittest discover -s risk/backtest/tests -v
 ```
 
@@ -37,6 +38,11 @@ within one cohort. Match confidence and procedural status remain explicit.
 
 - `control_not_reported` means only that the procedure was not reported in
   the relevant source; it is **not** a clean/negative ground-truth label.
+- `oversight_indication` is reserved for contracts listed as possible indications
+  in an oversight report (for example, Phase 5 F); it is not a proven irregularity.
+- Phase 4 and Phase 5 control strata are included only as pre-registered in their
+  source tables. Repeated controls are merged within a comparison stratum and
+  retain all positive-pair references.
 - `investigation_only` is never silently promoted to a positive.
 - Positive legal statuses remain separated (confirmed vs non-final); competition
   decisions and administrative findings remain separate from criminal cases.
