@@ -58,7 +58,9 @@ def process_risk(pid: str) -> dict:
     if not sc:
         return {**base, "available": False, "message": "No hay análisis para este proceso en la ejecución vigente."}
     ind = m["indicators"]
+    composite_indicators = {i for inds in m["composite"]["families"].values() for i in inds}
     fam_of = {i: f for f, inds in m["composite"]["families"].items() for i in inds}
+    fam_of.update({k: v.get("family") for k, v in ind.items() if k not in fam_of})
     signals = []
     for s in sig:
         ev = s["evidence"] or {}
@@ -69,6 +71,8 @@ def process_risk(pid: str) -> dict:
                                              "family": fam_of.get(s["indicator"])})
         # campos derivados de la metodología pública (no de la base): explicación, nivel de madurez y ficheros de la regla
         row["explanation"] = X.indicator_explanation(s["indicator"], m)
+        row["included_in_composite"] = s["indicator"] in composite_indicators
+        row["candidate_only"] = bool(ind[s["indicator"]].get("candidate_only", False))
         row["rule_files"] = X.rule_files(s["indicator"])
         if row["status"] == "no_evaluable":
             k = X.classify_not_evaluable(row.get("reason"))
