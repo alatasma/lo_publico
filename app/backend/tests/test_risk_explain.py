@@ -167,7 +167,7 @@ def test_signal_explanations_in_response(client, admin):
         pytest.skip("IRC no visible con el estado de publicación actual")
     pid = _sample_ids(admin, "calculable AND signals_activated > 0", 1)[0]
     r = client.get(f"/api/v1/processes/{pid}/risk").json()
-    for s in r["activated"] + r["not_activated"] + r["not_evaluable"]:
+    for s in r["activated"] + r["not_activated"] + r["not_applicable"] + r["not_evaluable"]:
         assert s["explanation"]["what_it_measures"] and s["explanation"]["level"] in X.LEVEL_LABELS
         assert s["rule_files"] and all(len(f["sha256"]) == 64 for f in s["rule_files"])
     assert r["activated"] and all(s["intensity"] is not None for s in r["activated"])
