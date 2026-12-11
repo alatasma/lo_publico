@@ -19,7 +19,7 @@ from common import connect  # noqa: E402
 SQL = ROOT / "risk/sql"
 METH = ROOT / "config/risk-methodology.yaml"
 RELEASE = "lp_rel"   # v0.3: todas las comunidades (vistas vigentes)
-ORDER = ["R001", "R002", "R003", "R004", "R006", "R008", "R009", "R010", "R_not_implemented"]
+ORDER = ["R001", "R002", "R003", "R004", "R006", "R008", "R009", "R010", "R011", "R_not_implemented"]
 
 
 def params(m: dict) -> dict:
