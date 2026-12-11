@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
 import json
 import sys
 from collections import defaultdict
@@ -49,8 +50,15 @@ def resolve_mapping(rows: Iterable[dict[str, str]], case_ids: Iterable[str]) -> 
     return resolved
 
 
+def current_code_sha() -> str:
+    digest = hashlib.sha256()
+    for path in sorted([*(ROOT / "risk/sql").glob("*.sql"), ROOT / "risk/run.py"]):
+        digest.update(path.name.encode())
+        digest.update(path.read_bytes())
+    return digest.hexdigest()
+
+
 def evaluate(mapping_path: Path) -> dict:
-    import psycopg
     from psycopg import sql
 
     sys.path.insert(0, str(ROOT / "pg"))
@@ -63,19 +71,25 @@ def evaluate(mapping_path: Path) -> dict:
     with connect() as pg:
         pg.execute("SET TRANSACTION READ ONLY")
         run = pg.execute(
-            """SELECT run_id, schema_name, methodology_version, finished_at
+            """SELECT run_id, schema_name, methodology_version, methodology_sha256,
+                      code_sha256, finished_at
                FROM lp_risk.run
                WHERE mode='real' AND finished_at IS NOT NULL
                ORDER BY finished_at DESC LIMIT 1"""
         ).fetchone()
         if not run:
             raise SystemExit("No hay una ejecución real terminada de IRC.")
-        run_id, schema_name, methodology_version, finished_at = run
+        run_id, schema_name, methodology_version, methodology_sha, code_sha, finished_at = run
         if methodology_version != REQUIRED_METHODOLOGY:
             raise SystemExit(
                 f"La última ejecución es {methodology_version}; se requiere {REQUIRED_METHODOLOGY}. "
                 "No se mezclan resultados de versiones metodológicas distintas."
             )
+        current_methodology_sha = hashlib.sha256((ROOT / "config/risk-methodology.yaml").read_bytes()).hexdigest()
+        if methodology_sha.strip() != current_methodology_sha:
+            raise SystemExit("La ejecución no corresponde al YAML metodológico actual; recalcular antes de evaluar.")
+        if code_sha.strip() != current_code_sha():
+            raise SystemExit("La ejecución no corresponde al SQL/código actual; recalcular antes de evaluar.")
         score_query = sql.SQL(
             """SELECT calculable, irc, families_evaluable, families,
                       coverage, applicability, data_quality
@@ -138,6 +152,8 @@ def evaluate(mapping_path: Path) -> dict:
         "run_id": run_id,
         "methodology_version": methodology_version,
         "finished_at": finished_at.isoformat() if finished_at else None,
+        "methodology_sha256": methodology_sha.strip(),
+        "code_sha256": code_sha.strip(),
         "candidate_rule": "R011",
         "candidate_rule_in_composite": False,
         "cases": cases,
