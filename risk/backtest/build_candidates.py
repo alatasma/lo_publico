@@ -264,6 +264,13 @@ def read_phase5(root: Path):
     meta = {PHASE5: {"sha256": hashlib.sha256(raw).hexdigest(), "rows": len(rows)}}
     excluded, records = [], []
     membership_pattern = re.compile(r"(M1|M2)\[([A-Z]+-\d+)/L(\d+)\]")
+    groups_by_chain = defaultdict(set)
+    for row in rows:
+        roles = (row.get("roles") or "").strip()
+        if roles == "F":
+            continue
+        for membership in membership_pattern.finditer(roles):
+            groups_by_chain[membership.group(2)].add(membership.group(1))
     for line, row in enumerate(rows, start=2):
         roles = (row.get("roles") or "").strip()
         pid = (row.get("process_id") or "").strip()
@@ -279,18 +286,25 @@ def read_phase5(root: Path):
             if not chain:
                 excluded.append({"source": PHASE5, "line": line, "reason": "positive_without_chain", "process_id": pid})
                 continue
-            memberships = [("F", chain, "")]
+            strata = sorted(groups_by_chain[chain])
+            if not strata:
+                excluded.append({"source": PHASE5, "line": line, "reason": "positive_without_control_stratum", "process_id": pid})
+                continue
+            memberships = [("F", chain, "", stratum) for stratum in strata]
         else:
-            memberships = [(m.group(1), m.group(2), m.group(3)) for m in membership_pattern.finditer(roles)]
+            memberships = [
+                (m.group(1), m.group(2), m.group(3), m.group(1))
+                for m in membership_pattern.finditer(roles)
+            ]
         if not memberships:
             excluded.append({"source": PHASE5, "line": line, "reason": "not_positive_or_preregistered_control_role", "process_id": pid})
             continue
-        for role, chain, level in memberships:
-            cohort = f"F5_{chain}"
+        for role, chain, level, stratum in memberships:
+            cohort = f"F5_{chain}_{stratum}"
             case_id = f"F5:{chain}"
             if role == "F":
                 label = "oversight_indication"
-                mechanism = f"CCyL Cuadro 27: posible fraccionamiento indicado en cadena {chain}"
+                mechanism = f"CCyL Cuadro 27: posible fraccionamiento indicado en cadena {chain}; comparison={stratum}"
                 match = "exacta"
                 policy = "exclude"
             else:
@@ -298,7 +312,7 @@ def read_phase5(root: Path):
                 mechanism = f"{role} control for chain {chain}; selection level L{level}"
                 match = "exacta"
                 policy = "merge"
-            ref = f"{PHASE5}#L{line} — roles={roles}; chain={chain}; role={role}"
+            ref = f"{PHASE5}#L{line} — roles={roles}; chain={chain}; role={role}; comparison={stratum}"
             records.append({
                 "case_id": case_id, "process_id": pid, "cohort": cohort,
                 "label": label, "mechanism": mechanism, "match_confidence": match,
