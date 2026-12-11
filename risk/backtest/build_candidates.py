@@ -13,11 +13,11 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 SOURCES = (
-    ("docs/risk/validacion/cohorte_b_cnmc_s0013_19.tsv", "B", "cnmc"),
-    ("docs/risk/validacion/cohorte_b_cnmc_s_dc_0598_16.tsv", "B", "cnmc"),
-    ("docs/risk/validacion/cohorte_b_cnmc_fase3.tsv", "B", "cnmc"),
-    ("docs/risk/validacion/cohorte_c_ordinarias_fase3.tsv", "C_ordinaria", "fiscalizacion"),
-    ("docs/risk/validacion/cohorte_c_control_covid2020.tsv", "C_COVID2020", "fiscalizacion"),
+    ("docs/risk/validacion/cohorte_b_cnmc_s0013_19.tsv", "B", "cnmc", "CNMC S/0013/19"),
+    ("docs/risk/validacion/cohorte_b_cnmc_s_dc_0598_16.tsv", "B", "cnmc", "CNMC S/DC/0598/16"),
+    ("docs/risk/validacion/cohorte_b_cnmc_fase3.tsv", "B", "cnmc", ""),
+    ("docs/risk/validacion/cohorte_c_ordinarias_fase3.tsv", "C_ordinaria", "fiscalizacion", ""),
+    ("docs/risk/validacion/cohorte_c_control_covid2020.tsv", "C_COVID2020", "fiscalizacion", ""),
 )
 FIELDS = (
     "case_id", "process_id", "cohort", "label", "mechanism",
@@ -48,9 +48,9 @@ def confidence(value: str, has_process: bool) -> str:
 def source_label(row: dict[str, str], kind: str) -> tuple[str, str]:
     if kind == "cnmc":
         contextual = (row.get("clase", "") or "").strip().lower().startswith("contexto")
-        return ("unknown", "procedimiento contextual; no contado como afectado") if contextual else (
-            "competition_decision", "prácticas anticompetitivas recogidas en resolución CNMC"
-        )
+        if contextual:
+            return "unknown", "procedimiento contextual; no contado como afectado"
+        return "competition_decision", "prácticas anticompetitivas recogidas en resolución CNMC"
     specific = (row.get("hallazgo_especifico", "") or "").strip().lower() in {"true", "t", "1", "sí", "si"}
     if specific:
         return "administrative_finding", row.get("categorias", "hallazgo administrativo específico")
@@ -59,7 +59,7 @@ def source_label(row: dict[str, str], kind: str) -> tuple[str, str]:
 
 def read_sources(root: Path):
     records, source_meta, missing = [], {}, []
-    for relative, cohort, kind in SOURCES:
+    for relative, cohort, kind, case_override in SOURCES:
         path = root / relative
         raw = path.read_bytes()
         source_meta[relative] = {
@@ -67,16 +67,16 @@ def read_sources(root: Path):
             "rows": 0,
         }
         with path.open("r", encoding="utf-8-sig", newline="") as stream:
-            reader = csv.DictReader(stream, delimiter="\\t")
+            reader = csv.DictReader(stream, delimiter="\t")
             for line, row in enumerate(reader, start=2):
                 source_meta[relative]["rows"] += 1
                 pid = (row.get("process_id") or "").strip()
                 if not pid:
                     missing.append({"source": relative, "line": line, "reason": "no_process_id"})
                     continue
-                case_id = (row.get("documento") or "").strip()
+                case_id = case_override or (row.get("documento") or "").strip()
                 if not case_id:
-                    case_id = (row.get("documento") or row.get("expediente") or "").strip()
+                    case_id = (row.get("expediente") or "").strip()
                 label, mechanism = source_label(row, kind)
                 raw_score = (row.get("irc") or "").strip()
                 raw_calc = (row.get("calculable") or "").strip().lower()
@@ -109,9 +109,7 @@ def build(root: Path, manifest_path: Path, report_path: Path) -> dict:
     groups = defaultdict(list)
     for record in records:
         groups[(record["cohort"], record["process_id"])].append(record)
-    duplicate_groups = {
-        key: values for key, values in groups.items() if len(values) > 1
-    }
+    duplicate_groups = {key: values for key, values in groups.items() if len(values) > 1}
     for key, values in duplicate_groups.items():
         for record in values:
             excluded.append({
@@ -119,11 +117,11 @@ def build(root: Path, manifest_path: Path, report_path: Path) -> dict:
                 "reason": "duplicate_cohort_process_pending_reconciliation",
                 "cohort": key[0], "process_id": key[1],
             })
-    kept = [values[0] for key, values in groups.items() if len(values) == 1]
+    kept = [values[0] for values in groups.values() if len(values) == 1]
     kept.sort(key=lambda r: (r["cohort"], r["case_id"], r["process_id"]))
     manifest_path.parent.mkdir(parents=True, exist_ok=True)
     with manifest_path.open("w", encoding="utf-8", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=FIELDS, delimiter="\\t", lineterminator="\\n")
+        writer = csv.DictWriter(stream, fieldnames=FIELDS, delimiter="\t", lineterminator="\n")
         writer.writeheader()
         writer.writerows({field: row[field] for field in FIELDS} for row in kept)
     labels = Counter(row["label"] for row in kept)
@@ -150,7 +148,7 @@ def build(root: Path, manifest_path: Path, report_path: Path) -> dict:
         ],
     }
     report_path.parent.mkdir(parents=True, exist_ok=True)
-    report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return report
 
 
