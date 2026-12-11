@@ -3,45 +3,45 @@
   "status": "candidate_manifest_not_gold_standard",
   "inputs": {
     "docs/risk/validacion/cohorte_b_cnmc_s0013_19.tsv": {
-      "sha256": "c08981b42e455504185470432ad0720024c75d30d4f4aedf900d3f6426f6b698",
+      "sha256": "c7fe0537438255778f3a47136ca39333bd0434466057f8de13c43fb19b610596",
       "rows": 130
     },
     "docs/risk/validacion/cohorte_b_cnmc_s_dc_0598_16.tsv": {
-      "sha256": "3e601efa176e514a5b40a33b8ec445a9fb51d0621634029211af14cc515be4b2",
+      "sha256": "291e5e3f5b6f60b5df93005ff6c3f42e9aa44e6e1d1835b26832bf5cb5bf0dca",
       "rows": 12
     },
     "docs/risk/validacion/cohorte_b_cnmc_fase3.tsv": {
-      "sha256": "1615f1f36467ade3799abba17a2051a6494ea148ab3ee606f8bc069cdc3d730c",
+      "sha256": "62ecae57f564926ea1d9f3918c7150d4491d579b1232c95a267ddb44f1bebe2f",
       "rows": 196
     },
     "docs/risk/validacion/cohorte_c_ordinarias_fase3.tsv": {
-      "sha256": "218be14aa26a73da2430450348fa7a095ebd085293e036f657f824df9a66d14a",
+      "sha256": "6ef36394c513cc87524e262af465f4350dfc5503737fe5486af836ccfe2d04b2",
       "rows": 1755
     },
     "docs/risk/validacion/cohorte_c_control_covid2020.tsv": {
-      "sha256": "457aaa72053cfb301af462301670d0dea23a51615586e2fb3d6937ce103baf6e",
+      "sha256": "e91f11f46037f17db47e8250fc197cc83a29dc1fd0e583d89bfd44af4e803255",
       "rows": 1103
     },
     "docs/risk/validacion/fase4/fase4_positivos_controles.tsv": {
-      "sha256": "24f2e43dbbcf8e2f04b873ae7295b5c6d5d2ce2c1eda73eb599113686c94cb87",
+      "sha256": "793d309a4d3e6c7033058f8376d3717cef1b0944b20d42683456bdff9ccd407b",
       "rows": 3432
     },
     "docs/risk/validacion/fase5/fase5_positivos_controles.tsv": {
-      "sha256": "aae44355270edf50387fdb3bf77de17d1e589c45984278c58c4b94bff1dde8d0",
+      "sha256": "34d45dde6a3e30357c19d60484797bb37f9280b6706dbf3d705a2ced7169c86a",
       "rows": 1747
     }
   },
   "manual_reviews": {
     "docs/risk/validacion/revision_manual_muestra.tsv": {
-      "sha256": "d184e2e29e9aca327e2c6aa92dcbfb5c1ecee740fde14b67acc295e2c535bab8",
+      "sha256": "e4e9fa840aa877dd4762d2c9b44bf979dc5027e30c4c59f82cd875545f0639fb",
       "rows": 50
     },
     "docs/risk/validacion/revision_manual_muestra_fase3.tsv": {
-      "sha256": "2308c3447985de8c6741ee817e473785cd5ec0dab1412447026b24c7ad0d9995",
+      "sha256": "6758a6d50771c5f7b121d766aa12feca1513b7e8853d049fd1077a51684b1d8e",
       "rows": 54
     }
   },
-  "manifest_sha256": "b26a30f9795d6e8bbd6fc1be170deeff86b4688e25cdb51d2ee56e6e15277b61",
+  "manifest_sha256": "ee2b23e8655f2c886a03cd2e6e531c5c9f216774dd7b8ff8f8bf7f23ac431ef2",
   "candidate_rows": 2740,
   "candidate_rows_by_cohort": {
     "B": 138,
