@@ -1,0 +1,3009 @@
+{
+  "schema_version": "irc-benchmark-report-1",
+  "manifest_sha256": "ee2b23e8655f2c886a03cd2e6e531c5c9f216774dd7b8ff8f8bf7f23ac431ef2",
+  "warning": "Descriptive benchmark only. Unreported controls are not known-clean; cohorts are not pooled.",
+  "summary": {
+    "records": 2740,
+    "cohorts": {
+      "B": {
+        "n": 138,
+        "case_count": 5,
+        "labels": {
+          "competition_decision": {
+            "n": 136,
+            "calculable": 128,
+            "not_calculable": 8,
+            "irc_positive": 27,
+            "alert_rate": 0.2109375,
+            "median_irc": 0.0,
+            "case_count": 5,
+            "case_level_any_alert_rate": 0.6,
+            "case_results": [
+              {
+                "case_id": "CNMC S/0001/23 (Res. 10/12/2025)",
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 0,
+                "any_alert": false
+              },
+              {
+                "case_id": "CNMC S/0013/19",
+                "n": 108,
+                "calculable": 103,
+                "irc_positive": 18,
+                "any_alert": true
+              },
+              {
+                "case_id": "CNMC S/0016/21 (Res. 10/07/2024)",
+                "n": 9,
+                "calculable": 8,
+                "irc_positive": 7,
+                "any_alert": true
+              },
+              {
+                "case_id": "CNMC S/DC/0598/16",
+                "n": 11,
+                "calculable": 11,
+                "irc_positive": 0,
+                "any_alert": false
+              },
+              {
+                "case_id": "CNMC S/DC/0627/18 (Res. 11/05/2021)",
+                "n": 7,
+                "calculable": 5,
+                "irc_positive": 2,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 109,
+                "calculable": 105,
+                "irc_positive": 20,
+                "alert_rate": 0.19047619047619047
+              },
+              "muy_probable": {
+                "n": 23,
+                "calculable": 20,
+                "irc_positive": 5,
+                "alert_rate": 0.25
+              },
+              "posible": {
+                "n": 4,
+                "calculable": 3,
+                "irc_positive": 2,
+                "alert_rate": 0.6666666666666666
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 3,
+              "R004": 3,
+              "R006": 18,
+              "R008": 2,
+              "R009": 5
+            }
+          },
+          "unknown": {
+            "n": 2,
+            "calculable": 2,
+            "not_calculable": 0,
+            "irc_positive": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
+            "case_count": 2,
+            "case_level_any_alert_rate": 0.0,
+            "case_results": [
+              {
+                "case_id": "CNMC S/0001/23 (Res. 10/12/2025)",
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 0,
+                "any_alert": false
+              },
+              {
+                "case_id": "CNMC S/DC/0598/16",
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "ambigua": {
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {}
+          }
+        }
+      },
+      "C_COVID2020": {
+        "n": 190,
+        "case_count": 5,
+        "labels": {
+          "administrative_finding": {
+            "n": 175,
+            "calculable": 169,
+            "not_calculable": 6,
+            "irc_positive": 63,
+            "alert_rate": 0.3727810650887574,
+            "median_irc": 0.0,
+            "case_count": 5,
+            "case_level_any_alert_rate": 0.8,
+            "case_results": [
+              {
+                "case_id": "BOE-A-2024-16158",
+                "n": 12,
+                "calculable": 12,
+                "irc_positive": 8,
+                "any_alert": true
+              },
+              {
+                "case_id": "BOE-A-2024-16162",
+                "n": 71,
+                "calculable": 70,
+                "irc_positive": 21,
+                "any_alert": true
+              },
+              {
+                "case_id": "BOE-A-2024-16164",
+                "n": 18,
+                "calculable": 18,
+                "irc_positive": 3,
+                "any_alert": true
+              },
+              {
+                "case_id": "BOE-A-2024-16165",
+                "n": 73,
+                "calculable": 68,
+                "irc_positive": 31,
+                "any_alert": true
+              },
+              {
+                "case_id": "BOJA-2024-171-00306898",
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 143,
+                "calculable": 139,
+                "irc_positive": 57,
+                "alert_rate": 0.41007194244604317
+              },
+              "muy_probable": {
+                "n": 31,
+                "calculable": 29,
+                "irc_positive": 6,
+                "alert_rate": 0.20689655172413793
+              },
+              "posible": {
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 18,
+              "R004": 1,
+              "R006": 15,
+              "R008": 43
+            }
+          },
+          "unknown": {
+            "n": 15,
+            "calculable": 15,
+            "not_calculable": 0,
+            "irc_positive": 10,
+            "alert_rate": 0.6666666666666666,
+            "median_irc": 33.1,
+            "case_count": 3,
+            "case_level_any_alert_rate": 0.3333333333333333,
+            "case_results": [
+              {
+                "case_id": "BOE-A-2024-16158",
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 0,
+                "any_alert": false
+              },
+              {
+                "case_id": "BOE-A-2024-16162",
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 0,
+                "any_alert": false
+              },
+              {
+                "case_id": "BOE-A-2024-16165",
+                "n": 12,
+                "calculable": 12,
+                "irc_positive": 10,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 11,
+                "calculable": 11,
+                "irc_positive": 10,
+                "alert_rate": 0.9090909090909091
+              },
+              "muy_probable": {
+                "n": 4,
+                "calculable": 4,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {
+              "R008": 10
+            }
+          }
+        }
+      },
+      "C_ordinaria": {
+        "n": 299,
+        "case_count": 6,
+        "labels": {
+          "administrative_finding": {
+            "n": 298,
+            "calculable": 295,
+            "not_calculable": 3,
+            "irc_positive": 67,
+            "alert_rate": 0.2271186440677966,
+            "median_irc": 0.0,
+            "case_count": 6,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "BOE-A-2022-1247 / TCu Informe nº 1.331",
+                "n": 66,
+                "calculable": 63,
+                "irc_positive": 15,
+                "any_alert": true
+              },
+              {
+                "case_id": "BOE-A-2022-1248 / TCu Informe nº 1.333",
+                "n": 71,
+                "calculable": 71,
+                "irc_positive": 24,
+                "any_alert": true
+              },
+              {
+                "case_id": "BOE-A-2022-1249 / TCu Informe nº 1.337",
+                "n": 44,
+                "calculable": 44,
+                "irc_positive": 6,
+                "any_alert": true
+              },
+              {
+                "case_id": "CCA_CONTR_JA_2016_2017",
+                "n": 3,
+                "calculable": 3,
+                "irc_positive": 1,
+                "any_alert": true
+              },
+              {
+                "case_id": "CCYL_AGI_2021",
+                "n": 62,
+                "calculable": 62,
+                "irc_positive": 9,
+                "any_alert": true
+              },
+              {
+                "case_id": "CCYL_DIP_2021",
+                "n": 52,
+                "calculable": 52,
+                "irc_positive": 12,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 239,
+                "calculable": 237,
+                "irc_positive": 56,
+                "alert_rate": 0.23628691983122363
+              },
+              "muy_probable": {
+                "n": 50,
+                "calculable": 50,
+                "irc_positive": 9,
+                "alert_rate": 0.18
+              },
+              "posible": {
+                "n": 9,
+                "calculable": 8,
+                "irc_positive": 2,
+                "alert_rate": 0.25
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 35,
+              "R003": 1,
+              "R004": 5,
+              "R006": 8,
+              "R008": 13,
+              "R009": 10
+            }
+          },
+          "unknown": {
+            "n": 1,
+            "calculable": 1,
+            "not_calculable": 0,
+            "irc_positive": 1,
+            "alert_rate": 1.0,
+            "median_irc": 32.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "CCYL_AGI_2021",
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 1,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "muy_probable": {
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 1,
+                "alert_rate": 1.0
+              }
+            },
+            "indicator_activation_counts": {
+              "R008": 1
+            }
+          }
+        }
+      },
+      "F4_H1_TCu1333_C1": {
+        "n": 30,
+        "case_count": 1,
+        "labels": {
+          "administrative_finding": {
+            "n": 16,
+            "calculable": 16,
+            "not_calculable": 0,
+            "irc_positive": 11,
+            "alert_rate": 0.6875,
+            "median_irc": 33.3,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H1:TCu1333",
+                "n": 16,
+                "calculable": 16,
+                "irc_positive": 11,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 16,
+                "calculable": 16,
+                "irc_positive": 11,
+                "alert_rate": 0.6875
+              }
+            },
+            "indicator_activation_counts": {
+              "R003": 1,
+              "R004": 5,
+              "R009": 9
+            }
+          },
+          "control_not_reported": {
+            "n": 14,
+            "calculable": 14,
+            "not_calculable": 0,
+            "irc_positive": 4,
+            "alert_rate": 0.2857142857142857,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H1:TCu1333",
+                "n": 14,
+                "calculable": 14,
+                "irc_positive": 4,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 14,
+                "calculable": 14,
+                "irc_positive": 4,
+                "alert_rate": 0.2857142857142857
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 4
+            }
+          }
+        }
+      },
+      "F4_H1_TCu1333_C2": {
+        "n": 30,
+        "case_count": 1,
+        "labels": {
+          "administrative_finding": {
+            "n": 16,
+            "calculable": 16,
+            "not_calculable": 0,
+            "irc_positive": 11,
+            "alert_rate": 0.6875,
+            "median_irc": 33.3,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H1:TCu1333",
+                "n": 16,
+                "calculable": 16,
+                "irc_positive": 11,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 16,
+                "calculable": 16,
+                "irc_positive": 11,
+                "alert_rate": 0.6875
+              }
+            },
+            "indicator_activation_counts": {
+              "R003": 1,
+              "R004": 5,
+              "R009": 9
+            }
+          },
+          "control_not_reported": {
+            "n": 14,
+            "calculable": 14,
+            "not_calculable": 0,
+            "irc_positive": 4,
+            "alert_rate": 0.2857142857142857,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H1:TCu1333",
+                "n": 14,
+                "calculable": 14,
+                "irc_positive": 4,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 14,
+                "calculable": 14,
+                "irc_positive": 4,
+                "alert_rate": 0.2857142857142857
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 3,
+              "R006": 1
+            }
+          }
+        }
+      },
+      "F4_H1b_S0016_21_B1": {
+        "n": 13,
+        "case_count": 1,
+        "labels": {
+          "competition_decision": {
+            "n": 4,
+            "calculable": 4,
+            "not_calculable": 0,
+            "irc_positive": 4,
+            "alert_rate": 1.0,
+            "median_irc": 33.3,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H1b:S0016_21",
+                "n": 4,
+                "calculable": 4,
+                "irc_positive": 4,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 1,
+                "alert_rate": 1.0
+              },
+              "muy_probable": {
+                "n": 3,
+                "calculable": 3,
+                "irc_positive": 3,
+                "alert_rate": 1.0
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 3,
+              "R009": 4
+            }
+          },
+          "control_not_reported": {
+            "n": 9,
+            "calculable": 9,
+            "not_calculable": 0,
+            "irc_positive": 8,
+            "alert_rate": 0.8888888888888888,
+            "median_irc": 33.3,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H1b:S0016_21",
+                "n": 9,
+                "calculable": 9,
+                "irc_positive": 8,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 9,
+                "calculable": 9,
+                "irc_positive": 8,
+                "alert_rate": 0.8888888888888888
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 5,
+              "R009": 7,
+              "R010": 1
+            }
+          }
+        }
+      },
+      "F4_H1b_S0016_21_B2": {
+        "n": 11,
+        "case_count": 1,
+        "labels": {
+          "competition_decision": {
+            "n": 4,
+            "calculable": 4,
+            "not_calculable": 0,
+            "irc_positive": 4,
+            "alert_rate": 1.0,
+            "median_irc": 33.3,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H1b:S0016_21",
+                "n": 4,
+                "calculable": 4,
+                "irc_positive": 4,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 1,
+                "alert_rate": 1.0
+              },
+              "muy_probable": {
+                "n": 3,
+                "calculable": 3,
+                "irc_positive": 3,
+                "alert_rate": 1.0
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 3,
+              "R009": 4
+            }
+          },
+          "control_not_reported": {
+            "n": 7,
+            "calculable": 7,
+            "not_calculable": 0,
+            "irc_positive": 2,
+            "alert_rate": 0.2857142857142857,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H1b:S0016_21",
+                "n": 7,
+                "calculable": 7,
+                "irc_positive": 2,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 7,
+                "calculable": 7,
+                "irc_positive": 2,
+                "alert_rate": 0.2857142857142857
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 1,
+              "R009": 1
+            }
+          }
+        }
+      },
+      "F4_H2_CCYL_AGI_C1": {
+        "n": 232,
+        "case_count": 1,
+        "labels": {
+          "administrative_finding": {
+            "n": 59,
+            "calculable": 59,
+            "not_calculable": 0,
+            "irc_positive": 8,
+            "alert_rate": 0.13559322033898305,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H2:CCYL_AGI",
+                "n": 59,
+                "calculable": 59,
+                "irc_positive": 8,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 53,
+                "calculable": 53,
+                "irc_positive": 7,
+                "alert_rate": 0.1320754716981132
+              },
+              "muy_probable": {
+                "n": 6,
+                "calculable": 6,
+                "irc_positive": 1,
+                "alert_rate": 0.16666666666666666
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 6,
+              "R006": 2,
+              "R008": 1
+            }
+          },
+          "control_not_reported": {
+            "n": 172,
+            "calculable": 169,
+            "not_calculable": 3,
+            "irc_positive": 29,
+            "alert_rate": 0.17159763313609466,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H2:CCYL_AGI",
+                "n": 172,
+                "calculable": 169,
+                "irc_positive": 29,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 172,
+                "calculable": 169,
+                "irc_positive": 29,
+                "alert_rate": 0.17159763313609466
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 19,
+              "R006": 6,
+              "R008": 4
+            }
+          },
+          "unknown": {
+            "n": 1,
+            "calculable": 1,
+            "not_calculable": 0,
+            "irc_positive": 1,
+            "alert_rate": 1.0,
+            "median_irc": 32.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H2:CCYL_AGI",
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 1,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "muy_probable": {
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 1,
+                "alert_rate": 1.0
+              }
+            },
+            "indicator_activation_counts": {
+              "R008": 1
+            }
+          }
+        }
+      },
+      "F4_H2_CCYL_AGI_C2": {
+        "n": 218,
+        "case_count": 1,
+        "labels": {
+          "administrative_finding": {
+            "n": 59,
+            "calculable": 59,
+            "not_calculable": 0,
+            "irc_positive": 8,
+            "alert_rate": 0.13559322033898305,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H2:CCYL_AGI",
+                "n": 59,
+                "calculable": 59,
+                "irc_positive": 8,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 53,
+                "calculable": 53,
+                "irc_positive": 7,
+                "alert_rate": 0.1320754716981132
+              },
+              "muy_probable": {
+                "n": 6,
+                "calculable": 6,
+                "irc_positive": 1,
+                "alert_rate": 0.16666666666666666
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 6,
+              "R006": 2,
+              "R008": 1
+            }
+          },
+          "control_not_reported": {
+            "n": 158,
+            "calculable": 151,
+            "not_calculable": 7,
+            "irc_positive": 45,
+            "alert_rate": 0.2980132450331126,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H2:CCYL_AGI",
+                "n": 158,
+                "calculable": 151,
+                "irc_positive": 45,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 158,
+                "calculable": 151,
+                "irc_positive": 45,
+                "alert_rate": 0.2980132450331126
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 30,
+              "R006": 4,
+              "R008": 12,
+              "R010": 1
+            }
+          },
+          "unknown": {
+            "n": 1,
+            "calculable": 1,
+            "not_calculable": 0,
+            "irc_positive": 1,
+            "alert_rate": 1.0,
+            "median_irc": 32.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H2:CCYL_AGI",
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 1,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "muy_probable": {
+                "n": 1,
+                "calculable": 1,
+                "irc_positive": 1,
+                "alert_rate": 1.0
+              }
+            },
+            "indicator_activation_counts": {
+              "R008": 1
+            }
+          }
+        }
+      },
+      "F4_H2_CCYL_DIP_C1": {
+        "n": 172,
+        "case_count": 1,
+        "labels": {
+          "administrative_finding": {
+            "n": 52,
+            "calculable": 52,
+            "not_calculable": 0,
+            "irc_positive": 12,
+            "alert_rate": 0.23076923076923078,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H2:CCYL_DIP",
+                "n": 52,
+                "calculable": 52,
+                "irc_positive": 12,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 33,
+                "calculable": 33,
+                "irc_positive": 8,
+                "alert_rate": 0.24242424242424243
+              },
+              "muy_probable": {
+                "n": 19,
+                "calculable": 19,
+                "irc_positive": 4,
+                "alert_rate": 0.21052631578947367
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 10,
+              "R006": 2
+            }
+          },
+          "control_not_reported": {
+            "n": 120,
+            "calculable": 116,
+            "not_calculable": 4,
+            "irc_positive": 41,
+            "alert_rate": 0.35344827586206895,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H2:CCYL_DIP",
+                "n": 120,
+                "calculable": 116,
+                "irc_positive": 41,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 120,
+                "calculable": 116,
+                "irc_positive": 41,
+                "alert_rate": 0.35344827586206895
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 38,
+              "R006": 3
+            }
+          }
+        }
+      },
+      "F4_H2_CCYL_DIP_C2": {
+        "n": 176,
+        "case_count": 1,
+        "labels": {
+          "administrative_finding": {
+            "n": 52,
+            "calculable": 52,
+            "not_calculable": 0,
+            "irc_positive": 12,
+            "alert_rate": 0.23076923076923078,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H2:CCYL_DIP",
+                "n": 52,
+                "calculable": 52,
+                "irc_positive": 12,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 33,
+                "calculable": 33,
+                "irc_positive": 8,
+                "alert_rate": 0.24242424242424243
+              },
+              "muy_probable": {
+                "n": 19,
+                "calculable": 19,
+                "irc_positive": 4,
+                "alert_rate": 0.21052631578947367
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 10,
+              "R006": 2
+            }
+          },
+          "control_not_reported": {
+            "n": 124,
+            "calculable": 113,
+            "not_calculable": 11,
+            "irc_positive": 21,
+            "alert_rate": 0.18584070796460178,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H2:CCYL_DIP",
+                "n": 124,
+                "calculable": 113,
+                "irc_positive": 21,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 124,
+                "calculable": 113,
+                "irc_positive": 21,
+                "alert_rate": 0.18584070796460178
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 18,
+              "R003": 1,
+              "R006": 2
+            }
+          }
+        }
+      },
+      "F4_H2_TCu1331_C1": {
+        "n": 265,
+        "case_count": 1,
+        "labels": {
+          "administrative_finding": {
+            "n": 63,
+            "calculable": 61,
+            "not_calculable": 2,
+            "irc_positive": 15,
+            "alert_rate": 0.2459016393442623,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H2:TCu1331",
+                "n": 63,
+                "calculable": 61,
+                "irc_positive": 15,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 49,
+                "calculable": 47,
+                "irc_positive": 12,
+                "alert_rate": 0.2553191489361702
+              },
+              "muy_probable": {
+                "n": 14,
+                "calculable": 14,
+                "irc_positive": 3,
+                "alert_rate": 0.21428571428571427
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 10,
+              "R006": 4,
+              "R008": 1
+            }
+          },
+          "control_not_reported": {
+            "n": 202,
+            "calculable": 188,
+            "not_calculable": 14,
+            "irc_positive": 37,
+            "alert_rate": 0.19680851063829788,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H2:TCu1331",
+                "n": 202,
+                "calculable": 188,
+                "irc_positive": 37,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 202,
+                "calculable": 188,
+                "irc_positive": 37,
+                "alert_rate": 0.19680851063829788
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 30,
+              "R006": 5,
+              "R008": 2
+            }
+          }
+        }
+      },
+      "F4_H2_TCu1331_C2": {
+        "n": 197,
+        "case_count": 1,
+        "labels": {
+          "administrative_finding": {
+            "n": 63,
+            "calculable": 61,
+            "not_calculable": 2,
+            "irc_positive": 15,
+            "alert_rate": 0.2459016393442623,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H2:TCu1331",
+                "n": 63,
+                "calculable": 61,
+                "irc_positive": 15,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 49,
+                "calculable": 47,
+                "irc_positive": 12,
+                "alert_rate": 0.2553191489361702
+              },
+              "muy_probable": {
+                "n": 14,
+                "calculable": 14,
+                "irc_positive": 3,
+                "alert_rate": 0.21428571428571427
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 10,
+              "R006": 4,
+              "R008": 1
+            }
+          },
+          "control_not_reported": {
+            "n": 134,
+            "calculable": 128,
+            "not_calculable": 6,
+            "irc_positive": 28,
+            "alert_rate": 0.21875,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H2:TCu1331",
+                "n": 134,
+                "calculable": 128,
+                "irc_positive": 28,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 134,
+                "calculable": 128,
+                "irc_positive": 28,
+                "alert_rate": 0.21875
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 18,
+              "R003": 3,
+              "R006": 8,
+              "R008": 5
+            }
+          }
+        }
+      },
+      "F4_H2_TCu1337_C1": {
+        "n": 91,
+        "case_count": 1,
+        "labels": {
+          "administrative_finding": {
+            "n": 44,
+            "calculable": 44,
+            "not_calculable": 0,
+            "irc_positive": 6,
+            "alert_rate": 0.13636363636363635,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H2:TCu1337",
+                "n": 44,
+                "calculable": 44,
+                "irc_positive": 6,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 36,
+                "calculable": 36,
+                "irc_positive": 5,
+                "alert_rate": 0.1388888888888889
+              },
+              "muy_probable": {
+                "n": 8,
+                "calculable": 8,
+                "irc_positive": 1,
+                "alert_rate": 0.125
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 6
+            }
+          },
+          "control_not_reported": {
+            "n": 47,
+            "calculable": 47,
+            "not_calculable": 0,
+            "irc_positive": 8,
+            "alert_rate": 0.1702127659574468,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H2:TCu1337",
+                "n": 47,
+                "calculable": 47,
+                "irc_positive": 8,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 47,
+                "calculable": 47,
+                "irc_positive": 8,
+                "alert_rate": 0.1702127659574468
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 8
+            }
+          }
+        }
+      },
+      "F4_H2_TCu1337_C2": {
+        "n": 109,
+        "case_count": 1,
+        "labels": {
+          "administrative_finding": {
+            "n": 44,
+            "calculable": 44,
+            "not_calculable": 0,
+            "irc_positive": 6,
+            "alert_rate": 0.13636363636363635,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H2:TCu1337",
+                "n": 44,
+                "calculable": 44,
+                "irc_positive": 6,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 36,
+                "calculable": 36,
+                "irc_positive": 5,
+                "alert_rate": 0.1388888888888889
+              },
+              "muy_probable": {
+                "n": 8,
+                "calculable": 8,
+                "irc_positive": 1,
+                "alert_rate": 0.125
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 6
+            }
+          },
+          "control_not_reported": {
+            "n": 65,
+            "calculable": 63,
+            "not_calculable": 2,
+            "irc_positive": 17,
+            "alert_rate": 0.2698412698412698,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H2:TCu1337",
+                "n": 65,
+                "calculable": 63,
+                "irc_positive": 17,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 65,
+                "calculable": 63,
+                "irc_positive": 17,
+                "alert_rate": 0.2698412698412698
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 13,
+              "R008": 4
+            }
+          }
+        }
+      },
+      "F4_H3_S0013_19_B1": {
+        "n": 144,
+        "case_count": 1,
+        "labels": {
+          "competition_decision": {
+            "n": 100,
+            "calculable": 97,
+            "not_calculable": 3,
+            "irc_positive": 18,
+            "alert_rate": 0.18556701030927836,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H3:S0013_19",
+                "n": 100,
+                "calculable": 97,
+                "irc_positive": 18,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 97,
+                "calculable": 94,
+                "irc_positive": 17,
+                "alert_rate": 0.18085106382978725
+              },
+              "muy_probable": {
+                "n": 3,
+                "calculable": 3,
+                "irc_positive": 1,
+                "alert_rate": 0.3333333333333333
+              }
+            },
+            "indicator_activation_counts": {
+              "R006": 18
+            }
+          },
+          "control_not_reported": {
+            "n": 44,
+            "calculable": 34,
+            "not_calculable": 10,
+            "irc_positive": 5,
+            "alert_rate": 0.14705882352941177,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H3:S0013_19",
+                "n": 44,
+                "calculable": 34,
+                "irc_positive": 5,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 44,
+                "calculable": 34,
+                "irc_positive": 5,
+                "alert_rate": 0.14705882352941177
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 2,
+              "R006": 4
+            }
+          }
+        }
+      },
+      "F4_H3_S0013_19_B2": {
+        "n": 164,
+        "case_count": 1,
+        "labels": {
+          "competition_decision": {
+            "n": 100,
+            "calculable": 97,
+            "not_calculable": 3,
+            "irc_positive": 18,
+            "alert_rate": 0.18556701030927836,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H3:S0013_19",
+                "n": 100,
+                "calculable": 97,
+                "irc_positive": 18,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 97,
+                "calculable": 94,
+                "irc_positive": 17,
+                "alert_rate": 0.18085106382978725
+              },
+              "muy_probable": {
+                "n": 3,
+                "calculable": 3,
+                "irc_positive": 1,
+                "alert_rate": 0.3333333333333333
+              }
+            },
+            "indicator_activation_counts": {
+              "R006": 18
+            }
+          },
+          "control_not_reported": {
+            "n": 64,
+            "calculable": 63,
+            "not_calculable": 1,
+            "irc_positive": 19,
+            "alert_rate": 0.30158730158730157,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F4:H3:S0013_19",
+                "n": 64,
+                "calculable": 63,
+                "irc_positive": 19,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 64,
+                "calculable": 63,
+                "irc_positive": 19,
+                "alert_rate": 0.30158730158730157
+              }
+            },
+            "indicator_activation_counts": {
+              "R001": 17,
+              "R003": 2,
+              "R006": 1,
+              "R010": 2
+            }
+          }
+        }
+      },
+      "F5_ARA-1_M1": {
+        "n": 9,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 7,
+            "calculable": 6,
+            "not_calculable": 1,
+            "irc_positive": 1,
+            "alert_rate": 0.16666666666666666,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:ARA-1",
+                "n": 7,
+                "calculable": 6,
+                "irc_positive": 1,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 7,
+                "calculable": 6,
+                "irc_positive": 1,
+                "alert_rate": 0.16666666666666666
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 1
+            }
+          },
+          "oversight_indication": {
+            "n": 2,
+            "calculable": 2,
+            "not_calculable": 0,
+            "irc_positive": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 0.0,
+            "case_results": [
+              {
+                "case_id": "F5:ARA-1",
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {}
+          }
+        }
+      },
+      "F5_ARA-1_M2": {
+        "n": 11,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 9,
+            "calculable": 7,
+            "not_calculable": 2,
+            "irc_positive": 1,
+            "alert_rate": 0.14285714285714285,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:ARA-1",
+                "n": 9,
+                "calculable": 7,
+                "irc_positive": 1,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 9,
+                "calculable": 7,
+                "irc_positive": 1,
+                "alert_rate": 0.14285714285714285
+              }
+            },
+            "indicator_activation_counts": {
+              "R010": 1
+            }
+          },
+          "oversight_indication": {
+            "n": 2,
+            "calculable": 2,
+            "not_calculable": 0,
+            "irc_positive": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 0.0,
+            "case_results": [
+              {
+                "case_id": "F5:ARA-1",
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {}
+          }
+        }
+      },
+      "F5_BAN-1_M1": {
+        "n": 7,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 4,
+            "calculable": 4,
+            "not_calculable": 0,
+            "irc_positive": 1,
+            "alert_rate": 0.25,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:BAN-1",
+                "n": 4,
+                "calculable": 4,
+                "irc_positive": 1,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 4,
+                "calculable": 4,
+                "irc_positive": 1,
+                "alert_rate": 0.25
+              }
+            },
+            "indicator_activation_counts": {
+              "R009": 1
+            }
+          },
+          "oversight_indication": {
+            "n": 3,
+            "calculable": 3,
+            "not_calculable": 0,
+            "irc_positive": 3,
+            "alert_rate": 1.0,
+            "median_irc": 33.3,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:BAN-1",
+                "n": 3,
+                "calculable": 3,
+                "irc_positive": 3,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 3,
+                "calculable": 3,
+                "irc_positive": 3,
+                "alert_rate": 1.0
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 3,
+              "R009": 2
+            }
+          }
+        }
+      },
+      "F5_BAN-1_M2": {
+        "n": 8,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 5,
+            "calculable": 5,
+            "not_calculable": 0,
+            "irc_positive": 1,
+            "alert_rate": 0.2,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:BAN-1",
+                "n": 5,
+                "calculable": 5,
+                "irc_positive": 1,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 5,
+                "calculable": 5,
+                "irc_positive": 1,
+                "alert_rate": 0.2
+              }
+            },
+            "indicator_activation_counts": {
+              "R006": 1
+            }
+          },
+          "oversight_indication": {
+            "n": 3,
+            "calculable": 3,
+            "not_calculable": 0,
+            "irc_positive": 3,
+            "alert_rate": 1.0,
+            "median_irc": 33.3,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:BAN-1",
+                "n": 3,
+                "calculable": 3,
+                "irc_positive": 3,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 3,
+                "calculable": 3,
+                "irc_positive": 3,
+                "alert_rate": 1.0
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 3,
+              "R009": 2
+            }
+          }
+        }
+      },
+      "F5_BEJ-1_M1": {
+        "n": 7,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 5,
+            "calculable": 5,
+            "not_calculable": 0,
+            "irc_positive": 1,
+            "alert_rate": 0.2,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:BEJ-1",
+                "n": 5,
+                "calculable": 5,
+                "irc_positive": 1,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 5,
+                "calculable": 5,
+                "irc_positive": 1,
+                "alert_rate": 0.2
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 1
+            }
+          },
+          "oversight_indication": {
+            "n": 2,
+            "calculable": 2,
+            "not_calculable": 0,
+            "irc_positive": 2,
+            "alert_rate": 1.0,
+            "median_irc": 21.7,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:BEJ-1",
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 2,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 2,
+                "alert_rate": 1.0
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 2
+            }
+          }
+        }
+      },
+      "F5_BEJ-1_M2": {
+        "n": 7,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 5,
+            "calculable": 5,
+            "not_calculable": 0,
+            "irc_positive": 1,
+            "alert_rate": 0.2,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:BEJ-1",
+                "n": 5,
+                "calculable": 5,
+                "irc_positive": 1,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 5,
+                "calculable": 5,
+                "irc_positive": 1,
+                "alert_rate": 0.2
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 1
+            }
+          },
+          "oversight_indication": {
+            "n": 2,
+            "calculable": 2,
+            "not_calculable": 0,
+            "irc_positive": 2,
+            "alert_rate": 1.0,
+            "median_irc": 21.7,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:BEJ-1",
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 2,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 2,
+                "alert_rate": 1.0
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 2
+            }
+          }
+        }
+      },
+      "F5_BEJ-2_M1": {
+        "n": 20,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 13,
+            "calculable": 13,
+            "not_calculable": 0,
+            "irc_positive": 1,
+            "alert_rate": 0.07692307692307693,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:BEJ-2",
+                "n": 13,
+                "calculable": 13,
+                "irc_positive": 1,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 13,
+                "calculable": 13,
+                "irc_positive": 1,
+                "alert_rate": 0.07692307692307693
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 1
+            }
+          },
+          "oversight_indication": {
+            "n": 7,
+            "calculable": 7,
+            "not_calculable": 0,
+            "irc_positive": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 0.0,
+            "case_results": [
+              {
+                "case_id": "F5:BEJ-2",
+                "n": 7,
+                "calculable": 7,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 7,
+                "calculable": 7,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {}
+          }
+        }
+      },
+      "F5_BEJ-2_M2": {
+        "n": 24,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 17,
+            "calculable": 15,
+            "not_calculable": 2,
+            "irc_positive": 2,
+            "alert_rate": 0.13333333333333333,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:BEJ-2",
+                "n": 17,
+                "calculable": 15,
+                "irc_positive": 2,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 17,
+                "calculable": 15,
+                "irc_positive": 2,
+                "alert_rate": 0.13333333333333333
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 1,
+              "R010": 1
+            }
+          },
+          "oversight_indication": {
+            "n": 7,
+            "calculable": 7,
+            "not_calculable": 0,
+            "irc_positive": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 0.0,
+            "case_results": [
+              {
+                "case_id": "F5:BEJ-2",
+                "n": 7,
+                "calculable": 7,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 7,
+                "calculable": 7,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {}
+          }
+        }
+      },
+      "F5_BEJ-3_M1": {
+        "n": 7,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 5,
+            "calculable": 5,
+            "not_calculable": 0,
+            "irc_positive": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 0.0,
+            "case_results": [
+              {
+                "case_id": "F5:BEJ-3",
+                "n": 5,
+                "calculable": 5,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 5,
+                "calculable": 5,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {}
+          },
+          "oversight_indication": {
+            "n": 2,
+            "calculable": 2,
+            "not_calculable": 0,
+            "irc_positive": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 0.0,
+            "case_results": [
+              {
+                "case_id": "F5:BEJ-3",
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {}
+          }
+        }
+      },
+      "F5_BEJ-3_M2": {
+        "n": 7,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 5,
+            "calculable": 4,
+            "not_calculable": 1,
+            "irc_positive": 1,
+            "alert_rate": 0.25,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:BEJ-3",
+                "n": 5,
+                "calculable": 4,
+                "irc_positive": 1,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 5,
+                "calculable": 4,
+                "irc_positive": 1,
+                "alert_rate": 0.25
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 1
+            }
+          },
+          "oversight_indication": {
+            "n": 2,
+            "calculable": 2,
+            "not_calculable": 0,
+            "irc_positive": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 0.0,
+            "case_results": [
+              {
+                "case_id": "F5:BEJ-3",
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {}
+          }
+        }
+      },
+      "F5_BEJ-4_M1": {
+        "n": 7,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 5,
+            "calculable": 5,
+            "not_calculable": 0,
+            "irc_positive": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 0.0,
+            "case_results": [
+              {
+                "case_id": "F5:BEJ-4",
+                "n": 5,
+                "calculable": 5,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 5,
+                "calculable": 5,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {}
+          },
+          "oversight_indication": {
+            "n": 2,
+            "calculable": 2,
+            "not_calculable": 0,
+            "irc_positive": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 0.0,
+            "case_results": [
+              {
+                "case_id": "F5:BEJ-4",
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {}
+          }
+        }
+      },
+      "F5_BEJ-4_M2": {
+        "n": 7,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 5,
+            "calculable": 3,
+            "not_calculable": 2,
+            "irc_positive": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 0.0,
+            "case_results": [
+              {
+                "case_id": "F5:BEJ-4",
+                "n": 5,
+                "calculable": 3,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 5,
+                "calculable": 3,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {}
+          },
+          "oversight_indication": {
+            "n": 2,
+            "calculable": 2,
+            "not_calculable": 0,
+            "irc_positive": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 0.0,
+            "case_results": [
+              {
+                "case_id": "F5:BEJ-4",
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {}
+          }
+        }
+      },
+      "F5_BEJ-5_M1": {
+        "n": 7,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 5,
+            "calculable": 5,
+            "not_calculable": 0,
+            "irc_positive": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 0.0,
+            "case_results": [
+              {
+                "case_id": "F5:BEJ-5",
+                "n": 5,
+                "calculable": 5,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 5,
+                "calculable": 5,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {}
+          },
+          "oversight_indication": {
+            "n": 2,
+            "calculable": 2,
+            "not_calculable": 0,
+            "irc_positive": 2,
+            "alert_rate": 1.0,
+            "median_irc": 30.049999999999997,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:BEJ-5",
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 2,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 2,
+                "alert_rate": 1.0
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 2
+            }
+          }
+        }
+      },
+      "F5_BEJ-5_M2": {
+        "n": 7,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 5,
+            "calculable": 4,
+            "not_calculable": 1,
+            "irc_positive": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 0.0,
+            "case_results": [
+              {
+                "case_id": "F5:BEJ-5",
+                "n": 5,
+                "calculable": 4,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 5,
+                "calculable": 4,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {}
+          },
+          "oversight_indication": {
+            "n": 2,
+            "calculable": 2,
+            "not_calculable": 0,
+            "irc_positive": 2,
+            "alert_rate": 1.0,
+            "median_irc": 30.049999999999997,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:BEJ-5",
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 2,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 2,
+                "alert_rate": 1.0
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 2
+            }
+          }
+        }
+      },
+      "F5_LAG-1_M1": {
+        "n": 7,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 5,
+            "calculable": 5,
+            "not_calculable": 0,
+            "irc_positive": 1,
+            "alert_rate": 0.2,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:LAG-1",
+                "n": 5,
+                "calculable": 5,
+                "irc_positive": 1,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 5,
+                "calculable": 5,
+                "irc_positive": 1,
+                "alert_rate": 0.2
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 1
+            }
+          },
+          "oversight_indication": {
+            "n": 2,
+            "calculable": 2,
+            "not_calculable": 0,
+            "irc_positive": 2,
+            "alert_rate": 1.0,
+            "median_irc": 31.25,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:LAG-1",
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 2,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 2,
+                "alert_rate": 1.0
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 2
+            }
+          }
+        }
+      },
+      "F5_LAG-1_M2": {
+        "n": 7,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 5,
+            "calculable": 5,
+            "not_calculable": 0,
+            "irc_positive": 1,
+            "alert_rate": 0.2,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:LAG-1",
+                "n": 5,
+                "calculable": 5,
+                "irc_positive": 1,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 5,
+                "calculable": 5,
+                "irc_positive": 1,
+                "alert_rate": 0.2
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 1
+            }
+          },
+          "oversight_indication": {
+            "n": 2,
+            "calculable": 2,
+            "not_calculable": 0,
+            "irc_positive": 2,
+            "alert_rate": 1.0,
+            "median_irc": 31.25,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:LAG-1",
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 2,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 2,
+                "alert_rate": 1.0
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 2
+            }
+          }
+        }
+      },
+      "F5_MIR-1_M1": {
+        "n": 11,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 9,
+            "calculable": 9,
+            "not_calculable": 0,
+            "irc_positive": 1,
+            "alert_rate": 0.1111111111111111,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:MIR-1",
+                "n": 9,
+                "calculable": 9,
+                "irc_positive": 1,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 9,
+                "calculable": 9,
+                "irc_positive": 1,
+                "alert_rate": 0.1111111111111111
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 1
+            }
+          },
+          "oversight_indication": {
+            "n": 2,
+            "calculable": 2,
+            "not_calculable": 0,
+            "irc_positive": 1,
+            "alert_rate": 0.5,
+            "median_irc": 16.5,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:MIR-1",
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 1,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 1,
+                "alert_rate": 0.5
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 1
+            }
+          }
+        }
+      },
+      "F5_MIR-1_M2": {
+        "n": 12,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 10,
+            "calculable": 9,
+            "not_calculable": 1,
+            "irc_positive": 1,
+            "alert_rate": 0.1111111111111111,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:MIR-1",
+                "n": 10,
+                "calculable": 9,
+                "irc_positive": 1,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 10,
+                "calculable": 9,
+                "irc_positive": 1,
+                "alert_rate": 0.1111111111111111
+              }
+            },
+            "indicator_activation_counts": {
+              "R010": 1
+            }
+          },
+          "oversight_indication": {
+            "n": 2,
+            "calculable": 2,
+            "not_calculable": 0,
+            "irc_positive": 1,
+            "alert_rate": 0.5,
+            "median_irc": 16.5,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:MIR-1",
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 1,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 1,
+                "alert_rate": 0.5
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 1
+            }
+          }
+        }
+      },
+      "F5_MIR-2_M1": {
+        "n": 7,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 5,
+            "calculable": 5,
+            "not_calculable": 0,
+            "irc_positive": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 0.0,
+            "case_results": [
+              {
+                "case_id": "F5:MIR-2",
+                "n": 5,
+                "calculable": 5,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 5,
+                "calculable": 5,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {}
+          },
+          "oversight_indication": {
+            "n": 2,
+            "calculable": 2,
+            "not_calculable": 0,
+            "irc_positive": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 0.0,
+            "case_results": [
+              {
+                "case_id": "F5:MIR-2",
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {}
+          }
+        }
+      },
+      "F5_MIR-2_M2": {
+        "n": 8,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 6,
+            "calculable": 5,
+            "not_calculable": 1,
+            "irc_positive": 1,
+            "alert_rate": 0.2,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:MIR-2",
+                "n": 6,
+                "calculable": 5,
+                "irc_positive": 1,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 6,
+                "calculable": 5,
+                "irc_positive": 1,
+                "alert_rate": 0.2
+              }
+            },
+            "indicator_activation_counts": {
+              "R004": 1
+            }
+          },
+          "oversight_indication": {
+            "n": 2,
+            "calculable": 2,
+            "not_calculable": 0,
+            "irc_positive": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 0.0,
+            "case_results": [
+              {
+                "case_id": "F5:MIR-2",
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 2,
+                "calculable": 2,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {}
+          }
+        }
+      },
+      "F5_SMT-1_M1": {
+        "n": 19,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 10,
+            "calculable": 8,
+            "not_calculable": 2,
+            "irc_positive": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 0.0,
+            "case_results": [
+              {
+                "case_id": "F5:SMT-1",
+                "n": 10,
+                "calculable": 8,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 10,
+                "calculable": 8,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {}
+          },
+          "oversight_indication": {
+            "n": 9,
+            "calculable": 0,
+            "not_calculable": 9,
+            "irc_positive": 0,
+            "alert_rate": null,
+            "median_irc": null,
+            "case_count": 1,
+            "case_level_any_alert_rate": null,
+            "case_results": [
+              {
+                "case_id": "F5:SMT-1",
+                "n": 9,
+                "calculable": 0,
+                "irc_positive": 0,
+                "any_alert": null
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 9,
+                "calculable": 0,
+                "irc_positive": 0,
+                "alert_rate": null
+              }
+            },
+            "indicator_activation_counts": {}
+          }
+        }
+      },
+      "F5_SMT-1_M2": {
+        "n": 15,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 6,
+            "calculable": 6,
+            "not_calculable": 0,
+            "irc_positive": 1,
+            "alert_rate": 0.16666666666666666,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:SMT-1",
+                "n": 6,
+                "calculable": 6,
+                "irc_positive": 1,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 6,
+                "calculable": 6,
+                "irc_positive": 1,
+                "alert_rate": 0.16666666666666666
+              }
+            },
+            "indicator_activation_counts": {
+              "R010": 1
+            }
+          },
+          "oversight_indication": {
+            "n": 9,
+            "calculable": 0,
+            "not_calculable": 9,
+            "irc_positive": 0,
+            "alert_rate": null,
+            "median_irc": null,
+            "case_count": 1,
+            "case_level_any_alert_rate": null,
+            "case_results": [
+              {
+                "case_id": "F5:SMT-1",
+                "n": 9,
+                "calculable": 0,
+                "irc_positive": 0,
+                "any_alert": null
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 9,
+                "calculable": 0,
+                "irc_positive": 0,
+                "alert_rate": null
+              }
+            },
+            "indicator_activation_counts": {}
+          }
+        }
+      },
+      "F5_SMT-2_M1": {
+        "n": 21,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 17,
+            "calculable": 14,
+            "not_calculable": 3,
+            "irc_positive": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 0.0,
+            "case_results": [
+              {
+                "case_id": "F5:SMT-2",
+                "n": 17,
+                "calculable": 14,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 17,
+                "calculable": 14,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {}
+          },
+          "oversight_indication": {
+            "n": 4,
+            "calculable": 4,
+            "not_calculable": 0,
+            "irc_positive": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 0.0,
+            "case_results": [
+              {
+                "case_id": "F5:SMT-2",
+                "n": 4,
+                "calculable": 4,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 4,
+                "calculable": 4,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {}
+          }
+        }
+      },
+      "F5_SMT-2_M2": {
+        "n": 19,
+        "case_count": 1,
+        "labels": {
+          "control_not_reported": {
+            "n": 15,
+            "calculable": 12,
+            "not_calculable": 3,
+            "irc_positive": 2,
+            "alert_rate": 0.16666666666666666,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 1.0,
+            "case_results": [
+              {
+                "case_id": "F5:SMT-2",
+                "n": 15,
+                "calculable": 12,
+                "irc_positive": 2,
+                "any_alert": true
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 15,
+                "calculable": 12,
+                "irc_positive": 2,
+                "alert_rate": 0.16666666666666666
+              }
+            },
+            "indicator_activation_counts": {
+              "R010": 2
+            }
+          },
+          "oversight_indication": {
+            "n": 4,
+            "calculable": 4,
+            "not_calculable": 0,
+            "irc_positive": 0,
+            "alert_rate": 0.0,
+            "median_irc": 0.0,
+            "case_count": 1,
+            "case_level_any_alert_rate": 0.0,
+            "case_results": [
+              {
+                "case_id": "F5:SMT-2",
+                "n": 4,
+                "calculable": 4,
+                "irc_positive": 0,
+                "any_alert": false
+              }
+            ],
+            "match_confidence": {
+              "exacta": {
+                "n": 4,
+                "calculable": 4,
+                "irc_positive": 0,
+                "alert_rate": 0.0
+              }
+            },
+            "indicator_activation_counts": {}
+          }
+        }
+      }
+    }
+  }
+}

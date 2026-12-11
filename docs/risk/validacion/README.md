@@ -38,3 +38,37 @@ Las tablas completas (con textos literales y empresas) y los PDF oficiales se qu
 - Las clases son el resultado de reglas automáticas de emparejamiento (expediente, órgano, fecha e importe). **No están todas verificadas a mano.** La revisión manual por muestreo se documenta en la fase siguiente.
 - Una puntuación elevada no prueba una irregularidad, y una puntuación 0 no prueba la ausencia de riesgo.
 - Las licitaciones de una misma resolución o de un mismo informe **no son observaciones independientes.**
+
+## Manifiesto candidato reproducible (2026-12)
+
+Se ha generado `manifesto_candidatos_irc_2026-12.tsv` mediante `risk/backtest/build_candidates.py`. Integra cinco tablas de extracción B/C, dos muestras de revisión manual y las tablas de positivos/controles prerregistrados de las fases 4 y 5. El informe de procedencia y exclusiones es `informe_build_candidatos_irc_2026-12.json`.
+
+- **2.740 filas de comparación** en 41 estratos (no son 2.740 procedimientos únicos: positivos y controles pueden repetirse entre estratos): B = 138; C ordinaria = 299; C COVID 2020 = 190; fase 4 = 1.852; fase 5 = 261.
+- Etiquetas: 344 `competition_decision`, 941 `administrative_finding`, 78 `oversight_indication`, 1.357 `control_not_reported` y 20 `unknown`. Las etiquetas describen la fuente y el rol en la comparación; no equivalen a corrupción penal ni a irregularidad acreditada.
+- 2.618 filas tienen IRC calculable; las restantes conservan IRC vacío y `calculable=false`.
+- En fase 4, los controles repetidos dentro del mismo estrato se consolidan en una fila con todas sus referencias (456 grupos de repetición). Se excluyen 6 grupos de proceso duplicados no resueltos en las tablas B/C (13 filas).
+- En fase 5, los positivos se replican en estratos M1 y M2 para comparar cada grupo por separado. Los controles pueden compartirse entre cadenas; el agrupamiento de folds conecta los casos que comparten `process_id` para evitar fugas.
+- Las clases `no_localizada` y `fuera_de_cobertura` se excluyen incluso si la extracción conservaba un ID provisional. Se incorporan las revisiones manuales como referencias y rebajas de confianza.
+- Los controles de fases 4 y 5 son procedimientos que la fuente no señala; **no son contratos limpios ni negativos conocidos**. Las tablas de extracción B/C no tienen controles emparejados.
+- No hay tabla canónica de cohorte A entre estas fuentes.
+
+Para regenerar desde la raíz del repositorio:
+
+```bash
+python risk/backtest/build_candidates.py
+python risk/backtest/cli.py docs/risk/validacion/manifesto_candidatos_irc_2026-12.tsv --output /tmp/irc-benchmark.json
+```
+
+El manifiesto es un conjunto de comparaciones trazables y descriptivas, no un gold standard ni una validación general del IRC.
+
+### Lectura descriptiva inicial
+
+El resumen reproducible está en `resumen_descriptivo_candidatos_irc_2026-12.json`. Algunas comparaciones ilustran por qué hay que mantener los estratos separados:
+
+- Fase 4, TCu 1.333 (H1): 11/16 positivos con IRC > 0 frente a 4/14 controles C1 y 4/14 C2; R009 se activa en 9/16 positivos y 0/14 controles de cada grupo. Es una sola entidad y un año, no evidencia general de sensibilidad.
+- Fase 4, CNMC S/0016/21 (H1b): 4/4 positivos frente a 8/9 controles B1 del mismo comprador tienen IRC > 0; el índice no separa el reparto investigado de la pauta habitual de compra del órgano.
+- Fase 4, CNMC S/0013/19 (H3): se conservan por separado B1/B2 y la confianza exacta/muy probable. La lectura del informe atribuye las activaciones principalmente a R006 y a adjudicaciones por tandas, no a la colusión; no se interpreta el agregado de filas como una medida de detección del cártel.
+- Fase 5, cadena BAN-1: 3/3 positivos tienen IRC > 0, frente a 1/4 controles M1 y 1/5 M2; R009 se activa en 2/3 positivos, 1/4 M1 y 0/5 M2. La señal depende de contratos adicionales y la cadena no es independiente del resto de comparaciones; véase el informe de fase 5.
+- Fase 5, SMT-1: ninguno de los 9 positivos tiene IRC calculable, por ausencia de adjudicatario en la base. No se convierte esa falta de datos en score cero.
+
+Estas tasas no son sensibilidad, precisión, AUC ni evidencia causal. Los controles pueden contener irregularidades no señaladas; los positivos proceden de informes/resoluciones seleccionados; hay controles compartidos y cobertura desigual. No se optimizan pesos ni umbrales a partir de estos resultados. La prioridad siguiente es revisar duplicados pendientes, auditar las correspondencias por estrato y comprobar la integridad del universo de controles con los datos de ejecución, sin recalcular el IRC.

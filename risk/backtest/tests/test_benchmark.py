@@ -56,6 +56,21 @@ class BenchmarkTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "independent case groups"):
             grouped_folds(rows, seed="fixed", folds=3)
 
+    def test_shared_process_links_cases_into_one_fold_component(self):
+        rows = [
+            Record("case-a", "shared", "A", "positive_confirmed", "", "exacta", 0.0, True, (), "ref"),
+            Record("case-b", "shared", "B", "control_not_reported", "", "exacta", 0.0, True, (), "ref"),
+            Record("case-c", "p-c", "C", "unknown", "", "exacta", 0.0, True, (), "ref"),
+            Record("case-d", "p-d", "D", "unknown", "", "exacta", 0.0, True, (), "ref"),
+            Record("case-e", "p-e", "E", "unknown", "", "exacta", 0.0, True, (), "ref"),
+        ]
+        folds = grouped_folds(rows, seed="fixed", folds=3)
+        self.assertEqual(folds["case-a"], folds["case-b"])
+        self.assertEqual(len(set(folds.values())), 3)
+
+    def test_oversight_indication_is_a_separate_label(self):
+        self.assertIn("oversight_indication", __import__("benchmark").LABELS)
+
 
 if __name__ == "__main__":
     unittest.main()
