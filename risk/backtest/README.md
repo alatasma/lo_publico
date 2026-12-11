@@ -21,7 +21,7 @@ Required columns:
 - `cohort`: cohort name; never pool cohorts implicitly.
 - `label`: one of `positive_confirmed`, `positive_nonfinal`,
   `administrative_finding`, `competition_decision`,
-  `control_not_reported`, `investigation_only`, `unknown`.
+  `control_not_reported`, `investigation_only`, `oversight_indication`, `unknown`.
 - `mechanism`: specific mechanism under study.
 - `match_confidence`: `exacta`, `muy_probable`, `posible`, `ambigua`,
   `no_localizada`, or `fuera_de_cobertura`.
@@ -55,9 +55,13 @@ within one cohort. Match confidence and procedural status remain explicit.
 
 ## Current limitation
 
-The repository's existing cohort TSVs are extraction tables, not yet canonical
-benchmark manifests: they do not consistently carry all required labels,
-case IDs, and evidence references in this normalized form. This tool therefore
-requires a reviewed manifest and intentionally does not auto-convert existing
-rows or guess labels. The initial four positive procedures are far too few
-independent cases for a meaningful train/validation/test split.
+The builder creates a traceable candidate manifest from the versioned B/C
+extraction tables, manual-review samples, and the pre-registered Phase 4/5
+positive-control tables. Cohorts A has no canonical input table in this build.
+Controls exist only for the Phase 4/5 comparisons; B/C extraction cohorts do
+not acquire synthetic controls. Phase 4 controls reused across positive pairs
+are merged within their pre-registered stratum, and Phase 5 memberships are
+retained by chain. The result remains descriptive: small numbers of independent
+cases, shared controls, possible hidden positives among unreported procedures,
+and incomplete manual correspondence review prevent general validation or
+meaningful train/validation/test claims.
