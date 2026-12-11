@@ -17,6 +17,8 @@ def test_methodology_is_public_and_versioned(client):
         for k in ("name", "definition", "hypothesis", "formula", "variables", "reference_period", "comparison_group",
                   "activation_threshold", "justification", "limitations", "data_requirements", "status"):
             assert i.get(k), (i["id"], k)
+    candidate = next(i for i in m["indicators"] if i["id"] == "R011")
+    assert candidate["candidate_only"] is True and candidate["family"] == "emergencia"
 
 
 def test_pending_status_returns_no_results(client):
