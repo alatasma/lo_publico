@@ -17,6 +17,13 @@ on:
     branches: [main]
     paths:
       - "risk/backtest/**"
+      - "risk/sql/**"
+      - "risk/tests/**"
+      - "risk/run.py"
+      - "pg/common.py"
+      - "config/risk-methodology.yaml"
+      - "app/backend/lopublico_api/risk*.py"
+      - "app/backend/tests/test_risk*.py"
       - "docs/risk/validacion/**"
       - ".github/workflows/irc-backtest.yml"
 
