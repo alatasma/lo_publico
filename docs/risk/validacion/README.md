@@ -44,6 +44,9 @@ Las tablas completas (con textos literales y empresas) y los PDF oficiales se qu
 El registro manual usa referencias externas de expediente y no inventa `process_id`. Para resolverlos en una copia local de la base, ejecutar la consulta estrictamente de solo lectura:
 
 ```bash
+# Solo en una copia local/de desarrollo, si aún no hay una ejecución real 0.4.1:
+.venv/bin/python -I risk/run.py real
+
 psql -X -q -A -F $'\t' -v ON_ERROR_STOP=1 -d lopublico_v3 -f docs/risk/validacion/cohorte_a_lookup.sql > /tmp/cohorte_a_mapping.tsv
 .venv/bin/python -I risk/backtest/evaluate_known_cases.py --mapping /tmp/cohorte_a_mapping.tsv --output /tmp/cohorte_a_irc_04_1.json
 ```
