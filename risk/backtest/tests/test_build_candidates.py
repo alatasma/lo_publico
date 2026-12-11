@@ -182,7 +182,7 @@ class CandidateBuilderTests(unittest.TestCase):
             manifest = root / "manifest.tsv"
             report = build(root, manifest, root / "report.json")
             with manifest.open(encoding="utf-8", newline="") as stream:
-                rows = list(csv.DictReader(stream, delimiter="\\t"))
+                rows = list(csv.DictReader(stream, delimiter="\t"))
             self.assertEqual(len(rows), 8)
             self.assertEqual(
                 {r["cohort"] for r in rows if r["label"] == "administrative_finding"},
