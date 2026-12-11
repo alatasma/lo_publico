@@ -36,10 +36,22 @@ if (P / "validation_errors").exists():
 
 
 def connect(autocommit: bool = False) -> psycopg.Connection:
-    host = str(SOCK)
-    if not SOCK.exists():
-        raise SystemExit(f"no existe el socket local {SOCK}: ejecutar scripts/pg.sh start")
-    return psycopg.connect(host=host, dbname=DBNAME, autocommit=autocommit, application_name="lopublico")
+    # Production/local default remains the Unix socket. Explicit host/user/password
+    # overrides allow isolated CI jobs to exercise the exact PostgreSQL SQL harness.
+    host = os.environ.get("LOPUBLICO_PGHOST")
+    kwargs = {}
+    if host:
+        kwargs["host"] = host
+        if os.environ.get("LOPUBLICO_PGUSER"):
+            kwargs["user"] = os.environ["LOPUBLICO_PGUSER"]
+        if os.environ.get("LOPUBLICO_PGPASSWORD"):
+            kwargs["password"] = os.environ["LOPUBLICO_PGPASSWORD"]
+    else:
+        host = str(SOCK)
+        if not SOCK.exists():
+            raise SystemExit(f"no existe el socket local {SOCK}: ejecutar scripts/pg.sh start")
+        kwargs["host"] = host
+    return psycopg.connect(**kwargs, dbname=DBNAME, autocommit=autocommit, application_name="lopublico")
 
 
 def sha256_file(p: Path) -> str:
