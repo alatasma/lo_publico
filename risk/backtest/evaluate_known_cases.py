@@ -13,12 +13,7 @@ from collections import defaultdict
 from pathlib import Path
 from typing import Iterable
 
-import psycopg
-from psycopg import sql
-
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "pg"))
-from common import connect  # noqa: E402
 
 REGISTRY = ROOT / "docs/risk/validacion/cohorte_a_registro_manual.tsv"
 REQUIRED_METHODOLOGY = "irc-0.4.1-experimental"
@@ -55,6 +50,12 @@ def resolve_mapping(rows: Iterable[dict[str, str]], case_ids: Iterable[str]) -> 
 
 
 def evaluate(mapping_path: Path) -> dict:
+    import psycopg
+    from psycopg import sql
+
+    sys.path.insert(0, str(ROOT / "pg"))
+    from common import connect  # noqa: E402
+
     registry = read_tsv(REGISTRY)
     mapping_rows = read_tsv(mapping_path)
     resolved = resolve_mapping(mapping_rows, [row["case_id"] for row in registry])
