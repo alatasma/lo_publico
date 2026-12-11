@@ -110,11 +110,14 @@ def test_frozen_run_unchanged(admin):
     assert fin.isoformat().startswith("2026-12-09T")
 
 
-def test_current_methodology_and_code_are_the_frozen_runs():
+def test_current_methodology_is_a_new_unvalidated_version():
     reg = X.maturity()["runs"][FROZEN_RUN]
-    assert X._sha(X.METHODOLOGY_FILE) == reg["methodology_sha256"]
-    assert X.code_sha256() == reg["code_sha256"]
-    assert yaml.safe_load(X.METHODOLOGY_FILE.read_text())["methodology_version"] == reg["methodology_version"]
+    current = yaml.safe_load(X.METHODOLOGY_FILE.read_text())
+    assert current["methodology_version"] == "irc-0.4.0-experimental"
+    assert current["methodology_version"] != reg["methodology_version"]
+    # The frozen 0.3.0 run remains immutable; current code must not masquerade as its implementation.
+    assert X._sha(X.METHODOLOGY_FILE) != reg["methodology_sha256"]
+    assert X.code_sha256() != reg["code_sha256"]
 
 
 def _preview_on():
