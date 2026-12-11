@@ -40,7 +40,7 @@ def test_classify_not_evaluable(reason, kind):
 def test_breakdown_max_per_family_and_missing_not_zero():
     sig = [_sig("R001", "activada", 0.6), _sig("R008", "activada", 0.2),        # competencia -> 0,6 (R001)
            _sig("R002", "no_activada"), _sig("R003", "no_evaluable"), _sig("R010", "no_evaluable"),  # concentración -> 0
-           _sig("R004", "no_evaluable"), _sig("R009", "no_evaluable"),         # importe_umbral -> no evaluable (no cuenta como 0)
+           _sig("R004", "no_evaluable"), _sig("R009", "no_aplica"),            # importe_umbral -> ninguna regla aplicable (no cuenta como 0)
            _sig("R006", "no_activada"), _sig("R005", "no_evaluable"), _sig("R007", "no_evaluable")]
     b = X.score_breakdown(sig, _m(), {"calculable": True, "irc": 20.0})
     f = {x["family"]: x for x in b["families"]}
