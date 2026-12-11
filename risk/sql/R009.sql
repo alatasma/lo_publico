@@ -14,7 +14,7 @@ rel AS (SELECT a.process_id, count(b.process_id) n_rel, sum(b.amount) sum_rel,
         GROUP BY 1)
 INSERT INTO {S}.signal
 SELECT p.process_id, 'R009',
-  CASE WHEN m.process_id IS NULL THEN 'no_evaluable'
+  CASE WHEN NOT p.is_minor THEN 'no_aplica' WHEN m.process_id IS NULL THEN 'no_evaluable'
        WHEN coalesce(r.n_rel, 0) >= 2 AND m.amount + r.sum_rel >= m.umbral AND m.amount < m.umbral THEN 'activada' ELSE 'no_activada' END,
   CASE WHEN coalesce(r.n_rel, 0) >= 2 AND m.amount + r.sum_rel >= m.umbral AND m.amount < m.umbral
        THEN round(least(1, (m.amount + r.sum_rel) / (2 * m.umbral))::numeric, 4)::float8 END,
