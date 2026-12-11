@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from build_candidates import REVIEWS, SOURCES, build
+from build_candidates import PHASE4, PHASE5, REVIEWS, SOURCES, build
 
 
 class CandidateBuilderTests(unittest.TestCase):
@@ -32,6 +32,17 @@ class CandidateBuilderTests(unittest.TestCase):
         headers = ["process_id", "veredicto_revision"]
         for relative in REVIEWS:
             self.write_tsv(root, relative, headers, [])
+        self.write_tsv(root, PHASE4, [
+            "hipotesis", "caso", "rol", "grupo", "positivo_ref", "process_id",
+            "nivel_relajacion", "orden_control", "clase_correspondencia", "categorias",
+            "hallazgo_especifico", "calculable", "irc", "R001", "R002", "R003",
+            "R004", "R005", "R006", "R007", "R008", "R009", "R010",
+        ], [])
+        self.write_tsv(root, PHASE5, [
+            "process_id", "roles", "cadena_F", "ayuntamiento_F", "codigo_F",
+            "calculable", "irc", "R001", "R002", "R003", "R004", "R005",
+            "R006", "R007", "R008", "R009", "R010",
+        ], [])
 
     def test_labels_manual_review_and_duplicates_are_respected(self):
         with tempfile.TemporaryDirectory() as tmp:
