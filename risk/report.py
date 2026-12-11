@@ -41,7 +41,7 @@ with connect() as pg:
                            GROUP BY 1, 2, 3, 4 ORDER BY 2, 3, 4""").fetchall()
     sample = pg.execute(f"""SELECT s.indicator, s.process_id, left(p.title, 90), s.intensity, s.evidence, s.comparison
                             FROM {S}.signal s JOIN {S}.proc p USING (process_id)
-                            WHERE s.status='activada' AND p.source_id LIKE 'junta%%' AND s.indicator IN ('R001','R002','R003','R004','R006','R008','R009','R010')
+                            WHERE s.status='activada' AND p.source_id LIKE 'junta%%' AND s.indicator IN ('R001','R002','R003','R004','R006','R008','R009','R010','R011')
                               AND hashtext(s.process_id || s.indicator) % 997 = 0
                             ORDER BY s.indicator, s.process_id""").fetchall()
 
