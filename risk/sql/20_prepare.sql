@@ -34,7 +34,7 @@ WHERE f.source_id = p.source_id;
 ANALYZE {S}.proc;
 -- adjudicación con proveedor identificado y fecha válida: base de R002, R003, R006, R010
 CREATE TABLE {S}.aw AS
-SELECT a.*, p.source_id, p.body_key, p.contract_type, p.ref_date, p.ref_date_basis, p.year, p.date_ok, p.is_minor, p.title, p.coarse, p.batch_dated, p.few_bodies
+SELECT a.*, p.source_id, p.body_key, p.contract_type, p.ref_date, p.ref_date_basis, p.year, p.date_ok, p.is_minor, p.title, p.urgency_code, p.cpv_main, p.coarse, p.batch_dated, p.few_bodies
 FROM {S}.in_award a JOIN {S}.proc p USING (process_id);
 CREATE INDEX ON {S}.aw (body_key, supplier_key, contract_type, ref_date);
 CREATE TABLE {S}.signal (process_id text NOT NULL, indicator text NOT NULL,
