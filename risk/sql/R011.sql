@@ -12,6 +12,8 @@ WITH current_supplier AS (
 ),
 history AS (
   SELECT c.process_id, c.supplier_key,
+         count(DISTINCT h.process_id) AS prior_total,
+         count(DISTINCT h.process_id) FILTER (WHERE h.cpv_main IS NOT NULL) AS prior_cpv_known,
          count(DISTINCT h.process_id) FILTER (WHERE h.body_key = c.body_key) AS prior_same_buyer,
          count(DISTINCT h.process_id) FILTER (WHERE left(h.cpv_main, 2) = c.cpv_division) AS prior_same_cpv
   FROM current_supplier c
@@ -27,7 +29,10 @@ history AS (
 ),
 process_signal AS (
   SELECT process_id, count(*) AS identified_suppliers,
-         count(*) FILTER (WHERE prior_same_buyer = 0 AND prior_same_cpv = 0) AS new_suppliers
+         count(*) FILTER (WHERE prior_same_buyer = 0 AND prior_same_cpv = 0
+                            AND prior_total = prior_cpv_known) AS new_suppliers,
+         count(*) FILTER (WHERE prior_same_buyer = 0 AND prior_same_cpv = 0
+                            AND prior_total > prior_cpv_known) AS unresolved_suppliers
   FROM history GROUP BY process_id
 ),
 peer AS (
@@ -47,10 +52,12 @@ SELECT p.process_id, 'R011',
   CASE
     WHEN p.urgency_code IS NULL THEN 'no_evaluable'
     WHEN p.urgency_code <> '3' THEN 'no_aplica'
-    WHEN NOT p.date_ok OR p.ref_date_basis NOT IN ('adjudicacion','formalizacion')
+    WHEN NOT p.date_ok OR p.ref_date < DATE '2015-01-01'
+      OR p.ref_date_basis NOT IN ('adjudicacion','formalizacion')
       OR p.body_key IS NULL OR p.cpv_main IS NULL THEN 'no_evaluable'
     WHEN coalesce(s.identified_suppliers, 0) = 0 THEN 'no_evaluable'
     WHEN s.new_suppliers > 0 THEN 'activada'
+    WHEN s.unresolved_suppliers > 0 THEN 'no_evaluable'
     ELSE 'no_activada'
   END,
   CASE WHEN p.urgency_code = '3' AND s.new_suppliers > 0
@@ -58,15 +65,18 @@ SELECT p.process_id, 'R011',
   CASE
     WHEN p.urgency_code IS NULL THEN 'Información insuficiente: no consta el tipo de tramitación'
     WHEN p.urgency_code <> '3' THEN 'No aplica: la regla solo evalúa expedientes de emergencia'
-    WHEN NOT p.date_ok OR p.ref_date_basis NOT IN ('adjudicacion','formalizacion')
-      OR p.body_key IS NULL OR p.cpv_main IS NULL THEN 'Información insuficiente: falta fecha de adjudicación/formalización, órgano o CPV'
+    WHEN NOT p.date_ok OR p.ref_date < DATE '2015-01-01'
+      OR p.ref_date_basis NOT IN ('adjudicacion','formalizacion')
+      OR p.body_key IS NULL OR p.cpv_main IS NULL THEN 'Información insuficiente: falta una ventana histórica completa, fecha de adjudicación/formalización, órgano o CPV'
     WHEN coalesce(s.identified_suppliers, 0) = 0 THEN 'Información insuficiente: no hay adjudicatario identificado por CIF válido'
     WHEN s.new_suppliers > 0 THEN 'Patrón que merece revisión: al menos un proveedor no tiene adjudicaciones observadas del comprador ni de la división CPV en los 3 años anteriores'
+    WHEN s.unresolved_suppliers > 0 THEN 'Información insuficiente: parte del historial previo del proveedor carece de CPV y no permite evaluar su trayectoria sectorial'
     ELSE 'Sin señal: los proveedores identificados tienen trayectoria observada en el comprador o en la división CPV'
   END,
   CASE WHEN s.identified_suppliers IS NOT NULL THEN
     jsonb_build_object('proveedores_identificados', s.identified_suppliers,
                        'proveedores_sin_historial_observado_3a', s.new_suppliers,
+                       'proveedores_con_historial_cpv_incompleto', s.unresolved_suppliers,
                        'ventana_anios', 3, 'division_cpv', left(p.cpv_main, 2),
                        'urgency_code', p.urgency_code) END,
   CASE WHEN q.emergency_processes IS NOT NULL THEN
