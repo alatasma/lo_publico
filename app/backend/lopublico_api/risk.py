@@ -50,6 +50,9 @@ def process_risk(pid: str) -> dict:
     if st == "VISTA_PREVIA_INTERNA" and config.EXTERNAL_PUBLICATION:
         raise PermissionError("vista previa interna no disponible con publicación externa")
     run = fetch_one("SELECT run_id, methodology_version, finished_at FROM mv_risk_run")
+    if run and run["methodology_version"] != m["methodology_version"]:
+        return {**base, "available": False,
+                "message": "La ejecución almacenada corresponde a otra versión metodológica; no se muestran resultados hasta recalcularla con la metodología vigente."}
     sc = fetch_one("SELECT * FROM mv_risk_score WHERE process_id = %(id)s", {"id": pid})
     sig = fetch_all("SELECT * FROM mv_risk_signal WHERE process_id = %(id)s ORDER BY indicator", {"id": pid})
     if not sc:
