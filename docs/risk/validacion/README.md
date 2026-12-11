@@ -43,10 +43,10 @@ Las tablas completas (con textos literales y empresas) y los PDF oficiales se qu
 
 Se ha generado `manifesto_candidatos_irc_2026-12.tsv` mediante `risk/backtest/build_candidates.py`, a partir de las cinco tablas de extracción enumeradas arriba. El informe de procedencia y exclusiones es `informe_build_candidatos_irc_2026-12.json`.
 
-- **628 filas candidatas**: B = 139; C ordinaria = 299; C COVID 2020 = 190. Las cohortes permanecen separadas.
-- Etiquetas de origen: 137 `competition_decision`, 473 `administrative_finding` y 18 `unknown`. Las dos primeras describen el tipo de fuente/hallazgo; no son etiquetas de corrupción penal.
-- 611 filas tienen IRC calculable; las restantes conservan IRC vacío y `calculable=false`.
-- Se excluyeron 7 grupos de proceso duplicados (15 filas) para reconciliación manual, además de filas sin `process_id`. No se deduplican ni resuelven automáticamente colisiones.
+- **627 filas candidatas**: B = 138; C ordinaria = 299; C COVID 2020 = 190. Las cohortes permanecen separadas.
+- Etiquetas de origen: 136 `competition_decision`, 473 `administrative_finding` y 18 `unknown`. Las dos primeras describen el tipo de fuente/hallazgo; no son etiquetas de corrupción penal.
+- 610 filas tienen IRC calculable; las restantes conservan IRC vacío y `calculable=false`.
+- Se excluyeron 6 grupos de proceso duplicados (13 filas) para reconciliación manual, además de filas sin `process_id` y correspondencias con clase `no_localizada` o `fuera_de_cobertura`, incluso cuando la extracción conservaba un `process_id` provisional. Las decisiones de la muestra manual se incorporan como referencias y rebajas de confianza; las coincidencias rechazadas no se tratan como positivas.
 - La confianza de correspondencia se conserva en cada fila. Las correspondencias no se consideran todas verificadas: las muestras manuales existentes no equivalen a revisión exhaustiva.
 - **No se han creado controles**. `unknown` no significa control limpio; una ausencia en la resolución o informe tampoco acredita ausencia de irregularidad.
 - No hay tabla canónica de cohorte A entre estas fuentes. No se fabrican positivos penales ni estados procesales.
@@ -63,7 +63,7 @@ El manifiesto es un conjunto de candidatos trazables para revisión y análisis 
 
 El resumen reproducible está en `resumen_descriptivo_candidatos_irc_2026-12.json` y se regenera con el CLI del harness. En las filas calculables:
 
-- B, decisiones de competencia: 27/129 con IRC > 0 (20,9 %), repartidas en 3 de 5 resoluciones con al menos una alerta.
+- B, decisiones de competencia: 27/128 con IRC > 0 (21,1 %), repartidas en 3 de 5 resoluciones con al menos una alerta.
 - C COVID 2020, hallazgos administrativos específicos: 63/169 (37,3 %), en 4 de 5 informes.
 - C ordinaria, hallazgos administrativos específicos: 67/295 (22,7 %), en los 6 informes.
 
