@@ -82,6 +82,12 @@ def test_maturity_covers_every_indicator_and_nothing_is_stable_without_authoriza
     assert mt["composite"]["level"] == "experimental"
 
 
+def test_R011_explanation_marks_it_diagnostic_only():
+    e = X.indicator_explanation("R011", _m())
+    assert e["candidate_only"] is True
+    assert e["included_in_composite"] is False
+
+
 def test_explanation_fields_and_neutral_language():
     for k in _m()["indicators"]:
         e = X.indicator_explanation(k, _m())
