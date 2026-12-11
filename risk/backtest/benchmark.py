@@ -106,7 +106,7 @@ def grouped_folds(records: Iterable[Record], *, seed: str, folds: int = 3) -> di
 
 
 def summarize(records: Iterable[Record]) -> dict:
-    """Descriptive metrics by cohort and label; controls are 'not reported', never 'clean'."""
+    """Descriptive metrics by cohort, label, match confidence and independent case."""
     rows = list(records)
     output: dict = {"records": len(rows), "cohorts": {}}
     cohorts = sorted({r.cohort for r in rows})
@@ -120,6 +120,37 @@ def summarize(records: Iterable[Record]) -> dict:
             eligible = [r for r in group if r.irc is not None]
             scores = sorted(r.irc for r in eligible if r.irc is not None)
             n_alerted = sum(r.alerted is True for r in eligible)
+            by_case: dict[str, list[Record]] = defaultdict(list)
+            by_confidence: dict[str, list[Record]] = defaultdict(list)
+            indicator_counts: dict[str, int] = defaultdict(int)
+            for record in group:
+                by_case[record.case_id].append(record)
+                by_confidence[record.match_confidence].append(record)
+                for indicator in record.indicators_activated:
+                    indicator_counts[indicator] += 1
+            case_rows = []
+            for case_id, case_group in sorted(by_case.items()):
+                case_eligible = [r for r in case_group if r.irc is not None]
+                case_alerts = sum(r.alerted is True for r in case_eligible)
+                case_rows.append({
+                    "case_id": case_id,
+                    "n": len(case_group),
+                    "calculable": len(case_eligible),
+                    "irc_positive": case_alerts,
+                    "any_alert": case_alerts > 0 if case_eligible else None,
+                })
+            evaluable_cases = [r for r in case_rows if r["any_alert"] is not None]
+            alerted_cases = sum(r["any_alert"] is True for r in evaluable_cases)
+            confidence_stats = {}
+            for confidence, confidence_group in sorted(by_confidence.items()):
+                confidence_eligible = [r for r in confidence_group if r.irc is not None]
+                confidence_alerts = sum(r.alerted is True for r in confidence_eligible)
+                confidence_stats[confidence] = {
+                    "n": len(confidence_group),
+                    "calculable": len(confidence_eligible),
+                    "irc_positive": confidence_alerts,
+                    "alert_rate": confidence_alerts / len(confidence_eligible) if confidence_eligible else None,
+                }
             label_stats[label] = {
                 "n": len(group),
                 "calculable": len(eligible),
@@ -127,8 +158,11 @@ def summarize(records: Iterable[Record]) -> dict:
                 "irc_positive": n_alerted,
                 "alert_rate": (n_alerted / len(eligible)) if eligible else None,
                 "median_irc": _median(scores),
-                "cases": sorted({r.case_id for r in group}),
-                "case_count": len({r.case_id for r in group}),
+                "case_count": len(by_case),
+                "case_level_any_alert_rate": alerted_cases / len(evaluable_cases) if evaluable_cases else None,
+                "case_results": case_rows,
+                "match_confidence": confidence_stats,
+                "indicator_activation_counts": dict(sorted(indicator_counts.items())),
             }
         output["cohorts"][cohort] = {
             "n": len(subset),
@@ -136,7 +170,6 @@ def summarize(records: Iterable[Record]) -> dict:
             "labels": label_stats,
         }
     return output
-
 
 def _median(values: list[float]) -> float | None:
     if not values:
