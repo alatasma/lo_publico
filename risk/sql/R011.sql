@@ -5,7 +5,7 @@ WITH current_supplier AS (
   SELECT DISTINCT ON (w.process_id, w.supplier_key)
          w.process_id, w.supplier_key, w.body_key, w.cpv_main,
          left(w.cpv_main, 2) AS cpv_division, w.ref_date
-  FROM {S}.aw w
+  FROM {S}.aw w JOIN {S}.proc p ON p.process_id = w.process_id AND p.urgency_code = '3'
   WHERE w.supplier_identified AND w.body_key IS NOT NULL AND w.cpv_main IS NOT NULL
     AND w.date_ok AND w.ref_date_basis IN ('adjudicacion','formalizacion')
   ORDER BY w.process_id, w.supplier_key, w.ref_date, w.result_id
