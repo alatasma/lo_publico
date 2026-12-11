@@ -10,8 +10,10 @@ P, A, EXPECTED = [], [], {}
 _n = 0
 
 
-def proc(pid, body, ctype, proc_code, d, minor=False, title="objeto", source="synthetic", basis=None):
-    P.append((pid, source, body, ctype, proc_code, minor, d, basis or ("adjudicacion" if d else None), title))
+def proc(pid, body, ctype, proc_code, d, minor=False, title="objeto", source="synthetic", basis=None,
+         urgency_code="1", cpv_main="45000000"):
+    P.append((pid, source, body, ctype, proc_code, minor, d,
+              basis or ("adjudicacion" if d else None), title, urgency_code, cpv_main))
 
 
 def award(pid, supplier, amount=None, ok=True, bids=None, d=None):
@@ -132,15 +134,20 @@ def build():
     for i in range(12):    # fuente con un único órgano (ciudad agregada): el proveedor "depende" de él por construcción
         pid = f"SYN:CITY:{i}"; proc(pid, "body:syn:city", "Servicios", "1", date(2022, 1, 3) + timedelta(days=20 * i), source="syn_city"); award(pid, "sup:nif:CITY", 100, True, 3)
     exp("SYN:CITY:0", "R010", "no_evaluable")
+    # ---------------- campos de contexto conservados desde la fuente (emergencia y CPV)
+    proc("SYN:INPUT:emergency", "body:syn:input", "Suministros", "3", date(2024, 1, 15),
+         urgency_code="3", cpv_main="33100000")
+    award("SYN:INPUT:emergency", "sup:nif:INPUT", 1000, True, 1)
     # ---------------- índice: proceso sin datos suficientes
-    proc("SYN:IDX:empty", None, "Sin dato", None, None)
+    proc("SYN:IDX:empty", None, "Sin dato", None, None, urgency_code=None, cpv_main=None)
     return P, A, EXPECTED
 
 
 def load_synthetic(pg, schema: str) -> None:
     build()
     pg.execute(f"""CREATE TABLE {schema}.in_proc (process_id text PRIMARY KEY, source_id text, body_key text, contract_type text,
-                   procedure_code text, is_minor boolean, ref_date date, ref_date_basis text, title text)""")
+                   procedure_code text, is_minor boolean, ref_date date, ref_date_basis text, title text,
+                   urgency_code text, cpv_main text)""")
     pg.execute(f"""CREATE TABLE {schema}.in_award (result_id text PRIMARY KEY, process_id text, supplier_key text, supplier_identified boolean,
                    amount float8, amount_ok boolean, received_tenders int, award_date date)""")
     with pg.cursor() as c:
