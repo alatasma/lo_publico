@@ -33,9 +33,9 @@ def build():
     proc("SYN:R001:nobids", "body:syn:1", "Servicios", "1", date(2018, 4, 1)); award("SYN:R001:nobids", "sup:nif:R001x", 1000, True, None)
     exp("SYN:R001:nobids", "R001", "no_evaluable")
     proc("SYN:R001:nsp", "body:syn:1", "Servicios", "3", date(2018, 4, 2)); award("SYN:R001:nsp", "sup:nif:R001y", 1000, True, 1)
-    exp("SYN:R001:nsp", "R001", "no_evaluable")
+    exp("SYN:R001:nsp", "R001", "no_aplica")
     proc("SYN:R001:minor", "body:syn:1", "Servicios", "6", date(2018, 4, 3), minor=True); award("SYN:R001:minor", "sup:nif:R001z", 1000, True, 1)
-    exp("SYN:R001:minor", "R001", "no_evaluable")
+    exp("SYN:R001:minor", "R001", "no_aplica")
     # ---------------- R002 (2021): concentración (20 de 25 al mismo proveedor) / grupo pequeño / grupo disperso
     for i in range(25):
         pid = f"SYN:R002:c{i}"; proc(pid, "body:syn:2", "Servicios", "1", date(2021, 1, 1) + timedelta(days=7 * i))
@@ -70,7 +70,7 @@ def build():
     proc("SYN:R004:nodate", "body:syn:4", "Servicios", "6", None, minor=True); award("SYN:R004:nodate", "sup:nif:R004z", 14800, True)
     exp("SYN:R004:nodate", "R004", "no_evaluable")
     proc("SYN:R004:open", "body:syn:4", "Servicios", "1", date(2023, 6, 3)); award("SYN:R004:open", "sup:nif:R004w", 14800, True, 3)
-    exp("SYN:R004:open", "R004", "no_evaluable")
+    exp("SYN:R004:open", "R004", "no_aplica")
     # ---------------- R006 (2019): 52 semanas regulares + 12 en una misma semana
     for i in range(52):
         pid = f"SYN:R006:w{i}"; proc(pid, "body:syn:6", "Servicios", "1", date(2019, 1, 7) + timedelta(days=7 * i)); award(pid, f"sup:nif:W{i}", 100, True, 3)
@@ -84,7 +84,7 @@ def build():
         for i in range(10):
             pid = f"SYN:R008:b{b}:{i}"; nsp = (b == 0 and i < 8) or (b == 1 and i == 0)
             proc(pid, f"body:syn:8:{b}", "Servicios", "3" if nsp else "1", date(2016, 1 + i, 1 + b)); award(pid, f"sup:nif:E{b}{i}", 100, True, 2)
-    exp("SYN:R008:b0:0", "R008", "activada"); exp("SYN:R008:b1:0", "R008", "no_activada"); exp("SYN:R008:b0:9", "R008", "no_activada")
+    exp("SYN:R008:b0:0", "R008", "activada"); exp("SYN:R008:b1:0", "R008", "no_activada"); exp("SYN:R008:b0:9", "R008", "no_aplica")
     # ---------------- R009 (2024): 3 menores similares en 20 días al mismo proveedor (suma > 15.000) + uno lejano + uno distinto
     for i, d in enumerate([date(2024, 3, 1), date(2024, 3, 10), date(2024, 3, 20), date(2024, 10, 1)]):
         pid = f"SYN:R009:{i}"; proc(pid, "body:syn:9", "Servicios", "6", d, minor=True, title="Reparación de climatización del edificio A")
