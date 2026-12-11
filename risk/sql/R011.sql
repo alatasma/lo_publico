@@ -37,8 +37,10 @@ process_signal AS (
 ),
 peer AS (
   SELECT p.source_id, p.year, left(p.cpv_main, 2) AS cpv_division,
-         count(*) AS emergency_processes,
-         count(*) FILTER (WHERE coalesce(s.new_suppliers, 0) > 0) AS processes_with_new_supplier
+         count(*) FILTER (WHERE coalesce(s.identified_suppliers, 0) > 0
+                            AND coalesce(s.unresolved_suppliers, 0) = 0) AS evaluable_emergency_processes,
+         count(*) FILTER (WHERE s.new_suppliers > 0
+                            AND coalesce(s.unresolved_suppliers, 0) = 0) AS processes_with_new_supplier
   FROM {S}.proc p
   LEFT JOIN process_signal s USING (process_id)
   WHERE p.urgency_code = '3'
@@ -79,11 +81,11 @@ SELECT p.process_id, 'R011',
                        'proveedores_con_historial_cpv_incompleto', s.unresolved_suppliers,
                        'ventana_anios', 3, 'division_cpv', left(p.cpv_main, 2),
                        'urgency_code', p.urgency_code) END,
-  CASE WHEN q.emergency_processes IS NOT NULL THEN
+  CASE WHEN q.evaluable_emergency_processes > 0 THEN
     jsonb_build_object('grupo', 'fuente × año × división CPV (tramitación de emergencia)',
-                       'expedientes_emergencia', q.emergency_processes,
+                       'expedientes_emergencia_evaluables', q.evaluable_emergency_processes,
                        'expedientes_con_proveedor_nuevo', q.processes_with_new_supplier,
-                       'proporcion_grupo', round((q.processes_with_new_supplier::numeric / q.emergency_processes), 3)) END
+                       'proporcion_grupo', round((q.processes_with_new_supplier::numeric / q.evaluable_emergency_processes), 3)) END
 FROM {S}.proc p
 LEFT JOIN process_signal s USING (process_id)
 LEFT JOIN peer q ON q.source_id = p.source_id AND q.year = p.year
