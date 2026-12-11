@@ -214,3 +214,20 @@ En la rama `irc-04-applicability` se implementa una corrección de semántica, n
 La ejecución congelada `irc-0.3.0` permanece intacta. La versión `irc-0.4.0-experimental` no tiene todavía ejecución real ni se publica. Se añade una suite PostgreSQL sintética a CI para probar el SQL real, además de las pruebas unitarias del benchmark.
 
 **Límite importante:** esta corrección evita ceros estructurales y mejora la interpretación de cobertura; no demuestra que los cuatro positivos históricos pasen a detectarse. Para eso hacen falta las variables del expediente (ofertas, pliegos, urgencia/emergencia, trayectoria del proveedor, modificaciones y ejecución) y una ejecución sobre la release histórica.
+
+
+## 11. Candidato R011: proveedor nuevo en contratación de emergencia (0.4.1)
+
+La extracción del IRC conserva ahora `urgency_code` y `cpv_main`. La especificación técnica de PLACSP 2.4.1 identifica `UrgencyCode = 3` como tramitación de emergencia (pág. 70): [especificación oficial de PLACSP](https://contrataciondelestado.es/wps/wcm/connect/a7a7426d-dead-48b1-8be5-fb653c0176b6/DGPE_PLACSP_EspecificacionTecnicaMecanismoAgregacion_2.4.1.pdf?CACHEID=a7a7426d-dead-48b1-8be5-fb653c0176b6%5D&CONVERT_TO=url&MOD=AJPERES#page=70). La emergencia no es por sí misma una señal de irregularidad.
+
+R011 se ejecuta como diagnóstico separado:
+- Solo expedientes con `urgency_code = 3`.
+- Solo fechas de adjudicación o formalización y ventana histórica completa de tres años (desde 2015, dado el inicio del universo de datos usado).
+- Al menos un proveedor con CIF válido sin adjudicaciones observadas al mismo órgano ni a la misma división CPV en los tres años previos.
+- El historial se calcula con registros anteriores a la fecha del contrato; nunca usa adjudicaciones futuras.
+- Si existen adjudicaciones previas sin CPV, la trayectoria sectorial queda no evaluable en vez de asumir que no existía.
+- Informa la tasa de proveedores nuevos entre expedientes comparables de emergencia (fuente × año × división CPV).
+
+**R011 no forma parte del IRC compuesto de 0.4.1.** Se guarda y muestra como candidato experimental, pero no modifica el score, las ponderaciones, ni el umbral. La razón es evitar que la novedad de proveedor en 2020 se convierta en una señal automática contra proveedores que entraron legítimamente durante la pandemia.
+
+La hipótesis procede de la dimensión descrita en los dos expedientes Koldo de la cohorte A (Puertos del Estado y ADIF): adjudicaciones de emergencia a un proveedor sin trayectoria observada. Todavía no hemos ejecutado R011 contra esos expedientes ni contra los controles de COVID; por tanto, no afirmamos que los detecte. Para promoverlo al compuesto se exigirá: correspondencia exacta del proveedor y del procedimiento, cobertura histórica suficiente, comparación contra controles de emergencia del mismo año/CPV y revisión de falsos positivos.
