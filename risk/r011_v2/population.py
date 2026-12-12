@@ -24,6 +24,8 @@ from risk.r011_v2.evaluate import ATTESTATIONS, BACKBONE, ROOT, Context, rows, s
 V2_STATES = (C.NO_APLICA, C.DATOS_INSUFICIENTES, C.CON_ANTECEDENTES, C.NO_EVALUABLE_COBERTURA,
              C.SIN_ANTECEDENTES_OBSERVADOS, C.SIN_ANTECEDENTES_VERIFICADA)
 V1_STATES = ("activada", "no_activada", "no_evaluable", "no_aplica")
+BUYER_RULES = ("nif_entidad_unica", "dir3_estricto")
+DIR3_BASIS = "fuente_dir3_unico"
 
 
 def v2_non_emergency(urgency: str | None) -> str:
@@ -60,7 +62,10 @@ def v1_recompute(p: dict, sups: list[dict]) -> str:
     return "no_activada"
 
 
-def run(schema: str) -> dict:
+def run(schema: str, buyer_rule: str = "nif_entidad_unica") -> dict:
+    """buyer_rule: 'nif_entidad_unica' (R011 v2, PR #10) or 'dir3_estricto' (sensitivity only)."""
+    if buyer_rule not in BUYER_RULES:
+        raise SystemExit(f"regla de comprador no válida: {buyer_rule}")
     sys.path.insert(0, str(ROOT / "pg"))
     from common import connect  # noqa: E402
 
@@ -78,13 +83,31 @@ def run(schema: str) -> dict:
         nifs_by_body: dict[str, set[str]] = defaultdict(set)
         bodies_by_nif: dict[str, set[str]] = defaultdict(set)
         entities_by_nif: dict[str, set[str]] = defaultdict(set)
+        dir3_by_body: dict[str, str] = {}
         for r in rows(pg, sql("pop_body_nif.sql", schema)):
             nifs_by_body[r["body_key"]].add(r["nif"])
             bodies_by_nif[r["nif"]].add(r["body_key"])
             if r["entity_key"]:
                 entities_by_nif[r["nif"]].add(r["entity_key"])
+            if r["entity_key"] and r["entity_link_basis"] == DIR3_BASIS:
+                dir3_by_body[r["body_key"]] = r["entity_key"]
+
+        def buyer_strict(body_key: str) -> dict:
+            """Sensitivity: merge only bodies with the same NIF AND the same DIR3 entity
+            linked from the source (entity_link_basis = fuente_dir3_unico)."""
+            nifs = nifs_by_body.get(body_key, set())
+            ent = dir3_by_body.get(body_key)
+            if len(nifs) != 1 or ent is None:
+                return {"buyer_key": body_key, "basis": "body_key_sin_dir3_acreditado", "nif": None,
+                        "bodies": [body_key]}
+            nif = next(iter(nifs))
+            bodies = sorted(b for b in bodies_by_nif[nif] if dir3_by_body.get(b) == ent)
+            return {"buyer_key": f"buyer:nif:{nif}|{ent}", "basis": "nif_y_dir3_acreditado", "nif": nif,
+                    "bodies": bodies}
 
         def buyer(body_key: str) -> dict:
+            if buyer_rule == "dir3_estricto":
+                return buyer_strict(body_key)
             nifs = nifs_by_body.get(body_key, set())
             ents = entities_by_nif[next(iter(nifs))] if len(nifs) == 1 else set()
             key, basis = C.buyer_key(body_key, nifs, ents)
@@ -102,12 +125,22 @@ def run(schema: str) -> dict:
         for p in evaluable:
             p["buyer"] = buyer(p["body_key"])
 
-        hist = rows(pg, sql("pop_supplier_history.sql", schema), {
-            "process_id": [p["process_id"] for p in evaluable],
-            "ref_date": [p["ref_date"] for p in evaluable],
-            "body_key": [p["body_key"] for p in evaluable],
-            "cpv_main": [p["cpv_main"] for p in evaluable],
-            "buyer_nif": [p["buyer"]["nif"] for p in evaluable]})
+        if buyer_rule == "nif_entidad_unica":
+            hist = rows(pg, sql("pop_supplier_history.sql", schema), {
+                "process_id": [p["process_id"] for p in evaluable],
+                "ref_date": [p["ref_date"] for p in evaluable],
+                "body_key": [p["body_key"] for p in evaluable],
+                "cpv_main": [p["cpv_main"] for p in evaluable],
+                "buyer_nif": [p["buyer"]["nif"] for p in evaluable]})
+        else:
+            gmap = {(p["buyer"]["buyer_key"], b) for p in evaluable if p["buyer"]["nif"] for b in p["buyer"]["bodies"]}
+            hist = rows(pg, sql("pop_supplier_history_groups.sql", schema), {
+                "process_id": [p["process_id"] for p in evaluable],
+                "ref_date": [p["ref_date"] for p in evaluable],
+                "body_key": [p["body_key"] for p in evaluable],
+                "cpv_main": [p["cpv_main"] for p in evaluable],
+                "group_key": [p["buyer"]["buyer_key"] if p["buyer"]["nif"] else None for p in evaluable],
+                "map_group": [g for g, _ in gmap], "map_body": [b for _, b in gmap]})
         sups_by_process: dict[str, list[dict]] = defaultdict(list)
         for h in hist:
             sups_by_process[h["process_id"]].append(h)
@@ -167,7 +200,7 @@ def run(schema: str) -> dict:
                         buyer_coverage=bcov.level, buyer_coverage_reasons=bcov.reasons,
                         sector_coverage=scov.level)
             results.append(base)
-    return {"schema": schema, "read_only": ro, "attestations": len(attestations),
+    return {"schema": schema, "buyer_rule": buyer_rule, "read_only": ro, "attestations": len(attestations),
             "non_emergency": non_emergency, "emergency": results}
 
 
@@ -185,8 +218,10 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--schema", required=True)
     ap.add_argument("--output", type=Path, default=Path("/tmp/r011_v2_population.json"))
+    ap.add_argument("--buyer-rule", choices=BUYER_RULES, default="nif_entidad_unica",
+                    help="dir3_estricto: análisis de sensibilidad, no es la regla de R011 v2")
     a = ap.parse_args()
-    report = run(a.schema)
+    report = run(a.schema, a.buyer_rule)
     report["fingerprint"] = fingerprint(report)
     a.output.write_text(json.dumps(report, ensure_ascii=False, default=str) + "\n", encoding="utf-8")
     em = report["emergency"]

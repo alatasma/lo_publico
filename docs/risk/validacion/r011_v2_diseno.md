@@ -78,6 +78,7 @@ Por eso la cobertura nunca se declara `verificada` sin una atestación externa.
   - 140 NIF corresponden a varias entidades DIR3. Ejemplos: P2807900B (Ayuntamiento de Madrid, 79 órganos y 33 entidades), S1911001D (Junta de Castilla-La Mancha, 243 órganos y 29 entidades). Unirlos fusionaría consejerías o distritos distintos, así que se excluyen.
   - 74 órganos declaran más de un NIF válido; también se excluyen.
   - 5.391.238 de 9.452.153 expedientes no tienen NIF de comprador válido y mantienen `body_key`.
+- **Límite detectado en la conciliación poblacional:** la condición «una sola entidad» también acepta entidades `ent:nif:…`, que derivan del propio NIF, y no tiene en cuenta los órganos sin entidad. De las 42 activaciones de v1 que pasan a `con_antecedentes` por NIF, DIR3 confirma 30. La sensibilidad `--buyer-rule dir3_estricto` está documentada en `r011_v2_poblacion.md`. La regla de v2 no se ha cambiado; queda pendiente decidirlo.
 
 ## 6. UTE
 
@@ -91,4 +92,4 @@ Por eso la cobertura nunca se declara `verificada` sin una atestación externa.
 - La cobertura de ingesta se mide por año natural. Un fichero anual `valid` acredita que se descargó el año, no que la fuente publicara todo lo de ese año.
 - La primera observación del comprador depende de la calidad de `body_key` y del NIF declarado. Si el comprador cambió de canal o de nombre antes de la ventana, puede parecer posterior.
 - El componente sectorial no puede acreditarse: hay plataformas autonómicas sin datos para 2017–2020 y otras sin CPV o sin fecha de adjudicación.
-- v2 no modifica la regla ni el umbral de v1 y no se ha ejecutado sobre toda la ejecución, solo sobre los casos conocidos y sus controles.
+- v2 no modifica la regla ni el umbral de v1. La evaluación sobre la población completa, sin muestreo, está en `r011_v2_poblacion.md`.

@@ -6,6 +6,6 @@ WITH bn AS (
   FROM lp_rel.procurement_process p
   WHERE p.body_key IS NOT NULL AND p.buyer_nif_declared IS NOT NULL
 )
-SELECT bn.body_key, bn.nif, c.entity_key
+SELECT bn.body_key, bn.nif, c.entity_key, c.entity_link_basis
 FROM bn LEFT JOIN lp_rel.contracting_body c USING (body_key)
 WHERE bn.nif ~ '^[A-HJ-NP-SUVW][0-9]{7}[0-9A-J]$';
