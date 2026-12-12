@@ -42,7 +42,15 @@ Cada estado se distingue por color, borde y símbolo, no solo por color:
 
 ## 3. Despliegue
 
-Los pasos 2 y 3 escriben en la base local y necesitan autorización. No se han ejecutado sobre la base de producción.
+`lopublico_v3` (clúster `data/pg/cluster17`, socket `data/pg/run`, sin TCP) es la **única** base de la webapp: la API en marcha lee de ella y en ella están las ejecuciones del IRC. No hay una base de producción separada. La activación de R011 v2 se ejecuta sobre `lopublico_v3`.
+
+Los pasos 2 y 3 escriben en `lopublico_v3` y necesitan autorización expresa:
+
+- **Migración 0013:** solo crea objetos nuevos (`lp_risk.current_r011_v2_*` y `lp_public_v2.mv_risk_r011_v2*`) y registra la versión en `lp_public.schema_migration`.
+- **Sincronización de la política (`migrate.py`):** vacía y vuelve a llenar `lp_public.policy_source`, `policy_field` y `policy_feature` desde `config/publication-policy.yaml`, y registra la versión 2026-12-12.14. Las fuentes no cambian, así que PLACSP sigue en `PENDIENTE`.
+- **`publish.py --write --publish`:** crea el esquema `lp_risk_r011v2_<run_id>`, apunta las vistas `lp_risk.current_r011_v2_*` y refresca las tres vistas materializadas de R011 v2.
+
+Antes de escribir hay que tener una copia de seguridad recuperable de lo que se modifica (ver el apartado 5). La copia de `scripts/backup.py` solo incluye la definición de los esquemas, no los datos.
 
 ```bash
 # 1) simulación, sin escribir: calcula y comprueba la huella oficial
