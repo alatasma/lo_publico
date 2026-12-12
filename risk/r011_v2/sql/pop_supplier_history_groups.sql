@@ -1,4 +1,4 @@
--- Variante de pop_supplier_history.sql con grupos de comprador explícitos (análisis de sensibilidad). Solo lectura.
+-- Historial de proveedores con grupos de comprador explícitos (regla oficial DIR3 estricto). Solo lectura.
 -- prior_same_buyer_key: el órgano del antecedente pertenece al mismo grupo que el órgano del expediente.
 WITH t AS (
   SELECT * FROM unnest(%(process_id)s::text[], %(ref_date)s::date[], %(body_key)s::text[],

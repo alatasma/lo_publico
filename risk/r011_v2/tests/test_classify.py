@@ -236,22 +236,64 @@ class BuyerKeyTests(unittest.TestCase):
         self.assertIsNone(C.normalize_nif("12345678Z"))  # natural-person NIF is not a buyer CIF
         self.assertIsNone(C.normalize_nif(None))
 
-    def test_fragmented_buyer_merged_by_unique_nif(self):
-        k1 = C.buyer_key("body:name:placsp_licitaciones:74f6", {"Q2867022B"}, {"ent:dir3:EA0001278"})
-        k2 = C.buyer_key("body:placsp:10000170005382", {"Q2867022B"}, {"ent:dir3:EA0001278"})
+    # Official rule: DIR3 estricto.
+    def test_same_nif_and_source_dir3_entity_merged(self):
+        k1 = C.buyer_key("body:name:placsp_licitaciones:74f6", {"Q2867022B"}, "ent:dir3:EA0001278", "fuente_dir3_unico")
+        k2 = C.buyer_key("body:placsp:10000170005382", {"q-2867022-b"}, "ent:dir3:EA0001278", "fuente_dir3_unico")
         self.assertEqual(k1, k2)
-        self.assertEqual(k1, ("buyer:nif:Q2867022B", "nif_unico_entidad_unica"))
+        self.assertEqual(k1, ("buyer:nif:Q2867022B|ent:dir3:EA0001278", "nif_y_dir3_acreditado"))
 
-    def test_nif_shared_by_several_dir3_entities_is_not_merged(self):
-        key, basis = C.buyer_key("body:x", {"S1911001D"}, {"ent:dir3:A", "ent:dir3:B"})
-        self.assertEqual((key, basis), ("body:x", "body_key_nif_compartido_multientidad"))
+    def test_same_nif_different_dir3_entity_not_merged(self):
+        k1 = C.buyer_key("body:a", {"S1911001D"}, "ent:dir3:A01", "fuente_dir3_unico")
+        k2 = C.buyer_key("body:b", {"S1911001D"}, "ent:dir3:A02", "fuente_dir3_unico")
+        self.assertNotEqual(k1[0], k2[0])
+
+    def test_entity_derived_from_nif_is_not_accreditation(self):
+        # Villalba case: entity ent:nif:... built from the NIF itself.
+        self.assertEqual(C.buyer_key("body:lic", {"P2817200E"}, "ent:nif:P2817200E", "fuente_nif_unico"),
+                         ("body:lic", "body_key_sin_dir3_acreditado"))
+        # Even a mislabelled basis does not accredit a NIF-derived entity.
+        self.assertEqual(C.buyer_key("body:lic", {"P2817200E"}, "ent:nif:P2817200E", "fuente_dir3_unico"),
+                         ("body:lic", "body_key_sin_dir3_acreditado"))
+
+    def test_body_without_entity_keeps_body_key(self):
+        # AECID / INGESA cases: antecedent body has no entity at all.
+        self.assertEqual(C.buyer_key("body:x", {"Q2812001B"}, None, None),
+                         ("body:x", "body_key_sin_dir3_acreditado"))
 
     def test_body_with_conflicting_nifs_keeps_body_key(self):
-        key, basis = C.buyer_key("body:x", {"Q2867022B", "Q2801660H"}, set())
+        key, basis = C.buyer_key("body:x", {"Q2867022B", "Q2801660H"}, "ent:dir3:A", "fuente_dir3_unico")
         self.assertEqual((key, basis), ("body:x", "body_key_nif_multiple"))
 
     def test_body_without_nif_keeps_body_key(self):
-        self.assertEqual(C.buyer_key("body:x", set(), set()), ("body:x", "body_key_sin_nif"))
+        self.assertEqual(C.buyer_key("body:x", set(), "ent:dir3:A", "fuente_dir3_unico"),
+                         ("body:x", "body_key_sin_nif"))
+
+
+class BuyerKeyNifEntidadUnicaHistoricalTests(unittest.TestCase):
+    """Superseded PR #10 rule, kept for the sensitivity analysis."""
+
+    def test_fragmented_buyer_merged_by_unique_nif(self):
+        k1 = C.buyer_key_nif_entidad_unica("body:name:placsp_licitaciones:74f6", {"Q2867022B"}, {"ent:dir3:EA0001278"})
+        k2 = C.buyer_key_nif_entidad_unica("body:placsp:10000170005382", {"Q2867022B"}, {"ent:dir3:EA0001278"})
+        self.assertEqual(k1, k2)
+        self.assertEqual(k1, ("buyer:nif:Q2867022B", "nif_unico_entidad_unica"))
+
+    def test_accepted_nif_derived_entity(self):
+        # The limitation that motivated the change.
+        self.assertEqual(C.buyer_key_nif_entidad_unica("body:lic", {"P2817200E"}, {"ent:nif:P2817200E"}),
+                         ("buyer:nif:P2817200E", "nif_unico_entidad_unica"))
+
+    def test_nif_shared_by_several_dir3_entities_is_not_merged(self):
+        key, basis = C.buyer_key_nif_entidad_unica("body:x", {"S1911001D"}, {"ent:dir3:A", "ent:dir3:B"})
+        self.assertEqual((key, basis), ("body:x", "body_key_nif_compartido_multientidad"))
+
+    def test_body_with_conflicting_nifs_keeps_body_key(self):
+        key, basis = C.buyer_key_nif_entidad_unica("body:x", {"Q2867022B", "Q2801660H"}, set())
+        self.assertEqual((key, basis), ("body:x", "body_key_nif_multiple"))
+
+    def test_body_without_nif_keeps_body_key(self):
+        self.assertEqual(C.buyer_key_nif_entidad_unica("body:x", set(), set()), ("body:x", "body_key_sin_nif"))
 
 
 if __name__ == "__main__":

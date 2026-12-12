@@ -1,5 +1,5 @@
 -- Historial de cada (expediente de emergencia, proveedor identificado) con la ventana de R011 (solo lectura).
--- Misma lógica que supplier_history.sql. prior_same_buyer_key: el órgano del antecedente declaró el NIF del comprador.
+-- Regla anterior por NIF (PR #10), solo referencia histórica y sensibilidad: el órgano del antecedente declaró el NIF del comprador.
 WITH t AS (
   SELECT * FROM unnest(%(process_id)s::text[], %(ref_date)s::date[], %(body_key)s::text[],
                        %(cpv_main)s::text[], %(buyer_nif)s::text[])

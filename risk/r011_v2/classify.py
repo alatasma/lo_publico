@@ -56,15 +56,40 @@ def normalize_nif(raw: str | None) -> str | None:
     return value if _CIF.match(value) else None
 
 
-def buyer_key(body_key: str | None, body_nifs: set[str] | frozenset[str],
-              nif_entities: set[str] | frozenset[str]) -> tuple[str | None, str]:
-    """Normalized buyer key and the basis used.
+DIR3_SOURCE_BASIS = "fuente_dir3_unico"
 
-    The NIF replaces ``body_key`` only when the body declares exactly one valid
-    NIF and that NIF maps to at most one DIR3 entity. A NIF shared by several
-    DIR3 entities (e.g. a regional administration NIF used by every
-    department) is not used, so legally distinct contracting bodies are not
-    merged. Name similarity is never used.
+
+def buyer_key(body_key: str | None, body_nifs: set[str] | frozenset[str],
+              dir3_entity: str | None, link_basis: str | None) -> tuple[str | None, str]:
+    """Normalized buyer key under the official R011 v2 rule (DIR3 estricto).
+
+    Two contracting bodies share a buyer only when both declare exactly one
+    valid NIF, the same NIF, and the same DIR3 entity linked from the source
+    (``lp_rel.contracting_body.entity_link_basis = 'fuente_dir3_unico'``).
+    Bodies are never merged by NIF alone, by name, or by an entity derived
+    from the NIF itself (``ent:nif:...``). Without that accreditation the body
+    keeps its own ``body_key`` and history.
+    """
+    valid = {n for n in (normalize_nif(x) for x in body_nifs) if n}
+    if len(valid) > 1:
+        return body_key, "body_key_nif_multiple"
+    if not valid:
+        return body_key, "body_key_sin_nif"
+    if (not dir3_entity or link_basis != DIR3_SOURCE_BASIS
+            or not dir3_entity.startswith("ent:dir3:")):
+        return body_key, "body_key_sin_dir3_acreditado"
+    return f"buyer:nif:{next(iter(valid))}|{dir3_entity}", "nif_y_dir3_acreditado"
+
+
+def buyer_key_nif_entidad_unica(body_key: str | None, body_nifs: set[str] | frozenset[str],
+                                nif_entities: set[str] | frozenset[str]) -> tuple[str | None, str]:
+    """Superseded buyer rule of PR #10, kept only as a historical reference and
+    sensitivity analysis (``population.py --buyer-rule nif_entidad_unica``).
+
+    The NIF replaced ``body_key`` when the body declared exactly one valid NIF
+    and that NIF mapped to at most one entity. It accepted entities derived
+    from the NIF itself and ignored bodies without entity, so it merged bodies
+    that DIR3 does not accredit as the same buyer.
     """
     valid = {n for n in (normalize_nif(x) for x in body_nifs) if n}
     if len(valid) == 1 and len(set(nif_entities)) <= 1:

@@ -24,8 +24,10 @@ from risk.r011_v2.evaluate import ATTESTATIONS, BACKBONE, ROOT, Context, rows, s
 V2_STATES = (C.NO_APLICA, C.DATOS_INSUFICIENTES, C.CON_ANTECEDENTES, C.NO_EVALUABLE_COBERTURA,
              C.SIN_ANTECEDENTES_OBSERVADOS, C.SIN_ANTECEDENTES_VERIFICADA)
 V1_STATES = ("activada", "no_activada", "no_evaluable", "no_aplica")
-BUYER_RULES = ("nif_entidad_unica", "dir3_estricto")
-DIR3_BASIS = "fuente_dir3_unico"
+# dir3_estricto: regla oficial de R011 v2. nif_entidad_unica: regla de PR #10, solo referencia histórica.
+BUYER_RULES = ("dir3_estricto", "nif_entidad_unica")
+OFFICIAL_BUYER_RULE = "dir3_estricto"
+DIR3_BASIS = C.DIR3_SOURCE_BASIS
 
 
 def v2_non_emergency(urgency: str | None) -> str:
@@ -62,8 +64,9 @@ def v1_recompute(p: dict, sups: list[dict]) -> str:
     return "no_activada"
 
 
-def run(schema: str, buyer_rule: str = "nif_entidad_unica") -> dict:
-    """buyer_rule: 'nif_entidad_unica' (R011 v2, PR #10) or 'dir3_estricto' (sensitivity only)."""
+def run(schema: str, buyer_rule: str = OFFICIAL_BUYER_RULE) -> dict:
+    """buyer_rule: 'dir3_estricto' (official R011 v2 rule) or 'nif_entidad_unica'
+    (superseded PR #10 rule, historical reference and sensitivity only)."""
     if buyer_rule not in BUYER_RULES:
         raise SystemExit(f"regla de comprador no válida: {buyer_rule}")
     sys.path.insert(0, str(ROOT / "pg"))
@@ -92,25 +95,24 @@ def run(schema: str, buyer_rule: str = "nif_entidad_unica") -> dict:
             if r["entity_key"] and r["entity_link_basis"] == DIR3_BASIS:
                 dir3_by_body[r["body_key"]] = r["entity_key"]
 
-        def buyer_strict(body_key: str) -> dict:
-            """Sensitivity: merge only bodies with the same NIF AND the same DIR3 entity
-            linked from the source (entity_link_basis = fuente_dir3_unico)."""
+        def buyer_official(body_key: str) -> dict:
+            """Official rule (classify.buyer_key): same NIF and same DIR3 entity linked
+            from the source (entity_link_basis = fuente_dir3_unico)."""
             nifs = nifs_by_body.get(body_key, set())
             ent = dir3_by_body.get(body_key)
-            if len(nifs) != 1 or ent is None:
-                return {"buyer_key": body_key, "basis": "body_key_sin_dir3_acreditado", "nif": None,
-                        "bodies": [body_key]}
+            key, basis = C.buyer_key(body_key, nifs, ent, DIR3_BASIS if ent else None)
+            if basis != "nif_y_dir3_acreditado":
+                return {"buyer_key": key, "basis": basis, "nif": None, "bodies": [body_key]}
             nif = next(iter(nifs))
             bodies = sorted(b for b in bodies_by_nif[nif] if dir3_by_body.get(b) == ent)
-            return {"buyer_key": f"buyer:nif:{nif}|{ent}", "basis": "nif_y_dir3_acreditado", "nif": nif,
-                    "bodies": bodies}
+            return {"buyer_key": key, "basis": basis, "nif": nif, "bodies": bodies}
 
         def buyer(body_key: str) -> dict:
             if buyer_rule == "dir3_estricto":
-                return buyer_strict(body_key)
+                return buyer_official(body_key)
             nifs = nifs_by_body.get(body_key, set())
             ents = entities_by_nif[next(iter(nifs))] if len(nifs) == 1 else set()
-            key, basis = C.buyer_key(body_key, nifs, ents)
+            key, basis = C.buyer_key_nif_entidad_unica(body_key, nifs, ents)
             nif = next(iter(nifs)) if basis == "nif_unico_entidad_unica" else None
             bodies = sorted(bodies_by_nif[nif]) if nif else [body_key]
             return {"buyer_key": key, "basis": basis, "nif": nif, "bodies": bodies}
@@ -218,8 +220,9 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--schema", required=True)
     ap.add_argument("--output", type=Path, default=Path("/tmp/r011_v2_population.json"))
-    ap.add_argument("--buyer-rule", choices=BUYER_RULES, default="nif_entidad_unica",
-                    help="dir3_estricto: análisis de sensibilidad, no es la regla de R011 v2")
+    ap.add_argument("--buyer-rule", choices=BUYER_RULES, default=OFFICIAL_BUYER_RULE,
+                    help="dir3_estricto: regla oficial. nif_entidad_unica: regla anterior (PR #10), "
+                         "solo referencia histórica y sensibilidad")
     a = ap.parse_args()
     report = run(a.schema, a.buyer_rule)
     report["fingerprint"] = fingerprint(report)
