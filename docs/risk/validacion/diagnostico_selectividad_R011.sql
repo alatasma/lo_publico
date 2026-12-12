@@ -132,7 +132,10 @@ SELECT *,
          AS history_coverage_limitation
 FROM counts
 ORDER BY case_id;
-$query$, :'schema_name', :'schema_name',
+$query$,
+      -- Orden de argumentos = orden de aparición de los marcadores en la plantilla:
+      -- 4 x %L (known_positive), 2 x %L (positive_targets), 2 x %I (proc, aw).
       :'va01_process_id', :'va02_process_id',
       :'va03_process_id', :'va04_process_id',
-      :'va03_process_id', :'va04_process_id') \gexec
+      :'va03_process_id', :'va04_process_id',
+      :'schema_name', :'schema_name') \gexec

@@ -4,6 +4,8 @@ on:
   pull_request:
     paths:
       - "risk/backtest/**"
+      - "risk/r011_v2/**"
+      - "config/r011_v2_coverage_attestations.tsv"
       - "risk/sql/**"
       - "risk/tests/**"
       - "risk/run.py"
@@ -19,6 +21,8 @@ on:
     branches: [main]
     paths:
       - "risk/backtest/**"
+      - "risk/r011_v2/**"
+      - "config/r011_v2_coverage_attestations.tsv"
       - "risk/sql/**"
       - "risk/tests/**"
       - "risk/run.py"
@@ -44,6 +48,8 @@ jobs:
           python-version: "3.11"
       - name: Run read-only benchmark tests
         run: python -m unittest discover -s risk/backtest/tests -v
+      - name: Run R011 v2 tests (no database)
+        run: python -m unittest discover -s risk/r011_v2/tests -t . -v
       - name: Rebuild candidate manifest and verify provenance
         run: |
           python risk/backtest/build_candidates.py --manifest /tmp/irc-candidates.tsv --report /tmp/irc-candidates.json
