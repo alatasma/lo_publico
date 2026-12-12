@@ -1,6 +1,9 @@
 -- Auditoría de selectividad de controles R011 (solo lectura).
--- Ejecutar contra el esquema de una ejecución real 0.4.1:
--- psql -X -v ON_ERROR_STOP=1 -v schema_name=lp_risk_run_YYYYMMDD -d lopublico_v3 \
+-- Los process_id se deben obtener del mapeo único de cohorte A; no se presuponen.
+-- Ejecutar:
+-- psql -X -v ON_ERROR_STOP=1 -v schema_name=ESQUEMA_041 \
+--   -v va01_process_id=ID_VA01 -v va02_process_id=ID_VA02 \
+--   -v va03_process_id=ID_VA03 -v va04_process_id=ID_VA04 \
 --   -f docs/risk/validacion/diagnostico_selectividad_R011.sql
 --
 -- No consulta score ni señales para seleccionar/contar candidatos.
@@ -10,16 +13,10 @@
 
 SELECT format($query$
 WITH known_positive(process_id) AS (
-  VALUES
-    ('placsp_licitaciones:a034b36d8026a317'::text),
-    ('placsp_licitaciones:ac3065b9c5a01c3c'::text),
-    ('placsp_licitaciones:df002562846d5157'::text),
-    ('placsp_licitaciones:9d23c4563d99b007'::text)
+  VALUES (%L::text), (%L::text), (%L::text), (%L::text)
 ),
 positive_targets(case_id, process_id) AS (
-  VALUES
-    ('VA-03'::text, 'placsp_licitaciones:df002562846d5157'::text),
-    ('VA-04'::text, 'placsp_licitaciones:9d23c4563d99b007'::text)
+  VALUES ('VA-03'::text, %L::text), ('VA-04'::text, %L::text)
 ),
 process_stats AS (
   SELECT p.process_id, p.source_id, p.body_key, p.contract_type,
@@ -135,4 +132,7 @@ SELECT *,
          AS history_coverage_limitation
 FROM counts
 ORDER BY case_id;
-$query$, :'schema_name', :'schema_name') \gexec
+$query$, :'schema_name', :'schema_name',
+      :'va01_process_id', :'va02_process_id',
+      :'va03_process_id', :'va04_process_id',
+      :'va03_process_id', :'va04_process_id') \gexec
