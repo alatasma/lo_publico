@@ -27,6 +27,37 @@ def read_tsv(path: Path) -> list[dict[str, str]]:
         return list(csv.DictReader(stream, delimiter="\t"))
 
 
+IRC_0_3_METHODOLOGY = "irc-0.3.0-experimental"
+REGISTRY_COLUMNS = (
+    "case_id", "case_type", "judicial_status", "resolution_reference",
+    "external_procedure_reference", "buyer", "mechanism", "match_confidence",
+    "irc_methodology_version", "irc", "calculable", "r011_target", "r011_status",
+    "evidence_reference", "notes",
+)
+
+
+def registry_irc_0_3(case: dict[str, str]) -> float | None:
+    """IRC 0.3 value recorded in the manual registry.
+
+    The registry stores the score in ``irc`` together with
+    ``irc_methodology_version``; there is no ``irc_0_3`` column. The value is
+    returned only when the recorded methodology is 0.3, so a future registry
+    row scored with another methodology is never mislabelled as 0.3.
+    """
+    value = (case.get("irc") or "").strip()
+    if not value or (case.get("irc_methodology_version") or "").strip() != IRC_0_3_METHODOLOGY:
+        return None
+    return float(value)
+
+
+def check_registry_columns(rows: list[dict[str, str]]) -> None:
+    if not rows:
+        raise SystemExit("El registro manual de cohorte A está vacío.")
+    missing = [c for c in REGISTRY_COLUMNS if c not in rows[0]]
+    if missing:
+        raise SystemExit(f"Faltan columnas en el registro manual: {', '.join(missing)}")
+
+
 def resolve_mapping(rows: Iterable[dict[str, str]], case_ids: Iterable[str]) -> dict[str, dict]:
     grouped: dict[str, list[dict[str, str]]] = defaultdict(list)
     for row in rows:
@@ -151,6 +182,7 @@ def evaluate(mapping_path: Path) -> dict:
     from common import connect  # noqa: E402
 
     registry = read_tsv(REGISTRY)
+    check_registry_columns(registry)
     mapping_rows = read_tsv(mapping_path)
     resolved = resolve_mapping(mapping_rows, [row["case_id"] for row in registry])
     cases = []
@@ -228,7 +260,7 @@ def evaluate(mapping_path: Path) -> dict:
                 "case_type": case["case_type"],
                 "judicial_status": case["judicial_status"],
                 "match_confidence": case["match_confidence"],
-                "irc_0_3": float(case["irc_0_3"]) if case["irc_0_3"] else None,
+                "irc_0_3": registry_irc_0_3(case),
                 "r011_target": case["r011_target"].lower() == "true",
             }
             link = resolved[case["case_id"]]
