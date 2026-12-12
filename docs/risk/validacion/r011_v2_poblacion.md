@@ -34,4 +34,4 @@ Resultado diagnóstico, **no una validación**. Una reducción de activaciones n
 - **Concentración:** casi todos los `no_evaluable_cobertura` de las emergencias están en `placsp_licitaciones` de 2020 (1.493 de 2.365).
 - Solo PLACSP informa la tramitación de emergencia. Las fuentes autonómicas no tienen `urgency_code` y quedan `datos_insuficientes` en ambas versiones.
 
-Las tablas completas están en la conversación de la evaluación (IRC 0.4.2).
+Los desgloses por fuente, año, procedimiento, tipo, comunidad, comprador e identificación se regeneran desde el JSON de `population.py`.
