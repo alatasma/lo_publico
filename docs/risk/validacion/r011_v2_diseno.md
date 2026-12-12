@@ -100,3 +100,4 @@ Por eso la cobertura nunca se declara `verificada` sin una atestación externa.
 - El componente sectorial no puede acreditarse: hay plataformas autonómicas sin datos para 2017–2020 y otras sin CPV o sin fecha de adjudicación.
 - Un organismo publicado con órganos sin entidad DIR3 queda fragmentado y puede parecer comprador nuevo. Cae en `no_evaluable_cobertura` o `sin_antecedentes_observados`, nunca en `sin_antecedentes_cobertura_verificada`.
 - v2 no modifica la regla ni el umbral de v1. La evaluación sobre la población completa, sin muestreo, está en `r011_v2_poblacion.md`.
+- La integración en la webapp (persistencia, API, ficha del expediente y despliegue) está en `r011_v2_webapp.md`.

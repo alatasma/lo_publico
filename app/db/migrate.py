@@ -18,7 +18,8 @@ from common import connect  # noqa: E402
 MIG = ROOT / "app/db/migrations"
 POLICY = ROOT / "config/publication-policy.yaml"
 ORDER_V2 = ["mv_process", "mv_result", "mv_result_supplier", "mv_supplier", "mv_supplier_name", "mv_body", "mv_event", "mv_provenance",
-            "mv_cube", "mv_process_extra", "mv_process_amount", "mv_risk_signal", "mv_risk_score", "mv_risk_run", "mv_risk_summary", "mv_risk_activation", "mv_region_summary", "mv_region_summary2"]
+            "mv_cube", "mv_process_extra", "mv_process_amount", "mv_risk_signal", "mv_risk_score", "mv_risk_run", "mv_risk_summary", "mv_risk_activation", "mv_region_summary", "mv_region_summary2",
+            "mv_risk_r011_v2_run", "mv_risk_r011_v2", "mv_risk_r011_v2_supplier"]
 ORDER = ["mv_process", "mv_result", "mv_result_supplier", "mv_supplier", "mv_supplier_name", "mv_body", "mv_event", "mv_provenance", "mv_cube", "mv_process_extra", "mv_risk_signal", "mv_risk_score", "mv_risk_run", "mv_process_amount"]
 
 with connect() as pg:

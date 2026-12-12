@@ -686,3 +686,59 @@ export interface AdminUser { username: string; name: string | null; role: string
 export interface AdminUsers { items: AdminUser[]; roles: Record<string, { label: string; permissions: string[] }>; permission_labels: Record<string, string> }
 export interface AuditEntry { ts: string; event: string; user?: string; role?: string; method?: string; route?: string; path?: string; query?: string;
   status?: number; ms?: number; rid?: string; target?: string; export_id?: string; code?: string; [k: string]: unknown }
+
+/* R011 v2: diagnóstico independiente, fuera del IRC compuesto (GET /processes/{id}/risk/r011). */
+export type R011State =
+  | "con_antecedentes" | "sin_antecedentes_observados" | "no_evaluable_cobertura" | "datos_insuficientes" | "no_aplica"
+  | "sin_antecedentes_cobertura_verificada";
+export type R011Kind = "antecedentes" | "ausencia_observada" | "falta_cobertura" | "datos_insuficientes" | "no_aplica" | "verificada" | "desconocido";
+export interface R011Reason { code: string; label: string }
+export interface R011Coverage { level: string | null; label: string; reasons: R011Reason[] }
+export interface R011StateInfo { state: R011State; state_label: string; state_kind: R011Kind; summary: string }
+export interface R011Antecedent { ref_date: string; same_buyer: boolean; same_cpv: boolean; published: boolean; process_id: string | null; source_label: string | null }
+export interface R011Supplier extends R011StateInfo {
+  position: number;
+  supplier_id: string | null;
+  name: string | null;
+  published: boolean;
+  identified: boolean;
+  is_ute: boolean;
+  reasons: R011Reason[];
+  history: { prior_total: number | null; prior_same_buyer: number | null; prior_same_cpv: number | null; prior_without_cpv: number | null } | null;
+  antecedents: R011Antecedent[];
+  antecedents_total: number | null;
+  antecedents_shown: number;
+}
+export interface R011Process extends R011StateInfo {
+  reasons: R011Reason[];
+  v1_status: string | null;
+  ref_date: string | null;
+  window: { start: string; end: string } | null;
+  buyer: { basis: string | null; basis_label: string | null; coverage: R011Coverage } | null;
+  sector: { coverage: R011Coverage } | null;
+  n_suppliers: number | null;
+  n_identified: number | null;
+}
+interface R011Base {
+  indicator: "R011";
+  name: string;
+  version: string;
+  publication_status: string;
+  disclaimer: string;
+  candidate_only: boolean;
+  included_in_composite: boolean;
+  independence_note: string;
+  interpretation: string;
+  legend: { state: R011State; label: string; kind: R011Kind; summary: string }[];
+  verified_available: boolean;
+  verified_note: string;
+}
+export interface R011Unavailable extends R011Base { available: false; message?: string }
+export interface R011Available extends R011Base {
+  available: true;
+  preview: boolean;
+  run: { id: string; version: string; buyer_rule: string; buyer_rule_label: string; fingerprint: string; computed_at: string; attestations: number };
+  process: R011Process;
+  suppliers: R011Supplier[];
+}
+export type ProcessR011 = R011Unavailable | R011Available;

@@ -8,6 +8,7 @@ import {
 import { findRegion, regionOfSources } from "@/lib/regions";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import RiskPanel from "@/components/RiskPanel";
+import R011Panel from "@/components/R011Panel";
 import { CompareToggle, CompareTray } from "@/components/CompareSelection";
 import { Callout, KeyValue, Section, Tag } from "@/components/ui";
 import type { ProcessDetail } from "@/lib/types";
@@ -36,7 +37,10 @@ export default async function ContratoPage({ params }: { params: Promise<{ id: s
   const pv = d.provenance;
   const me = await getMe();
   const irc = can(me, "irc");
-  const [risk, riskMethod, regions] = await Promise.all([irc ? safe(api.processRisk(id)) : Promise.resolve(null), safe(api.riskMethodology()), safe(api.regions())]);
+  const [risk, riskMethod, regions, r011] = await Promise.all([
+    irc ? safe(api.processRisk(id)) : Promise.resolve(null), safe(api.riskMethodology()), safe(api.regions()),
+    irc ? safe(api.processR011(id)) : Promise.resolve(null),
+  ]);
   const comm = findRegion(regions?.items, p.region_code ?? regionOfSources(regions?.items, [p.source])?.code);
 
   return (
@@ -175,7 +179,12 @@ export default async function ContratoPage({ params }: { params: Promise<{ id: s
       </Section>
 
       <Section id="riesgo" title="Análisis de señales de riesgo" intro="Señales estadísticas que pueden justificar una revisión adicional. No determinan ilegalidad ni irregularidad alguna.">
-        {irc ? <RiskPanel risk={risk} methodology={riskMethod} /> : <NoIrcAccess />}
+        {irc ? (
+          <>
+            <RiskPanel risk={risk} methodology={riskMethod} />
+            <R011Panel r011={r011} />
+          </>
+        ) : <NoIrcAccess />}
       </Section>
 
       <Section id="trazabilidad" title="Trazabilidad">

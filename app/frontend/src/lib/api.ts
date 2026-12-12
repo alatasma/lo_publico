@@ -1,6 +1,6 @@
 import type {
   BodyDetail, BodyList, CpvResponse, Distribution, Geometry, Health, Methodology, Overview,
-  Policy, ProcessDetail, ProcessList, ProcessRisk, RiskExploreList, RiskExploreStats, RiskCompare, RiskBodyAnalysis, Provinces, RiskMethodology, SupplierDetail, SupplierList, Timeseries, TopBodies, RiskDistribution, RegionsResponse } from "./types";
+  Policy, ProcessDetail, ProcessList, ProcessR011, ProcessRisk, RiskExploreList, RiskExploreStats, RiskCompare, RiskBodyAnalysis, Provinces, RiskMethodology, SupplierDetail, SupplierList, Timeseries, TopBodies, RiskDistribution, RegionsResponse } from "./types";
 import { toQuery } from "./format";
 import type { AdminStatus, AdminUsers, AuditEntry, Me } from "./types";
 
@@ -21,7 +21,7 @@ export class ApiError extends Error {
 type Params = Record<string, string | number | boolean | null | undefined>;
 
 /** Rutas cuyo resultado depende del perfil (IRC, administración, sesión): nunca se guardan en la caché compartida de Next. */
-const PRIVATE = /^\/(risk|admin|auth)\/|\/risk(\?|$)|^\/stats\/risk-distribution/;
+const PRIVATE = /^\/(risk|admin|auth)\/|\/risk(\/r011)?(\?|$)|^\/stats\/risk-distribution/;
 
 async function sessionHeader(): Promise<Record<string, string>> {
   const { cookies } = await import("next/headers");
@@ -115,6 +115,7 @@ export const api = {
   adminAuditVerify: () => get<{ ok: boolean; entries: number; first_error: string | null }>("/admin/audit/verify", {}, 0),
   riskExploreStats: (qs: URLSearchParams) => getQs<RiskExploreStats>("/risk/explore/stats", qs, 120),
   processRisk: (id: string) => get<ProcessRisk>(`/processes/${enc(id)}/risk`, {}, 60),
+  processR011: (id: string) => get<ProcessR011>(`/processes/${enc(id)}/risk/r011`, {}, 60),
   bodies: (p: Params) => get<BodyList>("/bodies", p, 60),
   body: (id: string) => get<BodyDetail>(`/bodies/${enc(id)}`, {}, 60),
   suppliers: (p: Params) => get<SupplierList>("/suppliers", p, 60),
