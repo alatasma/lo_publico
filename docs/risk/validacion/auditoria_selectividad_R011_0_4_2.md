@@ -30,15 +30,30 @@ Ejecutar `diagnostico_selectividad_R011.sql` contra el esquema real 0.4.1. La co
 
 La consulta no lee IRC, intensidad ni estado R011 al construir el universo de candidatos. Excluye los cuatro positivos conocidos. No relaja ningún filtro ni selecciona una muestra alternativa.
 
-### Ejecución
+## Preparación de identificadores verificados
+
+Primero ejecuta el localizador de solo lectura documentado en `cohorte_a_lookup.sql`:
 
 ```bash
-psql -X -v ON_ERROR_STOP=1 -v schema_name=lp_risk_run_YYYYMMDD \
+psql -X -q -A -F $'\\t' -v ON_ERROR_STOP=1 -d lopublico_v3 \
+  -f docs/risk/validacion/cohorte_a_lookup.sql > /tmp/cohorte_a_mapping.tsv
+```
+
+Comprueba que VA-01, VA-02, VA-03 y VA-04 tienen exactamente un `process_id` cada uno. Si alguno tiene cero o más de uno, no ejecutes el diagnóstico hasta resolver la correspondencia documentalmente. No se deben adivinar IDs.
+
+## Ejecución
+
+Con los cuatro IDs únicos verificados y el esquema de la ejecución real 0.4.1:
+
+```bash
+psql -X -v ON_ERROR_STOP=1 -v schema_name=ESQUEMA_041 \
+  -v va01_process_id=ID_VA01 -v va02_process_id=ID_VA02 \
+  -v va03_process_id=ID_VA03 -v va04_process_id=ID_VA04 \
   -d lopublico_v3 \
   -f docs/risk/validacion/diagnostico_selectividad_R011.sql
 ```
 
-Sustituir el nombre del esquema por el `schema_name` de la ejecución 0.4.1 que figura en `lp_risk.run`. La consulta no crea tablas ni modifica datos.
+Sustituye los marcadores por los valores reales. La consulta no crea tablas ni modifica datos.
 
 ## Límites y decisiones
 
