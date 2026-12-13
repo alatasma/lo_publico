@@ -173,3 +173,7 @@ En los tres casos la clave del órgano es su nombre y no tiene NIF declarado.
 - Los controles de los niveles 1–2 **no equivalen** a los del protocolo v1. El nivel 0 no tiene controles para ninguno de los dos casos.
 - Con controles del nivel 1–2, ninguno queda en `sin_antecedentes_observados`. Los dos positivos sí, pero con 2 positivos y unos 30 controles únicos, dependientes y de otro sector, esto no permite estimar sensibilidad ni especificidad.
 - No se ha ejecutado v2 sobre toda la ejecución. La proporción de activaciones de v1 que pasarían a cada estado de v2 está sin medir.
+
+## Nota (2026-12-12): regla de comprador oficial
+
+Resultados reproducidos con la regla oficial DIR3 estricto (`evaluate.py` actual). VA-03 y VA-04 siguen en `sin_antecedentes_observados`, con la misma cobertura, los mismos motivos y los mismos órganos agrupados (sus órganos comparten NIF y entidad DIR3 de la fuente: EA0001278 y EA0003338). La selección de controles y sus estados v2 no cambian (VA-03: nivel 2, 12 `con_antecedentes` y 8 `no_evaluable_cobertura`; VA-04: nivel 1, 16 y 4).

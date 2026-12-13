@@ -61,3 +61,7 @@ El intervalo fijo de v1 equivale a \|ln r\| ≤ ln 3. En todos los niveles se in
 - `control_not_reported` significa que el expediente no figura entre los casos documentados; no significa contrato limpio.
 - No se calculan precisión, sensibilidad, especificidad ni AUC.
 - R011 permanece fuera del IRC compuesto.
+
+## Enmienda (2026-12-12): regla de comprador
+
+El comprador normalizado del criterio 10 bis pasa a ser el de la regla oficial DIR3 estricto (`classify.buyer_key`: mismo NIF único y misma entidad DIR3 enlazada desde la fuente; ver `r011_v2_diseno.md`, apartado 5). El texto anterior («NIF declarado único por órgano, con una sola entidad DIR3») describe la regla histórica. Con la regla oficial, la selección de controles de VA-03 y VA-04 es idéntica: mismos recuentos por nivel, mismo nivel elegido y mismos expedientes de control.

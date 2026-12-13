@@ -1,6 +1,6 @@
 # R011 v2: novedad de proveedor con cobertura histórica explícita (IRC 0.4.2)
 
-**Estado:** diagnóstico experimental, fuera del IRC compuesto. No sustituye a R011 v1 en las ejecuciones del IRC.
+**Estado:** diagnóstico experimental, fuera del IRC compuesto. No sustituye a R011 v1 en las ejecuciones del IRC. Validación cerrada el 2026-12-12 con la regla de comprador DIR3 estricto (apartado 5).
 **Código:** `risk/r011_v2/` (clasificación en `classify.py`, controles en `controls.py`, consultas en `sql/`, ejecución en `evaluate.py`).
 
 ## 1. Problema
@@ -71,13 +71,20 @@ Por eso la cobertura nunca se declara `verificada` sin una atestación externa.
 
 ## 5. Identidad del comprador
 
-- **Clave:** se usa el NIF declarado (`buyer_nif_declared`) normalizado (mayúsculas, sin separadores ni prefijo `ES`, formato CIF) solo cuando el órgano declara exactamente un NIF válido y ese NIF corresponde a una sola entidad DIR3 (`lp_rel.contracting_body.entity_key`). Si no, se mantiene `body_key`. Nunca se une por similitud de nombre.
+**Regla oficial: DIR3 estricto** (decisión del 2026-12-12; `classify.buyer_key`).
+
+- **Clave:** dos órganos son el mismo comprador solo si ambos declaran exactamente un NIF válido (`buyer_nif_declared` normalizado: mayúsculas, sin separadores ni prefijo `ES`, formato CIF), el mismo NIF, **y** la misma entidad DIR3 enlazada desde la fuente (`lp_rel.contracting_body.entity_link_basis = 'fuente_dir3_unico'`, clave `ent:dir3:…`). La clave es `buyer:nif:<NIF>|<entidad DIR3>`.
+- **No se une** por NIF solo, por similitud de nombre ni por una entidad derivada del propio NIF (`ent:nif:…`, `entity_link_basis = 'fuente_nif_unico'`), porque esa entidad no es una confirmación independiente.
+- **Sin acreditación** (sin NIF, con varios NIF o sin entidad DIR3 de la fuente), el órgano conserva su `body_key` y su historial propio. La base queda en `buyer_basis`: `body_key_sin_nif`, `body_key_nif_multiple` o `body_key_sin_dir3_acreditado`.
 - `body_key` se conserva como dato complementario. El antecedente cuenta como mismo comprador si coincide por `body_key` **o** por comprador normalizado.
 - **Riesgo medido en `lp_rel`:**
   - Hay 9.864 NIF de comprador válidos. 7.842 aparecen en más de un `body_key` (fragmentación) y 4.909 con más de un nombre.
-  - 140 NIF corresponden a varias entidades DIR3. Ejemplos: P2807900B (Ayuntamiento de Madrid, 79 órganos y 33 entidades), S1911001D (Junta de Castilla-La Mancha, 243 órganos y 29 entidades). Unirlos fusionaría consejerías o distritos distintos, así que se excluyen.
-  - 74 órganos declaran más de un NIF válido; también se excluyen.
+  - 140 NIF corresponden a varias entidades DIR3. Ejemplos: P2807900B (Ayuntamiento de Madrid, 79 órganos y 33 entidades), S1911001D (Junta de Castilla-La Mancha, 243 órganos y 29 entidades). Con la regla oficial solo se unen los órganos de la misma entidad, no todo el NIF.
+  - 74 órganos declaran más de un NIF válido; se excluyen.
   - 5.391.238 de 9.452.153 expedientes no tienen NIF de comprador válido y mantienen `body_key`.
+  - Entidades de `contracting_body`: 27.346 enlazadas por DIR3 desde la fuente, 5.758 derivadas del NIF y 15.889 órganos sin entidad.
+
+**Regla anterior (histórica): `nif_entidad_unica`** (PR #10; `classify.buyer_key_nif_entidad_unica`). El NIF sustituía a `body_key` cuando el órgano declaraba un único NIF válido y ese NIF correspondía a lo sumo a una entidad. Aceptaba entidades `ent:nif:…` y no tenía en cuenta los órganos sin entidad: de las 42 activaciones de v1 que pasaban a `con_antecedentes` por NIF, DIR3 solo confirma 30. Se conserva como referencia histórica y análisis de sensibilidad (`population.py --buyer-rule nif_entidad_unica`). Resultados de ambas reglas en `r011_v2_poblacion.md`.
 
 ## 6. UTE
 
@@ -91,4 +98,5 @@ Por eso la cobertura nunca se declara `verificada` sin una atestación externa.
 - La cobertura de ingesta se mide por año natural. Un fichero anual `valid` acredita que se descargó el año, no que la fuente publicara todo lo de ese año.
 - La primera observación del comprador depende de la calidad de `body_key` y del NIF declarado. Si el comprador cambió de canal o de nombre antes de la ventana, puede parecer posterior.
 - El componente sectorial no puede acreditarse: hay plataformas autonómicas sin datos para 2017–2020 y otras sin CPV o sin fecha de adjudicación.
-- v2 no modifica la regla ni el umbral de v1 y no se ha ejecutado sobre toda la ejecución, solo sobre los casos conocidos y sus controles.
+- Un organismo publicado con órganos sin entidad DIR3 queda fragmentado y puede parecer comprador nuevo. Cae en `no_evaluable_cobertura` o `sin_antecedentes_observados`, nunca en `sin_antecedentes_cobertura_verificada`.
+- v2 no modifica la regla ni el umbral de v1. La evaluación sobre la población completa, sin muestreo, está en `r011_v2_poblacion.md`.

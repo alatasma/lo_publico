@@ -71,11 +71,14 @@ class Context:
         return {b: self._body_nif.get(b) for b in bodies if b}
 
     def buyer(self, body_key: str) -> dict:
-        info = self.body_nif([body_key]).get(body_key) or {"nifs": [], "nif_entities": [], "nif_bodies": []}
-        key, basis = C.buyer_key(body_key, set(info["nifs"]), set(info["nif_entities"]))
-        bodies = sorted(set(info["nif_bodies"])) if basis == "nif_unico_entidad_unica" else [body_key]
-        return {"buyer_key": key, "basis": basis, "bodies": bodies,
-                "nifs": info["nifs"], "dir3_entities": info["nif_entities"]}
+        """Official buyer rule (DIR3 estricto, ``classify.buyer_key``)."""
+        info = self.body_nif([body_key]).get(body_key) or {
+            "nifs": [], "entity_key": None, "entity_link_basis": None, "dir3_bodies": [], "nif_entities": []}
+        key, basis = C.buyer_key(body_key, set(info["nifs"]), info["entity_key"], info["entity_link_basis"])
+        bodies = sorted(set(info["dir3_bodies"]) | {body_key}) if basis == "nif_y_dir3_acreditado" else [body_key]
+        return {"buyer_key": key, "basis": basis, "bodies": bodies, "nifs": info["nifs"],
+                "dir3_entity": info["entity_key"], "entity_link_basis": info["entity_link_basis"],
+                "nif_entities_regla_anterior": info["nif_entities"]}
 
 
 def process_facts(pg, schema: str, process_id: str) -> dict | None:
