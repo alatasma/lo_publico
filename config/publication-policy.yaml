@@ -1,8 +1,8 @@
 # LO PÚBLICO — política de publicación (fuente única de verdad, versionada).
 # Regla: lo que no figura aquí como AUTORIZADO no sale de la API pública. Estados: AUTORIZADO | PENDIENTE | RESTRINGIDO | NO_PUBLICABLE
 # Cambiar un estado exige: decisión documentada + `python app/db/migrate.py` (sincroniza lp_public.policy_*) + refresco de vistas.
-version: "2026-12-08.13"
-decided_by: "2026-12-08: el responsable pide ampliar cobertura; se autorizan fuentes con licencia explícita verificada (docs/ccaa/03-verificacion-licencias.md). Decisión del responsable del proyecto (fases 2–3): PLACSP y Registro de Contratos sin autorización de redistribución. 2026-12-08: el responsable pide ver el IRC en la web -> VISTA_PREVIA_INTERNA (solo local, no publicable)."
+version: "2026-12-12.14"
+decided_by: "2026-12-08: el responsable pide ampliar cobertura; se autorizan fuentes con licencia explícita verificada (docs/ccaa/03-verificacion-licencias.md). Decisión del responsable del proyecto (fases 2–3): PLACSP y Registro de Contratos sin autorización de redistribución. 2026-12-08: el responsable pide ver el IRC en la web -> VISTA_PREVIA_INTERNA (solo local, no publicable). 2026-12-12: campos del diagnóstico R011 v2 (fuera del IRC compuesto) bajo la misma funcionalidad irc; sin cambios de fuentes."
 sources:
   junta_licitaciones:
     status: AUTORIZADO
@@ -96,4 +96,14 @@ fields:
   risk_score:
     AUTORIZADO: [calculable, irc, families, families_evaluable, signals_activated, signals_not_activated, signals_not_evaluable, coverage, data_quality,
                  reliability, reliability_note, message]
+  # R011 v2: diagnóstico independiente, fuera del IRC compuesto (bajo la funcionalidad irc). Sin claves internas ni NIF de proveedores.
+  risk_r011_v2:
+    AUTORIZADO: [state, state_label, state_kind, summary, reasons, v1_status, ref_date, window, buyer, sector, n_suppliers, n_identified]
+    RESTRINGIDO: [buyer_key, buyer_bodies]
+  risk_r011_v2_supplier:
+    AUTORIZADO: [position, supplier_id, name, published, identified, is_ute, state, state_label, state_kind, summary, reasons, history,
+                 antecedents, antecedents_total, antecedents_shown]
+    NO_PUBLICABLE: [supplier_key, tax_id]
+  risk_r011_v2_antecedent:
+    AUTORIZADO: [ref_date, same_buyer, same_cpv, process_id, source_label, published]
 

@@ -22,7 +22,7 @@ from fastapi.responses import JSONResponse, Response, StreamingResponse
 from pydantic import BaseModel
 
 from . import audit as AUDIT, auth as AUTH
-from . import __version__, config, db, exports as EX, policy, risk as RISK, risk_body as RB, risk_explore as RX, services as S
+from . import __version__, config, db, exports as EX, policy, risk as RISK, risk_body as RB, risk_explore as RX, risk_r011 as R11, services as S
 
 log = logging.getLogger("lopublico_api")
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
@@ -69,6 +69,8 @@ def required_perm(path: str, query) -> str | None:
     if path == "/api/v1/risk/methodology":
         return "datos"                     # la metodología es pública según la política
     if path.startswith("/api/v1/risk/") or path.endswith("/risk") or path == "/api/v1/stats/risk-distribution":
+        return "irc"
+    if path.startswith("/api/v1/processes/") and path.endswith("/risk/r011"):   # R011 v2: diagnóstico fuera del IRC, mismo permiso
         return "irc"
     if path.startswith("/api/v1/processes") and any(k in query for k in ("irc_min", "irc_max", "irc_calculable")):
         return "irc"
@@ -571,6 +573,14 @@ def process_risk(pid: str):
     if not S.fetch_one("SELECT 1 AS x FROM mv_process WHERE id = %(id)s", {"id": pid}):
         raise HTTPException(404, "No existe un proceso publicado con ese identificador.")
     return RISK.process_risk(pid)
+
+
+@app.get(R + "/processes/{pid}/risk/r011")
+def process_r011(pid: str):
+    """R011 v2 del expediente: estado agregado, motivos, cobertura y diagnóstico por proveedor. Fuera del IRC compuesto."""
+    if not S.fetch_one("SELECT 1 AS x FROM mv_process WHERE id = %(id)s", {"id": pid}):
+        raise HTTPException(404, "No existe un proceso publicado con ese identificador.")
+    return R11.process_r011(pid)
 
 
 @app.get(R + "/processes/{pid}")

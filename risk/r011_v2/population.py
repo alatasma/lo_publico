@@ -64,9 +64,13 @@ def v1_recompute(p: dict, sups: list[dict]) -> str:
     return "no_activada"
 
 
-def run(schema: str, buyer_rule: str = OFFICIAL_BUYER_RULE) -> dict:
+def run(schema: str, buyer_rule: str = OFFICIAL_BUYER_RULE, detail: bool = False) -> dict:
     """buyer_rule: 'dir3_estricto' (official R011 v2 rule) or 'nif_entidad_unica'
-    (superseded PR #10 rule, historical reference and sensitivity only)."""
+    (superseded PR #10 rule, historical reference and sensitivity only).
+
+    detail: also keep the facts needed to explain each state (window, coverage
+    reasons, buyer bodies, supplier history counts). Used by ``publish.py``;
+    the extra keys are not part of ``fingerprint``, so results are identical."""
     if buyer_rule not in BUYER_RULES:
         raise SystemExit(f"regla de comprador no válida: {buyer_rule}")
     sys.path.insert(0, str(ROOT / "pg"))
@@ -170,6 +174,9 @@ def run(schema: str, buyer_rule: str = OFFICIAL_BUYER_RULE) -> dict:
                                       "region_code", "body_key", "v1_status")}
             sups = sups_by_process.get(pid, [])
             base["v1_recomputed"] = v1_recompute(p, sups if p["pre"] is None else [])
+            if detail:
+                base.update(ref_date=p["ref_date"], ref_date_basis=p["ref_date_basis"], cpv_main=p["cpv_main"],
+                            urgency_code=p["urgency_code"])
             if p["pre"]:
                 base.update(v2_state=p["pre"][0], v2_reasons=[p["pre"][1]], suppliers=[])
                 results.append(base)
@@ -189,6 +196,10 @@ def run(schema: str, buyer_rule: str = OFFICIAL_BUYER_RULE) -> dict:
                 histories.append(sh)
                 sdetail.append({"supplier_key": h["supplier_key"], "identified": True,
                                 "v1": v1_supplier(h)})
+                if detail:
+                    sdetail[-1].update(is_ute=sh.is_ute, prior_total=h["prior_total"],
+                                       prior_cpv_known=h["prior_cpv_known"], prior_same_body=h["prior_same_body"],
+                                       prior_same_buyer=same_buyer, prior_same_cpv=h["prior_same_cpv"])
             for u in unident_by_process.get(pid, []):
                 histories.append(C.SupplierHistory(u["supplier_key"], False, bool(u["is_ute"])))
                 sdetail.append({"supplier_key": u["supplier_key"], "identified": False, "is_ute": u["is_ute"],
@@ -201,6 +212,9 @@ def run(schema: str, buyer_rule: str = OFFICIAL_BUYER_RULE) -> dict:
                         buyer_key=b["buyer_key"], buyer_basis=b["basis"],
                         buyer_coverage=bcov.level, buyer_coverage_reasons=bcov.reasons,
                         sector_coverage=scov.level)
+            if detail:
+                base.update(window_start=C.window_start(ref), buyer_bodies=b["bodies"], buyer_nif=b["nif"],
+                            sector_coverage_reasons=scov.reasons)
             results.append(base)
     return {"schema": schema, "buyer_rule": buyer_rule, "read_only": ro, "attestations": len(attestations),
             "non_emergency": non_emergency, "emergency": results}
