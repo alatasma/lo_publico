@@ -50,7 +50,7 @@ Los pasos 2 y 3 escriben en `lopublico_v3` y necesitan autorización expresa:
 - **Sincronización de la política (`migrate.py`):** vacía y vuelve a llenar `lp_public.policy_source`, `policy_field` y `policy_feature` desde `config/publication-policy.yaml`, y registra la versión 2026-12-12.14. Las fuentes no cambian, así que PLACSP sigue en `PENDIENTE`.
 - **`publish.py --write --publish`:** crea el esquema `lp_risk_r011v2_<run_id>`, apunta las vistas `lp_risk.current_r011_v2_*` y refresca las tres vistas materializadas de R011 v2.
 
-Antes de escribir hay que tener una copia de seguridad recuperable de lo que se modifica (ver el apartado 5). La copia de `scripts/backup.py` solo incluye la definición de los esquemas, no los datos.
+Antes de escribir hay que tener una copia de seguridad recuperable de lo que se modifica (ver «Salvaguarda» más abajo). La copia de `scripts/backup.py` solo incluye la definición de los esquemas, no los datos.
 
 ```bash
 # 1) simulación, sin escribir: calcula y comprueba la huella oficial
@@ -64,6 +64,38 @@ LOPUBLICO_PGHOST="data/pg/run" .venv/bin/python -m risk.r011_v2.publish --schema
 ```
 
 Mientras no se publique, la API responde `available: false` con el motivo y la ficha muestra «Diagnóstico no disponible». El resto de la ficha y el IRC no cambian.
+
+### Salvaguarda
+
+La salvaguarda de la activación es **parcial**. Cubre solo lo que la activación modifica y **no sustituye una copia completa recuperable de `lopublico_v3`**: no protege las ejecuciones, la capa pública ni ningún otro dato ante un fallo ajeno a la activación (disco, corrupción, error humano). A fecha de la activación no existe una copia completa de la base: el clúster ocupa unos 330 GB, `scripts/backup.py` solo guarda definiciones y Time Machine no tiene destino disponible. Conseguirla es una decisión pendiente aparte.
+
+Contenido, en `data/backups/r011v2-activacion-<fecha>/` (sin NIF ni datos personales; `SHA256SUMS` con la huella de cada fichero):
+
+- `policy_tables.dump`: `pg_dump -Fc` de `lp_public.policy_source`, `policy_field`, `policy_feature`, `policy_version` y `schema_migration` (estructura y filas).
+- `lp_risk_current_views.sql` y `lp_risk_viewdefs.txt`: definiciones de las vistas `lp_risk.current_*`.
+- `lp_risk_view_deps_schema_only.sql`: estructura, sin filas, de las tablas de las que dependen esas vistas, solo para poder comprobar la restauración.
+
+Verificación: se restaura en un clúster temporal y se comparan con la base el número de filas, un md5 ordenado de las filas de cada tabla, columnas y tipos, restricciones y el md5 de cada definición de vista. Además, antes y después de escribir se registran la huella de la ejecución congelada (`scripts/frozen_run_fingerprint.py --compare`) y las sumas de control del IRC (`mv_risk_score`, `mv_risk_signal`, `score` y `signal` de la ejecución, `lp_risk.run`).
+
+Reversión, si hiciera falta (solo objetos de R011 v2 más la política):
+
+```sql
+DROP MATERIALIZED VIEW lp_public_v2.mv_risk_r011_v2_supplier, lp_public_v2.mv_risk_r011_v2, lp_public_v2.mv_risk_r011_v2_run;
+DROP VIEW lp_risk.current_r011_v2_supplier, lp_risk.current_r011_v2_process, lp_risk.current_r011_v2_run;
+DROP SCHEMA lp_risk_r011v2_20261211t165637z CASCADE;
+-- política: TRUNCATE de las cinco tablas y pg_restore --data-only de policy_tables.dump
+```
+
+### Activación en `lopublico_v3` (2026-12-13)
+
+- **Salvaguarda:** creada y verificada como se describe arriba, con huellas idénticas. La ejecución congelada era idéntica a su línea base antes y después.
+- **Migración 0013** aplicada y **política 2026-12-12.14** sincronizada. Las fuentes y las funcionalidades quedan idénticas, con PLACSP en `PENDIENTE`; solo se añaden los 37 campos `risk_r011_v2*`.
+- **`publish.py --write --publish`:**
+  - Huella `e64ec22b…`, regla DIR3 estricto, ejecución `20261211T165637Z`.
+  - Esquema `lp_risk_r011v2_20261211t165637z`: 9.479.853 expedientes y 31.679 proveedores.
+  - `mv_risk_r011_v2`: 3.564.858 expedientes publicables, todos `datos_insuficientes` (sin tipo de tramitación), sin ningún expediente PLACSP. `mv_risk_r011_v2_supplier` queda vacía.
+- **IRC:** las sumas de control son idénticas antes y después. El rol de la aplicación solo tiene `SELECT` sobre las tres vistas materializadas nuevas, y no cambia ningún otro permiso.
+- **Webapp:** la API y la ficha de esta rama, contra `lopublico_v3`, muestran el panel (Playwright: 2 pruebas superadas). La aplicación en marcha sirve `main` y mostrará el panel cuando se fusione el PR.
 
 ## 4. Verificación realizada (2026-12-12)
 
